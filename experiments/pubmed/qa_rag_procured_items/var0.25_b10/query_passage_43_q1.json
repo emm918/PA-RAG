@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_43:q1",
+  "question": "Which enzyme extract, eggplant or corn, behaves as a cholinesterase, and what substrate-response and inhibitor evidence distinguishes it?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Eggplant extract behaves as a cholinesterase, showing activity toward choline esters and inhibition by cholinesterase inhibitors, whereas corn does not.",
+    "B": "Corn extract behaves as a cholinesterase, while eggplant lacks any activity toward choline esters.",
+    "C": "Both extracts behave identically as cholinesterases and are equally inhibited by all inhibitors tested.",
+    "D": "Neither extract behaves as a cholinesterase; both only hydrolyze non-choline esters."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

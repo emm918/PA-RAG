@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_91:q1",
+    "question": "Based on the regulation and properties of invertase in Clostridium pasteurianum, which condition would most likely lead to high invertase activity in a culture, and what is a key biochemical characteristic supporting this activity?",
+    "options": {
+      "A": "Growth on sucrose with fructose added, and the enzyme has a pH optimum of 6.5.",
+      "B": "Growth on glucose with sucrose added, and the enzyme requires sulfhydryl groups for activity.",
+      "C": "Growth on sucrose with glucose added, and the enzyme is heat-stable at 60°C.",
+      "D": "Growth on fructose alone, and the enzyme has a low Km for sucrose."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_91:k2",
+      "passage_91:k4"
+    ]
+  },
+  {
+    "q_id": "passage_91:q2",
+    "question": "Considering the induction, repression, and inhibition mechanisms described for invertase, which scenario would result in minimal invertase activity, and what experimental treatment could potentially restore it?",
+    "options": {
+      "A": "Culture grown on sucrose with fructose added, and adding cysteine to reverse pCMB inhibition.",
+      "B": "Culture grown on glucose without sucrose, and heating to 60°C for 2 minutes.",
+      "C": "Culture grown on sucrose with glucose added, and adding potassium phosphate.",
+      "D": "Culture grown on fructose with sucrose added, and purifying the enzyme 10.5-fold."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_91:k1",
+      "passage_91:k4"
+    ]
+  }
+]

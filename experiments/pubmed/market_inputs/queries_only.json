@@ -1,0 +1,602 @@
+[
+  {
+    "q_id": "passage_1:q1",
+    "question": [
+      "Under what conditions does bisabolol inhibit pepsin activity, and what is the quantitative effect of this inhibition?"
+    ]
+  },
+  {
+    "q_id": "passage_1:q2",
+    "question": [
+      "What are the key characteristics of bisabolol's antipeptic action, including its dependency and limitations?"
+    ]
+  },
+  {
+    "q_id": "passage_2:q1",
+    "question": [
+      "How do BA 1 and ifosfamide (IF) compare in recovery rate, lethality, dosage level, and response to hyperglycemia in DS carcinosarcoma-bearing Wistar rats?"
+    ]
+  },
+  {
+    "q_id": "passage_2:q2",
+    "question": [
+      "What effect does hyperglycemia have on the therapeutic effectiveness of BA 1 compared with ifosfamide (IF) in DS carcinosarcoma-bearing rats?"
+    ]
+  },
+  {
+    "q_id": "passage_3:q1",
+    "question": [
+      "In anaesthetized dogs, which condition preserves the transmural myocardial blood-flow gradient with higher subendocardial flow, and which condition decreases that gradient: hypoxia-induced vasodilation or pharmacologically induced vasodilation?"
+    ]
+  },
+  {
+    "q_id": "passage_3:q2",
+    "question": [
+      "What do myocardial blood-flow experiments in anaesthetized dogs show about vasodilatory capacity in all myocardial layers, and how do these results relate to different intramural flow patterns under hypoxia and drug-induced vasodilation?"
+    ]
+  },
+  {
+    "q_id": "passage_4:q1",
+    "question": [
+      "How does compound 5531 affect basal enzyme activity, cortisone induction, substrate induction, and dexamethasonephosphate-induced tyrosine aminotransferase activity?"
+    ]
+  },
+  {
+    "q_id": "passage_4:q2",
+    "question": [
+      "What effect does compound 5531 have on dexamethasonephosphate-induced tyrosine aminotransferase in tissue culture at concentrations above 5 mug/ml?"
+    ]
+  },
+  {
+    "q_id": "passage_5:q1",
+    "question": [
+      "Which pharmacological effects indicate that the RMI compounds have neuropsycholeptic activity and stronger antiaggressive and avoidance-inhibitory actions than chlorpromazine?"
+    ]
+  },
+  {
+    "q_id": "passage_5:q2",
+    "question": [
+      "Which autonomic and central pharmacological effects show that the RMI compounds are similar to chlorpromazine but more potent?"
+    ]
+  },
+  {
+    "q_id": "passage_6:q1",
+    "question": [
+      "How do Sch 1000, Sch 1000 plus oxazepam, and oxazepam differ in their effects on secretion volume and basal acid output?"
+    ]
+  },
+  {
+    "q_id": "passage_6:q2",
+    "question": [
+      "How do Sch 1000, Sch 1000 plus oxazepam, and oxazepam affect acid concentration and pH during basal and stimulated secretion?"
+    ]
+  },
+  {
+    "q_id": "passage_7:q1",
+    "question": [
+      "What do guinea-pig epidermal glycosidase properties indicate about their lysosomal origin, and how do beta-galactosidase and beta-acetylglucosaminidase activities compare with whole skin?"
+    ]
+  },
+  {
+    "q_id": "passage_7:q2",
+    "question": [
+      "What is the significance of the epidermal glycosidase profile in guinea-pigs, considering the number of enzymes characterized and their properties?"
+    ]
+  },
+  {
+    "q_id": "passage_8:q1",
+    "question": [
+      "How many ester hydrolases were characterized in guinea-pig epidermis, which enzymes were identified, and what evidence indicates that they are lysosomal?"
+    ]
+  },
+  {
+    "q_id": "passage_8:q2",
+    "question": [
+      "Which ester hydrolases are identified in the study, and what is their cellular localization?"
+    ]
+  },
+  {
+    "q_id": "passage_9:q1",
+    "question": [
+      "What is the relationship between the newly reported serum agglutinin and the previously described type, and what experimental evidence supports the role of polycarboxyl groups and metal ions in agglutination?"
+    ]
+  },
+  {
+    "q_id": "passage_9:q2",
+    "question": [
+      "Under what conditions does the serum agglutinin react with red cells, and how do free polycarboxyl groups and calcium ions affect red-cell agglutination?"
+    ]
+  },
+  {
+    "q_id": "passage_10:q1",
+    "question": [
+      "What is the relationship between the factor derived from stroma and its effects on complement activation pathways in PNH-like cells?"
+    ]
+  },
+  {
+    "q_id": "passage_10:q2",
+    "question": [
+      "What experimental evidence supports the conclusion that the alternate pathway of complement activation can influence the classical pathway in the context of PNH?"
+    ]
+  },
+  {
+    "q_id": "passage_11:q1",
+    "question": [
+      "How does salicylic acid affect the pentose phosphate pathway as concentration increases, and how does this inhibition differ between G6PD-deficient and normal red cells?"
+    ]
+  },
+  {
+    "q_id": "passage_11:q2",
+    "question": [
+      "What does the study reveal about the comparative impact of salicylic acid on the pentose phosphate pathway between different red cell conditions?"
+    ]
+  },
+  {
+    "q_id": "passage_12:q1",
+    "question": [
+      "How does pelleted barley supplementation affect rumen pH, grass disappearance rate, and intake compared to whole barley?"
+    ]
+  },
+  {
+    "q_id": "passage_12:q2",
+    "question": [
+      "Which effect of pelleting on digestibility is reported for barley-based diets?"
+    ]
+  },
+  {
+    "q_id": "passage_13:q1",
+    "question": [
+      "What structural characteristics prevent the molecule from forming a normal Watson–Crick double helix under neutral conditions?"
+    ]
+  },
+  {
+    "q_id": "passage_13:q2",
+    "question": [
+      "How does the role of the 8-amino group in hydrogen bonding differ between the neutral and alkaline ordered structures of poly(8NH2G), and what is a key consequence for its interaction with poly(C)?"
+    ]
+  },
+  {
+    "q_id": "passage_14:q1",
+    "question": [
+      "What do the competitive inhibition studies and pH-dependent binding data indicate about active-center ionizable groups in human liver alanine aminopeptidase?"
+    ]
+  },
+  {
+    "q_id": "passage_14:q2",
+    "question": [
+      "How do the findings from competitive inhibition studies and pH-dependent binding plots for human liver alanine aminopeptidase explain the role of specific inhibitors and substrates in identifying active center groups?"
+    ]
+  },
+  {
+    "q_id": "passage_15:q1",
+    "question": [
+      "Which steps are rate-limiting for the formation of (E-NAD(P)H-kg) and (E-NAD(P)H-gl) in bovine liver glutamate dehydrogenase?"
+    ]
+  },
+  {
+    "q_id": "passage_15:q2",
+    "question": [
+      "How do ADP and GTP affect the formation of (E-NAD(P)H-gl) and (E-NAD(P)H-kg)?"
+    ]
+  },
+  {
+    "q_id": "passage_16:q1",
+    "question": [
+      "Which purification and molecular-weight determination methods were used to compare human brain caudate nucleus choline acetyltransferase with human placental choline acetyltransferase?"
+    ]
+  },
+  {
+    "q_id": "passage_16:q2",
+    "question": [
+      "What do the inhibition and chemical-intermediate data suggest about the functional group chemistry of the studied enzyme?"
+    ]
+  },
+  {
+    "q_id": "passage_17:q1",
+    "question": [
+      "What structural change occurs in ferricytochrome c at the pK 2.1 transition, and which residue is most likely protonated to cause methionine ligand displacement without major unfolding?"
+    ]
+  },
+  {
+    "q_id": "passage_17:q2",
+    "question": [
+      "What structural changes occur at the pK 1.2 transition of the protein, and how do they differ from the changes observed at the pK 2.1 transition?"
+    ]
+  },
+  {
+    "q_id": "passage_18:q1",
+    "question": [
+      "Among the histidine residues examined with N2ph-F, which one has the highest second-order velocity constant, and what values identify it?"
+    ]
+  },
+  {
+    "q_id": "passage_18:q2",
+    "question": [
+      "How does the experimental method used in the study demonstrate the functional role of the investigated biological component?"
+    ]
+  },
+  {
+    "q_id": "passage_19:q1",
+    "question": [
+      "Under what pH and reaction-time conditions does 2,4-pentanedione selectively modify lysine residues or arginine residues in proteins, and what role does hydroxylamine play?"
+    ]
+  },
+  {
+    "q_id": "passage_19:q2",
+    "question": [
+      "What do hydroxylamine regeneration results and catalytic-function loss show about the role of arginine in lysozyme after modification with 2,4-pentanedione?"
+    ]
+  },
+  {
+    "q_id": "passage_20:q1",
+    "question": [
+      "After pepsinogen is exposed to pH above 8.5, what pH sequence restores a form that can again be activated to pepsin at low pH?"
+    ]
+  },
+  {
+    "q_id": "passage_20:q2",
+    "question": [
+      "What reversible conformational and solubility change occurs in pepsinogen above pH 8.5 that prevents activation to pepsin at low pH?"
+    ]
+  },
+  {
+    "q_id": "passage_21:q1",
+    "question": [
+      "How does bovine liver dihydrofolate reductase differ from many other vertebrate reductases in its response to mercurials and in its pH-activity profile?"
+    ]
+  },
+  {
+    "q_id": "passage_21:q2",
+    "question": [
+      "What evidence supports the conclusion that the amino-terminal region of bovine liver dihydrofolate reductase is involved in substrate binding, and how does this relate to its purification and inhibition properties?"
+    ]
+  },
+  {
+    "q_id": "passage_22:q1",
+    "question": [
+      "What purification method, molecular-weight range, and pH-activity pattern characterize dihydrofolate reductase from the trimethoprim-resistant Escherichia coli strain RT 500?"
+    ]
+  },
+  {
+    "q_id": "passage_22:q2",
+    "question": [
+      "How do monovalent and divalent cations differ in their inhibition of dihydrofolate reductase, and what role do anions play in this inhibition?"
+    ]
+  },
+  {
+    "q_id": "passage_23:q1",
+    "question": [
+      "Why is 3-chloroacetol sulfate considered a better reagent than earlier phosphate esters for determining the pKa of the essential carboxyl group in triosephosphate isomerase?"
+    ]
+  },
+  {
+    "q_id": "passage_23:q2",
+    "question": [
+      "What conclusion can be drawn about the influence of pH on Ki and the determination of the active-site carboxyl group's pKa?"
+    ]
+  },
+  {
+    "q_id": "passage_24:q1",
+    "question": [
+      "Which conditions strongly inhibit renal dipeptidase and decrease the 35Cl NMR line width of the metalloenzyme?"
+    ]
+  },
+  {
+    "q_id": "passage_24:q2",
+    "question": [
+      "How do pH changes affect anion inhibition and 35Cl NMR line broadening in renal dipeptidase, and what do these effects suggest about anion-binding and titratable sites?"
+    ]
+  },
+  {
+    "q_id": "passage_25:q1",
+    "question": [
+      "Which pH and solvent conditions, and which protective compounds, are associated with protection of bovine erythrocyte superoxide dismutase from hydrogen peroxide inactivation while catalytic activity is retained?"
+    ]
+  },
+  {
+    "q_id": "passage_25:q2",
+    "question": [
+      "How do protective compounds reduce hydrogen peroxide inactivation of bovine erythrocyte superoxide dismutase, and what bound-oxidant mechanism is proposed for this protection?"
+    ]
+  },
+  {
+    "q_id": "passage_26:q1",
+    "question": [
+      "What do circular dichroism and fluorescence data show about conformational changes in anti-type III pneumococcal antibodies after binding hexasaccharide versus hapten ligands?"
+    ]
+  },
+  {
+    "q_id": "passage_26:q2",
+    "question": [
+      "What do the spectroscopic findings indicate about ligand-induced effects on antibody structure?"
+    ]
+  },
+  {
+    "q_id": "passage_27:q1",
+    "question": [
+      "What ligand size and antibody structural feature are required to produce maximal CPL-detected conformational changes in the Fc portion of a type III pneumococcal antibody?"
+    ]
+  },
+  {
+    "q_id": "passage_27:q2",
+    "question": [
+      "What does the comparison between using whole IgG antibody versus Fab' or F(ab')2 fragments for binding SIII polysaccharide reveal about the mechanism of ligand-induced CPL changes?"
+    ]
+  },
+  {
+    "q_id": "passage_28:q1",
+    "question": [
+      "Which functional losses are linked to oxidation of histidine residues in Bacillus stearothermophilus protein B-L3, and what do these results suggest about its ribosomal role?"
+    ]
+  },
+  {
+    "q_id": "passage_28:q2",
+    "question": [
+      "What experimental approach was used to investigate the functional role of protein B-L3, and which specific activities were found to be impaired in reconstituted ribosomal subunits?"
+    ]
+  },
+  {
+    "q_id": "passage_29:q1",
+    "question": [
+      "What structural condition allows porcine pancreatic phospholipase A2 to interact with micellar interfaces at neutral or acidic pH, and what additional requirement appears at alkaline pH?"
+    ]
+  },
+  {
+    "q_id": "passage_29:q2",
+    "question": [
+      "What experimental evidence and structural features demonstrate the involvement of the N-terminal sequence in the lipid-water interface interaction, and what additional types of interactions contribute to this binding process?"
+    ]
+  },
+  {
+    "q_id": "passage_30:q1",
+    "question": [
+      "Under which specific experimental conditions does the basic phospholipase from Agkistrodon halys blomhifii induce both hydrolysis of membrane phospholipids and total cell hemolysis in human erythrocytes, and what role does glucose play in modulating this process?"
+    ]
+  },
+  {
+    "q_id": "passage_30:q2",
+    "question": [
+      "Which snake venom phospholipases produce effects similar to the basic enzyme from Agkistrodon venom in human erythrocytes, and how do the responses of different erythrocyte species compare to human cells in terms of hydrolysis and hemolysis?"
+    ]
+  },
+  {
+    "q_id": "passage_31:q1",
+    "question": [
+      "How do pH, ionic strength, and specific salts alter NAD+ binding cooperativity, active-site sulfhydryl reactivity, and catalytic activity without changing tetrameric state, and how does covalent modification of two active-site sulfhydryl groups affect subunit interactions?"
+    ]
+  },
+  {
+    "q_id": "passage_31:q2",
+    "question": [
+      "Which model combination accounts for both enzyme inactivation and NAD+ binding behavior, and what structural feature supports the binding model?"
+    ]
+  },
+  {
+    "q_id": "passage_32:q1",
+    "question": [
+      "How do oxyhemoglobin, CO-hemoglobin, and methemoglobin from Lumbricus terrestris differ in their pH-induced dissociation pathways and dissociation rates?"
+    ]
+  },
+  {
+    "q_id": "passage_32:q2",
+    "question": [
+      "What evidence supports a hexameric intermediate in Lumbricus terrestris hemoglobin dissociation, and what do the activation energies indicate about the dissociation steps?"
+    ]
+  },
+  {
+    "q_id": "passage_33:q1",
+    "question": [
+      "How do CN- and OH- affect reduction of metmyoglobin by FeCDTA2-, and what does this show about the reactivity of the corresponding metmyoglobin complexes?"
+    ]
+  },
+  {
+    "q_id": "passage_33:q2",
+    "question": [
+      "What mechanism governs oxidation of oxymyoglobin by FeCDTA-, and how does its rate compare with reduction of metmyoglobin by FeCDTA2-?"
+    ]
+  },
+  {
+    "q_id": "passage_34:q1",
+    "question": [
+      "What is the relative abundance of the tetrodotoxin receptor in axonal membranes, and how much membrane structure does the receptor contribute?"
+    ]
+  },
+  {
+    "q_id": "passage_34:q2",
+    "question": [
+      "What do binding studies show about the receptor sites and membrane actions of tetrodotoxin, veratridine, and scorpion neurotoxin I?"
+    ]
+  },
+  {
+    "q_id": "passage_35:q1",
+    "question": [
+      "Which class of mutants has mutations located in the glutamine synthetase structural gene, and what feature characterizes their enzyme?"
+    ]
+  },
+  {
+    "q_id": "passage_35:q2",
+    "question": [
+      "Which mutants both require glutamine for growth and produce derepressed nitrogenase activity?"
+    ]
+  },
+  {
+    "q_id": "passage_36:q1",
+    "question": [
+      "At which pH condition is the rate constant for reduction of ferricytochrome c by superoxide highest?"
+    ]
+  },
+  {
+    "q_id": "passage_36:q2",
+    "question": [
+      "How do superoxide and hydroperoxyl radicals react with ferricytochrome c and ferrocytochrome c, and how do these reactions depend on pH?"
+    ]
+  },
+  {
+    "q_id": "passage_37:q1",
+    "question": [
+      "Under what experimental condition is the 120 mus phase in delayed fluorescence most prominent, and what is the proposed mechanism linking this phase to Z+ as described by the authors?"
+    ]
+  },
+  {
+    "q_id": "passage_37:q2",
+    "question": [
+      "Which detail provides the strongest evidence for correlating the 120 mus phase with Z+, and what does it show about the redox state of Z+?"
+    ]
+  },
+  {
+    "q_id": "passage_38:q1",
+    "question": [
+      "What observations indicate reduction of the primary acceptor in Photosystem II particles, and how was the oxidized form of the terminal electron donor detected and characterized?"
+    ]
+  },
+  {
+    "q_id": "passage_38:q2",
+    "question": [
+      "In the context of electron transfer processes in Photosystem II, which scenario accurately links the effects of darkening and chemical treatments on absorbance/ESR changes with the proposed identities of electron donors?"
+    ]
+  },
+  {
+    "q_id": "passage_39:q1",
+    "question": [
+      "How are 9-D- and 13-L-linoleic acid hydroperoxide isomers converted by potato tuber enzyme preparations at pH 5-7, and how do EDTA and boiling affect product formation?"
+    ]
+  },
+  {
+    "q_id": "passage_39:q2",
+    "question": [
+      "What major products are formed from 13-hydroperoxide and 9-hydroperoxide linoleic acid isomers in potato tubers, and what does partial purification show about separation of product-forming activities?"
+    ]
+  },
+  {
+    "q_id": "passage_40:q1",
+    "question": [
+      "How do phosphatidate phosphohydrolase fractions FA and FB differ in substrate specificity, Km for phosphatidic acid, response to diacylglycerol, and substrate-activity behavior?"
+    ]
+  },
+  {
+    "q_id": "passage_40:q2",
+    "question": [
+      "Which ionic and environmental conditions dissociate phosphatidate phosphohydrolase fraction FB and increase its activity, and how do fluoride and divalent ions affect FA and FB?"
+    ]
+  },
+  {
+    "q_id": "passage_41:q1",
+    "question": [
+      "Which substrates are converted by rabbit liver microsomal 12alpha-hydroxylase to 12alpha-hydroxyl derivatives, and how does activity vary with sex and maturity?"
+    ]
+  },
+  {
+    "q_id": "passage_41:q2",
+    "question": [
+      "Which finding most strongly supports that rabbit liver microsomal 12alpha-hydroxylase catalyzes a consistent hydroxylation reaction across substrates?"
+    ]
+  },
+  {
+    "q_id": "passage_42:q1",
+    "question": [
+      "What substrate range, subcellular distribution, and induction pattern characterize the phenobarbital-induced cytoplasmic aldehyde dehydrogenase?"
+    ]
+  },
+  {
+    "q_id": "passage_42:q2",
+    "question": [
+      "What molecular and enzymic properties distinguish the induced rat liver cytoplasmic aldehyde dehydrogenase, including pI, substrate range, substrate inhibition, and inhibitor sensitivity?"
+    ]
+  },
+  {
+    "q_id": "passage_43:q1",
+    "question": [
+      "Which enzyme extract, eggplant or corn, behaves as a cholinesterase, and what substrate-response and inhibitor evidence distinguishes it?"
+    ]
+  },
+  {
+    "q_id": "passage_43:q2",
+    "question": [
+      "What shared and distinct properties of the enzymes from eggplant and corn are supported by the evidence?"
+    ]
+  },
+  {
+    "q_id": "passage_44:q1",
+    "question": [
+      "Which solvent-buffer combinations produce the highest wheat germ acid phosphatase activity, and how does immobilization change V, Km, and Ki in 50% acetone?"
+    ]
+  },
+  {
+    "q_id": "passage_44:q2",
+    "question": [
+      "What determines the enzymic activity in 50% solvent mixtures with citrate buffers, and what does the high p-nitrophenol liberation in the presence of glucose imply about transphosphorylation?"
+    ]
+  },
+  {
+    "q_id": "passage_45:q1",
+    "question": [
+      "What pH optimum, temperature optimum, substrate range, stability range, and sulfhydryl dependence characterize the chitosanase carbohydrolase enzyme?"
+    ]
+  },
+  {
+    "q_id": "passage_45:q2",
+    "question": [
+      "Which findings support the identification of the carbohydrolase as a chitosanase involved in lysing Rhizopus cell walls?"
+    ]
+  },
+  {
+    "q_id": "passage_46:q1",
+    "question": [
+      "How do acidic alpha-mannosidases differ in activity toward oligosaccharides and in substrate preference for human versus bovine mannosidosis urine?"
+    ]
+  },
+  {
+    "q_id": "passage_46:q2",
+    "question": [
+      "How do acidic alpha-mannosidases act on oligosaccharides of different sizes, and how does human alpha-mannosidase C behave at neutral versus acidic pH?"
+    ]
+  },
+  {
+    "q_id": "passage_47:q1",
+    "question": [
+      "What properties characterize the Ca2+-ATPase from porcine fetal tooth germ, including ion dependence, substrate preference, Km for ATP, pH optimum, inhibitor response, and subcellular localization?"
+    ]
+  },
+  {
+    "q_id": "passage_47:q2",
+    "question": [
+      "How does the porcine fetal tooth-germ Ca2+-ATPase respond to Mg2+, Na+, K+, common ATPase inhibitors, and other divalent cations?"
+    ]
+  },
+  {
+    "q_id": "passage_48:q1",
+    "question": [
+      "What factors account for the differences in ATPase activity between Sepharose-bound myosin and free myosin?"
+    ]
+  },
+  {
+    "q_id": "passage_48:q2",
+    "question": [
+      "What do the electrophoresis results and binding predictions reveal about the structural and functional integrity of Sepharose-Myosin?"
+    ]
+  },
+  {
+    "q_id": "passage_49:q1",
+    "question": [
+      "How do readily reactive thiol groups and light-chain stoichiometry differ among fast, slow, and cardiac myosins?"
+    ]
+  },
+  {
+    "q_id": "passage_49:q2",
+    "question": [
+      "What do N-ethylmaleimide incorporation patterns and temperature effects show about reaction intermediates and control of the Mg2+-ATP hydrolytic cycle in fast, slow, and cardiac myosins?"
+    ]
+  },
+  {
+    "q_id": "passage_50:q1",
+    "question": [
+      "Which conditions are associated with substrate inhibition and activation effects in yeast glutathione reductase?"
+    ]
+  },
+  {
+    "q_id": "passage_50:q2",
+    "question": [
+      "At which pH and sodium acetate concentration does yeast glutathione reductase keep relatively constant apparent Michaelis constant and turnover number while sodium acetate inhibits catalytic activity through its effect on the oxidized enzyme form?"
+    ]
+  }
+]

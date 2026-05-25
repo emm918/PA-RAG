@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_44:q1",
+    "question": "Based on the investigation of wheat germ acid phosphatase in hydro-organic mixtures, which combination of conditions leads to the highest enzyme activity and how does immobilization affect kinetic parameters in 50% acetone?",
+    "options": {
+      "A": "Highest activity in dioxane with phosphate buffer; immobilization doubles V and Km in 50% acetone.",
+      "B": "Highest activity in acetone and acetonitrile with citrate buffer; immobilization halves V and Km in 50% acetone while Ki remains unchanged.",
+      "C": "Highest activity in acetonitrile with any buffer; immobilization has no effect on V, Km, or Ki in 50% acetone.",
+      "D": "Highest activity in acetone with glucose present; immobilization increases Ki but leaves V and Km unchanged in 50% acetone."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_44:k3",
+      "passage_44:k4"
+    ]
+  },
+  {
+    "q_id": "passage_44:q2",
+    "question": "What determines the enzymic activity in 50% solvent mixtures with citrate buffers, and what does the high p-nitrophenol liberation in the presence of glucose imply about transphosphorylation?",
+    "options": {
+      "A": "Activity depends on the pH of the hydro-organic mixture; transphosphorylation is inhibited at low water activity.",
+      "B": "Activity depends on the pH of the aqueous buffer component; transphosphorylation is facilitated at low water activity.",
+      "C": "Activity depends on the solvent type only; transphosphorylation is unaffected by water activity.",
+      "D": "Activity depends on the immobilization method; transphosphorylation is enhanced only in free solution."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_44:k5",
+      "passage_44:k6"
+    ]
+  }
+]

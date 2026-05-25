@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_57:q1",
+    "question": "Based on the ESR analysis and blocking reagent experiments, which combination of binding sites and their motion characteristics is correctly described?",
+    "options": {
+      "A": "The sulfhydryl group of beta-93 is mobile and shows motion dependent on ligation and pH, while the alpha-amino group of N-terminal valines is immobile and independent of these parameters.",
+      "B": "The sulfhydryl group of beta-93 is immobile and independent of ligation and pH, while the alpha-amino group of N-terminal valines is mobile and shows motion dependent on ligation and pH.",
+      "C": "Both binding sites are immobile and independent of ligation and pH, as indicated by the five-line spectrum.",
+      "D": "Both binding sites are mobile and show motion dependent on ligation and pH, with no differences between deoxyhemoglobin and oxyhemoglobin."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_57:k3",
+      "passage_57:k4"
+    ]
+  },
+  {
+    "q_id": "passage_57:q2",
+    "question": "Considering the spin labeling and motion analysis, how does the motion of the spin-labeled N-terminal ends vary between deoxyhemoglobin and oxyhemoglobin across different pH ranges?",
+    "options": {
+      "A": "In deoxyhemoglobin, motion is restricted at all pH ranges; in oxyhemoglobin, motion is free at basic pH but restricted at acidic pH.",
+      "B": "In deoxyhemoglobin, motion is free at all pH ranges; in oxyhemoglobin, motion is restricted at basic pH but free at acidic pH.",
+      "C": "In both deoxyhemoglobin and oxyhemoglobin, motion is restricted at all pH ranges, with no variation.",
+      "D": "In both deoxyhemoglobin and oxyhemoglobin, motion is free at all pH ranges, with no variation."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_57:k4"
+    ]
+  }
+]

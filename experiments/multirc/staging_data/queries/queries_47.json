@@ -1,0 +1,40 @@
+[
+  {
+    "q_id": "passage_47:q1",
+    "question": "What does universal gravitation mean in the passage?",
+    "options": {
+      "A": "Only planets are affected by gravity.",
+      "B": "Only objects on Earth are affected by gravity.",
+      "C": "All objects are affected by gravity in the same way.",
+      "D": "Gravity is not a universal law."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_47:k1",
+        "text": "Newton was the first one to suggest that gravity is universal . That s why his law of gravity is called the law of universal gravitation ."
+      },
+      {
+        "k_id": "passage_47:k2",
+        "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_47:q2",
+    "question": "According to the passage, how does gravity act between Earth, you, and other masses?",
+    "options": {
+      "A": "Only Earth exerts gravity; you exert none in return.",
+      "B": "Earth exerts a pull on you, you exert a pull on Earth, and gravity exists between you and every mass around you.",
+      "C": "Gravity exists only between planets, not nearby objects.",
+      "D": "Gravity works only when objects are touching."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_47:k3",
+        "text": "Universal gravitation also means that while Earth exerts a pull on you , you exert a pull on Earth . In fact , there is gravity between you and every mass around you ."
+      }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_98:q1",
+    "question": "Based on the properties and effects of the basic phospholipase A in N. nigricollis venom, which combination of its characteristics is correctly described?",
+    "options": {
+      "A": "It is toxic to mice intravenously, reacts with egg yolk lecithin to produce lysolecithin, and shares immunological identity with acidic phospholipases.",
+      "B": "It is toxic to mice orally, prevents blood clotting by reacting with egg yolk lecithin, and is immunologically distinct from other phospholipases.",
+      "C": "It is non-toxic to mice, produces lysolecithin from egg yolk lecithin, and has immunological identity with acidic phospholipases.",
+      "D": "It is toxic to mice intravenously, causes blood clotting by reacting with egg yolk lecithin, and is immunologically identical only to other basic phospholipases."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_98:k2",
+      "passage_98:k3",
+      "passage_98:k4"
+    ]
+  },
+  {
+    "q_id": "passage_98:q2",
+    "question": "What are the in vitro and immunological findings regarding the basic phospholipase A from N. nigricollis venom?",
+    "options": {
+      "A": "In vitro, it reacts with egg yolk lecithin to produce lysolecithin and prevents blood clotting; immunologically, it is identical to two acidic phospholipases in the venom.",
+      "B": "In vitro, it reacts with egg yolk lecithin to produce lysolecithin and promotes blood clotting; immunologically, it is distinct from all other phospholipases.",
+      "C": "In vitro, it is toxic to mice when injected intravenously; immunologically, it shares identity with basic phospholipases only.",
+      "D": "In vitro, it prevents blood clotting without reacting with lecithin; immunologically, it is identical to one acidic phospholipase."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_98:k3",
+      "passage_98:k4"
+    ]
+  }
+]

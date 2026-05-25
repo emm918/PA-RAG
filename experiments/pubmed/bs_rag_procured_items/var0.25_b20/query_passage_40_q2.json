@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_40:q2",
+  "question": "Which ionic and environmental conditions dissociate phosphatidate phosphohydrolase fraction FB and increase its activity, and how do fluoride and divalent ions affect FA and FB?",
+  "gold_answer": "B",
+  "options": {
+    "A": "FB is dissociated and activated by high ionic strength and organic solvents; fluoride and divalent ions inhibit both FA and FB similarly.",
+    "B": "FB is dissociated and activated by high ionic strength and detergents, while fluoride and divalent ions affect FA and FB differently.",
+    "C": "FB is activated only by low salt and low temperature, and fluoride has no effect on either fraction.",
+    "D": "FA but not FB is dissociated by ionic changes, and divalent ions stimulate both fractions equally."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k4",
+      "text": "Dissociation was time- and temperature-dependent. F- was inhibitory. Divalent ions were not required for the activity of FA or FB and inhibited at concentrations exceeding 1 mM.",
+      "bid": 5.1097,
+      "v": 0.756086,
+      "ratio": 6.758084
+    },
+    {
+      "k_id": "passage_40:k2",
+      "text": "One, denoted FA, was non-specific, had a relatively high Km for phosphatidic acid and was insensitive to inhibition by diacylglycerol. The second fraction, FB, was specific for phosphatidates, had a low Km, and was inhibited, non-competitively, by diacylglycerol.",
+      "bid": 5.1429,
+      "v": 0.687698,
+      "ratio": 7.478451
+    },
+    {
+      "k_id": "passage_40:k3",
+      "text": "FA exhibited a sigmoid substrate-activity curve. The isolated FB aggregated to particles of about 10(6) in the absence of salts and could be dissociated by the addition of monovalent cations at ionic strength 0.4-0.6 to about 2-10(5) daltons and thereby doubled its activity.",
+      "bid": 5.653,
+      "v": 0.654316,
+      "ratio": 8.639554
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 0.442488,
+      "ratio": 8.890579
+    }
+  ],
+  "payments": {
+    "passage_40:k4": 5.1097,
+    "passage_40:k2": 5.1429,
+    "passage_40:k3": 5.653,
+    "passage_31:k2": 3.934
+  },
+  "total_payment": 19.8396
+}

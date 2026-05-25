@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_7:q2",
+  "question": "What is the significance of the epidermal glycosidase profile in guinea-pigs, considering the number of enzymes characterized and their properties?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It shows that only two glycosidases are present, both with low activities, indicating minimal lysosomal function.",
+    "B": "It reveals that seven glycosidases are characterized, all with high activities, suggesting a non-lysosomal origin.",
+    "C": "It indicates that seven distinct glycosidases are characterized, likely lysosomal, with a profile differing from whole skin due to high activities of specific enzymes.",
+    "D": "It demonstrates that the glycosidases are identical in profile to whole skin, with no significant differences in enzyme activities."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k1",
+      "text": "Seven distinct glycosidases (EC 3.2) have been characterized in guinea-pig epidermis.",
+      "bid": 6.0708,
+      "v": 0.795268,
+      "ratio": 7.633685
+    }
+  ],
+  "payments": {
+    "passage_7:k1": 6.0708
+  },
+  "total_payment": 6.0708
+}

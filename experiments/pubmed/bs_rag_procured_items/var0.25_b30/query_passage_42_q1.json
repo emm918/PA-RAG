@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_42:q1",
+  "question": "What substrate range, subcellular distribution, and induction pattern characterize the phenobarbital-induced cytoplasmic aldehyde dehydrogenase?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It has a narrow substrate range, remains mitochondrial after treatment, and is repressed by phenobarbital.",
+    "B": "It oxidizes a broad range of aldehydes, appears predominantly in the cytoplasmic fraction after phenobarbital treatment, and is strongly induced by the drug.",
+    "C": "It acts only on aromatic aldehydes and is induced equally in microsomes and mitochondria.",
+    "D": "It is constitutively abundant in cytoplasm and unaffected by phenobarbital."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k1",
+      "text": "Properties of the phenobarbital induced cytoplasmic aldehyde dehydrogenase (EC 1.2.1.3) have been studied in rat liver. 7-12-Fold higher levels were seen in the cytoplasmic activities after phenobarbital treatment in reactor compared to non-reactor animals with high concentrations of acetaldehyde (18 mM) and propionaldehyde (9 mM). No difference was found with 0.12 mM acetaldehyde, 2 mM glycolaldehyde, 6 mM formaldehyde or 0.5 mM betaine aldehyde.",
+      "bid": 4.3159,
+      "v": 0.810428,
+      "ratio": 5.32548
+    },
+    {
+      "k_id": "passage_42:k3",
+      "text": "An induced aldehyde dehydrogenase was purified 70-fold by chromatographic techniques. It had different molecular and enzymic properties than the main high-Km enzyme normally present in rat liver cytoplasm. The pI of the induced enzyme was about 7.0 as measured by isoelectric focusing.",
+      "bid": 5.8618,
+      "v": 0.596908,
+      "ratio": 9.820329
+    },
+    {
+      "k_id": "passage_42:k2",
+      "text": "The reactor group also had slightly higher activity in the mitochondrial fraction with the high acetaldehyde and propionaldehyde concentrations. In the microsomal fraction, the activities showed no differences at any substrate concentration.",
+      "bid": 5.8255,
+      "v": 0.585572,
+      "ratio": 9.948339
+    },
+    {
+      "k_id": "passage_42:k4",
+      "text": "It was active with several aliphatic and aromatic aldehydes but not with formaldehyde, glycolaldehyde or D-glyceraldehyde. The Km-values for propionaldehyde and acetaldehyde were in the millimolar range. Millimolar concentrations of aromatic aldehydes caused a strong substrate inhibition.",
+      "bid": 4.9102,
+      "v": 0.54234,
+      "ratio": 9.053802
+    },
+    {
+      "k_id": "passage_41:k1",
+      "text": "Rabbit liver microsomal preparations fortified with 0.1 mM NADPH effectively promote hydroxylation of [3beta-3H]- or [24-14C]allochenodeoxycholic acid or [5alpha,6alpha-3H2]5alpha-cholestane-3alpha,7alpha-diol to their respective 12alpha-hydroxyl derivatives in yields of about 25 or 65% in 60 min.",
+      "bid": 4.7945,
+      "v": 0.494932,
+      "ratio": 9.687254
+    }
+  ],
+  "payments": {
+    "passage_42:k1": 4.3159,
+    "passage_42:k3": 5.8618,
+    "passage_42:k2": 5.8255,
+    "passage_42:k4": 4.9102,
+    "passage_41:k1": 4.7945
+  },
+  "total_payment": 25.708
+}

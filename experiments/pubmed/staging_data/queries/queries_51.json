@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_51:q1",
+    "question": "Based on the characteristics of liver glycogen phosphorylase forms, which statement correctly contrasts phosphorylase a and phosphorylase b in terms of their activity, regulation by sulfate, and substrate binding affinity?",
+    "options": {
+      "A": "Phosphorylase a is active and inhibited by sulfate with poor substrate binding, while phosphorylase b is inactive and stimulated by sulfate with high substrate binding.",
+      "B": "Phosphorylase a is active and inhibited by sulfate with high substrate binding, while phosphorylase b is active and stimulated by sulfate with poor substrate binding.",
+      "C": "Phosphorylase a is inactive and stimulated by sulfate with high substrate binding, while phosphorylase b is active and inhibited by sulfate with poor substrate binding.",
+      "D": "Phosphorylase a is active and stimulated by sulfate with poor substrate binding, while phosphorylase b is inactive and inhibited by sulfate with high substrate binding."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_51:k1",
+      "passage_51:k2",
+      "passage_51:k3"
+    ]
+  },
+  {
+    "q_id": "passage_51:q2",
+    "question": "Considering the assay development and physiological observations for liver glycogen phosphorylase, which scenario accurately describes the effects of AMP, interconversion, and conditions affecting total activity?",
+    "options": {
+      "A": "AMP increases the KM for glucose-1-P in phosphorylase b, interconversion changes total activity significantly, and total activity decreases after acute stimulation.",
+      "B": "AMP lowers the KM for glucose-1-P in phosphorylase b, interconversion causes little change in total activity, and total activity decreases after prolonged starvation.",
+      "C": "AMP has no effect on phosphorylase b activity, interconversion is only possible in vitro, and total activity increases in diabetes.",
+      "D": "AMP inhibits phosphorylase a activity, interconversion requires sulfate stimulation, and total activity is unaffected by assay conditions."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_51:k3",
+      "passage_51:k4"
+    ]
+  }
+]

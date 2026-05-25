@@ -1,0 +1,14 @@
+{
+  "q_id": "passage_13:q1",
+  "question": "What structural characteristics prevent the molecule from forming a normal Watson–Crick double helix under neutral conditions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It forms a highly stable self-structure that excludes standard base pairing interactions.",
+    "B": "It lacks nucleotides required for base pairing.",
+    "C": "It rapidly degrades in neutral conditions.",
+    "D": "It forms only RNA structures instead of DNA."
+  },
+  "winners": [],
+  "payments": {},
+  "total_payment": 0.0
+}

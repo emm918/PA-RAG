@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_30:q2",
+  "question": "Which snake venom phospholipases produce effects similar to the basic enzyme from Agkistrodon venom in human erythrocytes, and how do the responses of different erythrocyte species compare to human cells in terms of hydrolysis and hemolysis?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Both Crotalus adamanteus and the acidic Agkistrodon enzyme yield similar results, and all tested species behave similarly to human cells.",
+    "B": "Only the basic Agkistrodon enzyme yields results, and monkey erythrocytes behave similarly to human cells, while others show limited effects.",
+    "C": "Only Naja naja venom yields similar results, and guinea pig erythrocytes behave similarly to human cells, while others show limited effects.",
+    "D": "Naja naja venom and Crotalus adamanteus yield similar results, and pig erythrocytes behave similarly to human cells, while others show limited effects."
+  },
+  "winners": [
+    {
+      "k_id": "passage_30:k1",
+      "text": "The action of snake venom phospholipases A2 in intact human erythrocytes was investigated in detail. The basis phospholipase from Agkistrodon halys blomhifii was found to induce both hydrolysis of membrane phospholipids and total cell hemolysis under certain experimental conditions.",
+      "bid": 2.9688,
+      "v": 0.727283,
+      "ratio": 4.0821
+    },
+    {
+      "k_id": "passage_30:k6",
+      "text": "Other species of erythrocytes, e.g., guinea pig, monkey, pig, and rat, were tested but only those from guinea pig behaved similarly to the human cells. Pig, monkey, and rat erythrocytes underwent very limited hydrolysis and hemolysis. It is evident that the use of these phospholipases to probe the localization of phospholipids in erythrocyte membranes must be approached with caution. Certain facets of this problem are discussed.",
+      "bid": 5.8288,
+      "v": 0.660115,
+      "ratio": 8.830003
+    },
+    {
+      "k_id": "passage_30:k5",
+      "text": "Interestingly the phospholipase from Naja naja venom (Pakistan) yielded results similar to those observed with the basic enzyme from Agkistrodon venom. However, the enzyme from Crotalus adamanteus and the acidic enzyme also present in the Agkistrodon venom produced only slight hydrolysis or hemolysis under any of the conditions studied.",
+      "bid": 10.8277,
+      "v": 0.796664,
+      "ratio": 13.591327
+    }
+  ],
+  "payments": {
+    "passage_30:k1": 9.9899,
+    "passage_30:k6": 9.0673,
+    "passage_30:k5": 10.9429
+  },
+  "total_payment": 30.0
+}

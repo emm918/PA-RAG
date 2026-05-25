@@ -1,0 +1,40 @@
+[
+  {
+    "q_id": "passage_40:q1",
+    "question": "What do fossils indicate about how life on Earth has changed over time?",
+    "options": {
+      "A": "Life on Earth has remained exactly the same.",
+      "B": "Fossils show that life on Earth has changed over time.",
+      "C": "Fossils only describe modern organisms.",
+      "D": "Fossils prove all organisms lived at the same time."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_40:k3",
+        "text": "Fossils provide evidence about life on Earth . They tell us that life on Earth has changed over time . Fossils in younger rocks look like animals and plants that are living today . Fossils in older rocks are less like living organisms ."
+      },
+      {
+        "k_id": "passage_40:k4",
+        "text": "Fossils can tell us about where the organism lived . Was it land or marine ? Fossils can even tell us if the water was shallow or deep . Fossils can even provide clues to ancient climates ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_40:q2",
+    "question": "How are fossils in younger rocks compared with fossils in older rocks?",
+    "options": {
+      "A": "Fossils cannot tell us where organisms lived.",
+      "B": "Fossils in older rocks look exactly like living organisms.",
+      "C": "Fossils can tell us about ancient climates but not about where organisms lived.",
+      "D": "Fossils in younger rocks look like living organisms today, while fossils in older rocks are less similar to living organisms."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_40:k3",
+        "text": "Fossils provide evidence about life on Earth . They tell us that life on Earth has changed over time . Fossils in younger rocks look like animals and plants that are living today . Fossils in older rocks are less like living organisms ."
+      }
+    ]
+  }
+]

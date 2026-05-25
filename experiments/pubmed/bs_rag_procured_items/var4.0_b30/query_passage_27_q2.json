@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_27:q2",
+  "question": "What does the comparison between using whole IgG antibody versus Fab' or F(ab')2 fragments for binding SIII polysaccharide reveal about the mechanism of ligand-induced CPL changes?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Whole IgG shows decreased conformational changes compared to fragments, suggesting Fc portion stabilizes the structure",
+    "B": "Fab' fragments induce larger CPL changes than whole IgG, indicating Fc portion inhibits conformational changes",
+    "C": "Fragments show decreased conformational changes, implying interactions between Fab and Fc portions are necessary for full changes",
+    "D": "Both fragments and whole IgG produce identical CPL changes, showing Fc portion has no role in structural changes"
+  },
+  "winners": [
+    {
+      "k_id": "passage_27:k2",
+      "text": "When Fab' or F(ab')2 fragments were used instead of the antibody IgG for binding of SIII polysaccharide, the extent of conformational changes was decreased. This suggests interactions between Fab and Fc portions in the IgG molecule and subsequent conformational changes in Fc part upon antigen binding.",
+      "bid": 5.44,
+      "v": 0.8298,
+      "ratio": 6.555785
+    },
+    {
+      "k_id": "passage_27:k4",
+      "text": "Small monovalent ligands, i.e., the tetra-, hexa-, and octasaccharides, were capable of inducing CPL changes in the Fab part of the antibody molecule as well as CPL changes attributed to the Fc portion. A multivalent ligand containing about 16 sugar residues appears to be the minimal antigenic size required for triggering conformational changes attributed to the Fc part, similar to those seen in the interaction with the whole polysaccharide antigen.",
+      "bid": 6.6702,
+      "v": 0.75433,
+      "ratio": 8.842573
+    },
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 2.953,
+      "v": 0.731623,
+      "ratio": 4.03624
+    },
+    {
+      "k_id": "passage_27:k3",
+      "text": "Reduction of interchain disulfide bonds abolished the additional spectral changes attributed to the Fc part but not the changes observed in the Fab part, thus suggesting that the presence of the interchain disulfide bond in the hinge region is required for maximal CPL changes to occur.",
+      "bid": 7.7184,
+      "v": 0.692521,
+      "ratio": 11.145325
+    },
+    {
+      "k_id": "passage_27:k1",
+      "text": "The circular polarization of luminescence (CPL) emitted by tryptophan residues was used as a sensitive probe for measuring ligand-induced structural changes in a homogeneous type III pneumococcal antibody. A series of oligosaccharide ligands of increasing size derived from type III polysaccharide by partial acid hydrolysis was assayed. Ligand-induced changes in the circular polarization of fluorescence of the antibody were observed for all antigens tested, including tetra-, hexa-, and octasaccharides and a 16-residue oligomer, the largest changes being recorded upon interaction with the intact soluble type III pneumococcal (SIII) polysaccharide.",
+      "bid": 5.3586,
+      "v": 0.668982,
+      "ratio": 8.010003
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.403975,
+      "ratio": 1.821664
+    }
+  ],
+  "payments": {
+    "passage_27:k2": 5.44,
+    "passage_27:k4": 6.6702,
+    "passage_26:k5": 2.953,
+    "passage_27:k3": 7.7184,
+    "passage_27:k1": 5.3586,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 28.8761
+}

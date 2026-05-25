@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_73:q1",
+    "question": "In the study on cats under nembutal anesthesia, what was the combined effect of administering a hypoxic gaseous mixture followed by adding 2% CO2, based on the measured parameters and neuronal activity?",
+    "options": {
+      "A": "It caused hypocapnia and Cheyne-Stokes respiration, then restored initial blood gas values and prevented hypercapnia and rhythmic disturbances.",
+      "B": "It led to metabolic acidosis and asphyxia, then intensified and depressed pulse activity of respiratory neurons.",
+      "C": "It increased pO2 and oxygen saturation, then disrupted diaphragm and intercostal muscle activity.",
+      "D": "It produced hypercapnia and respiratory acidosis, then normalized pH and prevented neuronal discharge disturbances."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_73:k2",
+      "passage_73:k3"
+    ]
+  },
+  {
+    "q_id": "passage_73:q2",
+    "question": "What was the outcome of adding 5% CO2 to the hypoxic gaseous mixture in terms of its impact on respiratory neurons and blood chemistry?",
+    "options": {
+      "A": "It prevented hypocapnia and restored Cheyne-Stokes respiration to normal.",
+      "B": "It first intensified then depressed pulse activity of respiratory neurons, and caused metabolic and respiratory acidosis and asphyxia.",
+      "C": "It approached initial arterial blood gas values and prevented disturbances in rhythmic discharge activity.",
+      "D": "It increased pO2 and oxygen saturation while stabilizing diaphragm electrical activity."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_73:k4"
+    ]
+  }
+]

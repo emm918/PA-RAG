@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_89:q1",
+    "question": "Based on the description of the growth medium and the findings from the study, which statement accurately combines information about the fungal species' requirements and the experimental results?",
+    "options": {
+      "A": "All 21 species require yeast extract for growth, and their temperature and pH optima are positively correlated.",
+      "B": "Thirteen species grow without yeast extract, and no correlation exists between temperature and pH optima across all strains.",
+      "C": "The medium supports growth only with yeast extract, and temperature optima vary independently of pH optima.",
+      "D": "Most species need yeast extract, and a strong correlation was found between temperature and pH optima in the tested group."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_89:k2",
+      "passage_89:k4"
+    ]
+  },
+  {
+    "q_id": "passage_89:q2",
+    "question": "Considering the experimental setup and outcomes described, which conclusion integrates details about the medium composition and the measured growth parameters?",
+    "options": {
+      "A": "A glucose-based medium with yeast extract is necessary for all species, and pH optima were not measured in relation to temperature.",
+      "B": "The supplemented medium allows growth of all tested species, but temperature and pH optima show no systematic relationship.",
+      "C": "Yeast extract is optional for most species, and temperature optima are higher at lower pH levels.",
+      "D": "Growth was assessed on a liquid medium, and a direct correlation between temperature and pH was observed."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_89:k1",
+      "passage_89:k4"
+    ]
+  }
+]

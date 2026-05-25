@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_84:q1",
+    "question": "Based on the experimental study, what combination of conditions led to a significant stabilization of the lysosomal membrane in rabbit corneas, and what was the role of hydrocortisone in this context?",
+    "options": {
+      "A": "Significant stabilization occurred at 37°C with 10(-8) M hydrocortisone, where hydrocortisone acted as a lysosome membrane stabilizer to prevent autolysis.",
+      "B": "Significant stabilization occurred at 4°C compared to 37°C, with hydrocortisone showing no effect at 4°C, but it was tested as a potential stabilizer to retard autolysis.",
+      "C": "Significant stabilization occurred at both 4°C and 37°C with 10(-4) M hydrocortisone, where hydrocortisone effectively prevented lysosomal labilization.",
+      "D": "Significant stabilization occurred only at 37°C without hydrocortisone, as acid phosphatase measurements indicated no need for stabilizers."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_84:k2",
+      "passage_84:k3",
+      "passage_84:k5"
+    ]
+  },
+  {
+    "q_id": "passage_84:q2",
+    "question": "What was the primary problem addressed in the study, and how did the experimental design use acid phosphatase to evaluate the efficacy of hydrocortisone?",
+    "options": {
+      "A": "The problem was poor corneal grafting success due to autolysis; acid phosphatase was measured after six hours as a marker of lysosomal labilization to assess hydrocortisone's stabilization effect.",
+      "B": "The problem was insufficient donor eyes for grafting; acid phosphatase was used to directly measure autolysis rates without considering temperature effects.",
+      "C": "The problem was variability in hydrocortisone concentrations; acid phosphatase was measured to determine the optimal pH for storage conditions.",
+      "D": "The problem was high rejection rates from bacterial contamination; acid phosphatase was used as a control enzyme to compare with other markers."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_84:k1",
+      "passage_84:k2",
+      "passage_84:k4"
+    ]
+  }
+]

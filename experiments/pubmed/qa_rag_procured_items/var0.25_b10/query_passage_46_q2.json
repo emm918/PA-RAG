@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_46:q2",
+  "question": "How do acidic alpha-mannosidases act on oligosaccharides of different sizes, and how does human alpha-mannosidase C behave at neutral versus acidic pH?",
+  "gold_answer": "B",
+  "options": {
+    "A": "All enzymes prefer only small oligosaccharides, and human alpha-mannosidase C is inactive at neutral pH.",
+    "B": "Their activities vary with oligosaccharide size, and human alpha-mannosidase C shows distinct behavior at neutral compared with acidic pH.",
+    "C": "They act equally on all oligosaccharide sizes, and alpha-mannosidase C behaves identically at all pH values.",
+    "D": "Only large oligosaccharides are hydrolyzed, and alpha-mannosidase C is active only at neutral pH."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

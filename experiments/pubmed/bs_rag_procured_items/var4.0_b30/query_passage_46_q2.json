@@ -1,0 +1,80 @@
+{
+  "q_id": "passage_46:q2",
+  "question": "How do acidic alpha-mannosidases act on oligosaccharides of different sizes, and how does human alpha-mannosidase C behave at neutral versus acidic pH?",
+  "gold_answer": "B",
+  "options": {
+    "A": "All enzymes prefer only small oligosaccharides, and human alpha-mannosidase C is inactive at neutral pH.",
+    "B": "Their activities vary with oligosaccharide size, and human alpha-mannosidase C shows distinct behavior at neutral compared with acidic pH.",
+    "C": "They act equally on all oligosaccharide sizes, and alpha-mannosidase C behaves identically at all pH values.",
+    "D": "Only large oligosaccharides are hydrolyzed, and alpha-mannosidase C is active only at neutral pH."
+  },
+  "winners": [
+    {
+      "k_id": "passage_46:k5",
+      "text": "Human alpha-mannosidase C, which has a neutral pH optimum when assayed with a synthetic substrate, did not hydrolyse any of the oligosaccharides at neutral pH, but was found to be active at an acidic pH.",
+      "bid": 5.0613,
+      "v": 0.852635,
+      "ratio": 5.936024
+    },
+    {
+      "k_id": "passage_46:k4",
+      "text": "The human acidic alpha-mannosidases were also found to be more active on substrates isolated from human rather than bovine mannosidosis urine.",
+      "bid": 2.3472,
+      "v": 0.715206,
+      "ratio": 3.281873
+    },
+    {
+      "k_id": "passage_46:k1",
+      "text": "Oligosaccharides containing terminal non-reducing alpha(1 leads to 2)-, alpha(1 leads to 3)-, and alpha(1 leads to 6)-linked mannose residues, isolated from human and bovine mannosidosis urines were used as substrates to test the specificities of acidic alpha-mannosidases isolated from human and bovine liver.",
+      "bid": 3.2437,
+      "v": 0.685128,
+      "ratio": 4.734436
+    },
+    {
+      "k_id": "passage_46:k3",
+      "text": "Enzyme A in each case was less active on the oligosaccharides than alpha-mannosidase B2, even though the apparent Km value for the substrates was the same with each enzyme.",
+      "bid": 6.8318,
+      "v": 0.68306,
+      "ratio": 10.001763
+    },
+    {
+      "k_id": "passage_46:k2",
+      "text": "The enzymes released all the alpha-linked mannose residues from each oligosaccharide and were most effective on the smallest substrate.",
+      "bid": 4.3318,
+      "v": 0.674992,
+      "ratio": 6.417488
+    },
+    {
+      "k_id": "passage_14:k1",
+      "text": "The presence of at least two ionizable active center groups has been detected by a study of the effect of pH upon catalysis of hydrolysis of L-alanyl-beta-naphthylamide by human liver alanine aminopeptidase and upon the inhibition of hydrolysis by inhibitors and substrate analogs.",
+      "bid": 3.7222,
+      "v": 0.53673,
+      "ratio": 6.935046
+    },
+    {
+      "k_id": "passage_45:k4",
+      "text": "The enzyme was most active at pH 5.6 and at 40 degrees C with either Rhizopus cell wall or glycol chitosan as substrate, and was stable over a range of pH 4.5 to 7.5 at 40 degrees C for 3 h.",
+      "bid": 3.3135,
+      "v": 0.506095,
+      "ratio": 6.547272
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 0.8997,
+      "v": 0.453488,
+      "ratio": 1.983857
+    }
+  ],
+  "payments": {
+    "passage_46:k5": 5.0613,
+    "passage_46:k4": 2.3472,
+    "passage_46:k1": 3.2437,
+    "passage_46:k3": 6.8318,
+    "passage_46:k2": 4.3318,
+    "passage_14:k1": 3.7222,
+    "passage_45:k4": 3.3135,
+    "passage_45:k2": 0.8997
+  },
+  "total_payment": 29.7512
+}

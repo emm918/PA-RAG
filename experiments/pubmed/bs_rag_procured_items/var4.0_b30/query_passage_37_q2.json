@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_37:q2",
+  "question": "Which detail provides the strongest evidence for correlating the 120 mus phase with Z+, and what does it show about the redox state of Z+?",
+  "gold_answer": "D",
+  "options": {
+    "A": "The correlation is supported by the visibility of the phase in spinach chloroplasts, and the redox state of Z+ is linked to laser flash duration only.",
+    "B": "The correlation is supported by the inhibition of oxygen evolution, and the redox state of Z+ is solely determined by digitonin preparation methods.",
+    "C": "The correlation is supported by Van Gorkom and Donze's prediction, and the redox state of Z+ is independent of pH, as shown in ms region studies.",
+    "D": "The correlation is supported by comparison with Babcock and Sauer's EPR signal IIf, and the redox state of Z+ is dependent on the internal pH of thylakoids, with pH effects compared across time regions."
+  },
+  "winners": [
+    {
+      "k_id": "passage_37:k5",
+      "text": "The redox state of Z+ is dependent on the internal pH of the thylakoids. The results on the effect of pH in the mus region are compared with those obtained in the ms region.",
+      "bid": 4.9185,
+      "v": 0.782581,
+      "ratio": 6.284944
+    },
+    {
+      "k_id": "passage_37:k3",
+      "text": "Comparison with the results of Babcock and Sauer (1975) Biochim. Bio-phys. Acta 376, 329-344, indicates that their EPR signal IIf which they suppose to be due to Z+, the oxidized first secondary donor of Photosystem II, is well correlated with a large amplitude of our 120 mus phase.",
+      "bid": 5.7699,
+      "v": 0.643715,
+      "ratio": 8.963444
+    },
+    {
+      "k_id": "passage_37:k4",
+      "text": "We explain our 120 mus phase by the intrinsic back reaction of the excited reaction center in the presence of Z+, as predicted by Van Gorkom and Donze (1973) Photochem. Photobiol. 17, 333-342.",
+      "bid": 4.6867,
+      "v": 0.623955,
+      "ratio": 7.511323
+    },
+    {
+      "k_id": "passage_37:k1",
+      "text": "After a 500 mus laser flash a 120 mus phase in the decay of delayed fluorescence is visible under a variety of circumstances in spinach chloroplasts and subchloroplast particles enriched in Photosystem II prepared by means of digitonin.",
+      "bid": 3.1941,
+      "v": 0.568019,
+      "ratio": 5.623304
+    },
+    {
+      "k_id": "passage_37:k2",
+      "text": "The level of this phase is high in the case of inhibition of oxygen evolution at the donor side of Photosystem II.",
+      "bid": 6.8631,
+      "v": 0.544313,
+      "ratio": 12.608829
+    },
+    {
+      "k_id": "passage_38:k4",
+      "text": "Illumination in the presence of ferricyanide induced absorbance and ESR changes, rapidly reversed upon darkening, which may be ascribed to the oxidation of a chlorophyll a dimer, possibly the primary electron donor of photosystem II. In addition an ESR signal with 15 to 20 gauss linewidth and a slower dark decay was observed, which may have been caused by a secondary donor.",
+      "bid": 2.5488,
+      "v": 0.468781,
+      "ratio": 5.437052
+    }
+  ],
+  "payments": {
+    "passage_37:k5": 4.9185,
+    "passage_37:k3": 5.7699,
+    "passage_37:k4": 4.6867,
+    "passage_37:k1": 3.1941,
+    "passage_37:k2": 6.8631,
+    "passage_38:k4": 2.5488
+  },
+  "total_payment": 27.9812
+}

@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_22:q1",
+  "question": "What purification method, molecular-weight range, and pH-activity pattern characterize dihydrofolate reductase from the trimethoprim-resistant Escherichia coli strain RT 500?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The enzyme was purified using gel filtration, has a single molecular weight of 17,470, and is inhibited by anions but activated by monovalent cations.",
+    "B": "The enzyme was purified using methotrexate affinity chromatography, has molecular weight values around 17,000-18,300, and shows two pH optima with dihydrofolate but one with folic acid.",
+    "C": "The enzyme was purified from a trimethoprim-sensitive strain, has molecular weight values over 20,000, and shows highest activity with divalent cations as inhibitors.",
+    "D": "The enzyme was purified using SDS electrophoresis, forms aggregates with high specific activity, and has a single pH optimum for all substrates."
+  },
+  "winners": [
+    {
+      "k_id": "passage_22:k1",
+      "text": "Dihydrofolate reductase has been purified 40-fold to apparent homogeneity from a trimethoprim-resistant strain of Escherichia coli (RT 500) using a procedure that includes methotrexate affinity column chromatography.",
+      "bid": 4.5014,
+      "v": 0.828474,
+      "ratio": 5.433337
+    }
+  ],
+  "payments": {
+    "passage_22:k1": 5.6321
+  },
+  "total_payment": 5.6321
+}

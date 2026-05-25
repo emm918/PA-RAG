@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_10:q1",
+    "question": "Based on the passage, what is the relationship between the factor derived from stroma and its effects on complement activation pathways in PNH-like cells?",
+    "options": {
+      "A": "The factor inhibits lysis in the acidified-serum test and enhances it in the sucrose test, suggesting it activates only the classical pathway.",
+      "B": "The factor shows opposing effects in sucrose and acidified-serum tests, and it induces lysis via the alternate pathway, which can control classical pathway activation.",
+      "C": "The factor enhances lysis in both sucrose and acidified-serum tests, indicating it activates both complement pathways independently.",
+      "D": "The factor has no effect on lysis in unacidified serum, and its role in complement activation is not confirmed by immunoelectrophoretic observation."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_10:k1",
+      "passage_10:k2",
+      "passage_10:k3",
+      "passage_10:k4"
+    ]
+  },
+  {
+    "q_id": "passage_10:q2",
+    "question": "What experimental evidence supports the conclusion that the alternate pathway of complement activation can influence the classical pathway in the context of PNH?",
+    "options": {
+      "A": "Stroma from normal red cells enhances lysis in the sucrose test, but not in the acidified-serum test, as shown by Sephadex G-200 peaks.",
+      "B": "Immunoelectrophoretic observation confirms that stroma induces lysis in unacidified serum, and using serum activated via the alternate pathway reduces lysis in the sucrose test.",
+      "C": "The exclusion peaks from Sephadex G-200 display opposing effects, suggesting different factors are responsible for each activity in complement activation.",
+      "D": "PNH-like cells show increased lysis in the acidified-serum test only when the classical pathway is inhibited, without involvement of the alternate pathway."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_10:k3",
+      "passage_10:k4"
+    ]
+  }
+]

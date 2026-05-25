@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_20:q1",
+    "question": "Based on the passage, what sequence of pH exposures would allow pepsinogen to be activated to pepsin after being initially exposed to a high pH above 8.5?",
+    "options": {
+      "A": "High pH above 8.5 → low pH → neutral pH → low pH",
+      "B": "High pH above 8.5 → neutral pH → low pH",
+      "C": "High pH above 8.5 → low pH → neutral pH",
+      "D": "High pH above 8.5 → neutral pH → low pH → neutral pH"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_20:k1",
+      "passage_20:k2"
+    ]
+  },
+  {
+    "q_id": "passage_20:q2",
+    "question": "What structural and solubility changes occur in pepsinogen when exposed to high pH above 8.5, and how do these relate to its activation at low pH?",
+    "options": {
+      "A": "It undergoes irreversible unfolding and becomes soluble, preventing activation at low pH.",
+      "B": "It undergoes a reversible conformational change and becomes insoluble, which precipitates at low pH and normally allows activation.",
+      "C": "It undergoes irreversible precipitation at high pH, making it soluble and activatable at low pH.",
+      "D": "It undergoes a reversible conformational change and remains soluble, facilitating activation at low pH through carboxylate neutralization."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_20:k1",
+      "passage_20:k3",
+      "passage_20:k4",
+      "passage_20:k5"
+    ]
+  }
+]

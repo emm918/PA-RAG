@@ -1,0 +1,40 @@
+[
+  {
+    "q_id": "passage_26:q1",
+    "question": "What event causes Chris Rock to start thinking about hair in a new way?",
+    "options": {
+      "A": "A fashion show",
+      "B": "A chance encounter with Oprah",
+      "C": "A hair-styling competition",
+      "D": "An innocent carpool ride that gave him an idea he could not shake"
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_26:k3",
+        "text": "It 's a detour he took after an innocent carpool ride left Rock with an idea he just could n't shake ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_26:q2",
+    "question": "What new role is Chris Rock introduced as in the article?",
+    "options": {
+      "A": "Politician",
+      "B": "Hair expert",
+      "C": "Doctor",
+      "D": "Athlete"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_26:k1",
+        "text": "( OPRAH.com ) -- Chris Rock is an Emmy - winning comedian , devoted husband and loving father --but it 's time to get to know a new side of this funnyman ."
+      },
+      {
+        "k_id": "passage_26:k2",
+        "text": "Meet Chris Rock , hair expert ."
+      }
+    ]
+  }
+]

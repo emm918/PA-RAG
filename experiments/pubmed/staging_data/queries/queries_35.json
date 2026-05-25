@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_35:q1",
+    "question": "Based on the biochemical characterization and mapping analysis of nitrogenase-derepressed mutants, which class of mutants is most likely to have mutations directly affecting the glutamine synthetase structural gene, and what is a key distinguishing feature of their glutamine synthetase?",
+    "options": {
+      "A": "Class 1 mutants (SK-24, 28, 29) with constitutively synthesized active glutamine synthetase",
+      "B": "Class 2 mutants (SK-27, 37) with catalytically inactive glutamine synthetase protein",
+      "C": "Class 3 mutants (SK-25, 26) with no immunologically cross-reactive glutamine synthetase protein",
+      "D": "All classes equally likely, as they all map to the glutamine synthetase region"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_35:k3",
+      "passage_35:k4"
+    ]
+  },
+  {
+    "q_id": "passage_35:q2",
+    "question": "Considering the nitrogenase activity levels and growth requirements of the mutants, which combination of mutants demonstrates both high nitrogenase activity in the presence of NH4+ and a requirement for glutamine for growth?",
+    "options": {
+      "A": "SK-24, 28, and 29",
+      "B": "SK-27 and 37",
+      "C": "SK-25 and 26",
+      "D": "All mutants except SK-24, 28, and 29"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_35:k2",
+      "passage_35:k3"
+    ]
+  }
+]

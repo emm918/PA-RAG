@@ -1,0 +1,35 @@
+[
+  {
+    "q_id": "passage_80:q1",
+    "question": "Based on the outcomes of endoscopic papillotomy for different conditions and the procedural details, what was the overall success rate for treating patients with choledocholithiasis and papillary stenosis combined, considering only those where the procedure was performed?",
+    "options": {
+      "A": "Approximately 73% (41 out of 50 patients)",
+      "B": "Approximately 82% (41 out of 50 patients)",
+      "C": "Approximately 66% (33 out of 50 patients)",
+      "D": "Approximately 88% (44 out of 50 patients)"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_80:k1",
+      "passage_80:k3",
+      "passage_80:k4"
+    ]
+  },
+  {
+    "q_id": "passage_80:q2",
+    "question": "Considering the procedural steps, complications, and final assessment, which statement accurately reflects the safety and efficacy of endoscopic papillotomy as described in the passage?",
+    "options": {
+      "A": "The procedure was completely safe with no complications and highly effective for all patients with extrahepatic obstruction.",
+      "B": "The procedure involved a surgical repair for a perforation and was effective only for stone removal, not for stenosis.",
+      "C": "The procedure used a diathermy knife to incise the papilla, had one surgically repaired perforation, and was deemed relatively safe and effective for extrahepatic jaundice.",
+      "D": "The procedure was attempted in 59 patients but performed in none, and it was ineffective for both stones and stenosis."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_80:k1",
+      "passage_80:k2",
+      "passage_80:k5",
+      "passage_80:k6"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_8:q1",
+  "question": "How many ester hydrolases were characterized in guinea-pig epidermis, which enzymes were identified, and what evidence indicates that they are lysosomal?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Five distinct ester hydrolases, such as carboxylic esterase and pyrophosphatase, are characterized as non-lysosomal enzymes in guinea-pig epidermis.",
+    "B": "Four distinct ester hydrolases, including carboxylic esterase and acid phosphatase, have properties consistent with lysosomal enzymes.",
+    "C": "Five distinct ester hydrolases, including carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B, have properties consistent with lysosomal enzymes.",
+    "D": "Three distinct ester hydrolases, including arylsulphatase A and B, are characterized in guinea-pig epidermis with properties inconsistent with lysosomal enzymes."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

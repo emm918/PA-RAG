@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_85:q1",
+    "question": "Based on the experimental findings, what can be inferred about the relationship between pH changes on the ventral medulla surface and respiratory initiation in fetal sheep, and how does the response to DNP injections support this?",
+    "options": {
+      "A": "pH changes directly stimulate respiration, as shown by consistent respiratory responses to DNP injections.",
+      "B": "pH changes do not initiate respiration, and DNP injections cause respiratory responses that are independent of surface pH changes.",
+      "C": "pH changes only affect cardiovascular functions, while DNP injections have no effect on respiration.",
+      "D": "pH changes and DNP injections both consistently induce rhythmic ventilation by affecting peripheral chemoreceptors."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_85:k2",
+      "passage_85:k3",
+      "passage_85:k5"
+    ]
+  },
+  {
+    "q_id": "passage_85:q2",
+    "question": "What does the inconsistency in respiratory responses to DNP injections imply about the effector site, and how does this relate to the lack of cardiovascular changes observed?",
+    "options": {
+      "A": "The effector site is on the medulla surface, explaining why heart rate and blood pressure were affected.",
+      "B": "The effector site is removed from the medulla surface, and cardiovascular functions remain unchanged due to the independence from surface pH.",
+      "C": "The effector site involves peripheral chemoreceptors, leading to significant cardiovascular adjustments.",
+      "D": "The effector site is directly linked to arterial pH, causing inconsistent respiratory and cardiovascular responses."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_85:k3",
+      "passage_85:k4"
+    ]
+  }
+]

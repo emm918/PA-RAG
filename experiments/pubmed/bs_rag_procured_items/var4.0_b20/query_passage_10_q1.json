@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_10:q1",
+  "question": "What is the relationship between the factor derived from stroma and its effects on complement activation pathways in PNH-like cells?",
+  "gold_answer": "D",
+  "options": {
+    "A": "The factor enhances lysis in both sucrose and acidified-serum tests, indicating it activates both complement pathways independently.",
+    "B": "The factor inhibits lysis in the acidified-serum test and enhances it in the sucrose test, suggesting it activates only the classical pathway.",
+    "C": "The factor has no effect on lysis in unacidified serum, and its role in complement activation is not confirmed by immunoelectrophoretic observation.",
+    "D": "The factor shows opposing effects in the sucrose and acidified-serum tests, and it can induce lysis via the alternate pathway, suggesting interaction with the classical pathway."
+  },
+  "winners": [
+    {
+      "k_id": "passage_10:k3",
+      "text": "Stromata and peaks also induce lysis of PNH-like cells in unacidified serum, indicating activation of complement through the alternate pathway.",
+      "bid": 6.0863,
+      "v": 0.799416,
+      "ratio": 7.613442
+    },
+    {
+      "k_id": "passage_10:k1",
+      "text": "Stroma from either normal or PNH-like red cells is capable of inhibiting, to some extent, lysis in the sucrose test and enhancing lysis in the acidified-serum test.",
+      "bid": 6.3012,
+      "v": 0.739698,
+      "ratio": 8.518589
+    },
+    {
+      "k_id": "passage_10:k4",
+      "text": "This is confirmed by immunoelectrophoretic observation. When serum previously activated through the alternate pathway is used in the sucrose test the amount of lysis is markedly reduced.",
+      "bid": 3.669,
+      "v": 0.636266,
+      "ratio": 5.766425
+    },
+    {
+      "k_id": "passage_14:k1",
+      "text": "The presence of at least two ionizable active center groups has been detected by a study of the effect of pH upon catalysis of hydrolysis of L-alanyl-beta-naphthylamide by human liver alanine aminopeptidase and upon the inhibition of hydrolysis by inhibitors and substrate analogs.",
+      "bid": 3.7222,
+      "v": 0.430612,
+      "ratio": 8.644079
+    }
+  ],
+  "payments": {
+    "passage_10:k3": 6.0863,
+    "passage_10:k1": 6.3012,
+    "passage_10:k4": 3.669,
+    "passage_14:k1": 3.7222
+  },
+  "total_payment": 19.7787
+}

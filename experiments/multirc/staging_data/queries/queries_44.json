@@ -1,0 +1,44 @@
+[
+  {
+    "q_id": "passage_44:q1",
+    "question": "How is the energy of leaves described when they are attached to a tree and when they are falling?",
+    "options": {
+      "A": "Attached leaves have no energy, but falling leaves have potential energy only.",
+      "B": "Attached leaves have stored energy called potential energy, and falling leaves have kinetic energy.",
+      "C": "Attached leaves have kinetic energy, and falling leaves have no energy.",
+      "D": "Both attached and falling leaves are said to have no energy."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_44:k3",
+        "text": "When the leaves are attached they are not in motion , so how can they have energy ?\nInstead of kinetic energy , they have stored energy .\nThis stored energy is called potential energy ."
+      },
+      {
+        "k_id": "passage_44:k2",
+        "text": "As the leaves are falling , they have kinetic energy .\nWhile they are still attached to the trees they also have energy ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_44:q2",
+    "question": "Why do leaves on trees have potential energy?",
+    "options": {
+      "A": "Because they are moving rapidly through the air.",
+      "B": "Because of their position; they could fall due to the pull of gravity.",
+      "C": "Because wind gives them chemical energy.",
+      "D": "Because police measured their speed."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_44:k4",
+        "text": "An object has potential energy because of its position .\nFor example , leaves on trees have potential energy because they could fall .\nThey fall because of the pull of gravity ."
+      },
+      {
+        "k_id": "passage_44:k3",
+        "text": "When the leaves are attached they are not in motion , so how can they have energy ?\nInstead of kinetic energy , they have stored energy .\nThis stored energy is called potential energy ."
+      }
+    ]
+  }
+]

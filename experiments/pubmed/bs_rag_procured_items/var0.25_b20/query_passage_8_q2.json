@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_8:q2",
+  "question": "Which ester hydrolases are identified in the study, and what is their cellular localization?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Multiple ester hydrolases are identified, including lysosomal enzymes.",
+    "B": "Only one ester hydrolase is identified, and it is cytosolic.",
+    "C": "No ester hydrolases are identified.",
+    "D": "All ester hydrolases are membrane-bound only."
+  },
+  "winners": [
+    {
+      "k_id": "passage_8:k1",
+      "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis.",
+      "bid": 4.5931,
+      "v": 0.660613,
+      "ratio": 6.952809
+    },
+    {
+      "k_id": "passage_43:k1",
+      "text": "Enzymes capable of hydrolyzing esters of thiocholine have been assayed in extracts of Solanum melongena L. (eggplant) and Zea Mays L. (corn).",
+      "bid": 5.7307,
+      "v": 0.578625,
+      "ratio": 9.904042
+    },
+    {
+      "k_id": "passage_8:k2",
+      "text": "These are carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B.",
+      "bid": 5.308,
+      "v": 0.577282,
+      "ratio": 9.194792
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 0.529438,
+      "ratio": 7.507799
+    }
+  ],
+  "payments": {
+    "passage_8:k1": 4.5931,
+    "passage_43:k1": 5.7307,
+    "passage_8:k2": 5.308,
+    "passage_45:k2": 3.9749
+  },
+  "total_payment": 19.6067
+}

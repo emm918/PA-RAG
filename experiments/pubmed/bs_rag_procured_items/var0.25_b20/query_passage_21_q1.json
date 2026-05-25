@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_21:q1",
+  "question": "How does bovine liver dihydrofolate reductase differ from many other vertebrate reductases in its response to mercurials and in its pH-activity profile?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It is strongly inhibited by mercurials and has a broad pH optimum extending above 9.5.",
+    "B": "It is insensitive to mercurials and retains activity over the whole alkaline range without a clear optimum.",
+    "C": "It is less sensitive to mercurials than many other reductases and shows an optimum between pH 6.5 and 7.0 with marked inactivation below 6.0 and above 9.5.",
+    "D": "It is activated by mercurials and has maximum activity only at pH 5.0."
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 4.2764,
+      "v": 0.786116,
+      "ratio": 5.439964
+    },
+    {
+      "k_id": "passage_22:k3",
+      "text": "The unresolved enzyme exhibits two pH optima (pH 4.5 and pH 7.0) with dihydrofolate as a substrate. Highest activities are observed in buffers containing large organic cations. In 100 mM imidazolium chloride (pH 7), the specific activity is 47 mumol of dihydrofolate reduced per min per mg at 30 degrees. Folic acid also serves as a substrate with a single pH optimum of pH 4.5. At this pH the Km for folate is 16 muM, and the Vmax is 1/1000 of the rate observed with dihydrofolate as the substrate.",
+      "bid": 4.5473,
+      "v": 0.638797,
+      "ratio": 7.118471
+    },
+    {
+      "k_id": "passage_21:k1",
+      "text": "A purification procedure is reported for obtaining bovine liver dihydrofolate reductase in high yield and amounts of 100-200 mg. A key step in the procedure is the use of an affinity gel prepared by coupling pteroyl-L-lysine to Sepharose.",
+      "bid": 4.7884,
+      "v": 0.587552,
+      "ratio": 8.149666
+    },
+    {
+      "k_id": "passage_22:k4",
+      "text": "Monovalent cations (Na+, K+, Rb+, and Cs+) inhibit dihydrofolate reductase; at a given ionic strength the degree of inhibition is a function of the ionic radius of the cation. Divalent cations are more potent inhibitors; the I50 of BaCl2 is 250 muM, as compared to 125 mM for KCl. Anions neither inhibit nor activate the enzyme.",
+      "bid": 4.8109,
+      "v": 0.570162,
+      "ratio": 8.437806
+    }
+  ],
+  "payments": {
+    "passage_21:k4": 4.2764,
+    "passage_22:k3": 4.5473,
+    "passage_21:k1": 4.7884,
+    "passage_22:k4": 4.8109
+  },
+  "total_payment": 18.423
+}

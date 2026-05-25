@@ -1,0 +1,80 @@
+{
+  "q_id": "passage_20:q1",
+  "question": "After pepsinogen is exposed to pH above 8.5, what pH sequence restores a form that can again be activated to pepsin at low pH?",
+  "gold_answer": "D",
+  "options": {
+    "A": "High pH above 8.5 → neutral pH → low pH → neutral pH",
+    "B": "High pH above 8.5 → low pH → neutral pH",
+    "C": "High pH above 8.5 → low pH → neutral pH → low pH",
+    "D": "High pH above 8.5 → neutral pH → low pH"
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k1",
+      "text": "Above pH 8.5, pepsinogen is converted into a form which cannot be activated to pepsin on exposure to low pH.",
+      "bid": 5.025,
+      "v": 0.81909,
+      "ratio": 6.134841
+    },
+    {
+      "k_id": "passage_20:k2",
+      "text": "Intermediate exposure to neutral pH, however, returns the protein to a form which can be activated.",
+      "bid": 5.9615,
+      "v": 0.721123,
+      "ratio": 8.266957
+    },
+    {
+      "k_id": "passage_20:k5",
+      "text": "The results are interpreted in terms of the peculiar structure of the pepsinogen molecule. Titration of the basic NH2-terminal region produced an open form, which can return to the native form at neutral pH, but which is maintained at low pH by neutralization of carboxylate groups in the pepsin portion.",
+      "bid": 4.803,
+      "v": 0.708467,
+      "ratio": 6.77947
+    },
+    {
+      "k_id": "passage_20:k4",
+      "text": "At the same time, the molecule is converted to a form of limited solubility, which is precipitated at low pH, where activation is normally seen.",
+      "bid": 6.3308,
+      "v": 0.597307,
+      "ratio": 10.59886
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "The proteolytic activity of pepsin is reduced by 50 percent through addition of bisabolol in the ratio of 1/0.5.",
+      "bid": 2.92,
+      "v": 0.580265,
+      "ratio": 5.032236
+    },
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 2.0584,
+      "v": 0.532041,
+      "ratio": 3.868853
+    },
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 2.1079,
+      "v": 0.522026,
+      "ratio": 4.037888
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.473043,
+      "ratio": 1.555687
+    }
+  ],
+  "payments": {
+    "passage_20:k1": 5.025,
+    "passage_20:k2": 5.9615,
+    "passage_20:k5": 4.803,
+    "passage_20:k4": 6.3308,
+    "passage_1:k2": 2.92,
+    "passage_29:k5": 2.0584,
+    "passage_25:k3": 2.1079,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 29.9425
+}

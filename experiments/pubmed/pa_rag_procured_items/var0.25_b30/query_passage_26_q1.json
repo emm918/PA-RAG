@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_26:q1",
+  "question": "What do circular dichroism and fluorescence data show about conformational changes in anti-type III pneumococcal antibodies after binding hexasaccharide versus hapten ligands?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Neither ligand changes antibody conformation detectably by circular dichroism or fluorescence.",
+    "B": "Only haptens produce major conformational changes, while hexasaccharide binding leaves the antibody unchanged.",
+    "C": "Hexasaccharide binding produces marked conformational changes detectable by circular dichroism and fluorescence, whereas hapten binding causes much smaller or negligible changes.",
+    "D": "Both ligands produce identical conformational changes in Fab and Fc regions."
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 4.4883,
+      "v": 0.731068,
+      "ratio": 6.13931
+    },
+    {
+      "k_id": "passage_27:k1",
+      "text": "The circular polarization of luminescence (CPL) emitted by tryptophan residues was used as a sensitive probe for measuring ligand-induced structural changes in a homogeneous type III pneumococcal antibody. A series of oligosaccharide ligands of increasing size derived from type III polysaccharide by partial acid hydrolysis was assayed. Ligand-induced changes in the circular polarization of fluorescence of the antibody were observed for all antigens tested, including tetra-, hexa-, and octasaccharides and a 16-residue oligomer, the largest changes being recorded upon interaction with the intact soluble type III pneumococcal (SIII) polysaccharide.",
+      "bid": 5.0896,
+      "v": 0.724593,
+      "ratio": 7.024132
+    },
+    {
+      "k_id": "passage_26:k1",
+      "text": "The near-ultraviolet circular dichroism (CD) of three homogeneous anti-type III pneumococcal antibodies in the absence and the presence of the specific hexasaccharide ligand was studied. In addition recombinations and hybridizations of H and L chains derived from two of these antibodies were carried out and the CD spectra of bound and free reconstituted IgG molecules were measured.",
+      "bid": 5.1163,
+      "v": 0.727636,
+      "ratio": 7.031454
+    },
+    {
+      "k_id": "passage_27:k2",
+      "text": "When Fab' or F(ab')2 fragments were used instead of the antibody IgG for binding of SIII polysaccharide, the extent of conformational changes was decreased. This suggests interactions between Fab and Fc portions in the IgG molecule and subsequent conformational changes in Fc part upon antigen binding.",
+      "bid": 5.11,
+      "v": 0.667169,
+      "ratio": 7.659224
+    },
+    {
+      "k_id": "passage_26:k4",
+      "text": "All homogeneous antibodies studied exhibited fluorescence quenching upon oligosaccharide binding and a blue shift of the emission maximum. This property allowed the determination of the binding constant of one selected antibody to be made.",
+      "bid": 4.8803,
+      "v": 0.609435,
+      "ratio": 8.007946
+    }
+  ],
+  "payments": {
+    "passage_26:k5": 6.0671,
+    "passage_27:k1": 6.0134,
+    "passage_26:k1": 6.0386,
+    "passage_27:k2": 5.5368,
+    "passage_26:k4": 5.0577
+  },
+  "total_payment": 28.7137
+}

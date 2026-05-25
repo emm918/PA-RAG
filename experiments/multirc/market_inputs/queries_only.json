@@ -1,0 +1,602 @@
+[
+  {
+    "q_id": "passage_1:q1",
+    "question": [
+      "Once the courtroom proceedings end and people begin moving toward the door, what final result for Spear does the narration make explicit?"
+    ]
+  },
+  {
+    "q_id": "passage_1:q2",
+    "question": [
+      "In the judge's public remarks to Mr. Thorndike, what principle does he explicitly state about whether justice can be influenced by wealth or by political and social standing?"
+    ]
+  },
+  {
+    "q_id": "passage_2:q1",
+    "question": [
+      "When Mr. Andrews directs the banker toward one of the oak chairs reserved for members of the bar, what instruction does he give and what exception does he claim applies?"
+    ]
+  },
+  {
+    "q_id": "passage_2:q2",
+    "question": [
+      "Although the seating was reserved for members of the bar, why was the banker nevertheless tolerated in that area?"
+    ]
+  },
+  {
+    "q_id": "passage_3:q1",
+    "question": [
+      "After the initial whoosh of air escaping during the shuttle malfunction, what visual phenomenon occurred without the sound that would normally accompany it?"
+    ]
+  },
+  {
+    "q_id": "passage_3:q2",
+    "question": [
+      "According to the passage, if someone manages to get into a space suit before all the air is gone, roughly how much survival time does that suit buy?"
+    ]
+  },
+  {
+    "q_id": "passage_4:q1",
+    "question": [
+      "Just before Sarah pulls the narrator away from the bar to make more introductions, what does she do with the narrator's glass?"
+    ]
+  },
+  {
+    "q_id": "passage_4:q2",
+    "question": [
+      "After being introduced to Sarah's inner circle, what memory strategy does the narrator use in hopes of recognizing the people again later in the crowd?"
+    ]
+  },
+  {
+    "q_id": "passage_5:q1",
+    "question": [
+      "On the morning of the promised beach trip, what exact clock-hand positions does Sam's mother say will indicate it is time for the family to leave?"
+    ]
+  },
+  {
+    "q_id": "passage_5:q2",
+    "question": [
+      "When Dad turns sandwich-making into a counting game for the beach trip, how many sandwiches does he say the family needs in total?"
+    ]
+  },
+  {
+    "q_id": "passage_6:q1",
+    "question": [
+      "Which two sports does Timothy spend his after-school time playing, according to the passage?"
+    ]
+  },
+  {
+    "q_id": "passage_6:q2",
+    "question": [
+      "When Timothy plays pretend alone rather than with Mandy and Andrew, who is Sean described as being?"
+    ]
+  },
+  {
+    "q_id": "passage_7:q1",
+    "question": [
+      "After traveling to Aunt Julie's pond and seeing Jack Rabbit on the way, what activity do Joey and Jimmy spend several hours doing there?"
+    ]
+  },
+  {
+    "q_id": "passage_7:q2",
+    "question": [
+      "Before Joey and Jimmy head to Aunt Julie's pond, what does Joey actually end up eating for breakfast after failing to find his usual foods?"
+    ]
+  },
+  {
+    "q_id": "passage_8:q1",
+    "question": [
+      "When Lucy's mother brings home Oliver, the brown dog she is pet-sitting, under what condition does she say Lucy may play with him?"
+    ]
+  },
+  {
+    "q_id": "passage_8:q2",
+    "question": [
+      "After Lucy finishes drawing a family picture at the kitchen table, what does her mother do with the picture immediately afterward?"
+    ]
+  },
+  {
+    "q_id": "passage_9:q1",
+    "question": [
+      "Just as the narrator is about to extinguish his candle and conclude the inspection, what makes him decide to take one more look around the cellars?"
+    ]
+  },
+  {
+    "q_id": "passage_9:q2",
+    "question": [
+      "When the narrator hesitates before entering the cellars again, how does he describe those rooms, and what reasoning finally persuades him not to avoid the task?"
+    ]
+  },
+  {
+    "q_id": "passage_10:q1",
+    "question": [
+      "Once the coarse cloth has been spread on the table, what dish does the old woman produce by lifting the large black saucepan from the stove?"
+    ]
+  },
+  {
+    "q_id": "passage_10:q2",
+    "question": [
+      "After the rest of the household sits down, what does the old mother continue doing instead of joining them as an equal diner?"
+    ]
+  },
+  {
+    "q_id": "passage_11:q1",
+    "question": [
+      "Even though they lack a formal organization like those of the major leagues, how does the passage evaluate the writers of the Southern Association?"
+    ]
+  },
+  {
+    "q_id": "passage_11:q2",
+    "question": [
+      "What sequence of moral development in Base Ball does the passage trace, from its earlier habits, through commercial pressure, to the more recent improvement in standards?"
+    ]
+  },
+  {
+    "q_id": "passage_12:q1",
+    "question": [
+      "When Mr. Steadman returns to the long-distance booth in desperation, what does he learn both about the line and about the expected delay before communication can be restored?"
+    ]
+  },
+  {
+    "q_id": "passage_12:q2",
+    "question": [
+      "When Mr. Steadman reluctantly goes to the printing office in search of the paper, how does Mr. Driggs react both to the request itself and to their earlier disagreement?"
+    ]
+  },
+  {
+    "q_id": "passage_13:q1",
+    "question": [
+      "After forcing Tibo into the cave and replacing the saplings, how does Bukawai physically seize him as he drags him deeper along the rocky passage?"
+    ]
+  },
+  {
+    "q_id": "passage_13:q2",
+    "question": [
+      "How are both the cave entrance and the interior path described when Bukawai takes Tibo inside and the hyenas rush into the darkness?"
+    ]
+  },
+  {
+    "q_id": "passage_14:q1",
+    "question": [
+      "After leaving the army because his liberal views made him suspect to the government, what kind of work did Cavour devote himself to during the following twelve years?"
+    ]
+  },
+  {
+    "q_id": "passage_14:q2",
+    "question": [
+      "According to the political timeline in the passage, which office did Cavour obtain in 1850, and which higher office did he then rise to in 1852?"
+    ]
+  },
+  {
+    "q_id": "passage_15:q1",
+    "question": [
+      "What decisive break in Poe's early life follows the dispute with Mr. Allan over his college debts?"
+    ]
+  },
+  {
+    "q_id": "passage_15:q2",
+    "question": [
+      "After going to Boston, what publication step did Poe take there, and what claim does the passage say appeared in the preface regarding when the poems had been written?"
+    ]
+  },
+  {
+    "q_id": "passage_16:q1",
+    "question": [
+      "Under whose command were the volunteers under Captains O. C. Applegate and Kelley placed?"
+    ]
+  },
+  {
+    "q_id": "passage_16:q2",
+    "question": [
+      "About how many men were in the two volunteer companies?"
+    ]
+  },
+  {
+    "q_id": "passage_17:q1",
+    "question": [
+      "What does Mrs. Bolton want to do to protect her daughter from evil?"
+    ]
+  },
+  {
+    "q_id": "passage_17:q2",
+    "question": [
+      "What is stated about Mrs. Bolton's religion and her attitude toward convent seclusion?"
+    ]
+  },
+  {
+    "q_id": "passage_18:q1",
+    "question": [
+      "Where did Sally go during her summer vacation?"
+    ]
+  },
+  {
+    "q_id": "passage_18:q2",
+    "question": [
+      "What did Sally promise to do when camp was over?"
+    ]
+  },
+  {
+    "q_id": "passage_19:q1",
+    "question": [
+      "What does Cowboy do when he is feeling mean?"
+    ]
+  },
+  {
+    "q_id": "passage_19:q2",
+    "question": [
+      "How does Cowboy behave when he is happy, hungry, and feeling mean?"
+    ]
+  },
+  {
+    "q_id": "passage_20:q1",
+    "question": [
+      "How many friends showed up on the day of Susan's party?"
+    ]
+  },
+  {
+    "q_id": "passage_20:q2",
+    "question": [
+      "Which friend could go to Susan's party for sure?"
+    ]
+  },
+  {
+    "q_id": "passage_21:q1",
+    "question": [
+      "What did the Romans build across the waist of Scotland after driving the Picts north?"
+    ]
+  },
+  {
+    "q_id": "passage_21:q2",
+    "question": [
+      "What connection is stated among Din Eidyn, the Gododdin, and modern Edinburgh?"
+    ]
+  },
+  {
+    "q_id": "passage_22:q1",
+    "question": [
+      "What did Henry VIII do after Mary Stuart was crowned Queen of Scots as a baby?"
+    ]
+  },
+  {
+    "q_id": "passage_22:q2",
+    "question": [
+      "What is stated about Mary's claim to the English crown and Elizabeth's attitude toward her?"
+    ]
+  },
+  {
+    "q_id": "passage_23:q1",
+    "question": [
+      "In the Roman foundation legend, what is said about Romulus and Remus?"
+    ]
+  },
+  {
+    "q_id": "passage_23:q2",
+    "question": [
+      "How is Rome's traditional founding date described?"
+    ]
+  },
+  {
+    "q_id": "passage_24:q1",
+    "question": [
+      "Which event is said to have taken place in 1492 under Ferdinand and Isabella?"
+    ]
+  },
+  {
+    "q_id": "passage_24:q2",
+    "question": [
+      "What happened after the insurrection of the comuneros was quashed?"
+    ]
+  },
+  {
+    "q_id": "passage_25:q1",
+    "question": [
+      "When did the rest of Europe begin sun-seeking pilgrimages to Spain according to the passage?"
+    ]
+  },
+  {
+    "q_id": "passage_25:q2",
+    "question": [
+      "Who was enthroned as king when Franco died in 1975?"
+    ]
+  },
+  {
+    "q_id": "passage_26:q1",
+    "question": [
+      "What event causes Chris Rock to start thinking about hair in a new way?"
+    ]
+  },
+  {
+    "q_id": "passage_26:q2",
+    "question": [
+      "What new role is Chris Rock introduced as in the article?"
+    ]
+  },
+  {
+    "q_id": "passage_27:q1",
+    "question": [
+      "What is stated about the federal raid on Melgen's clinic and the agencies involved?"
+    ]
+  },
+  {
+    "q_id": "passage_27:q2",
+    "question": [
+      "What did Tuesday's raid suggest about Melgen's legal troubles?"
+    ]
+  },
+  {
+    "q_id": "passage_28:q1",
+    "question": [
+      "What did Ralph Mata do with a drug trafficking organization regarding a murder plot and obtaining guns?"
+    ]
+  },
+  {
+    "q_id": "passage_28:q2",
+    "question": [
+      "What nickname is used to identify Mata in connection with this case?"
+    ]
+  },
+  {
+    "q_id": "passage_29:q1",
+    "question": [
+      "Who told CNN that the Hindu man was hacked to death at Raikia?"
+    ]
+  },
+  {
+    "q_id": "passage_29:q2",
+    "question": [
+      "Who is identified as Kandhamal's top administrative official?"
+    ]
+  },
+  {
+    "q_id": "passage_30:q1",
+    "question": [
+      "How is García Márquez described as responding to antibiotics?"
+    ]
+  },
+  {
+    "q_id": "passage_30:q2",
+    "question": [
+      "What is explicitly stated about García Márquez's age and his hospital admission in Mexico earlier that week?"
+    ]
+  },
+  {
+    "q_id": "passage_31:q1",
+    "question": [
+      "How many trips had Dennis Rodman made to North Korea in less than 12 months?"
+    ]
+  },
+  {
+    "q_id": "passage_31:q2",
+    "question": [
+      "How does the passage describe the U.S. State Department's response to the timing of Rodman's trip?"
+    ]
+  },
+  {
+    "q_id": "passage_32:q1",
+    "question": [
+      "How many Oscar nominations does the passage say Mike Leigh received?"
+    ]
+  },
+  {
+    "q_id": "passage_32:q2",
+    "question": [
+      "How does Mike Leigh describe the relationship among writing, actors, and shooting in his filmmaking process?"
+    ]
+  },
+  {
+    "q_id": "passage_33:q1",
+    "question": [
+      "How many captives remained inside the Caterpillar building after one hostage was released?"
+    ]
+  },
+  {
+    "q_id": "passage_33:q2",
+    "question": [
+      "Before the latest hostage situation in Grenoble, what broader pattern of labor unrest in France does the passage explicitly identify?"
+    ]
+  },
+  {
+    "q_id": "passage_34:q1",
+    "question": [
+      "According to the museum announcement made the day after Gurlitt's death, whom had he designated as his unrestricted and unfettered sole heir?"
+    ]
+  },
+  {
+    "q_id": "passage_34:q2",
+    "question": [
+      "What major action by German prosecutors in 2012 first brought Gurlitt intense attention from the art world, according to the passage?"
+    ]
+  },
+  {
+    "q_id": "passage_35:q1",
+    "question": [
+      "Where was Air New Zealand's 'Safety in Paradise' video filmed?"
+    ]
+  },
+  {
+    "q_id": "passage_35:q2",
+    "question": [
+      "According to the description of earlier Air New Zealand safety videos, which types of recognizable figures or themes had previously been featured before the 'Safety in Paradise' version?"
+    ]
+  },
+  {
+    "q_id": "passage_36:q1",
+    "question": [
+      "According to the report on the Toronto stage collapse, at what approximate time did the structure come down relative to the scheduled arrival of concert spectators?"
+    ]
+  },
+  {
+    "q_id": "passage_36:q2",
+    "question": [
+      "When firefighters reached the scene of the Toronto stage collapse, what did they discover beneath the damaged structure?"
+    ]
+  },
+  {
+    "q_id": "passage_37:q1",
+    "question": [
+      "What specific role does gravity play with respect to the Moon, according to the explanatory passage?"
+    ]
+  },
+  {
+    "q_id": "passage_37:q2",
+    "question": [
+      "How does the passage characterize both the reach of gravity and the way its force changes as the distance between objects increases?"
+    ]
+  },
+  {
+    "q_id": "passage_38:q1",
+    "question": [
+      "Based on the evidence provided, what kind of information do fossils reveal about ancient climates and environmental conditions?"
+    ]
+  },
+  {
+    "q_id": "passage_38:q2",
+    "question": [
+      "What can fossils tell us about whether ancient organisms lived on land or in marine environments?"
+    ]
+  },
+  {
+    "q_id": "passage_39:q1",
+    "question": [
+      "What causes a change in motion, and what determines how much an object's motion changes?"
+    ]
+  },
+  {
+    "q_id": "passage_39:q2",
+    "question": [
+      "Which situation is described as requiring a force to start motion and depending on force strength and mass for the amount of motion change?"
+    ]
+  },
+  {
+    "q_id": "passage_40:q1",
+    "question": [
+      "What do fossils indicate about how life on Earth has changed over time?"
+    ]
+  },
+  {
+    "q_id": "passage_40:q2",
+    "question": [
+      "How are fossils in younger rocks compared with fossils in older rocks?"
+    ]
+  },
+  {
+    "q_id": "passage_41:q1",
+    "question": [
+      "What is abrasion in the context of weathering?"
+    ]
+  },
+  {
+    "q_id": "passage_41:q2",
+    "question": [
+      "How is abrasion linked to mechanical weathering and to strong winds carrying sediment?"
+    ]
+  },
+  {
+    "q_id": "passage_42:q1",
+    "question": [
+      "Which heat-transfer process involves particle movement within a fluid and forms convection currents?"
+    ]
+  },
+  {
+    "q_id": "passage_42:q2",
+    "question": [
+      "How are convection and convection currents described?"
+    ]
+  },
+  {
+    "q_id": "passage_43:q1",
+    "question": [
+      "If you wave with your right hand in front of a mirror, what hand does the reflection wave with, and where does the reflected person appear to stand?"
+    ]
+  },
+  {
+    "q_id": "passage_43:q2",
+    "question": [
+      "What is stated about a mirror reflection and the hand that waves in the reflection?"
+    ]
+  },
+  {
+    "q_id": "passage_44:q1",
+    "question": [
+      "How is the energy of leaves described when they are attached to a tree and when they are falling?"
+    ]
+  },
+  {
+    "q_id": "passage_44:q2",
+    "question": [
+      "Why do leaves on trees have potential energy?"
+    ]
+  },
+  {
+    "q_id": "passage_45:q1",
+    "question": [
+      "To calculate speed, what two quantities does the passage explicitly say you must know about the motion being measured?"
+    ]
+  },
+  {
+    "q_id": "passage_45:q2",
+    "question": [
+      "When the passage gives the familiar example of a car, in what unit does it say speed is usually expressed in the United States?"
+    ]
+  },
+  {
+    "q_id": "passage_46:q1",
+    "question": [
+      "Which examples are given in the passage to illustrate renewable resources, and what does it specifically say about how one of them can be replaced after use?"
+    ]
+  },
+  {
+    "q_id": "passage_46:q2",
+    "question": [
+      "What can happen when water is polluted and renewable resources are overused?"
+    ]
+  },
+  {
+    "q_id": "passage_47:q1",
+    "question": [
+      "What does universal gravitation mean in the passage?"
+    ]
+  },
+  {
+    "q_id": "passage_47:q2",
+    "question": [
+      "According to the passage, how does gravity act between Earth, you, and other masses?"
+    ]
+  },
+  {
+    "q_id": "passage_48:q1",
+    "question": [
+      "How are the mixed-up LEGO pieces classified, and what kind of change would melting them together cause?"
+    ]
+  },
+  {
+    "q_id": "passage_48:q2",
+    "question": [
+      "What kind of change does the passage say melting the LEGO pieces together would cause?"
+    ]
+  },
+  {
+    "q_id": "passage_49:q1",
+    "question": [
+      "What happens in the Northern Hemisphere on June 21 according to the passage?"
+    ]
+  },
+  {
+    "q_id": "passage_49:q2",
+    "question": [
+      "How does the passage describe the seasons at the equator?"
+    ]
+  },
+  {
+    "q_id": "passage_50:q1",
+    "question": [
+      "What main structural reform is proposed for concentrating responsibility and legal authority in the United States?"
+    ]
+  },
+  {
+    "q_id": "passage_50:q2",
+    "question": [
+      "Which statement explicitly proposes a legislative action about intelligence funding?"
+    ]
+  }
+]

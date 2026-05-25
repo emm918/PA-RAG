@@ -1,0 +1,80 @@
+{
+  "q_id": "passage_31:q2",
+  "question": "Which model combination accounts for both enzyme inactivation and NAD+ binding behavior, and what structural feature supports the binding model?",
+  "gold_answer": "A",
+  "options": {
+    "A": "A two-state model explains inactivation, while a ligand-induced sequential conformational model explains NAD+ binding, supported by strong interactions between subunit domains and half-of-the-sites reactivity.",
+    "B": "A negatively cooperative binding model explains both processes, supported by denaturation experiments.",
+    "C": "A tetramer-to-dimer dissociation model explains both processes, supported by strong subunit interactions after modification.",
+    "D": "A mixed cooperativity model alone explains both processes, supported by apoenzyme stability."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k4",
+      "text": "Under normal physiological and equilibrium dialysis conditions the protein is a tetramer. Equilibrium dialysis studies of NAD+ binding to the enzyme at pH 8.5 and 25 degrees reveal a mixed cooperativity pattern. A model consistent with these observations and the observed half-of-the-sites reactivity is that of ligand induced sequential conformational changes which are transferred across strongly interacting subunit domains.",
+      "bid": 3.3741,
+      "v": 0.721769,
+      "ratio": 4.674788
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.672742,
+      "ratio": 1.093893
+    },
+    {
+      "k_id": "passage_31:k1",
+      "text": "The spontaneous inactivation of yeast glyceraldehyde-3-phosphate dehydrogenase was found to fit a simple two-state model at pH 8.5 and 25 degrees. The first step is a relatively rapid dissociation of the tetramer to dimers with the equilibrium largely in favor of the tetramer. In the absence of NAD+ the dimer inactivates irreversibly.",
+      "bid": 3.0209,
+      "v": 0.607533,
+      "ratio": 4.972446
+    },
+    {
+      "k_id": "passage_31:k3",
+      "text": "Covalent modification of two of the four active-site sulfhydryl groups has profound effects on the enzymic activity which are mediated by changes in the subunit interactions. Sedimentation analysis and hybridization studies indicate that the interaction between subunits remains strong after covalent modification.",
+      "bid": 5.5354,
+      "v": 0.585296,
+      "ratio": 9.45748
+    },
+    {
+      "k_id": "passage_31:k5",
+      "text": "Methods for distinguishing negatively cooperative binding patterns from mixtures of denatured enzyme and multiple species are discussed.",
+      "bid": 4.1693,
+      "v": 0.576389,
+      "ratio": 7.23346
+    },
+    {
+      "k_id": "passage_15:k4",
+      "text": "The rate of formation of (E-NAD(P)H-kg) was inhibited by ADP, while it increased at high glutamate concentration when small amounts of GTP were added. The results show that the higher activity found with NAD+ compared to NADP+ under steady-state assay conditions do not necessarily involve binding of NAD+ to the ADP activating site of the enzyme.",
+      "bid": 6.1724,
+      "v": 0.571485,
+      "ratio": 10.800704
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "The reaction rates with NAD+ were approximately 50% greater than those with NADP+. Furthermore, high glutamate concentration inhibited the formation of (E-NADH-kg) while no substrate inhibition was found with NADP+ as coenzyme. ADP enhanced while GTP reduced the rate of (E-NAD(P)H-gl) formation.",
+      "bid": 5.3255,
+      "v": 0.561174,
+      "ratio": 9.489941
+    },
+    {
+      "k_id": "passage_15:k1",
+      "text": "The reaction of glutamate dehydrogenase and glutamate (gl) with NAD+ and NADP+ has been studied with stopped-flow techniques. The enzyme was in all experiments present in excess of the coenzyme. The results indicate that the ternary complex (E-NAD(P)H-kg) is present as an intermediate in the formation of the stable complex (E-NAD(P)H-gl). The identification of the complexes is based on their absorption spectra.",
+      "bid": 1.6343,
+      "v": 0.547073,
+      "ratio": 2.987282
+    }
+  ],
+  "payments": {
+    "passage_31:k4": 3.3741,
+    "passage_31:k2": 0.7359,
+    "passage_31:k1": 3.0209,
+    "passage_31:k3": 5.5354,
+    "passage_31:k5": 4.1693,
+    "passage_15:k4": 6.1724,
+    "passage_15:k3": 5.3255,
+    "passage_15:k1": 1.6343
+  },
+  "total_payment": 29.9679
+}

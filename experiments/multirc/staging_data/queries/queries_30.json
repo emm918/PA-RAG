@@ -1,0 +1,44 @@
+[
+  {
+    "q_id": "passage_30:q1",
+    "question": "How is García Márquez described as responding to antibiotics?",
+    "options": {
+      "A": "He is responding well to antibiotics.",
+      "B": "He is not responding to treatment.",
+      "C": "He has already finished treatment.",
+      "D": "He refused antibiotics."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_30:k1",
+        "text": "( CNN ) -- Gabriel García Márquez , widely regarded as one of the most important contemporary Latin American authors , was admitted to a hospital in Mexico earlier this week , according to the Ministry of Health . The Nobel Prize recipient , known as \" Gabo , \" had infections in his lungs and his urinary tract .\nHe was suffering from dehydration , the ministry said ."
+      },
+      {
+        "k_id": "passage_30:k2",
+        "text": "García Márquez , 87 , is responding well to antibiotics , but his release date is still to be determined ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_30:q2",
+    "question": "What is explicitly stated about García Márquez's age and his hospital admission in Mexico earlier that week?",
+    "options": {
+      "A": "He was 87 and had been admitted to a hospital in Mexico earlier that week.",
+      "B": "He was 67 and remained in Colombia.",
+      "C": "His age was not given and he was admitted months earlier.",
+      "D": "He was 97 and immediately discharged before any treatment."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_30:k1",
+        "text": "( CNN ) -- Gabriel García Márquez , widely regarded as one of the most important contemporary Latin American authors , was admitted to a hospital in Mexico earlier this week , according to the Ministry of Health . The Nobel Prize recipient , known as \" Gabo , \" had infections in his lungs and his urinary tract .\nHe was suffering from dehydration , the ministry said ."
+      },
+      {
+        "k_id": "passage_30:k2",
+        "text": "García Márquez , 87 , is responding well to antibiotics , but his release date is still to be determined ."
+      }
+    ]
+  }
+]

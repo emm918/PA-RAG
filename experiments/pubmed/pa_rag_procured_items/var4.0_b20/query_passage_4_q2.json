@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_4:q2",
+  "question": "What effect does compound 5531 have on dexamethasonephosphate-induced tyrosine aminotransferase in tissue culture at concentrations above 5 mug/ml?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It would enhance the induction of tyrosine-aminotransferase by dexamethasonephosphate due to the higher dose.",
+    "B": "It would have no effect on any enzyme induction, as its influence is limited to in vivo conditions.",
+    "C": "It would inhibit the induction of tyrosine-aminotransferase by dexamethasonephosphate, while other induction types remain unaffected as described.",
+    "D": "It would increase the basic activity of the enzymes in normal animals, contradicting the findings."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k4",
+      "text": "3. The induction of tyrosine-aminotransferase by dexamethasonephosphate in tissue culture is inhibited if the dose of compound 5531 is higher than 5 mug/ml.",
+      "bid": 4.9001,
+      "v": 0.851928,
+      "ratio": 5.751837
+    },
+    {
+      "k_id": "passage_4:k1",
+      "text": "The virostatic compound N,N-diethyl-4-[2-(2-oxo-3-tetradecyl-1-imidazolidinyl)-ethyl]-1-piperazinecarboxamide-hydrochloride (5531) was analyzed as to its effect on the induction of tryptophan-pyrrolase and tyrosineaminotransferase in rat liver.",
+      "bid": 5.7375,
+      "v": 0.654067,
+      "ratio": 8.772043
+    }
+  ],
+  "payments": {
+    "passage_4:k4": 11.3138,
+    "passage_4:k1": 8.6862
+  },
+  "total_payment": 20.0
+}

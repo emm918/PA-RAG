@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_20:q1",
+  "question": "After pepsinogen is exposed to pH above 8.5, what pH sequence restores a form that can again be activated to pepsin at low pH?",
+  "gold_answer": "D",
+  "options": {
+    "A": "High pH above 8.5 → neutral pH → low pH → neutral pH",
+    "B": "High pH above 8.5 → low pH → neutral pH",
+    "C": "High pH above 8.5 → low pH → neutral pH → low pH",
+    "D": "High pH above 8.5 → neutral pH → low pH"
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k1",
+      "text": "Above pH 8.5, pepsinogen is converted into a form which cannot be activated to pepsin on exposure to low pH.",
+      "bid": 5.0062,
+      "v": 0.81909,
+      "ratio": 6.111961
+    },
+    {
+      "k_id": "passage_20:k2",
+      "text": "Intermediate exposure to neutral pH, however, returns the protein to a form which can be activated.",
+      "bid": 5.2404,
+      "v": 0.721123,
+      "ratio": 7.266962
+    },
+    {
+      "k_id": "passage_20:k5",
+      "text": "The results are interpreted in terms of the peculiar structure of the pepsinogen molecule. Titration of the basic NH2-terminal region produced an open form, which can return to the native form at neutral pH, but which is maintained at low pH by neutralization of carboxylate groups in the pepsin portion.",
+      "bid": 4.9508,
+      "v": 0.708467,
+      "ratio": 6.987988
+    },
+    {
+      "k_id": "passage_20:k4",
+      "text": "At the same time, the molecule is converted to a form of limited solubility, which is precipitated at low pH, where activation is normally seen.",
+      "bid": 5.3327,
+      "v": 0.597307,
+      "ratio": 8.927898
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "The proteolytic activity of pepsin is reduced by 50 percent through addition of bisabolol in the ratio of 1/0.5.",
+      "bid": 4.48,
+      "v": 0.580265,
+      "ratio": 7.720621
+    },
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 4.2646,
+      "v": 0.532041,
+      "ratio": 8.015547
+    }
+  ],
+  "payments": {
+    "passage_20:k1": 5.0062,
+    "passage_20:k2": 5.2404,
+    "passage_20:k5": 4.9508,
+    "passage_20:k4": 5.3327,
+    "passage_1:k2": 4.48,
+    "passage_29:k5": 4.2646
+  },
+  "total_payment": 29.2747
+}

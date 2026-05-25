@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_16:q2",
+  "question": "What do the inhibition and chemical-intermediate data suggest about the functional group chemistry of the studied enzyme?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The enzyme is sensitive to sulfhydryl-reactive inhibitors, some inhibition can be reversed by dithiothreitol, and a chemically competent acetyl-thioenzyme intermediate can be isolated.",
+    "B": "The enzyme is activated by sulfhydryl-reactive inhibitors and no reversible inhibition is observed.",
+    "C": "The enzyme shows no evidence of reactive thiol involvement or acyl-enzyme intermediate formation.",
+    "D": "The enzyme is characterized only by calcium activation and neutral-pH dependence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

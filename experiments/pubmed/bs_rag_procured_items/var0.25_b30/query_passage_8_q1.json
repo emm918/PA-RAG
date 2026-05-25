@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_8:q1",
+  "question": "How many ester hydrolases were characterized in guinea-pig epidermis, which enzymes were identified, and what evidence indicates that they are lysosomal?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Five distinct ester hydrolases, such as carboxylic esterase and pyrophosphatase, are characterized as non-lysosomal enzymes in guinea-pig epidermis.",
+    "B": "Four distinct ester hydrolases, including carboxylic esterase and acid phosphatase, have properties consistent with lysosomal enzymes.",
+    "C": "Five distinct ester hydrolases, including carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B, have properties consistent with lysosomal enzymes.",
+    "D": "Three distinct ester hydrolases, including arylsulphatase A and B, are characterized in guinea-pig epidermis with properties inconsistent with lysosomal enzymes."
+  },
+  "winners": [
+    {
+      "k_id": "passage_8:k1",
+      "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis.",
+      "bid": 4.5931,
+      "v": 0.835186,
+      "ratio": 5.499512
+    },
+    {
+      "k_id": "passage_7:k1",
+      "text": "Seven distinct glycosidases (EC 3.2) have been characterized in guinea-pig epidermis.",
+      "bid": 6.0708,
+      "v": 0.700406,
+      "ratio": 8.667579
+    },
+    {
+      "k_id": "passage_8:k2",
+      "text": "These are carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B.",
+      "bid": 5.308,
+      "v": 0.61726,
+      "ratio": 8.599271
+    },
+    {
+      "k_id": "passage_7:k3",
+      "text": "The 'profile' of the epidermal glycosidases is significantly different from that reported for whole skin, the activities of beta-galactosidase and beta-acetylglucosaminidase being very high and those of the remaining enzymes relatively low in epidermis.",
+      "bid": 4.7439,
+      "v": 0.594413,
+      "ratio": 7.980783
+    },
+    {
+      "k_id": "passage_43:k1",
+      "text": "Enzymes capable of hydrolyzing esters of thiocholine have been assayed in extracts of Solanum melongena L. (eggplant) and Zea Mays L. (corn).",
+      "bid": 5.7307,
+      "v": 0.582861,
+      "ratio": 9.832051
+    }
+  ],
+  "payments": {
+    "passage_8:k1": 4.5931,
+    "passage_7:k1": 6.0708,
+    "passage_8:k2": 5.308,
+    "passage_7:k3": 4.7439,
+    "passage_43:k1": 5.7307
+  },
+  "total_payment": 26.4465
+}

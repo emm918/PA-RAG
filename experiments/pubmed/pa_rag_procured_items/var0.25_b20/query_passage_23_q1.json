@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_23:q1",
+  "question": "Why is 3-chloroacetol sulfate considered a better reagent than earlier phosphate esters for determining the pKa of the essential carboxyl group in triosephosphate isomerase?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It is a strong monoprotic acid whose ionization does not vary significantly, avoiding complications caused by phosphate ester ionization.",
+    "B": "It has a changing ionization state that improves sensitivity in pKa estimation.",
+    "C": "It modifies a different carboxyl group than phosphate esters.",
+    "D": "It acts as a transition state analogue that eliminates ligand-binding effects."
+  },
+  "winners": [
+    {
+      "k_id": "passage_23:k5",
+      "text": "Being a strong monoprotic acid, chloroacetol sulfate is better suited to the determination of the pKa of the carboxyl group. Chloroacetol sulfate inactivates triosephosphate isomerase by the selective esterification of the same carboxyl group as that which is esterified by the phosphate esters described earlier.",
+      "bid": 4.8973,
+      "v": 0.836034,
+      "ratio": 5.857756
+    },
+    {
+      "k_id": "passage_23:k4",
+      "text": "Previously described active-site-specific reagents for the isomerase were phosphate esters, and their changing state of ionization (accompanied by possible changes in their affinity for the active site) may have complicated earlier attempts to determine the pKa of the essential carboxyl group from the pH dependence of the rate of inactivation.",
+      "bid": 4.5332,
+      "v": 0.73203,
+      "ratio": 6.19263
+    },
+    {
+      "k_id": "passage_23:k6",
+      "text": "From the pH dependence of the rate of inactivation of yeast triosephosphate isomerase, the apparent pKa of the active-site carboxyl group is estimated as 3.9 +/- 0.1.",
+      "bid": 4.525,
+      "v": 0.718612,
+      "ratio": 6.29685
+    }
+  ],
+  "payments": {
+    "passage_23:k5": 5.4457,
+    "passage_23:k4": 4.7683,
+    "passage_23:k6": 4.6809
+  },
+  "total_payment": 14.8948
+}

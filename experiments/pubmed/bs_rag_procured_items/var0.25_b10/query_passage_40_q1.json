@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_40:q1",
+  "question": "How do phosphatidate phosphohydrolase fractions FA and FB differ in substrate specificity, Km for phosphatidic acid, response to diacylglycerol, and substrate-activity behavior?",
+  "gold_answer": "B",
+  "options": {
+    "A": "FA and FB have identical substrate specificity and Km values, but only FA is stimulated by diacylglycerol.",
+    "B": "FA and FB differ in substrate specificity and Km for phosphatidic acid; FB is activated by diacylglycerol and shows cooperative substrate behavior, whereas FA does not.",
+    "C": "Only FA hydrolyzes phosphatidic acid, while FB acts exclusively on neutral lipids.",
+    "D": "FB has lower activity than FA under all conditions and is inhibited by diacylglycerol."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k2",
+      "text": "One, denoted FA, was non-specific, had a relatively high Km for phosphatidic acid and was insensitive to inhibition by diacylglycerol. The second fraction, FB, was specific for phosphatidates, had a low Km, and was inhibited, non-competitively, by diacylglycerol.",
+      "bid": 5.1429,
+      "v": 0.823879,
+      "ratio": 6.242314
+    },
+    {
+      "k_id": "passage_22:k3",
+      "text": "The unresolved enzyme exhibits two pH optima (pH 4.5 and pH 7.0) with dihydrofolate as a substrate. Highest activities are observed in buffers containing large organic cations. In 100 mM imidazolium chloride (pH 7), the specific activity is 47 mumol of dihydrofolate reduced per min per mg at 30 degrees. Folic acid also serves as a substrate with a single pH optimum of pH 4.5. At this pH the Km for folate is 16 muM, and the Vmax is 1/1000 of the rate observed with dihydrofolate as the substrate.",
+      "bid": 4.5473,
+      "v": 0.570916,
+      "ratio": 7.964853
+    }
+  ],
+  "payments": {
+    "passage_40:k2": 5.1429,
+    "passage_22:k3": 4.5473
+  },
+  "total_payment": 9.6902
+}

@@ -1,0 +1,120 @@
+{
+  "q_id": "passage_24:q1",
+  "question": "Which conditions strongly inhibit renal dipeptidase and decrease the 35Cl NMR line width of the metalloenzyme?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Low pH and addition of neutral amino acids, both of which broaden the 35Cl NMR signal.",
+    "B": "Low pH and addition of anions such as phosphate or fluoride, both of which inhibit the enzyme and reduce 35Cl NMR line width.",
+    "C": "High pH and removal of chloride, which activate the enzyme and reduce line width.",
+    "D": "Only substrate binding affects both enzyme activity and 35Cl NMR line width."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 1.0,
+      "ratio": 0.735907
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 0.8997,
+      "v": 1.0,
+      "ratio": 0.899656
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "Experiments in 214 DS carcinosarcoma bearing Wistar rats have shown that BA 1, at a dosage of only about 12 percent LD50 (150 mg kg) and negligible lethality (1.7 percent), results in a recovery rate of 40 percent without hyperglycemia and, in one test, of 80 percent with hyperglycemia.",
+      "bid": 1.0979,
+      "v": 1.0,
+      "ratio": 1.09793
+    },
+    {
+      "k_id": "passage_24:k3",
+      "text": "The 35Cl line broadening produced by renal dipeptidase in 0.5 M NaCl solutions was 100 times more effective than that produced by equivalent concentrations of aquozinc(II). The line broadening was dependent upon the concentration of the metalloenzyme and independent of the frequency of the exciting radiation. When zinc ion was removed from the metalloenzyme by dialysis or when chloride was titrated from the metalloenzyme by cyanide, line broadening was decreased. Treatment of renal dipeptidase with saturating concentrations of the competitive inhibitor, guanosine triphosphate, in the presence of 0.5 M NaCl also produced a significant decrease in the 35Cl line width.",
+      "bid": 1.5454,
+      "v": 1.0,
+      "ratio": 1.545359
+    },
+    {
+      "k_id": "passage_21:k3",
+      "text": "The reductase has a molecular weight of about 21500 on the basis of amino acid composition and 22100 +/- 300 from equilibrium sedimentation. It is not inhibited by antiserum to the Streptococcus faecium reductase (isoenzyme 2).",
+      "bid": 1.6253,
+      "v": 1.0,
+      "ratio": 1.625331
+    },
+    {
+      "k_id": "passage_15:k1",
+      "text": "The reaction of glutamate dehydrogenase and glutamate (gl) with NAD+ and NADP+ has been studied with stopped-flow techniques. The enzyme was in all experiments present in excess of the coenzyme. The results indicate that the ternary complex (E-NAD(P)H-kg) is present as an intermediate in the formation of the stable complex (E-NAD(P)H-gl). The identification of the complexes is based on their absorption spectra.",
+      "bid": 1.6343,
+      "v": 1.0,
+      "ratio": 1.63426
+    },
+    {
+      "k_id": "passage_33:k2",
+      "text": "Both CN- and OH- inhibit the reduction because of the relatively low reactivity of cyanometmyoglobin (Mb+CN-) and ionized metmyglobin (Mb+OH-). The rate constant for the reduction of Mb+CN- by FeCDTA2- is 4.0 X 10(-2) M-1 sec-1 and that for reduction of Mb+OH- is 4.8 M-1 sec-1. The nitric oxide complex of metmyoglobin is reduced with a rate constant of 10 M-1 sec-1.",
+      "bid": 1.6506,
+      "v": 1.0,
+      "ratio": 1.650634
+    },
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 2.0584,
+      "v": 1.0,
+      "ratio": 2.058387
+    },
+    {
+      "k_id": "passage_13:k2",
+      "text": "Poly(8NH2G) is converted by alkaline titration (pK = 9.7) to a quite different ordered structure, which is the favored form over the range approximately pH 10-11. The bonding scheme appears to be composed of a planar, tetrameric array of guanine residues, in which the 8-amino group does not participate in interbase hydrogen bonding.",
+      "bid": 2.0857,
+      "v": 1.0,
+      "ratio": 2.085688
+    },
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 2.1058,
+      "v": 1.0,
+      "ratio": 2.105775
+    },
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 2.1079,
+      "v": 1.0,
+      "ratio": 2.107884
+    },
+    {
+      "k_id": "passage_29:k2",
+      "text": "Using the enzymically nondegradable substrate analogues: CnH(2n+1)(0-)OOCH2CH2N+(CH3)3-(H,OH), it is shown that the rather hydrophobic N-terminal sequence of the enzyme, viz., Ala-Leu-Trp-Gln-Phe-Arg, is directly involved in the interaction with the lipid-water interface.",
+      "bid": 2.2466,
+      "v": 1.0,
+      "ratio": 2.246628
+    },
+    {
+      "k_id": "passage_42:k1",
+      "text": "Properties of the phenobarbital induced cytoplasmic aldehyde dehydrogenase (EC 1.2.1.3) have been studied in rat liver. 7-12-Fold higher levels were seen in the cytoplasmic activities after phenobarbital treatment in reactor compared to non-reactor animals with high concentrations of acetaldehyde (18 mM) and propionaldehyde (9 mM). No difference was found with 0.12 mM acetaldehyde, 2 mM glycolaldehyde, 6 mM formaldehyde or 0.5 mM betaine aldehyde.",
+      "bid": 2.2637,
+      "v": 1.0,
+      "ratio": 2.263682
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 2.3077,
+    "passage_45:k2": 2.3077,
+    "passage_2:k2": 2.3077,
+    "passage_24:k3": 2.3077,
+    "passage_21:k3": 2.3077,
+    "passage_15:k1": 2.3077,
+    "passage_33:k2": 2.3077,
+    "passage_29:k5": 2.3077,
+    "passage_13:k2": 2.3077,
+    "passage_21:k4": 2.3077,
+    "passage_25:k3": 2.3077,
+    "passage_29:k2": 2.3077,
+    "passage_42:k1": 2.3077
+  },
+  "total_payment": 30.0
+}

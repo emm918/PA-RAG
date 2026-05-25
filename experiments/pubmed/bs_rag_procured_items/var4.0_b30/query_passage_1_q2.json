@@ -1,0 +1,72 @@
+{
+  "q_id": "passage_1:q2",
+  "question": "What are the key characteristics of bisabolol's antipeptic action, including its dependency and limitations?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The action is dosage-dependent, caused by pH alteration, effective only with indirect contact, and temporary even without substrate interaction.",
+    "B": "The action is dosage-dependent, not caused by pH alteration, effective only with direct contact, and lost if substrate contact occurs first.",
+    "C": "The action is independent of dosage, caused by pH alteration, effective with any contact method, and enhanced by prior substrate contact.",
+    "D": "The action is dosage-dependent, caused by pH alteration, effective with direct contact, and permanent regardless of substrate interaction."
+  },
+  "winners": [
+    {
+      "k_id": "passage_1:k3",
+      "text": "The antipeptic action of bisabolol only occurs in case of direct contact. In case of a previous contact with the substrate, the inhibiting effect is lost.",
+      "bid": 6.5009,
+      "v": 0.839281,
+      "ratio": 7.7458
+    },
+    {
+      "k_id": "passage_1:k1",
+      "text": "(--)-alpha-Bisabolol has a primary antipeptic action depending on dosage, which is not caused by an alteration of the pH-value.",
+      "bid": 5.6094,
+      "v": 0.776463,
+      "ratio": 7.224344
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "The proteolytic activity of pepsin is reduced by 50 percent through addition of bisabolol in the ratio of 1/0.5.",
+      "bid": 2.92,
+      "v": 0.60922,
+      "ratio": 4.79307
+    },
+    {
+      "k_id": "passage_6:k5",
+      "text": "During the basal secretion period, all three test preparations had an inhibiting action on acid concentration, but none of them had a significant effect during the stimulation period. The pH value was savely increased only by Sch 1000 and Sch 1000 + oxazepam, and this even only during the basal period. The results are discussed.",
+      "bid": 5.8616,
+      "v": 0.451994,
+      "ratio": 12.968395
+    },
+    {
+      "k_id": "passage_6:k4",
+      "text": "Sch 1000 and Sch 1000 + oxazepam were found to be equipotent in reducing the amount of basal acid, while oxazepam reduced this quantity only during the first 30 min of basal secretion. None of the three active preparations was capable of inhibiting the stimulated acid, although both Sch 1000 preparations produced a clear trend towards lowered mean values.",
+      "bid": 5.8255,
+      "v": 0.447278,
+      "ratio": 13.024255
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.41356,
+      "ratio": 1.779443
+    },
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 2.1058,
+      "v": 0.412527,
+      "ratio": 5.104578
+    }
+  ],
+  "payments": {
+    "passage_1:k3": 6.5009,
+    "passage_1:k1": 5.6094,
+    "passage_1:k2": 2.92,
+    "passage_6:k5": 5.8616,
+    "passage_6:k4": 5.8255,
+    "passage_31:k2": 0.7359,
+    "passage_21:k4": 2.1058
+  },
+  "total_payment": 29.5592
+}

@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_18:q2",
+  "question": "How does the experimental method used in the study demonstrate the functional role of the investigated biological component?",
+  "gold_answer": "A",
+  "options": {
+    "A": "By directly measuring changes in activity under controlled experimental conditions.",
+    "B": "By relying solely on theoretical predictions.",
+    "C": "By ignoring experimental data.",
+    "D": "By using unrelated control experiments."
+  },
+  "winners": [
+    {
+      "k_id": "passage_18:k1",
+      "text": "The properties of the functional groups in a protein can be used as built-in-probes of the structure of the protein. We have developed a general procedure whereby the ionization constant and chemical reactivity of solitary functional groups in proteins may be determined. The method may be applied to the side chain of histidine, tyrosine, lysine, and cysteine, as well as to the amino terminus of the protein.",
+      "bid": 6.2512,
+      "v": 0.43291,
+      "ratio": 14.439916
+    },
+    {
+      "k_id": "passage_3:k2",
+      "text": "Regional myocardial blood flow was determined by means of the particle distribution method.",
+      "bid": 6.7588,
+      "v": 0.422335,
+      "ratio": 16.003418
+    },
+    {
+      "k_id": "passage_10:k2",
+      "text": "The same opposing effects are displayed by the exclusion peaks from Sephadex G-200 obtained from each stroma preparation, suggesting that the same factor could be responsible for both activities.",
+      "bid": 6.4865,
+      "v": 0.412428,
+      "ratio": 15.727621
+    }
+  ],
+  "payments": {
+    "passage_18:k1": 6.2512,
+    "passage_3:k2": 6.7588,
+    "passage_10:k2": 6.4865
+  },
+  "total_payment": 19.4965
+}

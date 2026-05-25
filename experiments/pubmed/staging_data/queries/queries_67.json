@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_67:q1",
+    "question": "Based on the study of ATPase from Micrococcus lysodeikticus, which combination of pH conditions and outcomes is correctly matched, considering both acid and alkaline denaturation effects?",
+    "options": {
+      "A": "At pH 5, the enzyme is fully active and shows complete dissociation into subunits, with irreversible aggregation.",
+      "B": "At pH 11, the unfolding is reversible, and the protein maintains its original molecular weight without peptide formation.",
+      "C": "At pH 3.6, a large conformational transition occurs irreversibly with strong aggregation, leading to a random coil structure, while at pH 5, partial dissociation allows some activity recovery upon pH return to 7.5.",
+      "D": "In the alkaline region near pH 10.9, the transition is reversible, and conventional proteolysis explains the conversion into lower molecular weight peptides."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_67:k2",
+      "passage_67:k3"
+    ]
+  },
+  {
+    "q_id": "passage_67:q2",
+    "question": "What explains the observation of two main bands in gel electrophoresis of the ATPase preparation, and how does this relate to the protein's behavior under different pH conditions?",
+    "options": {
+      "A": "The two bands represent isoenzymes with distinct catalytic properties, and both are stable across all pH ranges without conversion.",
+      "B": "One band can be converted into the other at mildly alkaline pH, indicating they are not isoenzymes, and this conversion involves changes in properties; similarly, alkaline denaturation near pH 11 leads to irreversible unfolding into lower molecular weight peptides.",
+      "C": "The bands result from contamination, and acid denaturation at pH 3.6 causes reversible dissociation without affecting activity recovery.",
+      "D": "The bands correspond to different subunits that only dissociate completely at pH 1.5, and alkaline transitions are reversible with no peptide formation."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_67:k1",
+      "passage_67:k4"
+    ]
+  }
+]

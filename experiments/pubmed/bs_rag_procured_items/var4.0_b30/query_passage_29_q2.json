@@ -1,0 +1,80 @@
+{
+  "q_id": "passage_29:q2",
+  "question": "What experimental evidence and structural features demonstrate the involvement of the N-terminal sequence in the lipid-water interface interaction, and what additional types of interactions contribute to this binding process?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Ultraviolet difference spectroscopy showed the N-terminal sequence is involved, with only hydrophobic interactions contributing.",
+    "B": "Measurements of intrinsic fluorescence proved the N-terminal sequence is irrelevant, and only metal ions facilitate the interaction.",
+    "C": "Using nondegradable substrate analogues revealed the N-terminal sequence's role, and both hydrophobic and polar interactions contribute.",
+    "D": "Protection experiments against tryptic hydrolysis indicated the IRS location, with salt bridges being the sole contributor at all pH levels."
+  },
+  "winners": [
+    {
+      "k_id": "passage_29:k2",
+      "text": "Using the enzymically nondegradable substrate analogues: CnH(2n+1)(0-)OOCH2CH2N+(CH3)3-(H,OH), it is shown that the rather hydrophobic N-terminal sequence of the enzyme, viz., Ala-Leu-Trp-Gln-Phe-Arg, is directly involved in the interaction with the lipid-water interface.",
+      "bid": 2.2466,
+      "v": 0.673298,
+      "ratio": 3.336752
+    },
+    {
+      "k_id": "passage_29:k3",
+      "text": "Besides hydrophobic probably also polar interactions contribute to the binding process.",
+      "bid": 6.2703,
+      "v": 0.642174,
+      "ratio": 9.764182
+    },
+    {
+      "k_id": "passage_29:k1",
+      "text": "The localization of the previously postulated interface recognition site (IRS) in porcine pancreatic phospholipase A2, required for a specific interaction between the enzyme and organized lipid-water interfaces, was investigated by ultraviolet difference spectroscopy, by measurements of the intrinsic fluorescence of the unique Trp residue, and by protection experiments against specific tryptic hydrolysis.",
+      "bid": 4.2204,
+      "v": 0.564985,
+      "ratio": 7.4699
+    },
+    {
+      "k_id": "passage_29:k4",
+      "text": "At neutral or acidic pH the presence of a salt bridge between the N-terminal alpha-NH3+ group and a negatively charged side chain stablizes the interface recognition site and allows the enzyme to penetrate micellar surfaces, even in the absence of metal ion.",
+      "bid": 4.5556,
+      "v": 0.543357,
+      "ratio": 8.384089
+    },
+    {
+      "k_id": "passage_13:k4",
+      "text": "The properties of the ordered structures are interpreted in terms of a strong tendency of the 8-amino group to form a third interbase hydrogen bond, when this possibility is not prevented by high pH.",
+      "bid": 4.0593,
+      "v": 0.482743,
+      "ratio": 8.408731
+    },
+    {
+      "k_id": "passage_21:k5",
+      "text": "Automatic Edman degradation has been used to determine 34 of the amino-terminal 37 amino acid residues. Considerable homology exists between this region and the corresponding regions of the reductase from S. faecium and from Escherichia coli. This strengthens the idea that this region contributes to the structure of the binding site for dihydrofolate.",
+      "bid": 2.3546,
+      "v": 0.482507,
+      "ratio": 4.879934
+    },
+    {
+      "k_id": "passage_31:k4",
+      "text": "Under normal physiological and equilibrium dialysis conditions the protein is a tetramer. Equilibrium dialysis studies of NAD+ binding to the enzyme at pH 8.5 and 25 degrees reveal a mixed cooperativity pattern. A model consistent with these observations and the observed half-of-the-sites reactivity is that of ligand induced sequential conformational changes which are transferred across strongly interacting subunit domains.",
+      "bid": 3.3741,
+      "v": 0.474296,
+      "ratio": 7.113951
+    },
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 2.0584,
+      "v": 0.455185,
+      "ratio": 4.522087
+    }
+  ],
+  "payments": {
+    "passage_29:k2": 2.2466,
+    "passage_29:k3": 6.2703,
+    "passage_29:k1": 4.2204,
+    "passage_29:k4": 4.5556,
+    "passage_13:k4": 4.0593,
+    "passage_21:k5": 2.3546,
+    "passage_31:k4": 3.3741,
+    "passage_29:k5": 2.0584
+  },
+  "total_payment": 29.1392
+}

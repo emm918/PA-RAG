@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_50:q1",
+  "question": "Which conditions are associated with substrate inhibition and activation effects in yeast glutathione reductase?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Low pH with low sodium acetate concentration",
+    "B": "Low pH with high sodium acetate concentration",
+    "C": "High pH with high sodium acetate concentration",
+    "D": "High pH with low sodium acetate concentration"
+  },
+  "winners": [
+    {
+      "k_id": "passage_50:k1",
+      "text": "1. The pH dependencies of the apparent Michaelis constant for oxidized glutathione and the apparent turnover number of yeast glutathione reductase (EC 1.6.4.2) have been determined at a fixed concentration of 0.1 mM NADPH in the range pH 4.5--8.0. Between pH 5.5 and 7.6, both of these parameters are relatively constant.",
+      "bid": 4.4578,
+      "v": 0.67066,
+      "ratio": 6.646893
+    },
+    {
+      "k_id": "passage_50:k3",
+      "text": "2. The catalytic activity of yeast glutathione reductase at pH 5.5 is affected by the sodium acetate buffer concentration. The stability of the oxidized and reduced forms of the enzyme at pH 5.5 and 25 degrees C in the absence of bovine serum albumin was studied as a function of sodium acetate concentration.",
+      "bid": 5.1141,
+      "v": 0.751636,
+      "ratio": 6.803975
+    }
+  ],
+  "payments": {
+    "passage_50:k1": 4.6761,
+    "passage_50:k3": 5.2407
+  },
+  "total_payment": 9.9168
+}

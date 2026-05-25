@@ -1,0 +1,80 @@
+{
+  "q_id": "passage_29:q1",
+  "question": "What structural condition allows porcine pancreatic phospholipase A2 to interact with micellar interfaces at neutral or acidic pH, and what additional requirement appears at alkaline pH?",
+  "gold_answer": "C",
+  "options": {
+    "A": "At all pH levels, the N-terminal sequence and substrate analogues are sufficient for interaction without additional factors.",
+    "B": "At neutral pH, Ca2+ ions are essential for stabilization; at alkaline pH, the salt bridge becomes irrelevant and hydrophobic interactions dominate.",
+    "C": "At neutral pH, a salt bridge stabilizes the IRS and allows penetration without metal ions; at alkaline pH, Ca2+ or Ba2+ ions are required.",
+    "D": "At acidic pH, hydrophobic interactions alone enable penetration; at alkaline pH, polar interactions and Ca2+ ions are necessary."
+  },
+  "winners": [
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 2.0584,
+      "v": 0.737397,
+      "ratio": 2.791421
+    },
+    {
+      "k_id": "passage_29:k4",
+      "text": "At neutral or acidic pH the presence of a salt bridge between the N-terminal alpha-NH3+ group and a negatively charged side chain stablizes the interface recognition site and allows the enzyme to penetrate micellar surfaces, even in the absence of metal ion.",
+      "bid": 4.5556,
+      "v": 0.671831,
+      "ratio": 6.7808
+    },
+    {
+      "k_id": "passage_29:k1",
+      "text": "The localization of the previously postulated interface recognition site (IRS) in porcine pancreatic phospholipase A2, required for a specific interaction between the enzyme and organized lipid-water interfaces, was investigated by ultraviolet difference spectroscopy, by measurements of the intrinsic fluorescence of the unique Trp residue, and by protection experiments against specific tryptic hydrolysis.",
+      "bid": 4.2204,
+      "v": 0.632519,
+      "ratio": 6.672338
+    },
+    {
+      "k_id": "passage_29:k2",
+      "text": "Using the enzymically nondegradable substrate analogues: CnH(2n+1)(0-)OOCH2CH2N+(CH3)3-(H,OH), it is shown that the rather hydrophobic N-terminal sequence of the enzyme, viz., Ala-Leu-Trp-Gln-Phe-Arg, is directly involved in the interaction with the lipid-water interface.",
+      "bid": 2.2466,
+      "v": 0.548259,
+      "ratio": 4.097746
+    },
+    {
+      "k_id": "passage_46:k5",
+      "text": "Human alpha-mannosidase C, which has a neutral pH optimum when assayed with a synthetic substrate, did not hydrolyse any of the oligosaccharides at neutral pH, but was found to be active at an acidic pH.",
+      "bid": 5.0613,
+      "v": 0.547949,
+      "ratio": 9.236738
+    },
+    {
+      "k_id": "passage_14:k1",
+      "text": "The presence of at least two ionizable active center groups has been detected by a study of the effect of pH upon catalysis of hydrolysis of L-alanyl-beta-naphthylamide by human liver alanine aminopeptidase and upon the inhibition of hydrolysis by inhibitors and substrate analogs.",
+      "bid": 3.7222,
+      "v": 0.546158,
+      "ratio": 6.815322
+    },
+    {
+      "k_id": "passage_20:k2",
+      "text": "Intermediate exposure to neutral pH, however, returns the protein to a form which can be activated.",
+      "bid": 5.9615,
+      "v": 0.531754,
+      "ratio": 11.210995
+    },
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 2.1058,
+      "v": 0.461755,
+      "ratio": 4.560374
+    }
+  ],
+  "payments": {
+    "passage_29:k5": 2.0584,
+    "passage_29:k4": 4.5556,
+    "passage_29:k1": 4.2204,
+    "passage_29:k2": 2.2466,
+    "passage_46:k5": 5.0613,
+    "passage_14:k1": 3.7222,
+    "passage_20:k2": 5.9615,
+    "passage_21:k4": 2.1058
+  },
+  "total_payment": 29.9317
+}

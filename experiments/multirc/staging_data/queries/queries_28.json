@@ -1,0 +1,40 @@
+[
+  {
+    "q_id": "passage_28:q1",
+    "question": "What did Ralph Mata do with a drug trafficking organization regarding a murder plot and obtaining guns?",
+    "options": {
+      "A": "He helped the organization discuss a murder plot and obtain guns.",
+      "B": "He warned police in time and prevented any weapons purchase.",
+      "C": "He refused to speak with the organization at all.",
+      "D": "He only sold them legal hunting equipment."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_28:k2",
+        "text": "Outside the office , authorities allege that the 45-year - old longtime officer worked with a drug trafficking organization to help plan a murder plot and get guns ."
+      },
+      {
+        "k_id": "passage_28:k4",
+        "text": "In one instance , the complaint alleges , Mata arranged to pay two assassins to kill rival drug dealers . The killers would pose as cops , pulling over their targets before shooting them , according to the complaint ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_28:q2",
+    "question": "What nickname is used to identify Mata in connection with this case?",
+    "options": {
+      "A": "The Miami Enforcer",
+      "B": "The Milk Man",
+      "C": "The Watchful Officer",
+      "D": "The Banana Boss"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_28:k3",
+        "text": "A criminal complaint unsealed in U.S. District Court in New Jersey Tuesday accuses Mata , also known as \\\" The Milk Man , \\\\\" of using his role as a police officer to help the drug trafficking organization in exchange for money and gifts , including a Rolex watch."
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "q_id": "passage_36:q1",
+    "question": "According to the report on the Toronto stage collapse, at what approximate time did the structure come down relative to the scheduled arrival of concert spectators?",
+    "options": {
+      "A": "Around 4 p.m.",
+      "B": "After the concert had started.",
+      "C": "At midnight.",
+      "D": "Early in the morning."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_36:k2",
+        "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead ."
+      },
+      {
+        "k_id": "passage_36:k1",
+        "text": "Crew members ran for their lives when overhanging metalwork crashed onto a stage in a Toronto park Saturday afternoon , pinning and killing one man , authorities said ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_36:q2",
+    "question": "When firefighters reached the scene of the Toronto stage collapse, what did they discover beneath the damaged structure?",
+    "options": {
+      "A": "One man trapped under the structure.",
+      "B": "No one was trapped.",
+      "C": "A fire spreading across the stage.",
+      "D": "Only damaged equipment."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_36:k4",
+        "text": "Firefighters arrived to find one man \\\" trapped under the structure , \\\" said Toronto fire Platoon Chief Tony Bellavance ."
+      },
+      {
+        "k_id": "passage_36:k5",
+        "text": "The victim -- who has not been identified , amid efforts to contact his next of kin -- was pronounced dead at the scene ."
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_42:q2",
+  "question": "What molecular and enzymic properties distinguish the induced rat liver cytoplasmic aldehyde dehydrogenase, including pI, substrate range, substrate inhibition, and inhibitor sensitivity?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It has an acidic pI, broad substrate range, shows substrate inhibition at high aldehyde concentration, and is sensitive to standard aldehyde dehydrogenase inhibitors.",
+    "B": "It has a basic pI, narrow substrate range, no substrate inhibition, and is resistant to all inhibitors.",
+    "C": "It is membrane-bound, lacks a measurable pI, and is activated by disulfiram.",
+    "D": "It has the same properties as the mitochondrial enzyme in all respects."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k3",
+      "text": "An induced aldehyde dehydrogenase was purified 70-fold by chromatographic techniques. It had different molecular and enzymic properties than the main high-Km enzyme normally present in rat liver cytoplasm. The pI of the induced enzyme was about 7.0 as measured by isoelectric focusing.",
+      "bid": 8.4473,
+      "v": 0.782503,
+      "ratio": 10.795272
+    },
+    {
+      "k_id": "passage_24:k3",
+      "text": "The 35Cl line broadening produced by renal dipeptidase in 0.5 M NaCl solutions was 100 times more effective than that produced by equivalent concentrations of aquozinc(II). The line broadening was dependent upon the concentration of the metalloenzyme and independent of the frequency of the exciting radiation. When zinc ion was removed from the metalloenzyme by dialysis or when chloride was titrated from the metalloenzyme by cyanide, line broadening was decreased. Treatment of renal dipeptidase with saturating concentrations of the competitive inhibitor, guanosine triphosphate, in the presence of 0.5 M NaCl also produced a significant decrease in the 35Cl line width.",
+      "bid": 1.5454,
+      "v": 0.415862,
+      "ratio": 3.716037
+    }
+  ],
+  "payments": {
+    "passage_42:k3": 8.4473,
+    "passage_24:k3": 1.5454
+  },
+  "total_payment": 9.9927
+}

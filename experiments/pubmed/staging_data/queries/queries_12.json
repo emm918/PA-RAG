@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_12:q1",
+    "question": "Based on the experiments described, which combination of effects is most consistent with the findings regarding pelleted barley compared to whole barley?",
+    "options": {
+      "A": "Pelleted barley causes a greater decrease in rumen pH, reduces dried grass disappearance more, and increases voluntary intake of dried grass.",
+      "B": "Pelleted barley causes a greater decrease in rumen pH, reduces dried grass disappearance less, and reduces voluntary intake of dried grass more.",
+      "C": "Pelleted barley causes little variation in rumen pH, reduces dried grass disappearance more, and reduces voluntary intake of dried grass less.",
+      "D": "Pelleted barley causes a greater decrease in rumen pH, reduces dried grass disappearance more, and reduces voluntary intake of dried grass more."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      "passage_12:k1",
+      "passage_12:k2",
+      "passage_12:k3"
+    ]
+  },
+  {
+    "q_id": "passage_12:q2",
+    "question": "Considering the digestibility and processing effects, what is the overall impact of pelleting barley on its nutritional properties as inferred from the experiments?",
+    "options": {
+      "A": "Pelleting barley improves digestibility of acid-detergent fibre and increases the digestibility of barley itself, leading to better overall nutritional value.",
+      "B": "Pelleting barley reduces digestibility of acid-detergent fibre but may slightly increase the digestibility of barley, with mixed effects on nutritional value.",
+      "C": "Pelleting barley has no effect on digestibility of acid-detergent fibre but significantly increases the digestibility of barley, enhancing nutritional value.",
+      "D": "Pelleting barley reduces digestibility of acid-detergent fibre and decreases the digestibility of barley, resulting in poorer nutritional value."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_12:k4"
+    ]
+  }
+]

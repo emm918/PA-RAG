@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_56:q1",
+    "question": "Based on the theoretical framework and experimental example provided, which scenario would most likely exhibit a turning point in the plot of unbound effector concentration versus the constituent equilibrium coefficient, and what is the key characteristic of the binding system in that scenario?",
+    "options": {
+      "A": "A system where binding sites are conserved and affinities remain constant on polymer formation, as seen in the methaemoglobin A study without effectors.",
+      "B": "A system where binding sites are not conserved and affinities are altered on polymer formation, exemplified by ATP binding to methaemoglobin A.",
+      "C": "A system with a single binding site and no change in equilibrium, as in the dimer-tetramer constant without effectors.",
+      "D": "A system where effectors like 2,3-diphosphoglycerate bind identically to all species without perturbing equilibrium."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_56:k2",
+      "passage_56:k4"
+    ]
+  },
+  {
+    "q_id": "passage_56:q2",
+    "question": "In the experimental study on methaemoglobin A, how does the addition of ATP specifically affect the dimer-tetramer equilibrium and binding properties, and what does this imply about the system's classification in the theoretical cases?",
+    "options": {
+      "A": "ATP addition eliminates the dimer-tetramer equilibrium by binding only to tetramers with a constant affinity, indicating a system with conserved sites.",
+      "B": "ATP addition binds to one site on both dimeric and tetrameric species with different intrinsic constants, perturbing the equilibrium similarly to 2,3-diphosphoglycerate, suggesting a system with non-conserved sites and altered affinities.",
+      "C": "ATP addition has no effect on the equilibrium, as shown by the constant association without effectors, representing a case with no binding site changes.",
+      "D": "ATP addition increases the association constant uniformly for all species, leading to a turning point only in plots with conserved sites."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_56:k3",
+      "passage_56:k4"
+    ]
+  }
+]

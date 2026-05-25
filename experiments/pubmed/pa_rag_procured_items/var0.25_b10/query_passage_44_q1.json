@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_44:q1",
+  "question": "Which solvent-buffer combinations produce the highest wheat germ acid phosphatase activity, and how does immobilization change V, Km, and Ki in 50% acetone?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Highest activity occurs in purely aqueous buffer, and immobilization decreases V while leaving Km and Ki unchanged in 50% acetone.",
+    "B": "Highest activity occurs in selected solvent-buffer mixtures, and immobilization in 50% acetone alters V, Km, and Ki relative to the soluble enzyme.",
+    "C": "Highest activity occurs only in pure acetone, and immobilization abolishes substrate binding.",
+    "D": "The enzyme shows no activity in organic solvent-buffer mixtures, so immobilization effects cannot be assessed."
+  },
+  "winners": [
+    {
+      "k_id": "passage_44:k4",
+      "text": "In 50% (v/v) acetone both V and Km of the immobilized enzyme were about half of the values in the neat aqueous buffer, but the Ki for inorganic phosphate was unchanged.",
+      "bid": 5.1688,
+      "v": 0.806762,
+      "ratio": 6.406827
+    }
+  ],
+  "payments": {
+    "passage_44:k4": 5.5244
+  },
+  "total_payment": 5.5244
+}

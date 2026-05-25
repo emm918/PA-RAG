@@ -1,0 +1,72 @@
+{
+  "q_id": "passage_4:q1",
+  "question": "How does compound 5531 affect basal enzyme activity, cortisone induction, substrate induction, and dexamethasonephosphate-induced tyrosine aminotransferase activity?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It has no effect on basic enzyme activity, increases cortisone induction, leaves substrate induction unchanged, and inhibits dexamethasonephosphate induction at doses above 5 mug/ml.",
+    "B": "It enhances cortisone induction and substrate induction equally, while inhibiting dexamethasonephosphate induction at high doses.",
+    "C": "It reduces basic enzyme activity in adrenalectomized animals, decreases cortisone induction, and has no effect on dexamethasonephosphate induction.",
+    "D": "It inhibits all forms of enzyme induction, including cortisone and substrate induction, regardless of dose."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k3",
+      "text": "2. The induction of the enzymes by cortisone increased in the presence of the compound whereas the substrate induction remained unchanged.",
+      "bid": 6.7569,
+      "v": 0.728355,
+      "ratio": 9.276928
+    },
+    {
+      "k_id": "passage_4:k4",
+      "text": "3. The induction of tyrosine-aminotransferase by dexamethasonephosphate in tissue culture is inhibited if the dose of compound 5531 is higher than 5 mug/ml.",
+      "bid": 4.9001,
+      "v": 0.722013,
+      "ratio": 6.78679
+    },
+    {
+      "k_id": "passage_42:k5",
+      "text": "The enzyme was inhibited by submicromolar concentrations of disulfiram. Estrone, deoxycorticosterone, progesterone and diethylstilbestrol also affected the enzyme activity.",
+      "bid": 4.2336,
+      "v": 0.665552,
+      "ratio": 6.361071
+    },
+    {
+      "k_id": "passage_4:k2",
+      "text": "1. The basic activity of the enzymes was not influenced by the substance either in normal or in adrenalectomized animals.",
+      "bid": 3.0822,
+      "v": 0.653969,
+      "ratio": 4.71312
+    },
+    {
+      "k_id": "passage_4:k1",
+      "text": "The virostatic compound N,N-diethyl-4-[2-(2-oxo-3-tetradecyl-1-imidazolidinyl)-ethyl]-1-piperazinecarboxamide-hydrochloride (5531) was analyzed as to its effect on the induction of tryptophan-pyrrolase and tyrosineaminotransferase in rat liver.",
+      "bid": 5.7375,
+      "v": 0.622174,
+      "ratio": 9.221699
+    },
+    {
+      "k_id": "passage_5:k2",
+      "text": "The inhibition of motility observed in mice shows that the compounds reduce the normal spontaneous motility as well as the muscle tone. The central-depressant activity is evidenced by increased barbiturate-induced sleep and a remarkable eyelid ptosis can also be observed. Our compounds do not show any activity on electroshock just as do CPZ and CPD.",
+      "bid": 3.6381,
+      "v": 0.514391,
+      "ratio": 7.07272
+    },
+    {
+      "k_id": "passage_24:k3",
+      "text": "The 35Cl line broadening produced by renal dipeptidase in 0.5 M NaCl solutions was 100 times more effective than that produced by equivalent concentrations of aquozinc(II). The line broadening was dependent upon the concentration of the metalloenzyme and independent of the frequency of the exciting radiation. When zinc ion was removed from the metalloenzyme by dialysis or when chloride was titrated from the metalloenzyme by cyanide, line broadening was decreased. Treatment of renal dipeptidase with saturating concentrations of the competitive inhibitor, guanosine triphosphate, in the presence of 0.5 M NaCl also produced a significant decrease in the 35Cl line width.",
+      "bid": 1.5454,
+      "v": 0.455164,
+      "ratio": 3.39517
+    }
+  ],
+  "payments": {
+    "passage_4:k3": 6.7569,
+    "passage_4:k4": 4.9001,
+    "passage_42:k5": 4.2336,
+    "passage_4:k2": 3.0822,
+    "passage_4:k1": 5.7375,
+    "passage_5:k2": 3.6381,
+    "passage_24:k3": 1.5454
+  },
+  "total_payment": 29.8939
+}

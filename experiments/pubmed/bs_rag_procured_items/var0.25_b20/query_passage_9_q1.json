@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_9:q1",
+  "question": "What is the relationship between the newly reported serum agglutinin and the previously described type, and what experimental evidence supports the role of polycarboxyl groups and metal ions in agglutination?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The new agglutinin is identical to the previous type, and evidence shows polycarboxyl groups inhibit agglutination while calcium enhances it.",
+    "B": "The new agglutinin is an additional example of the previous type, and evidence indicates free polycarboxyl groups potentiate agglutination, but metal ions like calcium that chelate with them are inhibitory.",
+    "C": "The new agglutinin is unrelated to the previous type, and evidence suggests polycarboxyl groups have no effect, but calcium is essential for agglutination.",
+    "D": "The new agglutinin replaces the previous type, and evidence demonstrates that polycarboxyl groups and calcium both independently inhibit agglutination."
+  },
+  "winners": [
+    {
+      "k_id": "passage_9:k3",
+      "text": "Experimental evidence is presented indicating that it is free polycarboxyl groups that potentiate agglutination and that any metal ion, such as calcium, capable of chelating with these groups will prove to be inhibitory.",
+      "bid": 4.5878,
+      "v": 0.844945,
+      "ratio": 5.429652
+    },
+    {
+      "k_id": "passage_9:k2",
+      "text": "It is likely that this represents an additional example of the type of agglutinin previously described as agglutinating red cells in the absence of ionized calcium.",
+      "bid": 4.5799,
+      "v": 0.710619,
+      "ratio": 6.444977
+    },
+    {
+      "k_id": "passage_9:k1",
+      "text": "A serum agglutinin reactive with red cells in the presence of polycarboxyl groups is reported.",
+      "bid": 4.943,
+      "v": 0.701045,
+      "ratio": 7.05094
+    },
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 4.2646,
+      "v": 0.453394,
+      "ratio": 9.405939
+    }
+  ],
+  "payments": {
+    "passage_9:k3": 4.5878,
+    "passage_9:k2": 4.5799,
+    "passage_9:k1": 4.943,
+    "passage_29:k5": 4.2646
+  },
+  "total_payment": 18.3753
+}

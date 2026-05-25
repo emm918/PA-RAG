@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_63:q1",
+    "question": "Based on the discovery and properties of Hb-Manitoba, which statement accurately combines its origin and a key characteristic observed in recent studies?",
+    "options": {
+      "A": "Hb-Manitoba was discovered in 1970 in a Canadian family of British origin and is highly stable at 65 degrees C, dissociating more readily than Hb-A at alkaline pH.",
+      "B": "Hb-Manitoba was discovered in 1970 in a Canadian family of British origin and is slightly unstable at 65 degrees C, dissociating less readily than Hb-A at alkaline pH.",
+      "C": "Hb-Manitoba was discovered in 1970 in a Canadian family of British origin and forms symmetric hybrids with other hemoglobins that are not detectable by electrophoresis.",
+      "D": "Hb-Manitoba was discovered in 1970 in a Canadian family of British origin and has only been observed in one family, with no recent findings on its properties."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_63:k1",
+      "passage_63:k2"
+    ]
+  },
+  {
+    "q_id": "passage_63:q2",
+    "question": "Considering the recent observations of Hb-Manitoba, which combination of facts about its occurrence and electrophoretic behavior is correct?",
+    "options": {
+      "A": "Hb-Manitoba has been observed in multiple families and forms asymmetric hybrids with other hemoglobins that are readily detectable by electrophoresis.",
+      "B": "Hb-Manitoba has been observed in multiple families and forms symmetric hybrids with other hemoglobins that are not detectable by electrophoresis.",
+      "C": "Hb-Manitoba has only been observed in one family and forms asymmetric hybrids with other hemoglobins that are readily detectable by electrophoresis.",
+      "D": "Hb-Manitoba has only been observed in one family and is highly stable at 65 degrees C, with no mention of electrophoretic properties."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_63:k2"
+    ]
+  }
+]

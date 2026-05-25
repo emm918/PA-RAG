@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_46:q1",
+    "question": "Based on the specificities and activities of the acidic alpha-mannosidases tested, which combination of enzyme characteristics and substrate preferences is supported by the passage?",
+    "options": {
+      "A": "Enzyme A and alpha-mannosidase B2 have the same apparent Km values, but alpha-mannosidase B2 is more active on oligosaccharides, and human acidic alpha-mannosidases are more active on human-derived substrates.",
+      "B": "Enzyme A is more active than alpha-mannosidase B2 on oligosaccharides despite having the same Km, and human acidic alpha-mannosidases show no preference for human-derived substrates.",
+      "C": "Alpha-mannosidase B2 is less active than Enzyme A on oligosaccharides with different Km values, and human acidic alpha-mannosidases are equally active on human and bovine substrates.",
+      "D": "Enzyme A and alpha-mannosidase B2 have different Km values, but both are equally active on oligosaccharides, and human acidic alpha-mannosidases are more active on bovine-derived substrates."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_46:k3",
+      "passage_46:k4"
+    ]
+  },
+  {
+    "q_id": "passage_46:q2",
+    "question": "Considering the hydrolysis behavior and pH optima of the enzymes described, which statement accurately reflects the findings about human alpha-mannosidase C and the general effectiveness of the acidic alpha-mannosidases?",
+    "options": {
+      "A": "Human alpha-mannosidase C hydrolyzes oligosaccharides at neutral pH but not at acidic pH, and the acidic alpha-mannosidases are most effective on the largest substrates.",
+      "B": "Human alpha-mannosidase C does not hydrolyze oligosaccharides at neutral pH but is active at acidic pH, and the acidic alpha-mannosidases release all alpha-linked mannose residues and are most effective on the smallest substrate.",
+      "C": "Human alpha-mannosidase C is active at both neutral and acidic pH on oligosaccharides, and the acidic alpha-mannosidases are least effective on the smallest substrate.",
+      "D": "Human alpha-mannosidase C hydrolyzes oligosaccharides only at neutral pH, and the acidic alpha-mannosidases release only some alpha-linked mannose residues and are equally effective on all substrates."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_46:k2",
+      "passage_46:k5"
+    ]
+  }
+]

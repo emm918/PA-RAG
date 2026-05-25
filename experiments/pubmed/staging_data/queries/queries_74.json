@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_74:q1",
+    "question": "Based on the study's findings, what were the combined effects observed in male rats 24 hours after dichloroethane administration?",
+    "options": {
+      "A": "Increased nicotinamide coenzyme content and improved morphological structure in liver and myocardium",
+      "B": "Reduced nicotinamide coenzyme content, disturbed ratio of oxidized and reduced forms, and increased aminotranspherase activity",
+      "C": "No change in nicotinamide coenzymes but significant disturbance in liver and myocardium structure",
+      "D": "Decreased aminotranspherase activity and stabilized coenzyme ratios without morphological effects"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_74:k2",
+      "passage_74:k3"
+    ]
+  },
+  {
+    "q_id": "passage_74:q2",
+    "question": "What specific aspects of the experimental design and outcomes indicate the impact of dichloroethane on metabolic processes in rats?",
+    "options": {
+      "A": "Use of female rats and measurement of coenzyme levels immediately after administration",
+      "B": "Administration into the stomach, timing at 24 hours, and effects on coenzyme content and aminotranspherases",
+      "C": "Focus on kidney function and unchanged morphological structures post-administration",
+      "D": "Lack of disturbance in organ structure and increased coenzyme ratios without serum changes"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_74:k1",
+      "passage_74:k2",
+      "passage_74:k3"
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_38:q2",
+  "question": "In the context of electron transfer processes in Photosystem II, which scenario accurately links the effects of darkening and chemical treatments on absorbance/ESR changes with the proposed identities of electron donors?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Darkening causes the decay of ESR signals from the terminal donor oxidized by 3-(3,4 dichlorophenyl)-1,1-dimethylurea, and illumination with ferricyanide shows no reversible changes, indicating the primary donor is a plastoquinone.",
+    "B": "Darkening leads to irreversible absorbance changes due to ferricyanide oxidation, and illumination without ferricyanide causes ESR signals from the primary donor with properties identical to signal II.",
+    "C": "Darkening results in the stimulation of a back reaction by ferricyanide, and illumination induces absorbance changes only from the secondary donor with a 15-20 gauss linewidth ESR signal.",
+    "D": "Darkening causes absorbance and ESR changes to decay in a back reaction stimulated by 3-(3,4 dichlorophenyl)-1,1-dimethylurea, and illumination with ferricyanide induces reversible changes attributed to a chlorophyll a dimer as the primary donor, plus a slower-decaying ESR signal from a secondary donor."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k4",
+      "text": "Illumination in the presence of ferricyanide induced absorbance and ESR changes, rapidly reversed upon darkening, which may be ascribed to the oxidation of a chlorophyll a dimer, possibly the primary electron donor of photosystem II. In addition an ESR signal with 15 to 20 gauss linewidth and a slower dark decay was observed, which may have been caused by a secondary donor.",
+      "bid": 2.5488,
+      "v": 0.838793,
+      "ratio": 3.038637
+    },
+    {
+      "k_id": "passage_38:k3",
+      "text": "Upon darkening absorbance and ESR changes decayed together in a cyclic or back reaction which was stimulated by 3-(3,4 dichlorophenyl)-1,1-dimethylurea. The donor could be oxidized by ferricyanide in the dark.",
+      "bid": 4.09,
+      "v": 0.725151,
+      "ratio": 5.640252
+    },
+    {
+      "k_id": "passage_38:k2",
+      "text": "The terminal electron donor in this reaction did not cause large absorbance changes but its oxidized form was revealed by a hitherto unknown electron spin resonance (ESR) signal, which had some properties of the well-known signal II but a linewidth and g-value much nearer to those of signal I.",
+      "bid": 5.8921,
+      "v": 0.672526,
+      "ratio": 8.761219
+    },
+    {
+      "k_id": "passage_37:k3",
+      "text": "Comparison with the results of Babcock and Sauer (1975) Biochim. Bio-phys. Acta 376, 329-344, indicates that their EPR signal IIf which they suppose to be due to Z+, the oxidized first secondary donor of Photosystem II, is well correlated with a large amplitude of our 120 mus phase.",
+      "bid": 5.7699,
+      "v": 0.623059,
+      "ratio": 9.260601
+    },
+    {
+      "k_id": "passage_38:k1",
+      "text": "Photosystem II reaction center components have been studied in small system II particles prepared with digitonin. Upon illumination the reduction of the primary acceptor was indicated by absorbance changes due to the reduction of a plastoquinone to the semiquinone anion and by a small blue shifts of absorption bands near 545 nm (C550) and 685 nm. The semiquinone to chlorophyll ratio was between 1/20 and 1/70 in various preparations.",
+      "bid": 3.6904,
+      "v": 0.587366,
+      "ratio": 6.283004
+    },
+    {
+      "k_id": "passage_37:k2",
+      "text": "The level of this phase is high in the case of inhibition of oxygen evolution at the donor side of Photosystem II.",
+      "bid": 6.8631,
+      "v": 0.567757,
+      "ratio": 12.088175
+    }
+  ],
+  "payments": {
+    "passage_38:k4": 2.5488,
+    "passage_38:k3": 4.09,
+    "passage_38:k2": 5.8921,
+    "passage_37:k3": 5.7699,
+    "passage_38:k1": 3.6904,
+    "passage_37:k2": 6.8631
+  },
+  "total_payment": 28.8544
+}

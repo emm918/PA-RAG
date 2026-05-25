@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_24:q2",
+  "question": "How do pH changes affect anion inhibition and 35Cl NMR line broadening in renal dipeptidase, and what do these effects suggest about anion-binding and titratable sites?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Lowering pH increases anion inhibition and line broadening, suggesting more exposed chloride-binding sites.",
+    "B": "Lowering pH reduces both anion inhibition and 35Cl NMR line broadening, suggesting that anion binding depends on titration of a group with pKa 6.2 that also affects catalytic activity.",
+    "C": "pH has no effect on anion inhibition, and 35Cl NMR changes reflect only substrate turnover.",
+    "D": "Higher pH abolishes catalytic activity and eliminates evidence for any titratable site."
+  },
+  "winners": [
+    {
+      "k_id": "passage_24:k3",
+      "text": "The 35Cl line broadening produced by renal dipeptidase in 0.5 M NaCl solutions was 100 times more effective than that produced by equivalent concentrations of aquozinc(II). The line broadening was dependent upon the concentration of the metalloenzyme and independent of the frequency of the exciting radiation. When zinc ion was removed from the metalloenzyme by dialysis or when chloride was titrated from the metalloenzyme by cyanide, line broadening was decreased. Treatment of renal dipeptidase with saturating concentrations of the competitive inhibitor, guanosine triphosphate, in the presence of 0.5 M NaCl also produced a significant decrease in the 35Cl line width.",
+      "bid": 4.1363,
+      "v": 0.675403,
+      "ratio": 6.124255
+    },
+    {
+      "k_id": "passage_24:k4",
+      "text": "The 35Cl line broadening produced by renal dipeptidase was shown to decrease with increasing pH through the range pH 5.8-10.8. This line-width variation with pH appeared to result from the titration of a site on the metalloprotein with an approximate pK of 7.4. Temperature studies of 35Cl line broadening by the metalloenzyme in the presence of chloride and cyanide inhibitors suggest that the fast exchange process pertains and that the dominant relaxation mechanism is quadrupolar in nature.",
+      "bid": 5.2172,
+      "v": 0.726591,
+      "ratio": 7.180394
+    },
+    {
+      "k_id": "passage_24:k1",
+      "text": "Kinetic analyses of monoanion inhibition and 15Cl nuclear magnetic resonance at 5.88 MHz were employed to study monoanion interactions with the zinc metalloenzyme, renal dipeptidase. The enzyme-catalyzed hydrolysis of glycyldehydrophenylalanine exhibited competitive inhibition when the reaction rate was determined in the presence of the monovalent anions fluoride, chloride, bromide, iodide, azide, nitrate, or thiocyanate or upon the addition of the divalent anion, sulfate. Competitive inhibition was produced by these anions. One anion was bound per enzyme molecule, and except in the case of fluoride all of the anions appeared to bind at the same site.",
+      "bid": 4.8305,
+      "v": 0.663066,
+      "ratio": 7.285066
+    }
+  ],
+  "payments": {
+    "passage_24:k3": 4.9841,
+    "passage_24:k4": 5.3618,
+    "passage_24:k1": 4.893
+  },
+  "total_payment": 15.2389
+}

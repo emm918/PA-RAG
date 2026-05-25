@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_20:q2",
+  "question": "What reversible conformational and solubility change occurs in pepsinogen above pH 8.5 that prevents activation to pepsin at low pH?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It undergoes a reversible conformational change and becomes a form of limited solubility that precipitates at low pH, the condition under which activation is normally observed.",
+    "B": "It is permanently denatured and cannot regain activity under any pH conditions.",
+    "C": "It becomes more stable and is more easily activated at low pH.",
+    "D": "It forms a new active conformation that is independent of pH changes."
+  },
+  "winners": [
+    {
+      "k_id": "passage_1:k2",
+      "text": "The proteolytic activity of pepsin is reduced by 50 percent through addition of bisabolol in the ratio of 1/0.5.",
+      "bid": 2.92,
+      "v": 0.606784,
+      "ratio": 4.812307
+    },
+    {
+      "k_id": "passage_20:k1",
+      "text": "Above pH 8.5, pepsinogen is converted into a form which cannot be activated to pepsin on exposure to low pH.",
+      "bid": 5.025,
+      "v": 0.829479,
+      "ratio": 6.058009
+    },
+    {
+      "k_id": "passage_20:k5",
+      "text": "The results are interpreted in terms of the peculiar structure of the pepsinogen molecule. Titration of the basic NH2-terminal region produced an open form, which can return to the native form at neutral pH, but which is maintained at low pH by neutralization of carboxylate groups in the pepsin portion.",
+      "bid": 4.803,
+      "v": 0.698919,
+      "ratio": 6.872085
+    },
+    {
+      "k_id": "passage_20:k4",
+      "text": "At the same time, the molecule is converted to a form of limited solubility, which is precipitated at low pH, where activation is normally seen.",
+      "bid": 6.3308,
+      "v": 0.751601,
+      "ratio": 8.423045
+    }
+  ],
+  "payments": {
+    "passage_1:k2": 5.2969,
+    "passage_20:k1": 7.241,
+    "passage_20:k5": 6.1012,
+    "passage_20:k4": 6.5611
+  },
+  "total_payment": 25.2003
+}

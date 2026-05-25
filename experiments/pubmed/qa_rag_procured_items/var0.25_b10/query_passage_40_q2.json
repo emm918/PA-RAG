@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_40:q2",
+  "question": "Which ionic and environmental conditions dissociate phosphatidate phosphohydrolase fraction FB and increase its activity, and how do fluoride and divalent ions affect FA and FB?",
+  "gold_answer": "B",
+  "options": {
+    "A": "FB is dissociated and activated by high ionic strength and organic solvents; fluoride and divalent ions inhibit both FA and FB similarly.",
+    "B": "FB is dissociated and activated by high ionic strength and detergents, while fluoride and divalent ions affect FA and FB differently.",
+    "C": "FB is activated only by low salt and low temperature, and fluoride has no effect on either fraction.",
+    "D": "FA but not FB is dissociated by ionic changes, and divalent ions stimulate both fractions equally."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

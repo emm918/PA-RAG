@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_5:q1",
+  "question": "Which pharmacological effects indicate that the RMI compounds have neuropsycholeptic activity and stronger antiaggressive and avoidance-inhibitory actions than chlorpromazine?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Reduced spontaneous motility and muscle tone, plus stronger antiaggressive and avoidance inhibition effects than CPZ",
+    "B": "Adrenolytic and antiserotonin effects, plus less impact on dopamine metabolism compared to CPZ",
+    "C": "Increased barbiturate-induced sleep and eyelid ptosis, plus similar effects on electroshock as CPZ and CPD",
+    "D": "Hypotensive action due to a-receptor inhibition, plus extrapyramidal effects like catalepsy"
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k5",
+      "text": "Adrenolytic activity against lethal doses of adrenaline, antiserotonin and antihistaminic effects, as well as other actions (hypothermia, analgesia, etc.) confirm that RMI 61 140, RMI 61 144 and RMI 61 280 are endowed with pharmacologic properties similar and more potent than those of CPZ. Studies on the metabolism of brain catecholamines show that they are similar to CPZ, although with less effect on dopamine level.",
+      "bid": 4.1433,
+      "v": 0.720933,
+      "ratio": 5.747194
+    },
+    {
+      "k_id": "passage_5:k2",
+      "text": "The inhibition of motility observed in mice shows that the compounds reduce the normal spontaneous motility as well as the muscle tone. The central-depressant activity is evidenced by increased barbiturate-induced sleep and a remarkable eyelid ptosis can also be observed. Our compounds do not show any activity on electroshock just as do CPZ and CPD.",
+      "bid": 3.6381,
+      "v": 0.61142,
+      "ratio": 5.950317
+    }
+  ],
+  "payments": {
+    "passage_5:k5": 4.4439,
+    "passage_5:k2": 3.7688
+  },
+  "total_payment": 8.2127
+}

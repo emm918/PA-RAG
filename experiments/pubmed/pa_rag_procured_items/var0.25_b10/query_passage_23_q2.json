@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_23:q2",
+  "question": "What conclusion can be drawn about the influence of pH on Ki and the determination of the active-site carboxyl group's pKa?",
+  "gold_answer": "C",
+  "options": {
+    "A": "An ionizing residue at the active site must explain pH effects on Ki.",
+    "B": "The pKa cannot be determined due to ligand ionization effects.",
+    "C": "The pH effects on Ki are attributable to ligand ionization, and the pKa can be determined using chloroacetol sulfate without such complications.",
+    "D": "Inorganic sulfate determines the pKa through binding interactions."
+  },
+  "winners": [
+    {
+      "k_id": "passage_23:k4",
+      "text": "Previously described active-site-specific reagents for the isomerase were phosphate esters, and their changing state of ionization (accompanied by possible changes in their affinity for the active site) may have complicated earlier attempts to determine the pKa of the essential carboxyl group from the pH dependence of the rate of inactivation.",
+      "bid": 4.5332,
+      "v": 0.682568,
+      "ratio": 6.641374
+    },
+    {
+      "k_id": "passage_23:k6",
+      "text": "From the pH dependence of the rate of inactivation of yeast triosephosphate isomerase, the apparent pKa of the active-site carboxyl group is estimated as 3.9 +/- 0.1.",
+      "bid": 4.525,
+      "v": 0.654815,
+      "ratio": 6.910329
+    }
+  ],
+  "payments": {
+    "passage_23:k4": 5.1038,
+    "passage_23:k6": 4.8962
+  },
+  "total_payment": 10.0
+}

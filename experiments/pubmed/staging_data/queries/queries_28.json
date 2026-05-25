@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_28:q1",
+    "question": "Based on the chemical modification study of Bacillus stearothermophilus protein B-L3, which combination of functional defects is directly linked to the oxidation of histidine residues, and what is the implication for its role in the ribosome?",
+    "options": {
+      "A": "Defects in poly(Phe) synthesis and EF-G binding, suggesting B-L3 is primarily involved in translation initiation.",
+      "B": "Defects in peptidyltransferase and subunit association, indicating B-L3 may be the peptidyltransferase protein or part of its active site.",
+      "C": "Defects in poly(Phe) synthesis and subunit association, implying B-L3 functions only in ribosomal assembly.",
+      "D": "Defects in EF-G binding and poly(Phe) synthesis, showing B-L3 is critical for elongation factor interactions only."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_28:k4",
+      "passage_28:k5"
+    ]
+  },
+  {
+    "q_id": "passage_28:q2",
+    "question": "What experimental approach was used to investigate the functional role of protein B-L3, and which specific activities were found to be impaired in reconstituted ribosomal subunits?",
+    "options": {
+      "A": "Genetic knockout of B-L3, leading to loss of poly(Phe) synthesis and EF-G binding.",
+      "B": "Chemical modification via photooxidation with rose bengal, resulting in defects in poly(Phe) synthesis, peptidyltransferase, subunit association, and EF-G binding.",
+      "C": "Site-directed mutagenesis of histidine residues, causing impaired peptidyltransferase and subunit association.",
+      "D": "Proteolytic digestion of B-L3, affecting only poly(Phe) synthesis and peptidyltransferase activity."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_28:k2",
+      "passage_28:k3"
+    ]
+  }
+]

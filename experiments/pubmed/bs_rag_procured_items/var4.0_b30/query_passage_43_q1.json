@@ -1,0 +1,72 @@
+{
+  "q_id": "passage_43:q1",
+  "question": "Which enzyme extract, eggplant or corn, behaves as a cholinesterase, and what substrate-response and inhibitor evidence distinguishes it?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Eggplant extract behaves as a cholinesterase, showing activity toward choline esters and inhibition by cholinesterase inhibitors, whereas corn does not.",
+    "B": "Corn extract behaves as a cholinesterase, while eggplant lacks any activity toward choline esters.",
+    "C": "Both extracts behave identically as cholinesterases and are equally inhibited by all inhibitors tested.",
+    "D": "Neither extract behaves as a cholinesterase; both only hydrolyze non-choline esters."
+  },
+  "winners": [
+    {
+      "k_id": "passage_43:k4",
+      "text": "On the basis of this last property, the magnitude of inhibition by the various inhibitors, and the substrate specificity, we conclude that the enzyme from eggplant, but not that from corn, is a cholinesterase.",
+      "bid": 6.2867,
+      "v": 0.864546,
+      "ratio": 7.271623
+    },
+    {
+      "k_id": "passage_43:k1",
+      "text": "Enzymes capable of hydrolyzing esters of thiocholine have been assayed in extracts of Solanum melongena L. (eggplant) and Zea Mays L. (corn).",
+      "bid": 7.9229,
+      "v": 0.745055,
+      "ratio": 10.633959
+    },
+    {
+      "k_id": "passage_43:k3",
+      "text": "The enzyme from eggplant is maximally active at a substrate concentration of 0.15 mM acetylthiocholine and is inhibited at higher substrate concentrations.",
+      "bid": 3.2105,
+      "v": 0.710202,
+      "ratio": 4.520608
+    },
+    {
+      "k_id": "passage_43:k2",
+      "text": "The enzymes from both species are inhibited by the anti-cholinesterases neostigmine, physostigmine, and 284c51 and by AMO-1618, a plant growth retardant and they both have pH optima near pH 8.0.",
+      "bid": 2.7859,
+      "v": 0.643223,
+      "ratio": 4.331169
+    },
+    {
+      "k_id": "passage_8:k1",
+      "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis.",
+      "bid": 3.3725,
+      "v": 0.5516,
+      "ratio": 6.113947
+    },
+    {
+      "k_id": "passage_42:k5",
+      "text": "The enzyme was inhibited by submicromolar concentrations of disulfiram. Estrone, deoxycorticosterone, progesterone and diethylstilbestrol also affected the enzyme activity.",
+      "bid": 4.2336,
+      "v": 0.544897,
+      "ratio": 7.769583
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 0.8997,
+      "v": 0.496593,
+      "ratio": 1.811656
+    }
+  ],
+  "payments": {
+    "passage_43:k4": 6.2867,
+    "passage_43:k1": 7.9229,
+    "passage_43:k3": 3.2105,
+    "passage_43:k2": 2.7859,
+    "passage_8:k1": 3.3725,
+    "passage_42:k5": 4.2336,
+    "passage_45:k2": 0.8997
+  },
+  "total_payment": 28.7117
+}

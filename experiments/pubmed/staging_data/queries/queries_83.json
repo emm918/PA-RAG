@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_83:q1",
+    "question": "Based on the study of acid-base changes during diethyl ether anaesthesia in dogs, which combination of conditions would most likely result in the greatest overall reduction in cardiac output when considering both metabolic and respiratory factors?",
+    "options": {
+      "A": "Metabolic acidaemia combined with respiratory alkalaemia",
+      "B": "Metabolic alkalaemia combined with respiratory acidaemia",
+      "C": "Metabolic acidaemia combined with respiratory acidaemia",
+      "D": "Metabolic alkalaemia combined with respiratory alkalaemia"
+    },
+    "gold_answer": "D",
+    "evidence": [
+      "passage_83:k2",
+      "passage_83:k4",
+      "passage_83:k5"
+    ]
+  },
+  {
+    "q_id": "passage_83:q2",
+    "question": "In the experimental setup described, what methodological detail and specific finding indicate that respiratory acidaemia has a distinct effect on cardiac output compared to metabolic acidaemia?",
+    "options": {
+      "A": "The use of a plastic encased non-ferrous core electromagnetic probe showed that respiratory acidaemia increases cardiac output, while metabolic acidaemia decreases it.",
+      "B": "The study involved 25 mongrel dogs and found that both respiratory and metabolic acidaemia decrease cardiac output similarly.",
+      "C": "Surgical implantation of the probe revealed that respiratory acidaemia decreases cardiac output, whereas metabolic acidaemia increases it.",
+      "D": "The findings from the electromagnetic probe indicated that respiratory acidaemia and metabolic acidaemia both lead to a slight rise in cardiac output."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_83:k1",
+      "passage_83:k2",
+      "passage_83:k3"
+    ]
+  }
+]

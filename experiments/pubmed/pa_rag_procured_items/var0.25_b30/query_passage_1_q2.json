@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_1:q2",
+  "question": "What are the key characteristics of bisabolol's antipeptic action, including its dependency and limitations?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The action is dosage-dependent, caused by pH alteration, effective only with indirect contact, and temporary even without substrate interaction.",
+    "B": "The action is dosage-dependent, not caused by pH alteration, effective only with direct contact, and lost if substrate contact occurs first.",
+    "C": "The action is independent of dosage, caused by pH alteration, effective with any contact method, and enhanced by prior substrate contact.",
+    "D": "The action is dosage-dependent, caused by pH alteration, effective with direct contact, and permanent regardless of substrate interaction."
+  },
+  "winners": [
+    {
+      "k_id": "passage_1:k3",
+      "text": "The antipeptic action of bisabolol only occurs in case of direct contact. In case of a previous contact with the substrate, the inhibiting effect is lost.",
+      "bid": 5.3752,
+      "v": 0.839281,
+      "ratio": 6.404561
+    },
+    {
+      "k_id": "passage_1:k1",
+      "text": "(--)-alpha-Bisabolol has a primary antipeptic action depending on dosage, which is not caused by an alteration of the pH-value.",
+      "bid": 5.1524,
+      "v": 0.776463,
+      "ratio": 6.63568
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "The proteolytic activity of pepsin is reduced by 50 percent through addition of bisabolol in the ratio of 1/0.5.",
+      "bid": 4.48,
+      "v": 0.60922,
+      "ratio": 7.353684
+    }
+  ],
+  "payments": {
+    "passage_1:k3": 11.3163,
+    "passage_1:k1": 10.4693,
+    "passage_1:k2": 8.2143
+  },
+  "total_payment": 30.0
+}

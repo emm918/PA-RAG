@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_45:q2",
+  "question": "Which findings support the identification of the carbohydrolase as a chitosanase involved in lysing Rhizopus cell walls?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It lyses Rhizopus cell walls, is identified as a chitosanase, and shows viscosity reduction consistent with endowise cleavage.",
+    "B": "It has a specific molecular weight and isoelectric point with no relation to substrate specificity.",
+    "C": "It is purified and active under certain pH conditions without evidence of substrate specificity.",
+    "D": "It is stable under various conditions but shows no evidence of cleavage mechanism."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 0.704054,
+      "ratio": 5.645751
+    },
+    {
+      "k_id": "passage_45:k5",
+      "text": "The activity was lost by sulfhydryl reagents and restored by either reduced glutathione of L-cysteine. An abrupt decrease in viscosity of the reaction mixture suggested an endowise cleavage of chitosan by this enzyme.",
+      "bid": 4.3906,
+      "v": 0.675367,
+      "ratio": 6.501049
+    },
+    {
+      "k_id": "passage_45:k4",
+      "text": "The enzyme was most active at pH 5.6 and at 40 degrees C with either Rhizopus cell wall or glycol chitosan as substrate, and was stable over a range of pH 4.5 to 7.5 at 40 degrees C for 3 h.",
+      "bid": 4.5784,
+      "v": 0.646054,
+      "ratio": 7.086687
+    }
+  ],
+  "payments": {
+    "passage_45:k2": 5.576,
+    "passage_45:k5": 5.3488,
+    "passage_45:k4": 5.1166
+  },
+  "total_payment": 16.0414
+}

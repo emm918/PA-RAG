@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_6:q1",
+  "question": "How do Sch 1000, Sch 1000 plus oxazepam, and oxazepam differ in their effects on secretion volume and basal acid output?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone reduced secretion volume and basal acid equally to Sch 1000.",
+    "B": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and had no effect on basal acid at any time.",
+    "C": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid only during the first 30 minutes.",
+    "D": "Sch 1000 and Sch 1000 + oxazepam differed in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid throughout the basal period."
+  },
+  "winners": [
+    {
+      "k_id": "passage_6:k3",
+      "text": "The results show that Sch 1000 and Sch 1000 + oxazepam were equal in effect on basal and stimulated secretion volume. As compared with placebo, it was not possible to establish an effect on secretion volume for oxazepam alone.",
+      "bid": 5.1827,
+      "v": 0.913795,
+      "ratio": 5.671643
+    },
+    {
+      "k_id": "passage_6:k4",
+      "text": "Sch 1000 and Sch 1000 + oxazepam were found to be equipotent in reducing the amount of basal acid, while oxazepam reduced this quantity only during the first 30 min of basal secretion. None of the three active preparations was capable of inhibiting the stimulated acid, although both Sch 1000 preparations produced a clear trend towards lowered mean values.",
+      "bid": 5.2064,
+      "v": 0.896023,
+      "ratio": 5.810529
+    },
+    {
+      "k_id": "passage_6:k5",
+      "text": "During the basal secretion period, all three test preparations had an inhibiting action on acid concentration, but none of them had a significant effect during the stimulation period. The pH value was savely increased only by Sch 1000 and Sch 1000 + oxazepam, and this even only during the basal period. The results are discussed.",
+      "bid": 5.2154,
+      "v": 0.768243,
+      "ratio": 6.788752
+    }
+  ],
+  "payments": {
+    "passage_6:k3": 6.7578,
+    "passage_6:k4": 6.6264,
+    "passage_6:k5": 5.6814
+  },
+  "total_payment": 19.0657
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_59:q1",
+    "question": "Based on the passage, what can be inferred about the precipitation behavior and detection method for Hb Köln compared to other hemoglobins?",
+    "options": {
+      "A": "Hb Köln precipitates slower than Hb S during mechanical shaking, and this method is not useful for detecting unstable hemoglobins.",
+      "B": "Hb Köln precipitates 5-6 times faster than Hb S, and mechanical shaking serves as a new method for detecting and quantifying it and other unstable hemoglobins.",
+      "C": "Hb Köln precipitates independently from Hb A, but mechanical shaking is ineffective for detection due to its instability from conformational changes near heme.",
+      "D": "Hb Köln shows a monophasic precipitation curve with Hb A, and mechanical shaking is only applicable for quantifying Hb S."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_59:k2",
+      "passage_59:k5"
+    ]
+  },
+  {
+    "q_id": "passage_59:q2",
+    "question": "What does the biphasic precipitation curve of the patient's hemolysate reveal about Hb Köln, and what is a potential cause of its instability?",
+    "options": {
+      "A": "The biphasic curve indicates that Hb Köln precipitates dependently on Hb A, and its instability is due to rapid shaking.",
+      "B": "The biphasic curve shows that Hb Köln precipitates independently from Hb A, and its instability may be caused by a conformational change near heme.",
+      "C": "The biphasic curve suggests that Hb Köln precipitates at the same rate as Hb S, and its instability is attributed to mechanical shaking.",
+      "D": "The biphasic curve demonstrates that Hb Köln does not precipitate at all, and its instability results from mixing with Hb A."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_59:k3",
+      "passage_59:k4"
+    ]
+  }
+]

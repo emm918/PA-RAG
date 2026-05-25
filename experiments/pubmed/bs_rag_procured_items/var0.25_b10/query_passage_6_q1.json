@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_6:q1",
+  "question": "How do Sch 1000, Sch 1000 plus oxazepam, and oxazepam differ in their effects on secretion volume and basal acid output?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone reduced secretion volume and basal acid equally to Sch 1000.",
+    "B": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and had no effect on basal acid at any time.",
+    "C": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid only during the first 30 minutes.",
+    "D": "Sch 1000 and Sch 1000 + oxazepam differed in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid throughout the basal period."
+  },
+  "winners": [
+    {
+      "k_id": "passage_6:k3",
+      "text": "The results show that Sch 1000 and Sch 1000 + oxazepam were equal in effect on basal and stimulated secretion volume. As compared with placebo, it was not possible to establish an effect on secretion volume for oxazepam alone.",
+      "bid": 5.1827,
+      "v": 0.913795,
+      "ratio": 5.671643
+    },
+    {
+      "k_id": "passage_5:k5",
+      "text": "Adrenolytic activity against lethal doses of adrenaline, antiserotonin and antihistaminic effects, as well as other actions (hypothermia, analgesia, etc.) confirm that RMI 61 140, RMI 61 144 and RMI 61 280 are endowed with pharmacologic properties similar and more potent than those of CPZ. Studies on the metabolism of brain catecholamines show that they are similar to CPZ, although with less effect on dopamine level.",
+      "bid": 4.7858,
+      "v": 0.49098,
+      "ratio": 9.747521
+    }
+  ],
+  "payments": {
+    "passage_6:k3": 5.1827,
+    "passage_5:k5": 4.7858
+  },
+  "total_payment": 9.9686
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_7:q1",
+    "question": "Based on the characterization of glycosidases in guinea-pig epidermis, what is their likely cellular origin and how does their activity profile compare to whole skin?",
+    "options": {
+      "A": "They are of mitochondrial origin, with beta-galactosidase and beta-acetylglucosaminidase activities being low compared to whole skin.",
+      "B": "They are of lysosomal origin, with beta-galactosidase and beta-acetylglucosaminidase activities being very high relative to whole skin.",
+      "C": "They are of cytoplasmic origin, with all enzyme activities being uniformly high in epidermis.",
+      "D": "They are of nuclear origin, with the profile being identical to that of whole skin."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_7:k2",
+      "passage_7:k3"
+    ]
+  },
+  {
+    "q_id": "passage_7:q2",
+    "question": "What is the significance of the epidermal glycosidase profile in guinea-pigs, considering the number of enzymes characterized and their properties?",
+    "options": {
+      "A": "It shows that only two glycosidases are present, both with low activities, indicating minimal lysosomal function.",
+      "B": "It reveals that seven glycosidases are characterized, all with high activities, suggesting a non-lysosomal origin.",
+      "C": "It indicates that seven distinct glycosidases are characterized, likely lysosomal, with a profile differing from whole skin due to high activities of specific enzymes.",
+      "D": "It demonstrates that the glycosidases are identical in profile to whole skin, with no significant differences in enzyme activities."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_7:k1",
+      "passage_7:k2",
+      "passage_7:k3"
+    ]
+  }
+]

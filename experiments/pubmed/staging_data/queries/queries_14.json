@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_14:q1",
+    "question": "Based on the study of human liver alanine aminopeptidase, what do the pKa values from plots of pKm vs. pH for substrates and pKi vs. pH for inhibitors collectively indicate about the enzyme's active center, and how does this relate to the binding mechanisms of different inhibitors?",
+    "options": {
+      "A": "The active center has one ionizable group with a pKa near 7.5, involved in catalysis, as shown by competitive inhibitors like octanoic acid binding at pH 6.3.",
+      "B": "The active center has two ionizable groups with pKa values around 6.0 and 7.5, involved in substrate and inhibitor binding but not catalysis, supported by data from multiple substrates and inhibitors.",
+      "C": "The active center has no ionizable groups, with binding changes due to substrate pKa values alone, as evidenced by constant Vmax across pH.",
+      "D": "The active center has three ionizable groups with pKa values of 5.9, 7.5, and 7.7, involved in both binding and catalysis, based on plots for L-Phe and octylamine."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_14:k1",
+      "passage_14:k4",
+      "passage_14:k5"
+    ]
+  },
+  {
+    "q_id": "passage_14:q2",
+    "question": "How do the findings from competitive inhibition studies and pH-dependent binding plots for human liver alanine aminopeptidase explain the role of specific inhibitors and substrates in identifying active center groups?",
+    "options": {
+      "A": "Competitive inhibitors like L-Phe bind the active center, and pH plots show binding decreases at specific pH points, indicating ionizable groups with pKa near 6.0 and 7.5 are involved in binding but not catalysis.",
+      "B": "All inhibitors show two bending points in pKi vs. pH plots, proving that ionizable groups with pKa values near 6.0 and 7.5 are essential for catalysis, as Vmax varies with pH.",
+      "C": "Substrates like L-Ala-beta-naphthylamide have pKa values that match inhibitor pKa values, indicating that inhibitors directly alter substrate ionizable groups without affecting enzyme groups.",
+      "D": "Octanoic acid and octylamine are non-competitive inhibitors, and their single bending points in pH plots suggest they bind to a different site than the active center ionizable groups."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_14:k2",
+      "passage_14:k3",
+      "passage_14:k5"
+    ]
+  }
+]

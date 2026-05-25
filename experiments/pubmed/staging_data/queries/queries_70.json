@@ -1,0 +1,30 @@
+[
+  {
+    "q_id": "passage_70:q1",
+    "question": "Based on the investigation of interphase adsorption layers of lysozyme, what conditions lead to the formation of the most solid layers, and how is this related to macromolecular behavior?",
+    "options": {
+      "A": "Conditions that minimize intermolecular bonds, achieved through maximum orderliness of macromolecules at the interphase",
+      "B": "Conditions that maximize intermolecular bonds, achieved through maximum disorderliness of macromolecules at the interphase",
+      "C": "Conditions that depend solely on the nature of the carbohydrate phase, regardless of macromolecular disorder",
+      "D": "Conditions that ensure minimal mechanical characteristics, linked to random macromolecular arrangements"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_70:k2"
+    ]
+  },
+  {
+    "q_id": "passage_70:q2",
+    "question": "What was the primary method used to investigate the formation and development of interphase adsorption layers of lysozyme, and what key factor was varied in this study?",
+    "options": {
+      "A": "Determination of mechanical characteristics, varying the temperature conditions at liquid borders",
+      "B": "Observation of optical properties, varying the pH levels of the liquid borders",
+      "C": "Determination of mechanical characteristics, varying the nature of the carbohydrate phase",
+      "D": "Measurement of electrical conductivity, varying the concentration of lysozyme"
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_70:k1"
+    ]
+  }
+]

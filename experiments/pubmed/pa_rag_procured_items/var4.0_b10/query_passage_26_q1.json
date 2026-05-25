@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_26:q1",
+  "question": "What do circular dichroism and fluorescence data show about conformational changes in anti-type III pneumococcal antibodies after binding hexasaccharide versus hapten ligands?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Neither ligand changes antibody conformation detectably by circular dichroism or fluorescence.",
+    "B": "Only haptens produce major conformational changes, while hexasaccharide binding leaves the antibody unchanged.",
+    "C": "Hexasaccharide binding produces marked conformational changes detectable by circular dichroism and fluorescence, whereas hapten binding causes much smaller or negligible changes.",
+    "D": "Both ligands produce identical conformational changes in Fab and Fc regions."
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 2.953,
+      "v": 0.731068,
+      "ratio": 4.039305
+    }
+  ],
+  "payments": {
+    "passage_26:k5": 5.4064
+  },
+  "total_payment": 5.4064
+}

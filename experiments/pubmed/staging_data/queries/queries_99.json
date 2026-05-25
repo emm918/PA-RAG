@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_99:q1",
+    "question": "Based on the observations in the fifth generation, what combination of factors contributed to the mortality differences between the rat groups?",
+    "options": {
+      "A": "Hypertensive rats had higher mortality due to cerebral haemorrhage and periarteritis nodosa, while normotensive and hypotensive controls had lower mortality without these conditions.",
+      "B": "Hypertensive rats had lower mortality because they were compared to controls in a different generation, and cerebral haemorrhage was rare in all groups.",
+      "C": "Normotensive rats exhibited high mortality from periarteritis nodosa, while hypertensive rats had no significant health issues.",
+      "D": "All rat groups showed similar mortality rates, but hypertensive rats had a higher frequency of cerebral haemorrhage unrelated to mortality."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_99:k1",
+      "passage_99:k2"
+    ]
+  },
+  {
+    "q_id": "passage_99:q2",
+    "question": "What specific health conditions were associated with the hypertensive rats in the study, and how did these relate to the observed mortality pattern?",
+    "options": {
+      "A": "Hypertensive rats had cerebral haemorrhage and periarteritis nodosa, which likely contributed to their higher mortality compared to controls.",
+      "B": "Hypertensive rats had no specific health conditions, and their mortality was similar to normotensive rats with cerebral haemorrhage.",
+      "C": "Normotensive controls exhibited periarteritis nodosa, leading to higher mortality than hypertensive rats with cerebral haemorrhage.",
+      "D": "Hypotensive controls had a high frequency of cerebral haemorrhage, causing higher mortality than hypertensive rats with periarteritis nodosa."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_99:k1",
+      "passage_99:k2"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_38:q2",
+  "question": "In the context of electron transfer processes in Photosystem II, which scenario accurately links the effects of darkening and chemical treatments on absorbance/ESR changes with the proposed identities of electron donors?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Darkening causes the decay of ESR signals from the terminal donor oxidized by 3-(3,4 dichlorophenyl)-1,1-dimethylurea, and illumination with ferricyanide shows no reversible changes, indicating the primary donor is a plastoquinone.",
+    "B": "Darkening leads to irreversible absorbance changes due to ferricyanide oxidation, and illumination without ferricyanide causes ESR signals from the primary donor with properties identical to signal II.",
+    "C": "Darkening results in the stimulation of a back reaction by ferricyanide, and illumination induces absorbance changes only from the secondary donor with a 15-20 gauss linewidth ESR signal.",
+    "D": "Darkening causes absorbance and ESR changes to decay in a back reaction stimulated by 3-(3,4 dichlorophenyl)-1,1-dimethylurea, and illumination with ferricyanide induces reversible changes attributed to a chlorophyll a dimer as the primary donor, plus a slower-decaying ESR signal from a secondary donor."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_87:q1",
+    "question": "Based on the passage, which combination of enzyme properties and experimental conditions explains the increased DNA damage observed in nitrofurazone-resistant strains under anaerobic conditions?",
+    "options": {
+      "A": "Reductase I is active and insensitive to O2, leading to metabolite formation that breaks DNA in vitro.",
+      "B": "Reductase II is lacking, but reductases IIa and IIb are present and inhibited by oxygen, causing DNA breaks only in aerobic conditions.",
+      "C": "Reductase II is active under anaerobic conditions, while reductases IIa and IIb produce unstable metabolites that cause DNA breaks, as shown in vivo.",
+      "D": "All three reductases are equally active under both aerobic and anaerobic conditions, resulting in consistent DNA breakage across experiments."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_87:k2",
+      "passage_87:k3",
+      "passage_87:k4"
+    ]
+  },
+  {
+    "q_id": "passage_87:q2",
+    "question": "What does the passage imply about the role of different nitrofuran reductases in the mechanisms of nitrofurazone resistance and toxicity in Escherichia coli?",
+    "options": {
+      "A": "Resistance arises solely from the lack of reductase I, which is the only enzyme that reduces nitrofurazone without producing toxic metabolites.",
+      "B": "Toxicity is primarily due to reductase I under aerobic conditions, while resistance mutants lack all three reductases to prevent DNA damage.",
+      "C": "Reductase II is crucial for reductive activation under anaerobic conditions, and its absence in resistant strains reduces toxicity, but reductases IIa and IIb can still cause DNA damage through metabolite formation.",
+      "D": "All nitrofuran reductases are equally inhibited by oxygen, so toxicity only occurs in vitro when unstable metabolites are artificially introduced."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_87:k1",
+      "passage_87:k2",
+      "passage_87:k4"
+    ]
+  }
+]

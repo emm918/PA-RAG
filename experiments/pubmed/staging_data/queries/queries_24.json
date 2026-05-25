@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_24:q1",
+    "question": "Based on the study of monoanion inhibition and 35Cl NMR line broadening in renal dipeptidase, which combination of conditions would most likely result in the highest level of enzyme inhibition and the greatest decrease in 35Cl line width?",
+    "options": {
+      "A": "Presence of cyanide ions at pH 7.0, with zinc ions removed from the enzyme",
+      "B": "Presence of chloride ions at pH 8.5, with guanosine triphosphate added",
+      "C": "Presence of cyanide ions at pH 7.0, with guanosine triphosphate added in 0.5 M NaCl",
+      "D": "Presence of fluoride ions at pH 7.8, with chloride titrated by cyanide"
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_24:k2",
+      "passage_24:k3"
+    ]
+  },
+  {
+    "q_id": "passage_24:q2",
+    "question": "Considering the mechanisms of anion inhibition and 35Cl NMR line broadening in renal dipeptidase, which statement accurately describes the relationship between pH effects and anion binding?",
+    "options": {
+      "A": "Anion inhibition is eliminated at pH 8.4 due to dissociation of a group with pK 7.8, while 35Cl line broadening decreases with increasing pH due to titration of a site with pK 7.4",
+      "B": "Anion inhibition is strongest at pH 8.4 due to binding to a group with pK 7.8, while 35Cl line broadening increases with pH due to titration of a site with pK 7.4",
+      "C": "Anion inhibition is unaffected by pH, while 35Cl line broadening decreases with pH due to removal of zinc ions",
+      "D": "Anion inhibition is eliminated at pH 5.8 due to dissociation of a group with pK 7.4, while 35Cl line broadening is independent of pH"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_24:k2",
+      "passage_24:k4"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_26:q2",
+  "question": "What do the spectroscopic findings indicate about ligand-induced effects on antibody structure?",
+  "gold_answer": "B",
+  "options": {
+    "A": "No CD or fluorescence changes occur upon ligand binding.",
+    "B": "Ligands cause a decrease in CD amplitude in native antibodies and Fab fragments but not in heterologous recombinants, and fluorescence quenching with a blue shift indicates conformational changes in the Fab region.",
+    "C": "Ligands induce CD changes only in heterologous recombinants without fluorescence effects.",
+    "D": "Ligands increase CD amplitude and cause red shifts in fluorescence emission."
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 2.953,
+      "v": 0.793555,
+      "ratio": 3.721236
+    },
+    {
+      "k_id": "passage_26:k4",
+      "text": "All homogeneous antibodies studied exhibited fluorescence quenching upon oligosaccharide binding and a blue shift of the emission maximum. This property allowed the determination of the binding constant of one selected antibody to be made.",
+      "bid": 4.5213,
+      "v": 0.63713,
+      "ratio": 7.096334
+    },
+    {
+      "k_id": "passage_26:k2",
+      "text": "The results indicate that the CD spectra of the native antibodies in the 260-310-nm range are very similar in shape and sign and exhibit a positive band at 285 nm. The homologous reconstituted antibody molecules exhibited CD spectra very similar in shape and sign to those of the native antibody molecules although recombinant molecules are no longer stabilized by interchain disulfide bonds.",
+      "bid": 5.0437,
+      "v": 0.623084,
+      "ratio": 8.094744
+    }
+  ],
+  "payments": {
+    "passage_26:k5": 7.1566,
+    "passage_26:k4": 5.7459,
+    "passage_26:k2": 5.6192
+  },
+  "total_payment": 18.5217
+}

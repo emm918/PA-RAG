@@ -1,0 +1,72 @@
+{
+  "q_id": "passage_23:q1",
+  "question": "Why is 3-chloroacetol sulfate considered a better reagent than earlier phosphate esters for determining the pKa of the essential carboxyl group in triosephosphate isomerase?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It is a strong monoprotic acid whose ionization does not vary significantly, avoiding complications caused by phosphate ester ionization.",
+    "B": "It has a changing ionization state that improves sensitivity in pKa estimation.",
+    "C": "It modifies a different carboxyl group than phosphate esters.",
+    "D": "It acts as a transition state analogue that eliminates ligand-binding effects."
+  },
+  "winners": [
+    {
+      "k_id": "passage_23:k5",
+      "text": "Being a strong monoprotic acid, chloroacetol sulfate is better suited to the determination of the pKa of the carboxyl group. Chloroacetol sulfate inactivates triosephosphate isomerase by the selective esterification of the same carboxyl group as that which is esterified by the phosphate esters described earlier.",
+      "bid": 4.5891,
+      "v": 0.836034,
+      "ratio": 5.489163
+    },
+    {
+      "k_id": "passage_23:k3",
+      "text": "3-Chloroacetol sulfate, synthesized as an active-site-specific reagent for triosephosphate isomerase, is used to provide an indication of the pKa of the essential carboxyl group of this enzyme.",
+      "bid": 6.475,
+      "v": 0.824218,
+      "ratio": 7.855966
+    },
+    {
+      "k_id": "passage_23:k4",
+      "text": "Previously described active-site-specific reagents for the isomerase were phosphate esters, and their changing state of ionization (accompanied by possible changes in their affinity for the active site) may have complicated earlier attempts to determine the pKa of the essential carboxyl group from the pH dependence of the rate of inactivation.",
+      "bid": 3.1328,
+      "v": 0.73203,
+      "ratio": 4.279558
+    },
+    {
+      "k_id": "passage_23:k6",
+      "text": "From the pH dependence of the rate of inactivation of yeast triosephosphate isomerase, the apparent pKa of the active-site carboxyl group is estimated as 3.9 +/- 0.1.",
+      "bid": 3.1,
+      "v": 0.718612,
+      "ratio": 4.313813
+    },
+    {
+      "k_id": "passage_23:k1",
+      "text": "Ionization effects on the binding of the potential transition state analogues 2-phosphoglycolate and 2-phosphoglycolohydroxamate appear to be attributable to the changing state of ionization of the ligands themselves, therefore it is unnecessary to postulate the additional involvement of an ionizing residue at the active site of triosephosphate isomerase to explain the influence of changing pH on Ki in the neutral range.",
+      "bid": 7.5985,
+      "v": 0.67924,
+      "ratio": 11.186712
+    },
+    {
+      "k_id": "passage_16:k6",
+      "text": "The pKa of the group associated with N-ethylmaleimide inhibition is 8.6 plus or minus 0.3. A chemically competent acetyl-thioenzyme is isolable by Sephadex gel filtration.",
+      "bid": 2.4486,
+      "v": 0.57422,
+      "ratio": 4.264266
+    },
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 2.1079,
+      "v": 0.544729,
+      "ratio": 3.869601
+    }
+  ],
+  "payments": {
+    "passage_23:k5": 4.5891,
+    "passage_23:k3": 6.475,
+    "passage_23:k4": 3.1328,
+    "passage_23:k6": 3.1,
+    "passage_23:k1": 7.5985,
+    "passage_16:k6": 2.4486,
+    "passage_25:k3": 2.1079
+  },
+  "total_payment": 29.4518
+}

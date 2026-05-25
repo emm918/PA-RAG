@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_15:q1",
+  "question": "Which steps are rate-limiting for the formation of (E-NAD(P)H-kg) and (E-NAD(P)H-gl) in bovine liver glutamate dehydrogenase?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Both are limited by NAD(P)H binding.",
+    "B": "(E-NAD(P)H-kg) is limited by coenzyme binding to (E-gl), while (E-NAD(P)H-gl) is limited by alpha-ketoglutarate dissociation.",
+    "C": "(E-NAD(P)H-kg) is limited by glutamate release, while (E-NAD(P)H-gl) is limited by coenzyme binding.",
+    "D": "Both are limited by conformational changes only."
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k1",
+      "text": "The reaction of glutamate dehydrogenase and glutamate (gl) with NAD+ and NADP+ has been studied with stopped-flow techniques. The enzyme was in all experiments present in excess of the coenzyme. The results indicate that the ternary complex (E-NAD(P)H-kg) is present as an intermediate in the formation of the stable complex (E-NAD(P)H-gl). The identification of the complexes is based on their absorption spectra.",
+      "bid": 4.1586,
+      "v": 0.742967,
+      "ratio": 5.597244
+    },
+    {
+      "k_id": "passage_15:k2",
+      "text": "The binding of the coenzyme to (E-gl) is the rate-limiting step in the formation of (E-NAD(P)H-kg) while the dissociation of alpha-ketoglutarate (kg) from this complex is the rate-limiting step in the formation of (E-NAD(P)H-gl). The Km for glutamate was 20-25 mM in the first reaction and 3 mM in the formation of the stable complex. The Km values were independent of the coenzyme.",
+      "bid": 4.8326,
+      "v": 0.809468,
+      "ratio": 5.970039
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "The reaction rates with NAD+ were approximately 50% greater than those with NADP+. Furthermore, high glutamate concentration inhibited the formation of (E-NADH-kg) while no substrate inhibition was found with NADP+ as coenzyme. ADP enhanced while GTP reduced the rate of (E-NAD(P)H-gl) formation.",
+      "bid": 5.0814,
+      "v": 0.724129,
+      "ratio": 7.017225
+    }
+  ],
+  "payments": {
+    "passage_15:k1": 5.6208,
+    "passage_15:k2": 6.1239,
+    "passage_15:k3": 5.4783
+  },
+  "total_payment": 17.223
+}

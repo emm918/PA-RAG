@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_37:q1",
+  "question": "Under what experimental condition is the 120 mus phase in delayed fluorescence most prominent, and what is the proposed mechanism linking this phase to Z+ as described by the authors?",
+  "gold_answer": "C",
+  "options": {
+    "A": "The phase is high under normal oxygen evolution conditions, and it is correlated with EPR signal IIf due to Z+ as a direct cause.",
+    "B": "The phase is high in digitonin-prepared particles only, and it is explained by the redox state of Z+ being independent of pH.",
+    "C": "The phase is high when oxygen evolution is inhibited at the donor side of Photosystem II, and it is explained by the intrinsic back reaction of the excited reaction center in the presence of Z+.",
+    "D": "The phase is high when the internal pH is low, and it is explained by comparison with ms region results without reference to Z+."
+  },
+  "winners": [
+    {
+      "k_id": "passage_37:k4",
+      "text": "We explain our 120 mus phase by the intrinsic back reaction of the excited reaction center in the presence of Z+, as predicted by Van Gorkom and Donze (1973) Photochem. Photobiol. 17, 333-342.",
+      "bid": 4.9217,
+      "v": 0.726744,
+      "ratio": 6.772233
+    },
+    {
+      "k_id": "passage_37:k1",
+      "text": "After a 500 mus laser flash a 120 mus phase in the decay of delayed fluorescence is visible under a variety of circumstances in spinach chloroplasts and subchloroplast particles enriched in Photosystem II prepared by means of digitonin.",
+      "bid": 4.5485,
+      "v": 0.666459,
+      "ratio": 6.824934
+    }
+  ],
+  "payments": {
+    "passage_37:k4": 5.2164,
+    "passage_37:k1": 4.7836
+  },
+  "total_payment": 10.0
+}

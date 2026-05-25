@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_68:q1",
+    "question": "Based on the passage, what is the primary evidence suggesting that the protease activity detected in erythrocyte membranes might not originate from the erythrocytes themselves, and what methodological step was used to partially purify this enzyme?",
+    "options": {
+      "A": "The enzyme was activated by salts and hydrolyzed various proteins, and purification involved disc-gel electrophoresis with detergents.",
+      "B": "A similar alkaline protease was found in leucocytes, and the enzyme was extracted using KCNS or (NH4)2SO4.",
+      "C": "The correlation of activity with white cell content and similarity to leucocytic protease suggest leucocyte contamination, and partial purification was achieved through disc-gel electrophoresis with positively charged detergents.",
+      "D": "Protease activity was detected after washing and buffy layer removal, and the enzyme hydrolyzed membrane fractions and soluble proteins."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_68:k4",
+      "passage_68:k5",
+      "passage_68:k3"
+    ]
+  },
+  {
+    "q_id": "passage_68:q2",
+    "question": "What substrates were susceptible to hydrolysis by the membraneous protease, and how was the enzyme's activity influenced by salt concentrations during extraction and activation?",
+    "options": {
+      "A": "Hide powder-azure, hemoglobin, casein, and albumin were hydrolyzed, and the enzyme was extracted and activated by 0.75 M and 0.4-0.5 M salts respectively.",
+      "B": "Membrane fractions and soluble proteins like hemoglobin were hydrolyzed, and the enzyme required 0.25% detergents for activation.",
+      "C": "Leucocytes and erythrocytes were hydrolyzed, and the enzyme was activated by alkaline pH conditions.",
+      "D": "Polyacrylamide and detergents were hydrolyzed, and the enzyme was extracted using conventional washing procedures."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_68:k1",
+      "passage_68:k2"
+    ]
+  }
+]

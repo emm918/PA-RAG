@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_19:q1",
+  "question": "Under what pH and reaction-time conditions does 2,4-pentanedione selectively modify lysine residues or arginine residues in proteins, and what role does hydroxylamine play?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Arginine residues are preferentially modified at pH 7, while lysine residues are only modified at high pH with hydroxylamine.",
+    "B": "Both lysine and arginine residues are equally modified at all pH values and reaction times.",
+    "C": "Lysine modification is minimal at pH 7, while arginine modification dominates under all conditions.",
+    "D": "Lysine modification is favored at pH 7 or during short reaction times at pH 9, whereas selective arginine modification requires long reaction times at pH 9 followed by hydroxylamine treatment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_19:k3",
+      "text": "Selective modification of lysine and arginine side chains in proteins can readily be achieved with 2,4-pentanedione. Modification of lysine is favored by reaction at pH 7 or for short reaction times at pH 9. Selective modification of arginine is achieved by reaction with 2,4-pentanedione for long times at pH 9, followed by treatment of the protein with hydroxylamine.",
+      "bid": 2.6083,
+      "v": 0.871786,
+      "ratio": 2.991929
+    },
+    {
+      "k_id": "passage_19:k5",
+      "text": "Modification of lysozyme with 2,4-pentanedione at pH 9 results in modification of 4 lysine residues and 4.5 arginine residues in 100 hr. Treatment of this modified protein with hydroxylamine regenerated the modified lysine residues but caused no change in the modified arginine residues. One arginine residue seems to be essential for the catalytic activity of the enzyme.",
+      "bid": 4.0612,
+      "v": 0.788803,
+      "ratio": 5.148551
+    },
+    {
+      "k_id": "passage_19:k1",
+      "text": "Primary amines react with 2,4-pentanedione at pH 6-9 to form enamines, N-alkyl-4-amino-3-penten-2-ones. The latter compounds readily regenerate the primary amine at low pH or on treatment with hydroxylamine.",
+      "bid": 4.2739,
+      "v": 0.61168,
+      "ratio": 6.987141
+    }
+  ],
+  "payments": {
+    "passage_19:k3": 6.8423,
+    "passage_19:k5": 6.191,
+    "passage_19:k1": 4.8008
+  },
+  "total_payment": 17.8341
+}

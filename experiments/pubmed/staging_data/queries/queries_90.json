@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_90:q1",
+    "question": "Based on the enzyme activity data for the four Phytophthora cinnamomi isolates, which isolate shows the highest overall performance across amylase, beta-glucosidase, and phosphatase activities when considering both pH optima and timed experiment results?",
+    "options": {
+      "A": "Isolate SB-216-1",
+      "B": "Isolate 1-281",
+      "C": "Isolate C-39",
+      "D": "Isolate A-7725"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_90:k4",
+      "passage_90:k5",
+      "passage_90:k6"
+    ]
+  },
+  {
+    "q_id": "passage_90:q2",
+    "question": "Considering the pH optima and enzyme activity levels described, which isolate is most likely to have the lowest overall enzymatic efficiency in nutrient-amended soil due to its performance across all three enzymes?",
+    "options": {
+      "A": "Isolate SB-216-1",
+      "B": "Isolate 1-281",
+      "C": "Isolate C-39",
+      "D": "Isolate A-7725"
+    },
+    "gold_answer": "D",
+    "evidence": [
+      "passage_90:k3",
+      "passage_90:k5",
+      "passage_90:k6"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_53:q1",
+    "question": "Based on the study of creatine kinase from monkey muscle, which combination of findings correctly describes the effects of anions on enzyme inhibition and thiol group protection?",
+    "options": {
+      "A": "SO4(2-) inhibits by simple competitive inhibition and protects the essential thiol group, while NO3- and Cl- mimic the phosphoryl group and do not affect thiol protection.",
+      "B": "SO4(2-) inhibits by simple competitive inhibition and does not protect the thiol group, while NO3- and Cl- mimic the phosphoryl group, stabilize a dead-end complex, and confer thiol protection when added.",
+      "C": "All anions (SO4(2-), NO3-, NO2-, SCN-, Cl-) inhibit by simple competitive inhibition and protect the thiol group equally in dead-end complexes.",
+      "D": "NO3- and Cl- inhibit by simple competitive inhibition and protect the thiol group, while SO4(2-) mimics the phosphoryl group and stabilizes dead-end complexes without affecting thiol protection."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_53:k2",
+      "passage_53:k3"
+    ]
+  },
+  {
+    "q_id": "passage_53:q2",
+    "question": "What does the study conclude about the essential thiol group of creatine kinase from monkey muscle, considering the pH independence of inhibition and comparisons with previous work?",
+    "options": {
+      "A": "The thiol group's inhibition rate is pH-dependent, and it has unique properties in the monkey enzyme that differ from the rabbit enzyme, validating prior inferences about its role.",
+      "B": "The thiol group's inhibition rate is pH-independent, and its properties are similar to the rabbit enzyme, invalidating previous inferences about its role in the monkey enzyme and suggesting a conformational role.",
+      "C": "The thiol group's inhibition rate becomes pH-dependent in the presence of dead-end complexes, confirming its catalytic role as previously inferred for the monkey enzyme.",
+      "D": "The thiol group is not essential for enzyme function, and its inhibition by iodoacetamide is unaffected by anions or substrate mixtures, contradicting all prior hypotheses."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_53:k3",
+      "passage_53:k4"
+    ]
+  }
+]

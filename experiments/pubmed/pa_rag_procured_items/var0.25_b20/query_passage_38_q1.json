@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_38:q1",
+  "question": "What observations indicate reduction of the primary acceptor in Photosystem II particles, and how was the oxidized form of the terminal electron donor detected and characterized?",
+  "gold_answer": "A",
+  "options": {
+    "A": "A decrease in variable fluorescence indicated acceptor reduction, and the oxidized donor was detected by a reversible absorbance change near 820 nm.",
+    "B": "Oxygen evolution directly showed acceptor reduction, and the oxidized donor was identified only by electron microscopy.",
+    "C": "A loss of chlorophyll content indicated acceptor reduction, and the donor was characterized by SDS-PAGE.",
+    "D": "Only EPR evidence was used for both acceptor reduction and donor oxidation, without any optical measurements."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k4",
+      "text": "Illumination in the presence of ferricyanide induced absorbance and ESR changes, rapidly reversed upon darkening, which may be ascribed to the oxidation of a chlorophyll a dimer, possibly the primary electron donor of photosystem II. In addition an ESR signal with 15 to 20 gauss linewidth and a slower dark decay was observed, which may have been caused by a secondary donor.",
+      "bid": 4.3872,
+      "v": 0.650612,
+      "ratio": 6.743186
+    },
+    {
+      "k_id": "passage_38:k1",
+      "text": "Photosystem II reaction center components have been studied in small system II particles prepared with digitonin. Upon illumination the reduction of the primary acceptor was indicated by absorbance changes due to the reduction of a plastoquinone to the semiquinone anion and by a small blue shifts of absorption bands near 545 nm (C550) and 685 nm. The semiquinone to chlorophyll ratio was between 1/20 and 1/70 in various preparations.",
+      "bid": 4.6726,
+      "v": 0.641658,
+      "ratio": 7.282082
+    }
+  ],
+  "payments": {
+    "passage_38:k4": 10.0693,
+    "passage_38:k1": 9.9307
+  },
+  "total_payment": 20.0
+}

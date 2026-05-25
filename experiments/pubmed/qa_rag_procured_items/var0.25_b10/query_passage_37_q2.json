@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_37:q2",
+  "question": "Which detail provides the strongest evidence for correlating the 120 mus phase with Z+, and what does it show about the redox state of Z+?",
+  "gold_answer": "D",
+  "options": {
+    "A": "The correlation is supported by the visibility of the phase in spinach chloroplasts, and the redox state of Z+ is linked to laser flash duration only.",
+    "B": "The correlation is supported by the inhibition of oxygen evolution, and the redox state of Z+ is solely determined by digitonin preparation methods.",
+    "C": "The correlation is supported by Van Gorkom and Donze's prediction, and the redox state of Z+ is independent of pH, as shown in ms region studies.",
+    "D": "The correlation is supported by comparison with Babcock and Sauer's EPR signal IIf, and the redox state of Z+ is dependent on the internal pH of thylakoids, with pH effects compared across time regions."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

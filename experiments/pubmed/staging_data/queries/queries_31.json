@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_31:q1",
+    "question": "Based on the passage, what are the combined effects of perturbances to the protein structure and covalent modification of active-site sulfhydryl groups on the enzyme's behavior?",
+    "options": {
+      "A": "Perturbances alter cooperativity and reactivity without affecting tetrameric state, while covalent modification changes subunit interactions but keeps them strong, both impacting catalytic activity.",
+      "B": "Perturbances cause irreversible inactivation by dissociating tetramers to dimers, and covalent modification weakens subunit interactions, leading to complete loss of activity.",
+      "C": "Perturbances stabilize the apoenzyme with a half-life proportional to enzyme concentration, and covalent modification induces mixed cooperativity in NAD+ binding.",
+      "D": "Perturbances result in ligand-induced conformational changes, and covalent modification is discussed in methods for distinguishing binding patterns."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_31:k2",
+      "passage_31:k3"
+    ]
+  },
+  {
+    "q_id": "passage_31:q2",
+    "question": "What model explains the enzyme's inactivation and NAD+ binding patterns under specified conditions, and what structural feature supports this model?",
+    "options": {
+      "A": "A two-state model with tetramer dissociation to dimers causing inactivation, supported by strong subunit interactions after covalent modification.",
+      "B": "A mixed cooperativity model from equilibrium dialysis, supported by the stability of the apoenzyme with a half-life proportional to enzyme concentration.",
+      "C": "A ligand-induced sequential conformational change model, supported by strong interacting subunit domains and observations of half-of-the-sites reactivity.",
+      "D": "A model of negatively cooperative binding patterns, supported by methods for distinguishing denatured enzyme mixtures."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_31:k1",
+      "passage_31:k4"
+    ]
+  }
+]

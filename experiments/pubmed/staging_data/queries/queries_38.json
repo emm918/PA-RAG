@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_38:q1",
+    "question": "Based on the study of Photosystem II reaction center components, which combination of observations and conditions correctly describes the evidence for the primary acceptor reduction and the properties of the terminal electron donor's oxidized form?",
+    "options": {
+      "A": "Primary acceptor reduction is indicated by absorbance changes from plastoquinone reduction and blue shifts at 545 nm and 685 nm, while the terminal donor's oxidized form shows a new ESR signal similar to signal I in linewidth and g-value.",
+      "B": "Primary acceptor reduction is shown by a semiquinone to chlorophyll ratio of 1/50, and the terminal donor's oxidized form causes large absorbance changes and an ESR signal identical to signal II.",
+      "C": "Primary acceptor reduction is evidenced by absorbance changes from ferricyanide oxidation in the dark, and the terminal donor's oxidized form has an ESR signal with 15-20 gauss linewidth and slow decay.",
+      "D": "Primary acceptor reduction is indicated by blue shifts only at 685 nm, and the terminal donor's oxidized form is revealed by an ESR signal stimulated by 3-(3,4 dichlorophenyl)-1,1-dimethylurea upon darkening."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_38:k1",
+      "passage_38:k2"
+    ]
+  },
+  {
+    "q_id": "passage_38:q2",
+    "question": "In the context of electron transfer processes in Photosystem II, which scenario accurately links the effects of darkening and chemical treatments on absorbance/ESR changes with the proposed identities of electron donors?",
+    "options": {
+      "A": "Darkening causes absorbance and ESR changes to decay in a back reaction stimulated by 3-(3,4 dichlorophenyl)-1,1-dimethylurea, and illumination with ferricyanide induces reversible changes attributed to a chlorophyll a dimer as the primary donor, plus a slower-decaying ESR signal from a secondary donor.",
+      "B": "Darkening leads to irreversible absorbance changes due to ferricyanide oxidation, and illumination without ferricyanide causes ESR signals from the primary donor with properties identical to signal II.",
+      "C": "Darkening results in the stimulation of a back reaction by ferricyanide, and illumination induces absorbance changes only from the secondary donor with a 15-20 gauss linewidth ESR signal.",
+      "D": "Darkening causes the decay of ESR signals from the terminal donor oxidized by 3-(3,4 dichlorophenyl)-1,1-dimethylurea, and illumination with ferricyanide shows no reversible changes, indicating the primary donor is a plastoquinone."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_38:k3",
+      "passage_38:k4"
+    ]
+  }
+]

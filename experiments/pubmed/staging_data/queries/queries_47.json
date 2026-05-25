@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_47:q1",
+    "question": "Based on the characterization of the Ca(2+)-ATPase in porcine fetal tooth germ, which combination of conditions and properties is correct regarding its activation, substrate specificity, and localization?",
+    "options": {
+      "A": "The enzyme is maximally activated by Ca(2+) at 0.5-1.0 mM CaCl2 with 0.5 mM ATP, has the highest V for ATP among nucleotide triphosphates, and is localized in the smooth endoplasmic reticulum and enamel organ.",
+      "B": "The enzyme requires Na+ and K+ for activation by Ca(2+), has a Km for ATP of 8.85 x 10(-5) M, and is inhibited by Mg(2+) at all Ca(2+) concentrations.",
+      "C": "The enzyme is activated by Mg(2+) at optimal Ca(2+) concentration, has an optimal pH around 7.0 for Ca(2+) activation, and is localized in mitochondria and erythrocytes.",
+      "D": "The enzyme is inhibited by known inhibitors of (Na+ + K+)-ATPase, has maximal activity at 5.0 mM CaCl2, and is found only in the ameloblast layer of the enamel organ."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_47:k1",
+      "passage_47:k2",
+      "passage_47:k3"
+    ]
+  },
+  {
+    "q_id": "passage_47:q2",
+    "question": "Considering the inhibitory effects and resistance to inhibitors of the Ca(2+)-ATPase in porcine fetal tooth germ, which statement accurately describes its behavior in relation to other ATPases and divalent cations?",
+    "options": {
+      "A": "The enzyme is inhibited by Mg(2+) at optimal Ca(2+) concentration, but not by inhibitors of (Na+ + K+)-ATPase, mitochondria ATPase, or erythrocyte Ca(2+)-ATPase, and it does not require Na+ or K+ for activation.",
+      "B": "The enzyme is activated by Mg(2+) and inhibited by Ca(2+), and it is sensitive to inhibitors of mitochondria ATPase while requiring Na+ for full activity.",
+      "C": "The enzyme is not affected by Mg(2+) at any concentration, is inhibited by erythrocyte Ca(2+)-ATPase inhibitors, and requires K+ for activation by Ca(2+).",
+      "D": "The enzyme is inhibited by both Mg(2+) and known ATPase inhibitors, has an optimal pH of 7.4, and is localized exclusively in the Golgi body membrane fragments."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_47:k2",
+      "passage_47:k3"
+    ]
+  }
+]

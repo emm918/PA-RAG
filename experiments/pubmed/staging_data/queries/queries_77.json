@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_77:q1",
+    "question": "Based on the analysis of drinking water in Georgetown County, which combination of factors and contaminants is most directly linked to the observed water quality issues, considering both statistical evidence and specific exceedance rates?",
+    "options": {
+      "A": "Septic tank seepage causing nitrate and phosphate contamination, with high iron levels leading to turbidity in 45% of samples.",
+      "B": "Low consumer income and deep wells leading to arsenic exceedances in 72% of samples and manganese exceedances in 37%.",
+      "C": "Plumbing materials and acidic pH causing lead variations, with arsenic exceeding mandatory limits in 2% of samples.",
+      "D": "Shallow water supplies and septic tank seepage responsible for iron contamination in 88% of samples and arsenic in recommended levels."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_77:k2",
+      "passage_77:k3"
+    ]
+  },
+  {
+    "q_id": "passage_77:q2",
+    "question": "What is the relationship between the contamination sources and the specific exceedance percentages for arsenic and iron in the water samples, as described in the passage?",
+    "options": {
+      "A": "Arsenic exceeded the recommended level in 72% of samples due to septic tank seepage, while iron exceeded the limit in 88% of samples, also linked to septic tank seepage and causing high turbidity.",
+      "B": "Arsenic exceeded the mandatory limit in 2% of samples because of plumbing issues, and iron exceeded in 88% due to well depth affecting water quality.",
+      "C": "Arsenic contamination was primarily from shallow water supplies, with 72% exceeding recommended levels, and iron exceedances in 88% were unrelated to turbidity.",
+      "D": "Iron exceeded the limit in 37% of samples due to septic tank seepage, and arsenic exceeded in 72% because of consumer income influencing water quality."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_77:k2",
+      "passage_77:k3"
+    ]
+  }
+]

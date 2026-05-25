@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_11:q2",
+  "question": "What does the study reveal about the comparative impact of salicylic acid on the pentose phosphate pathway between different red cell conditions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "G6PD-deficient red cells experience more inhibition of the PPP from salicylic acid than normal red cells across all concentrations.",
+    "B": "Salicylic acid stimulates the PPP in normal cells but inhibits it in G6PD-deficient cells.",
+    "C": "The inhibition of the PPP by salicylic acid is independent of cell type and solely based on concentration.",
+    "D": "Normal red cells are more susceptible to PPP inhibition by salicylic acid than G6PD-deficient cells at low concentrations."
+  },
+  "winners": [
+    {
+      "k_id": "passage_11:k1",
+      "text": "The effect of the major metabolite of aspirin, namely salicylic acid, upon the pentose phosphate pathway (PPP) of normal and G6PD-deficient red cells has been studied.",
+      "bid": 5.2334,
+      "v": 0.85381,
+      "ratio": 6.129436
+    }
+  ],
+  "payments": {
+    "passage_11:k1": 7.3933
+  },
+  "total_payment": 7.3933
+}

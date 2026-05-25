@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_26:q1",
+    "question": "Based on the study of anti-type III pneumococcal antibodies, which combination of experimental observations and conclusions is supported by the CD and fluorescence data?",
+    "options": {
+      "A": "The CD spectra of native antibodies showed a positive band at 285 nm, and upon ligand addition, heterologous recombinants exhibited a 20% decrease in amplitude, while fluorescence data indicated conformational changes in the Fab fragment.",
+      "B": "Homologous reconstituted antibodies had CD spectra similar to native ones despite lacking disulfide bonds, and ligand addition caused a significant CD amplitude decrease in native antibodies and Fab fragments, with fluorescence quenching supporting conformational changes.",
+      "C": "The CD spectra of all antibodies were identical in the 260-310-nm range, and ligand binding increased CD amplitude by 18-21% in native antibodies only, with fluorescence showing no shift in emission maximum.",
+      "D": "Recombinant molecules stabilized by disulfide bonds showed no CD changes upon ligand interaction, and fluorescence data revealed a red shift in emission maximum, contradicting conformational changes in the Fab fragment."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_26:k2",
+      "passage_26:k3",
+      "passage_26:k5"
+    ]
+  },
+  {
+    "q_id": "passage_26:q2",
+    "question": "What do the spectroscopic findings imply about the effects of oligosaccharide ligands on antibody structure and binding properties?",
+    "options": {
+      "A": "Ligands induced CD spectral changes only in heterologous recombinants, with fluorescence quenching indicating no conformational alterations, and the binding constant was determined for all antibodies studied.",
+      "B": "Ligands caused a decrease in CD amplitude in native antibodies and Fab fragments, but not in heterologous recombinants, and fluorescence quenching with a blue shift allowed binding constant determination, suggesting Fab conformational changes.",
+      "C": "The CD spectra remained unchanged upon ligand addition across all antibody types, while fluorescence showed a blue shift and quenching, implying conformational changes limited to the Fc region.",
+      "D": "Homologous recombinants exhibited enhanced CD spectra upon ligand binding, and fluorescence data indicated a red shift without quenching, leading to inconclusive results on conformational changes."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_26:k3",
+      "passage_26:k4",
+      "passage_26:k5"
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_3:q1",
+  "question": "In anaesthetized dogs, which condition preserves the transmural myocardial blood-flow gradient with higher subendocardial flow, and which condition decreases that gradient: hypoxia-induced vasodilation or pharmacologically induced vasodilation?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Pharmacologically induced vasodilation resulted in a persistent gradient, contrasting with normoxia which increased the gradient.",
+    "B": "Hypoxia resulted in a decreased gradient, contrasting with normoxia which maintained the gradient.",
+    "C": "Hypoxia resulted in a persistent gradient, contrasting with pharmacologically induced vasodilation which decreased the gradient.",
+    "D": "Normoxia resulted in a persistent gradient, contrasting with hypoxia which eliminated the gradient."
+  },
+  "winners": [
+    {
+      "k_id": "passage_3:k4",
+      "text": "In hypoxia induced vasodilation this transmural gradient of flow was persistent.",
+      "bid": 5.033,
+      "v": 0.816536,
+      "ratio": 6.163862
+    },
+    {
+      "k_id": "passage_3:k7",
+      "text": "The differences observed for the intramural distribution pattern of flow under hypoxia and drug induced vasodilation support the hypothesis that this pattern reflects corresponding gradients of regional myocardial metabolism.",
+      "bid": 4.5704,
+      "v": 0.757878,
+      "ratio": 6.03046
+    },
+    {
+      "k_id": "passage_3:k3",
+      "text": "In normoxia a transmural gradient of flow was observed, with the subendocardial layers receiving a significantly higher flow rate compared with the subepicardial layers.",
+      "bid": 5.3889,
+      "v": 0.726865,
+      "ratio": 7.41389
+    },
+    {
+      "k_id": "passage_3:k1",
+      "text": "The distribution of blood flow to the subendocardial, medium and subepicardial layers of the left ventricular free wall was studied in anaesthetized dogs under normoxic (A), hypoxic (B) conditions and under pharmacologically induced (etafenone) coronary vasodilation (C).",
+      "bid": 4.5735,
+      "v": 0.723723,
+      "ratio": 6.319375
+    }
+  ],
+  "payments": {
+    "passage_3:k4": 5.033,
+    "passage_3:k7": 4.5704,
+    "passage_3:k3": 5.3889,
+    "passage_3:k1": 4.5735
+  },
+  "total_payment": 19.5657
+}

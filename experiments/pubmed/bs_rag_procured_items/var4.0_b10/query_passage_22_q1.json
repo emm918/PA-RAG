@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_22:q1",
+  "question": "What purification method, molecular-weight range, and pH-activity pattern characterize dihydrofolate reductase from the trimethoprim-resistant Escherichia coli strain RT 500?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The enzyme was purified using gel filtration, has a single molecular weight of 17,470, and is inhibited by anions but activated by monovalent cations.",
+    "B": "The enzyme was purified using methotrexate affinity chromatography, has molecular weight values around 17,000-18,300, and shows two pH optima with dihydrofolate but one with folic acid.",
+    "C": "The enzyme was purified from a trimethoprim-sensitive strain, has molecular weight values over 20,000, and shows highest activity with divalent cations as inhibitors.",
+    "D": "The enzyme was purified using SDS electrophoresis, forms aggregates with high specific activity, and has a single pH optimum for all substrates."
+  },
+  "winners": [
+    {
+      "k_id": "passage_22:k1",
+      "text": "Dihydrofolate reductase has been purified 40-fold to apparent homogeneity from a trimethoprim-resistant strain of Escherichia coli (RT 500) using a procedure that includes methotrexate affinity column chromatography.",
+      "bid": 3.0055,
+      "v": 0.828474,
+      "ratio": 3.627763
+    },
+    {
+      "k_id": "passage_22:k3",
+      "text": "The unresolved enzyme exhibits two pH optima (pH 4.5 and pH 7.0) with dihydrofolate as a substrate. Highest activities are observed in buffers containing large organic cations. In 100 mM imidazolium chloride (pH 7), the specific activity is 47 mumol of dihydrofolate reduced per min per mg at 30 degrees. Folic acid also serves as a substrate with a single pH optimum of pH 4.5. At this pH the Km for folate is 16 muM, and the Vmax is 1/1000 of the rate observed with dihydrofolate as the substrate.",
+      "bid": 3.189,
+      "v": 0.668893,
+      "ratio": 4.767645
+    },
+    {
+      "k_id": "passage_21:k3",
+      "text": "The reductase has a molecular weight of about 21500 on the basis of amino acid composition and 22100 +/- 300 from equilibrium sedimentation. It is not inhibited by antiserum to the Streptococcus faecium reductase (isoenzyme 2).",
+      "bid": 1.6253,
+      "v": 0.585345,
+      "ratio": 2.776708
+    },
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 2.1058,
+      "v": 0.534078,
+      "ratio": 3.942821
+    }
+  ],
+  "payments": {
+    "passage_22:k1": 3.0055,
+    "passage_22:k3": 3.189,
+    "passage_21:k3": 1.6253,
+    "passage_21:k4": 2.1058
+  },
+  "total_payment": 9.9257
+}

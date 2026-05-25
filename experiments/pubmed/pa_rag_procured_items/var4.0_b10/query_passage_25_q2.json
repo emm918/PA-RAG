@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_25:q2",
+  "question": "How do protective compounds reduce hydrogen peroxide inactivation of bovine erythrocyte superoxide dismutase, and what bound-oxidant mechanism is proposed for this protection?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A bleaching event from Cu2+ reduction is followed by new absorption and activity loss; protective compounds like azide work by lowering the pKa through D2O replacement to enhance stability.",
+    "B": "H2O2 causes slow inactivation dependent on concentration, with a rate constant of 6.7 M-1 sec-1 at pH 10.0; compounds including formate protect by competing with histidine for the bound oxidant generated in the Fenton step.",
+    "C": "Inactivation begins with rapid reduction of Cu2+ to Cu+ by H2O2, followed by a Fenton reaction generating an oxidant that attacks histidine; compounds like xanthine protect by scavenging hydroxyl radicals.",
+    "D": "The enzyme loses activity due to pH-dependent ionization with pKa ~10.2, and compounds such as alcohols protect by reacting with singlet oxygen to prevent oxidative damage."
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k5",
+      "text": "The data were interpreted in terms of the reduction of the enzyme-bound Cu2+ to Cu+, by H2O2, followed by a Fenton's type reaction of the Cu+ with additional H2O2. This would generate Cu2+-OH- or its ionized equivalent, Cu2+-O--, which could then oxidatively attack an adjacent histidine and thus inactivate the enzyme. Compounds which protected the enzyme could have done so by reacting with the bound oxidant, in competition with the adjacent histidine.",
+      "bid": 3.941,
+      "v": 0.721907,
+      "ratio": 5.45917
+    }
+  ],
+  "payments": {
+    "passage_25:k5": 4.927
+  },
+  "total_payment": 4.927
+}

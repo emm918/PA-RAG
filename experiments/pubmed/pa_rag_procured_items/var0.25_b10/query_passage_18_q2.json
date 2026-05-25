@@ -1,0 +1,14 @@
+{
+  "q_id": "passage_18:q2",
+  "question": "How does the experimental method used in the study demonstrate the functional role of the investigated biological component?",
+  "gold_answer": "A",
+  "options": {
+    "A": "By directly measuring changes in activity under controlled experimental conditions.",
+    "B": "By relying solely on theoretical predictions.",
+    "C": "By ignoring experimental data.",
+    "D": "By using unrelated control experiments."
+  },
+  "winners": [],
+  "payments": {},
+  "total_payment": 0.0
+}

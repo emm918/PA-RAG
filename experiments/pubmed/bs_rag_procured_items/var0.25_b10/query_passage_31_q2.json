@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_31:q2",
+  "question": "Which model combination accounts for both enzyme inactivation and NAD+ binding behavior, and what structural feature supports the binding model?",
+  "gold_answer": "A",
+  "options": {
+    "A": "A two-state model explains inactivation, while a ligand-induced sequential conformational model explains NAD+ binding, supported by strong interactions between subunit domains and half-of-the-sites reactivity.",
+    "B": "A negatively cooperative binding model explains both processes, supported by denaturation experiments.",
+    "C": "A tetramer-to-dimer dissociation model explains both processes, supported by strong subunit interactions after modification.",
+    "D": "A mixed cooperativity model alone explains both processes, supported by apoenzyme stability."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k4",
+      "text": "Under normal physiological and equilibrium dialysis conditions the protein is a tetramer. Equilibrium dialysis studies of NAD+ binding to the enzyme at pH 8.5 and 25 degrees reveal a mixed cooperativity pattern. A model consistent with these observations and the observed half-of-the-sites reactivity is that of ligand induced sequential conformational changes which are transferred across strongly interacting subunit domains.",
+      "bid": 4.5935,
+      "v": 0.721769,
+      "ratio": 6.364264
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 0.672742,
+      "ratio": 5.84768
+    }
+  ],
+  "payments": {
+    "passage_31:k4": 4.5935,
+    "passage_31:k2": 3.934
+  },
+  "total_payment": 8.5275
+}

@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_19:q1",
+  "question": "Under what pH and reaction-time conditions does 2,4-pentanedione selectively modify lysine residues or arginine residues in proteins, and what role does hydroxylamine play?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Arginine residues are preferentially modified at pH 7, while lysine residues are only modified at high pH with hydroxylamine.",
+    "B": "Both lysine and arginine residues are equally modified at all pH values and reaction times.",
+    "C": "Lysine modification is minimal at pH 7, while arginine modification dominates under all conditions.",
+    "D": "Lysine modification is favored at pH 7 or during short reaction times at pH 9, whereas selective arginine modification requires long reaction times at pH 9 followed by hydroxylamine treatment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_19:k3",
+      "text": "Selective modification of lysine and arginine side chains in proteins can readily be achieved with 2,4-pentanedione. Modification of lysine is favored by reaction at pH 7 or for short reaction times at pH 9. Selective modification of arginine is achieved by reaction with 2,4-pentanedione for long times at pH 9, followed by treatment of the protein with hydroxylamine.",
+      "bid": 2.6083,
+      "v": 0.871786,
+      "ratio": 2.991929
+    },
+    {
+      "k_id": "passage_19:k5",
+      "text": "Modification of lysozyme with 2,4-pentanedione at pH 9 results in modification of 4 lysine residues and 4.5 arginine residues in 100 hr. Treatment of this modified protein with hydroxylamine regenerated the modified lysine residues but caused no change in the modified arginine residues. One arginine residue seems to be essential for the catalytic activity of the enzyme.",
+      "bid": 4.0612,
+      "v": 0.788803,
+      "ratio": 5.148551
+    },
+    {
+      "k_id": "passage_19:k4",
+      "text": "The extent of modification of lysine and arginine side chains can readily be measured spectrophotometrically. Modification of lysozyme with 2,4-pentanedione at pH 7 results in modification of 3.8 lysine residues and less than 0.4 arginine residue in 24 hr.",
+      "bid": 5.9739,
+      "v": 0.761149,
+      "ratio": 7.848584
+    },
+    {
+      "k_id": "passage_19:k1",
+      "text": "Primary amines react with 2,4-pentanedione at pH 6-9 to form enamines, N-alkyl-4-amino-3-penten-2-ones. The latter compounds readily regenerate the primary amine at low pH or on treatment with hydroxylamine.",
+      "bid": 4.2739,
+      "v": 0.61168,
+      "ratio": 6.987141
+    },
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 2.1079,
+      "v": 0.477226,
+      "ratio": 4.416955
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.456652,
+      "ratio": 1.611527
+    }
+  ],
+  "payments": {
+    "passage_19:k3": 2.6083,
+    "passage_19:k5": 4.0612,
+    "passage_19:k4": 5.9739,
+    "passage_19:k1": 4.2739,
+    "passage_25:k3": 2.1079,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 19.7611
+}

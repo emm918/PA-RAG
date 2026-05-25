@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_5:q2",
+  "question": "Which autonomic and central pharmacological effects show that the RMI compounds are similar to chlorpromazine but more potent?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Extrapyramidal effects like catalepsy, and similar metabolism of brain catecholamines as CPZ with less dopamine effect",
+    "B": "Inhibition of motility and central-depressant activity, with no activity on electroshock",
+    "C": "Strong reduction of amphetamine lethality and antiapomorphine activity, with hypotensive dose-related action",
+    "D": "Adrenolytic, antiserotonin, and antihistaminic effects, plus hypothermia and analgesia, confirming similar but more potent properties than CPZ"
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k5",
+      "text": "Adrenolytic activity against lethal doses of adrenaline, antiserotonin and antihistaminic effects, as well as other actions (hypothermia, analgesia, etc.) confirm that RMI 61 140, RMI 61 144 and RMI 61 280 are endowed with pharmacologic properties similar and more potent than those of CPZ. Studies on the metabolism of brain catecholamines show that they are similar to CPZ, although with less effect on dopamine level.",
+      "bid": 4.1433,
+      "v": 0.785952,
+      "ratio": 5.271751
+    },
+    {
+      "k_id": "passage_5:k2",
+      "text": "The inhibition of motility observed in mice shows that the compounds reduce the normal spontaneous motility as well as the muscle tone. The central-depressant activity is evidenced by increased barbiturate-induced sleep and a remarkable eyelid ptosis can also be observed. Our compounds do not show any activity on electroshock just as do CPZ and CPD.",
+      "bid": 3.6381,
+      "v": 0.606334,
+      "ratio": 6.00023
+    }
+  ],
+  "payments": {
+    "passage_5:k5": 4.9724,
+    "passage_5:k2": 3.8361
+  },
+  "total_payment": 8.8085
+}

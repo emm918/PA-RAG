@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_6:q2",
+  "question": "How do Sch 1000, Sch 1000 plus oxazepam, and oxazepam affect acid concentration and pH during basal and stimulated secretion?",
+  "gold_answer": "A",
+  "options": {
+    "A": "All three test preparations inhibited acid concentration during the basal period, but none significantly affected it during stimulation; pH was increased only by Sch 1000 and Sch 1000 + oxazepam during the basal period.",
+    "B": "Only Sch 1000 and Sch 1000 + oxazepam inhibited acid concentration during the basal period, and they also increased pH during the stimulation period.",
+    "C": "All three test preparations had no effect on acid concentration during the basal period, but Sch 1000 and Sch 1000 + oxazepam increased pH during both periods.",
+    "D": "All three test preparations inhibited acid concentration during both basal and stimulation periods; pH was increased by all preparations during the basal period."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

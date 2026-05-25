@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_36:q1",
+  "question": "At which pH condition is the rate constant for reduction of ferricytochrome c by superoxide highest?",
+  "gold_answer": "A",
+  "options": {
+    "A": "pH 5.0",
+    "B": "pH 7.0",
+    "C": "pH 8.0",
+    "D": "pH 10.0"
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 2.1079,
+      "v": 0.617066,
+      "ratio": 3.41598
+    },
+    {
+      "k_id": "passage_36:k3",
+      "text": "3. The reaction has an activation energy of 20 kJ mol-1 and an enthalpy of activation at 25 degrees C of 18 kJ mol-1 both above and below pH 7.45. It is suggested that O2- may reduce cytochrome c through a track composed of aromatic amino acids, and that little protein rearrangement is required for the formation of the activated complex.",
+      "bid": 3.3572,
+      "v": 0.613849,
+      "ratio": 5.469142
+    },
+    {
+      "k_id": "passage_36:k1",
+      "text": "1. The superoxide anion radical (O2-) reacts with ferricytochrome c to form ferrocytochrome c. No intermediate complexes are observable. No reaction could be detected between O2- and ferrocytochrome c.",
+      "bid": 3.5495,
+      "v": 0.603152,
+      "ratio": 5.884995
+    }
+  ],
+  "payments": {
+    "passage_25:k3": 5.4879,
+    "passage_36:k3": 5.4593,
+    "passage_36:k1": 5.3641
+  },
+  "total_payment": 16.3113
+}

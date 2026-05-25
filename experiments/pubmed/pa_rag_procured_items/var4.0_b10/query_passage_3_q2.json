@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_3:q2",
+  "question": "What do myocardial blood-flow experiments in anaesthetized dogs show about vasodilatory capacity in all myocardial layers, and how do these results relate to different intramural flow patterns under hypoxia and drug-induced vasodilation?",
+  "gold_answer": "C",
+  "options": {
+    "A": "They demonstrate limited vasodilatory capacity in subendocardial layers only, explaining why hypoxia maintains the gradient while drugs do not.",
+    "B": "They demonstrate no vasodilatory capacity in any layers, making the flow patterns under hypoxia and drugs identical.",
+    "C": "They demonstrate considerable vasodilatory capacity in all layers utilizable by drugs, with differences in flow patterns supporting a hypothesis about regional metabolism gradients.",
+    "D": "They demonstrate vasodilatory capacity only in subepicardial layers, leading to decreased gradients under drug-induced vasodilation compared to hypoxia."
+  },
+  "winners": [
+    {
+      "k_id": "passage_3:k7",
+      "text": "The differences observed for the intramural distribution pattern of flow under hypoxia and drug induced vasodilation support the hypothesis that this pattern reflects corresponding gradients of regional myocardial metabolism.",
+      "bid": 3.2814,
+      "v": 0.85063,
+      "ratio": 3.857628
+    },
+    {
+      "k_id": "passage_3:k1",
+      "text": "The distribution of blood flow to the subendocardial, medium and subepicardial layers of the left ventricular free wall was studied in anaesthetized dogs under normoxic (A), hypoxic (B) conditions and under pharmacologically induced (etafenone) coronary vasodilation (C).",
+      "bid": 3.2939,
+      "v": 0.75198,
+      "ratio": 4.38032
+    }
+  ],
+  "payments": {
+    "passage_3:k7": 5.3078,
+    "passage_3:k1": 4.6922
+  },
+  "total_payment": 10.0
+}

@@ -1,0 +1,72 @@
+{
+  "q_id": "passage_45:q2",
+  "question": "Which findings support the identification of the carbohydrolase as a chitosanase involved in lysing Rhizopus cell walls?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It lyses Rhizopus cell walls, is identified as a chitosanase, and shows viscosity reduction consistent with endowise cleavage.",
+    "B": "It has a specific molecular weight and isoelectric point with no relation to substrate specificity.",
+    "C": "It is purified and active under certain pH conditions without evidence of substrate specificity.",
+    "D": "It is stable under various conditions but shows no evidence of cleavage mechanism."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 0.8997,
+      "v": 0.704054,
+      "ratio": 1.277822
+    },
+    {
+      "k_id": "passage_45:k5",
+      "text": "The activity was lost by sulfhydryl reagents and restored by either reduced glutathione of L-cysteine. An abrupt decrease in viscosity of the reaction mixture suggested an endowise cleavage of chitosan by this enzyme.",
+      "bid": 2.5624,
+      "v": 0.675367,
+      "ratio": 3.794048
+    },
+    {
+      "k_id": "passage_45:k1",
+      "text": "A strain of Bacillus sp (Bacillus R-4) produces a protease and a carbohydrolase both of which have the ability to lyse Rhizopus cell walls.",
+      "bid": 6.2879,
+      "v": 0.671983,
+      "ratio": 9.357203
+    },
+    {
+      "k_id": "passage_45:k4",
+      "text": "The enzyme was most active at pH 5.6 and at 40 degrees C with either Rhizopus cell wall or glycol chitosan as substrate, and was stable over a range of pH 4.5 to 7.5 at 40 degrees C for 3 h.",
+      "bid": 3.3135,
+      "v": 0.646054,
+      "ratio": 5.128886
+    },
+    {
+      "k_id": "passage_43:k1",
+      "text": "Enzymes capable of hydrolyzing esters of thiocholine have been assayed in extracts of Solanum melongena L. (eggplant) and Zea Mays L. (corn).",
+      "bid": 7.9229,
+      "v": 0.528103,
+      "ratio": 15.002542
+    },
+    {
+      "k_id": "passage_8:k3",
+      "text": "Their properties are consistent with those of lysosomal enzymes.",
+      "bid": 7.2579,
+      "v": 0.517454,
+      "ratio": 14.026267
+    },
+    {
+      "k_id": "passage_21:k3",
+      "text": "The reductase has a molecular weight of about 21500 on the basis of amino acid composition and 22100 +/- 300 from equilibrium sedimentation. It is not inhibited by antiserum to the Streptococcus faecium reductase (isoenzyme 2).",
+      "bid": 1.6253,
+      "v": 0.42094,
+      "ratio": 3.861196
+    }
+  ],
+  "payments": {
+    "passage_45:k2": 0.8997,
+    "passage_45:k5": 2.5624,
+    "passage_45:k1": 6.2879,
+    "passage_45:k4": 3.3135,
+    "passage_43:k1": 7.9229,
+    "passage_8:k3": 7.2579,
+    "passage_21:k3": 1.6253
+  },
+  "total_payment": 29.8696
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_95:q1",
+    "question": "Based on the study of feeding a low-protein diet with 0.06% DAB for 29 weeks, which enzyme's activity showed the slowest recovery after an initial decrease, and how did the activity of CB10-252-azoreductase at 4 weeks compare to control rats?",
+    "options": {
+      "A": "Cytochrome P-450 had the slowest recovery, and CB10-252-azoreductase activity was significantly lower than in control rats.",
+      "B": "NADPH-cytochrome c reductase had the slowest recovery, and CB10-252-azoreductase activity was unchanged compared to control rats.",
+      "C": "Cytochrome P-450 had the slowest recovery, and CB10-252-azoreductase activity was significantly higher than in control rats.",
+      "D": "DAB-azoreductase had the slowest recovery, and CB10-252-azoreductase activity was significantly higher than in control rats."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_95:k1"
+    ]
+  },
+  {
+    "q_id": "passage_95:q2",
+    "question": "What were the effects of phenobarbital (PB) pretreatment on DAB-fed rats regarding DAB-azoreductase and nitroreductase activities, and how did CO affect DAB-azoreductase activity in dye-fed animals after PB and MC pretreatment?",
+    "options": {
+      "A": "PB increased DAB-azoreductase and nitroreductase activities, and CO caused a greater relative decrease in DAB-azoreductase activity in dye-fed animals after PB and MC pretreatment.",
+      "B": "PB decreased DAB-azoreductase and nitroreductase activities, and CO had no effect on DAB-azoreductase activity in dye-fed animals after PB and MC pretreatment.",
+      "C": "PB increased DAB-azoreductase and nitroreductase activities, and CO caused a lesser relative decrease in DAB-azoreductase activity in dye-fed animals after PB and MC pretreatment.",
+      "D": "PB had no effect on DAB-azoreductase and nitroreductase activities, and CO caused a greater relative decrease in DAB-azoreductase activity in dye-fed animals after PB and MC pretreatment."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_95:k3",
+      "passage_95:k4"
+    ]
+  }
+]

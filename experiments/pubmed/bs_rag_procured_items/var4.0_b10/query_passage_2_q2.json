@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_2:q2",
+  "question": "What effect does hyperglycemia have on the therapeutic effectiveness of BA 1 compared with ifosfamide (IF) in DS carcinosarcoma-bearing rats?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Hyperglycemia improves BA 1 treatment outcomes but does not further improve IF outcomes.",
+    "B": "Hyperglycemia reduces the effectiveness of both BA 1 and IF.",
+    "C": "Hyperglycemia has no effect on BA 1 but improves IF.",
+    "D": "Hyperglycemia improves BA 1 and IF to the same extent."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k2",
+      "text": "Experiments in 214 DS carcinosarcoma bearing Wistar rats have shown that BA 1, at a dosage of only about 12 percent LD50 (150 mg kg) and negligible lethality (1.7 percent), results in a recovery rate of 40 percent without hyperglycemia and, in one test, of 80 percent with hyperglycemia.",
+      "bid": 1.0979,
+      "v": 0.766594,
+      "ratio": 1.432219
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "Under otherwise unchanged conditions the reference substance ifosfamide (IF) -- a further development of cyclophosphamide -- applied without hyperglycemia in its most efficient dosage of 47 percent LD50 (150 mg kg) brought about a recovery rate of 25 percent at a lethality of 18 percent. (Contrary to BA 1, 250-min hyperglycemia caused no further improvement of the recovery rate.)",
+      "bid": 2.3956,
+      "v": 0.685857,
+      "ratio": 3.492915
+    },
+    {
+      "k_id": "passage_2:k5",
+      "text": "In combination with the cited plaque test for BA 1, blood pictures then allow conclusions on the immunity status. Since IF can be taken as one of the most efficient cancerostatics--there is no other chemotherapeutic known up to now that has a more significant effect on the DS carcinosarcoma in rats -- these findings are of special importance.",
+      "bid": 4.3675,
+      "v": 0.678401,
+      "ratio": 6.437959
+    }
+  ],
+  "payments": {
+    "passage_2:k2": 1.0979,
+    "passage_2:k3": 2.3956,
+    "passage_2:k5": 4.3675
+  },
+  "total_payment": 7.8611
+}

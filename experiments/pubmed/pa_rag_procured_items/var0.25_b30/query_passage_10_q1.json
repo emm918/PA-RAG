@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_10:q1",
+  "question": "What is the relationship between the factor derived from stroma and its effects on complement activation pathways in PNH-like cells?",
+  "gold_answer": "D",
+  "options": {
+    "A": "The factor enhances lysis in both sucrose and acidified-serum tests, indicating it activates both complement pathways independently.",
+    "B": "The factor inhibits lysis in the acidified-serum test and enhances it in the sucrose test, suggesting it activates only the classical pathway.",
+    "C": "The factor has no effect on lysis in unacidified serum, and its role in complement activation is not confirmed by immunoelectrophoretic observation.",
+    "D": "The factor shows opposing effects in the sucrose and acidified-serum tests, and it can induce lysis via the alternate pathway, suggesting interaction with the classical pathway."
+  },
+  "winners": [
+    {
+      "k_id": "passage_10:k3",
+      "text": "Stromata and peaks also induce lysis of PNH-like cells in unacidified serum, indicating activation of complement through the alternate pathway.",
+      "bid": 5.2716,
+      "v": 0.799416,
+      "ratio": 6.594283
+    },
+    {
+      "k_id": "passage_10:k1",
+      "text": "Stroma from either normal or PNH-like red cells is capable of inhibiting, to some extent, lysis in the sucrose test and enhancing lysis in the acidified-serum test.",
+      "bid": 5.3253,
+      "v": 0.739698,
+      "ratio": 7.199281
+    },
+    {
+      "k_id": "passage_10:k4",
+      "text": "This is confirmed by immunoelectrophoretic observation. When serum previously activated through the alternate pathway is used in the sucrose test the amount of lysis is markedly reduced.",
+      "bid": 4.6672,
+      "v": 0.636266,
+      "ratio": 7.335365
+    },
+    {
+      "k_id": "passage_10:k5",
+      "text": "This would indicate that the classical pathway activation can be controlled by the alternate pathway. The possible clinical significance of these factors in determining the haemolytic crisis in PNH patients is discussed.",
+      "bid": 5.1161,
+      "v": 0.628535,
+      "ratio": 8.139688
+    }
+  ],
+  "payments": {
+    "passage_10:k3": 8.5532,
+    "passage_10:k1": 7.9143,
+    "passage_10:k4": 6.8076,
+    "passage_10:k5": 6.7249
+  },
+  "total_payment": 30.0
+}

@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_31:q1",
+  "question": "How do pH, ionic strength, and specific salts alter NAD+ binding cooperativity, active-site sulfhydryl reactivity, and catalytic activity without changing tetrameric state, and how does covalent modification of two active-site sulfhydryl groups affect subunit interactions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Perturbances alter cooperativity and reactivity without affecting tetrameric state, while covalent modification changes subunit interactions but keeps them strong, both impacting catalytic activity.",
+    "B": "Perturbances result in ligand-induced conformational changes, and covalent modification is discussed in methods for distinguishing binding patterns.",
+    "C": "Perturbances stabilize the apoenzyme with a half-life proportional to enzyme concentration, and covalent modification induces mixed cooperativity in NAD+ binding.",
+    "D": "Perturbances cause irreversible inactivation by dissociating tetramers to dimers, and covalent modification weakens subunit interactions, leading to complete loss of activity."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k3",
+      "text": "Covalent modification of two of the four active-site sulfhydryl groups has profound effects on the enzymic activity which are mediated by changes in the subunit interactions. Sedimentation analysis and hybridization studies indicate that the interaction between subunits remains strong after covalent modification.",
+      "bid": 5.1339,
+      "v": 0.797901,
+      "ratio": 6.434205
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 0.783982,
+      "ratio": 5.01794
+    },
+    {
+      "k_id": "passage_31:k4",
+      "text": "Under normal physiological and equilibrium dialysis conditions the protein is a tetramer. Equilibrium dialysis studies of NAD+ binding to the enzyme at pH 8.5 and 25 degrees reveal a mixed cooperativity pattern. A model consistent with these observations and the observed half-of-the-sites reactivity is that of ligand induced sequential conformational changes which are transferred across strongly interacting subunit domains.",
+      "bid": 4.5935,
+      "v": 0.695583,
+      "ratio": 6.603852
+    },
+    {
+      "k_id": "passage_50:k4",
+      "text": "The results show that activation of the catalytic activity of the enzyme at low sodium acetate concentration correlates with an effect of sodium acetate on a reduced form of the enzyme. In contrast, inhibition of the catalytic activity of the enzyme at high sodium acetate concentration correlates with an effect of sodium acetate on the oxidized form of the enzyme.",
+      "bid": 6.2587,
+      "v": 0.601076,
+      "ratio": 10.412549
+    }
+  ],
+  "payments": {
+    "passage_31:k3": 5.1339,
+    "passage_31:k2": 3.934,
+    "passage_31:k4": 4.5935,
+    "passage_50:k4": 6.2587
+  },
+  "total_payment": 19.9201
+}

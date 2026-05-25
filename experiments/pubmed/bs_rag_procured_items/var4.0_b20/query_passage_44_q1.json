@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_44:q1",
+  "question": "Which solvent-buffer combinations produce the highest wheat germ acid phosphatase activity, and how does immobilization change V, Km, and Ki in 50% acetone?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Highest activity occurs in purely aqueous buffer, and immobilization decreases V while leaving Km and Ki unchanged in 50% acetone.",
+    "B": "Highest activity occurs in selected solvent-buffer mixtures, and immobilization in 50% acetone alters V, Km, and Ki relative to the soluble enzyme.",
+    "C": "Highest activity occurs only in pure acetone, and immobilization abolishes substrate binding.",
+    "D": "The enzyme shows no activity in organic solvent-buffer mixtures, so immobilization effects cannot be assessed."
+  },
+  "winners": [
+    {
+      "k_id": "passage_44:k4",
+      "text": "In 50% (v/v) acetone both V and Km of the immobilized enzyme were about half of the values in the neat aqueous buffer, but the Ki for inorganic phosphate was unchanged.",
+      "bid": 5.6751,
+      "v": 0.806762,
+      "ratio": 7.034474
+    },
+    {
+      "k_id": "passage_44:k3",
+      "text": "The highest enzyme activity was obtained in acetone and acetonitrile mixed with citrate buffer over a wide range of organic solvent concentration.",
+      "bid": 4.6731,
+      "v": 0.718248,
+      "ratio": 6.506272
+    },
+    {
+      "k_id": "passage_44:k5",
+      "text": "In 50% (v/v) mixtures of various solvents and citrate buffers of different pH, the enzymic activity was found to depend on the pH of the aqueous buffer component rather than the pH of the hydro-organic mixture as measured with the glass-calomel electrode.",
+      "bid": 7.815,
+      "v": 0.655024,
+      "ratio": 11.930798
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.450281,
+      "ratio": 1.634327
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 0.8997,
+      "v": 0.404732,
+      "ratio": 2.222842
+    }
+  ],
+  "payments": {
+    "passage_44:k4": 5.6751,
+    "passage_44:k3": 4.6731,
+    "passage_44:k5": 7.815,
+    "passage_31:k2": 0.7359,
+    "passage_45:k2": 0.8997
+  },
+  "total_payment": 19.7988
+}

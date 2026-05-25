@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_17:q1",
+  "question": "What structural change occurs in ferricytochrome c at the pK 2.1 transition, and which residue is most likely protonated to cause methionine ligand displacement without major unfolding?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Both pK 2.1 and pK 1.2 transitions involve displacement of histidine and unfolding of the protein, with chloride preventing these transitions.",
+    "B": "The pK 2.1 transition displaces histidine and unfolds the protein, while the pK 1.2 transition only affects methionine without structural changes.",
+    "C": "The pK 2.1 transition displaces methionine without unfolding, the pK 1.2 transition displaces histidine and unfolds the protein, and chloride increases the resolution between the two transitions.",
+    "D": "Both transitions involve only protonation changes with no effect on ligands or protein structure, and chloride has no influence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_17:k3",
+      "text": "Analysis of methylated ferricytochrome c suggests that protonation of a carboxylate ion, most likely a heme propionate residue, is responsible for displacement of the methionine ligand.",
+      "bid": 5.0712,
+      "v": 0.755468,
+      "ratio": 6.712681
+    }
+  ],
+  "payments": {
+    "passage_17:k3": 5.8125
+  },
+  "total_payment": 5.8125
+}

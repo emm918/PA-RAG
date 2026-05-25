@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_8:q1",
+  "question": "How many ester hydrolases were characterized in guinea-pig epidermis, which enzymes were identified, and what evidence indicates that they are lysosomal?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Five distinct ester hydrolases, such as carboxylic esterase and pyrophosphatase, are characterized as non-lysosomal enzymes in guinea-pig epidermis.",
+    "B": "Four distinct ester hydrolases, including carboxylic esterase and acid phosphatase, have properties consistent with lysosomal enzymes.",
+    "C": "Five distinct ester hydrolases, including carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B, have properties consistent with lysosomal enzymes.",
+    "D": "Three distinct ester hydrolases, including arylsulphatase A and B, are characterized in guinea-pig epidermis with properties inconsistent with lysosomal enzymes."
+  },
+  "winners": [
+    {
+      "k_id": "passage_8:k1",
+      "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis.",
+      "bid": 3.3725,
+      "v": 0.835186,
+      "ratio": 4.03797
+    },
+    {
+      "k_id": "passage_8:k2",
+      "text": "These are carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B.",
+      "bid": 6.232,
+      "v": 0.61726,
+      "ratio": 10.096158
+    }
+  ],
+  "payments": {
+    "passage_8:k1": 3.3725,
+    "passage_8:k2": 6.232
+  },
+  "total_payment": 9.6044
+}

@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_40:q2",
+  "question": "Which ionic and environmental conditions dissociate phosphatidate phosphohydrolase fraction FB and increase its activity, and how do fluoride and divalent ions affect FA and FB?",
+  "gold_answer": "B",
+  "options": {
+    "A": "FB is dissociated and activated by high ionic strength and organic solvents; fluoride and divalent ions inhibit both FA and FB similarly.",
+    "B": "FB is dissociated and activated by high ionic strength and detergents, while fluoride and divalent ions affect FA and FB differently.",
+    "C": "FB is activated only by low salt and low temperature, and fluoride has no effect on either fraction.",
+    "D": "FA but not FB is dissociated by ionic changes, and divalent ions stimulate both fractions equally."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k4",
+      "text": "Dissociation was time- and temperature-dependent. F- was inhibitory. Divalent ions were not required for the activity of FA or FB and inhibited at concentrations exceeding 1 mM.",
+      "bid": 5.1097,
+      "v": 0.756086,
+      "ratio": 6.758084
+    },
+    {
+      "k_id": "passage_22:k4",
+      "text": "Monovalent cations (Na+, K+, Rb+, and Cs+) inhibit dihydrofolate reductase; at a given ionic strength the degree of inhibition is a function of the ionic radius of the cation. Divalent cations are more potent inhibitors; the I50 of BaCl2 is 250 muM, as compared to 125 mM for KCl. Anions neither inhibit nor activate the enzyme.",
+      "bid": 4.8109,
+      "v": 0.562842,
+      "ratio": 8.547542
+    }
+  ],
+  "payments": {
+    "passage_40:k4": 5.1097,
+    "passage_22:k4": 4.8109
+  },
+  "total_payment": 9.9206
+}

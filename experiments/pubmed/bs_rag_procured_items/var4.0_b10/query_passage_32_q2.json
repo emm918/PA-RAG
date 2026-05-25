@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_32:q2",
+  "question": "What evidence supports a hexameric intermediate in Lumbricus terrestris hemoglobin dissociation, and what do the activation energies indicate about the dissociation steps?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Sedimentation evidence excludes any intermediate, and activation energies indicate a single direct dissociation step.",
+    "B": "The observed sedimentation behavior is consistent with a hexameric intermediate, and activation energies suggest that the two dissociation steps have different energy requirements.",
+    "C": "Only spectroscopic evidence supports an intermediate, while activation energies are identical for all steps.",
+    "D": "Hexamer formation is inferred only from methemoglobin behavior, and activation energies show no mechanistic differences."
+  },
+  "winners": [
+    {
+      "k_id": "passage_32:k1",
+      "text": "The kinetics of the pH-induced dissociation of the 3 X 10(6) mol wt hemoglobin from Lumbricus terrestris (the earthworm) have been studied in a light-scattering stopped-flow apparatus. The ligand dependent dissociation data were fit well by a simple sequential model. The data for CO and oxyhemoglobin are consistent with Hb12 leads to 2Hb6 leads to 12Hb. Methemoglobin at pH 7 appears to be hexameric and the dissociation is consistent with the model: Hb6 leads to 6Hb.",
+      "bid": 3.7758,
+      "v": 0.75581,
+      "ratio": 4.995707
+    },
+    {
+      "k_id": "passage_32:k5",
+      "text": "The activation energies for the dodecamer to hexamer dissociation and for the dissociation of the hexamer to smaller forms were about 30 kcal/mol for oxy-, CO-, and methemoglobin.",
+      "bid": 4.6827,
+      "v": 0.716166,
+      "ratio": 6.538614
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.437171,
+      "ratio": 1.68334
+    }
+  ],
+  "payments": {
+    "passage_32:k1": 3.7758,
+    "passage_32:k5": 4.6827,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 9.1944
+}

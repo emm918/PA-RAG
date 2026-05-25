@@ -1,0 +1,38 @@
+[
+  {
+    "q_id": "passage_17:q1",
+    "question": "Based on the analysis of spectral and viscosity measurements, what are the specific effects and proposed mechanisms for the two protonation events during acidification of ferricytochrome c, and how does chloride influence these processes?",
+    "options": {
+      "A": "Protonation at pK 2.1 displaces methionine without unfolding, likely via a carboxylate ion; protonation at pK 1.2 displaces histidine and unfolds the protein, likely on the imidazole ring; chloride increases resolution of transitions by ligating to the heme and stabilizing the globular conformation.",
+      "B": "Protonation at pK 2.1 displaces histidine and unfolds the protein, likely via a heme propionate; protonation at pK 1.2 displaces methionine without unfolding, likely on the imidazole ring; chloride decreases resolution by destabilizing the globular conformation.",
+      "C": "Protonation at pK 2.1 displaces methionine and unfolds the protein, likely on the imidazole ring; protonation at pK 1.2 displaces histidine without unfolding, likely via a carboxylate ion; chloride has no effect on the transitions.",
+      "D": "Both protonations displace ligands and unfold the protein equally, with chloride inhibiting the transitions by binding to the histidine ligand."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_17:k2",
+      "passage_17:k3",
+      "passage_17:k4",
+      "passage_17:k5",
+      "passage_17:k6"
+    ]
+  },
+  {
+    "q_id": "passage_17:q2",
+    "question": "What experimental observations and analyses support the conclusions about the roles of protonation and chloride in the structural changes of ferricytochrome c during acidification?",
+    "options": {
+      "A": "Chloride increases spectral resolution, protonation at pK 2.1 displaces methionine without unfolding based on spectral/viscosity data and methylated analysis, protonation at pK 1.2 displaces histidine and unfolds based on similar data, and chloride stabilizes globular conformation via heme ligation.",
+      "B": "Chloride decreases spectral resolution, protonation at pK 2.1 displaces histidine based on methylated analysis, protonation at pK 1.2 displaces methionine based on viscosity data, and chloride unfolds the protein by binding to methionine.",
+      "C": "Spectral transitions are unaffected by chloride, protonation events are inferred solely from viscosity measurements without specific ligand assignments, and chloride destabilizes the globular conformation.",
+      "D": "All structural changes are due to chloride ligation alone, with protonation having minimal effect, as shown by the absence of spectral changes at low pH."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_17:k1",
+      "passage_17:k2",
+      "passage_17:k3",
+      "passage_17:k4",
+      "passage_17:k6"
+    ]
+  }
+]

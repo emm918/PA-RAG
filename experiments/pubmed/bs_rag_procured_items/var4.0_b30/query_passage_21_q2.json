@@ -1,0 +1,96 @@
+{
+  "q_id": "passage_21:q2",
+  "question": "What evidence supports the conclusion that the amino-terminal region of bovine liver dihydrofolate reductase is involved in substrate binding, and how does this relate to its purification and inhibition properties?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Automatic Edman degradation identified 34 of 37 residues, showing homology to S. faecium and E. coli reductases, which strengthens the idea of this region contributing to the dihydrofolate binding site, while the enzyme is not inhibited by antiserum to S. faecium reductase.",
+    "B": "The enzyme has a specific activity of 100 units/mg and is homogeneous, with a molecular weight of 21500, suggesting structural uniqueness in binding compared to other vertebrates.",
+    "C": "The purification uses an affinity gel based on pteroyl-L-lysine, and the enzyme is inhibited by mercurials, indicating a role in binding similar to bacterial reductases.",
+    "D": "The pH optimum shifts with ionic strength, and the enzyme is purified in high yield, implying that the binding site is conserved across species including bacteria."
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k5",
+      "text": "Automatic Edman degradation has been used to determine 34 of the amino-terminal 37 amino acid residues. Considerable homology exists between this region and the corresponding regions of the reductase from S. faecium and from Escherichia coli. This strengthens the idea that this region contributes to the structure of the binding site for dihydrofolate.",
+      "bid": 2.3546,
+      "v": 0.690587,
+      "ratio": 3.409566
+    },
+    {
+      "k_id": "passage_21:k1",
+      "text": "A purification procedure is reported for obtaining bovine liver dihydrofolate reductase in high yield and amounts of 100-200 mg. A key step in the procedure is the use of an affinity gel prepared by coupling pteroyl-L-lysine to Sepharose.",
+      "bid": 4.1534,
+      "v": 0.640819,
+      "ratio": 6.481399
+    },
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 2.1058,
+      "v": 0.605027,
+      "ratio": 3.480464
+    },
+    {
+      "k_id": "passage_22:k1",
+      "text": "Dihydrofolate reductase has been purified 40-fold to apparent homogeneity from a trimethoprim-resistant strain of Escherichia coli (RT 500) using a procedure that includes methotrexate affinity column chromatography.",
+      "bid": 3.0055,
+      "v": 0.580632,
+      "ratio": 5.176266
+    },
+    {
+      "k_id": "passage_21:k3",
+      "text": "The reductase has a molecular weight of about 21500 on the basis of amino acid composition and 22100 +/- 300 from equilibrium sedimentation. It is not inhibited by antiserum to the Streptococcus faecium reductase (isoenzyme 2).",
+      "bid": 1.6253,
+      "v": 0.566607,
+      "ratio": 2.868531
+    },
+    {
+      "k_id": "passage_22:k3",
+      "text": "The unresolved enzyme exhibits two pH optima (pH 4.5 and pH 7.0) with dihydrofolate as a substrate. Highest activities are observed in buffers containing large organic cations. In 100 mM imidazolium chloride (pH 7), the specific activity is 47 mumol of dihydrofolate reduced per min per mg at 30 degrees. Folic acid also serves as a substrate with a single pH optimum of pH 4.5. At this pH the Km for folate is 16 muM, and the Vmax is 1/1000 of the rate observed with dihydrofolate as the substrate.",
+      "bid": 3.189,
+      "v": 0.565657,
+      "ratio": 5.637769
+    },
+    {
+      "k_id": "passage_22:k4",
+      "text": "Monovalent cations (Na+, K+, Rb+, and Cs+) inhibit dihydrofolate reductase; at a given ionic strength the degree of inhibition is a function of the ionic radius of the cation. Divalent cations are more potent inhibitors; the I50 of BaCl2 is 250 muM, as compared to 125 mM for KCl. Anions neither inhibit nor activate the enzyme.",
+      "bid": 4.2437,
+      "v": 0.542924,
+      "ratio": 7.816339
+    },
+    {
+      "k_id": "passage_29:k2",
+      "text": "Using the enzymically nondegradable substrate analogues: CnH(2n+1)(0-)OOCH2CH2N+(CH3)3-(H,OH), it is shown that the rather hydrophobic N-terminal sequence of the enzyme, viz., Ala-Leu-Trp-Gln-Phe-Arg, is directly involved in the interaction with the lipid-water interface.",
+      "bid": 2.2466,
+      "v": 0.530985,
+      "ratio": 4.23106
+    },
+    {
+      "k_id": "passage_21:k2",
+      "text": "The purified reductase has a specific activity of about 100 units/mg and is homogeneous as judged by analytical ultracentrifugation, polyacrylamide gel electrophoresis, and titration with methotrexate. The products of the first step of Edman degradation indicated a minimum purity of 79%.",
+      "bid": 4.8406,
+      "v": 0.517756,
+      "ratio": 9.349122
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.454283,
+      "ratio": 1.61993
+    }
+  ],
+  "payments": {
+    "passage_21:k5": 2.3546,
+    "passage_21:k1": 4.1534,
+    "passage_21:k4": 2.1058,
+    "passage_22:k1": 3.0055,
+    "passage_21:k3": 1.6253,
+    "passage_22:k3": 3.189,
+    "passage_22:k4": 4.2437,
+    "passage_29:k2": 2.2466,
+    "passage_21:k2": 4.8406,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 28.5004
+}

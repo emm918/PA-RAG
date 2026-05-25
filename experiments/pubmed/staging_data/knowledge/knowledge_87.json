@@ -1,0 +1,22 @@
+[
+  {
+    "k_id": "passage_87:k1",
+    "text": "Earlier work showed that Escherichia coli contains at least two enzymes which reduce nitrofurazone and other nitrofuran derivatives. One of these enzymes is lacking in some nitrofurazone-resistant mutant strains."
+  },
+  {
+    "k_id": "passage_87:k2",
+    "text": "We now report that there are three separable nitrofuran reductases in this organism: reductase I (mol. wt. approximately 50 000, insensitive to O2), reductase IIa (mol. wt. approximately 120 000, inhibited by oxygen), reductase IIb (mol. wt. approximately 700 000, inhibited by O2)."
+  },
+  {
+    "k_id": "passage_87:k3",
+    "text": "Unstable metabolites formed during the reduction of nitrofurazone by preparations containing reductases IIa and IIb produce breaks in DNA in vitro."
+  },
+  {
+    "k_id": "passage_87:k4",
+    "text": "In vivo experiments with nitrofurazone-resistant strains, which lack reductase II but contain reductases IIa and IIb, demonstrated that lethality, mutation, and DNA breakage are all greatly increased when cultures are incubated under anaerobic conditions, i.e., conditions such that reductase II is active."
+  },
+  {
+    "k_id": "passage_87:k5",
+    "text": "These results provide further evidence for the importance of reductive activation of nitrofurazone."
+  }
+]

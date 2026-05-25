@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_61:q1",
+    "question": "Based on the experimental findings, what combination of conditions and observations best explains the solubility behavior of smooth muscle contractile proteins, particularly in relation to actin and myosin interactions?",
+    "options": {
+      "A": "High solubility at low ionic strength and precipitation at pH 6, with sedimentation slower than F-actin and solubility dependent on pH during centrifugation.",
+      "B": "Extraction at I = 0.05 and precipitation by dialysis at pH 6, with similar solubility to striated muscle myosin and no dependence on actin repolymerization.",
+      "C": "Dissociation under relaxing conditions and faster sedimentation than F-actin, with solubility in 0.2 M K Cl independent of pH and actin concentration.",
+      "D": "Precipitation by polyethylene glycol-6000 at high ionic strength, with lower solubility linked to lower actin concentration and no differences from skeletal muscle actomyosin."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_61:k1",
+      "passage_61:k3",
+      "passage_61:k4"
+    ]
+  },
+  {
+    "q_id": "passage_61:q2",
+    "question": "What key differences and dependencies were identified between smooth muscle and skeletal muscle actomyosin systems, and how do these relate to the solubility and precipitation mechanisms described?",
+    "options": {
+      "A": "Smooth muscle actomyosin shows significant behavioral differences, with much not dissociating under relaxing conditions, sedimentation slower than F-actin, and solubility influenced by pH and actin repolymerization, unlike skeletal muscle systems.",
+      "B": "Both systems have similar sedimentation rates and solubility profiles, with smooth muscle actomyosin dissociating easily under relaxing conditions and precipitation by polyethylene glycol-6000 occurring regardless of ionic strength.",
+      "C": "Smooth muscle actomyosin has a fixed actin:myosin ratio, sediments faster than F-actin, and its solubility is solely dependent on protein concentration, with no role for actin repolymerization.",
+      "D": "Skeletal muscle actomyosin exhibits higher solubility at low ionic strength and precipitation at pH 6, while smooth muscle systems show no dependence on actin concentration and similar precipitation methods."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_61:k2",
+      "passage_61:k3",
+      "passage_61:k4"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_93:q1",
+    "question": "Based on the microbial dynamics near the zinc smelter in Palmerton, Pennsylvania, which combination of factors best explains the observed changes in soil microbial communities and their functional impacts?",
+    "options": {
+      "A": "High zinc concentrations directly reduce microbial growth rates, leading to decreased litter decomposition, but zinc-tolerant species from low-zinc soils can rapidly adapt, while acidophilic species are eliminated due to pH changes.",
+      "B": "Zinc contamination increases microbial diversity by promoting fungi like Peryronellaea glomerata, but reduces bacterial counts, causing slower decomposition, and acidophilic species thrive due to lower pH.",
+      "C": "Microbial populations are uniformly reduced by zinc, but this has no effect on decomposition rates, and zinc-tolerant species are only found in high-zinc soils, with acidophilic species surviving due to pH stability.",
+      "D": "Zinc contamination selectively eliminates all fungi, leaving only bacteria and actinomycetes to decompose litter, and acidophilic species are enhanced by elevated pH, while zinc-tolerant species are rare."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_93:k2",
+      "passage_93:k3",
+      "passage_93:k4"
+    ]
+  },
+  {
+    "q_id": "passage_93:q2",
+    "question": "Considering the experimental findings on zinc tolerance and microbial isolation, which statement accurately describes the relationship between zinc exposure, microbial adaptation, and species distribution in the Lehigh Gap soils?",
+    "options": {
+      "A": "Zinc-tolerant microbes are exclusively found in high-zinc soils, with fungi showing the highest tolerance levels, and acidophilic species are eliminated due to zinc toxicity rather than pH changes.",
+      "B": "Microbes from control sites are highly sensitive to zinc, but those from contaminated soils show universal tolerance, with fungi being the least tolerant, and specific species like Peryronellaea glomerata indicate zinc contamination.",
+      "C": "Zinc exposure reduces growth in control microbes, but tolerant strains can be isolated from both low and high-zinc soils, suggesting rapid selection, while acidophilic species decline due to pH increases and certain fungi are unique to contaminated areas.",
+      "D": "All microbial groups are equally affected by zinc, with no tolerance observed, and species distribution is random, with acidophilic species thriving in high-pH conditions and no fungi specific to zinc-rich soils."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_93:k3",
+      "passage_93:k4"
+    ]
+  }
+]

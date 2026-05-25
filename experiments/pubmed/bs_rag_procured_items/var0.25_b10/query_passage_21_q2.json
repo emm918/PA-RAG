@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_21:q2",
+  "question": "What evidence supports the conclusion that the amino-terminal region of bovine liver dihydrofolate reductase is involved in substrate binding, and how does this relate to its purification and inhibition properties?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Automatic Edman degradation identified 34 of 37 residues, showing homology to S. faecium and E. coli reductases, which strengthens the idea of this region contributing to the dihydrofolate binding site, while the enzyme is not inhibited by antiserum to S. faecium reductase.",
+    "B": "The enzyme has a specific activity of 100 units/mg and is homogeneous, with a molecular weight of 21500, suggesting structural uniqueness in binding compared to other vertebrates.",
+    "C": "The purification uses an affinity gel based on pteroyl-L-lysine, and the enzyme is inhibited by mercurials, indicating a role in binding similar to bacterial reductases.",
+    "D": "The pH optimum shifts with ionic strength, and the enzyme is purified in high yield, implying that the binding site is conserved across species including bacteria."
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k5",
+      "text": "Automatic Edman degradation has been used to determine 34 of the amino-terminal 37 amino acid residues. Considerable homology exists between this region and the corresponding regions of the reductase from S. faecium and from Escherichia coli. This strengthens the idea that this region contributes to the structure of the binding site for dihydrofolate.",
+      "bid": 4.3387,
+      "v": 0.690587,
+      "ratio": 6.282556
+    },
+    {
+      "k_id": "passage_21:k1",
+      "text": "A purification procedure is reported for obtaining bovine liver dihydrofolate reductase in high yield and amounts of 100-200 mg. A key step in the procedure is the use of an affinity gel prepared by coupling pteroyl-L-lysine to Sepharose.",
+      "bid": 4.7884,
+      "v": 0.640819,
+      "ratio": 7.472238
+    }
+  ],
+  "payments": {
+    "passage_21:k5": 4.3387,
+    "passage_21:k1": 4.7884
+  },
+  "total_payment": 9.127
+}

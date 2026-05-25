@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_12:q2",
+  "question": "Which effect of pelleting on digestibility is reported for barley-based diets?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Pelleting increases fibre digestibility while decreasing barley digestibility.",
+    "B": "Pelleting has no effect on either fibre or barley digestibility.",
+    "C": "Pelleting decreases both fibre and barley digestibility significantly.",
+    "D": "Pelleting reduces acid-detergent fibre digestibility but shows a slight increase in barley digestibility."
+  },
+  "winners": [
+    {
+      "k_id": "passage_12:k4",
+      "text": "The digestibility of acid-detergent fibre was reduced more by pelleted barley than by whole barley but there was a tendency for a small increase in digestibility of the barley due to processing.",
+      "bid": 5.1446,
+      "v": 0.847746,
+      "ratio": 6.068519
+    },
+    {
+      "k_id": "passage_12:k1",
+      "text": "1. In one experiment the effect on rumen pH of feeding with restricted amounts of whole or pelleted barley was studied. With whole barley there was little variation in rumen pH associated with feeding time, but with pelleted barley the pH decreased from about 7-0 before feeding to about 5-3, 2--3 h after feeding.",
+      "bid": 5.1118,
+      "v": 0.568997,
+      "ratio": 8.98388
+    },
+    {
+      "k_id": "passage_12:k2",
+      "text": "2. The rate of disappearance of dried grass during incubation in the rumens of sheep receiving either whole or pelleted barley was studied in a second experiment. After 24 h incubation only 423 mg/g incubated had disappeared in the rumen of sheep receiving pelleted barley while 625 mg/g incubated had disappeared when it was incubated in the rumen of sheep receiving whole barley.",
+      "bid": 5.3395,
+      "v": 0.523613,
+      "ratio": 10.197336
+    }
+  ],
+  "payments": {
+    "passage_12:k4": 5.1446,
+    "passage_12:k1": 5.1118,
+    "passage_12:k2": 5.3395
+  },
+  "total_payment": 15.5958
+}

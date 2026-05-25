@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_7:q2",
+  "question": "What is the significance of the epidermal glycosidase profile in guinea-pigs, considering the number of enzymes characterized and their properties?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It shows that only two glycosidases are present, both with low activities, indicating minimal lysosomal function.",
+    "B": "It reveals that seven glycosidases are characterized, all with high activities, suggesting a non-lysosomal origin.",
+    "C": "It indicates that seven distinct glycosidases are characterized, likely lysosomal, with a profile differing from whole skin due to high activities of specific enzymes.",
+    "D": "It demonstrates that the glycosidases are identical in profile to whole skin, with no significant differences in enzyme activities."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k1",
+      "text": "Seven distinct glycosidases (EC 3.2) have been characterized in guinea-pig epidermis.",
+      "bid": 6.0708,
+      "v": 0.795268,
+      "ratio": 7.633685
+    },
+    {
+      "k_id": "passage_7:k3",
+      "text": "The 'profile' of the epidermal glycosidases is significantly different from that reported for whole skin, the activities of beta-galactosidase and beta-acetylglucosaminidase being very high and those of the remaining enzymes relatively low in epidermis.",
+      "bid": 4.7439,
+      "v": 0.77905,
+      "ratio": 6.089313
+    },
+    {
+      "k_id": "passage_8:k1",
+      "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis.",
+      "bid": 4.5931,
+      "v": 0.64326,
+      "ratio": 7.140366
+    },
+    {
+      "k_id": "passage_46:k4",
+      "text": "The human acidic alpha-mannosidases were also found to be more active on substrates isolated from human rather than bovine mannosidosis urine.",
+      "bid": 4.3368,
+      "v": 0.479348,
+      "ratio": 9.047289
+    },
+    {
+      "k_id": "passage_8:k3",
+      "text": "Their properties are consistent with those of lysosomal enzymes.",
+      "bid": 5.5645,
+      "v": 0.476509,
+      "ratio": 11.6776
+    },
+    {
+      "k_id": "passage_41:k6",
+      "text": "No clear sex difference was found in activity of the enzyme, nor was an appreciable difference noted in activity of the enzyme between mature and immature animals.",
+      "bid": 4.3878,
+      "v": 0.471926,
+      "ratio": 9.29757
+    }
+  ],
+  "payments": {
+    "passage_7:k1": 6.0708,
+    "passage_7:k3": 4.7439,
+    "passage_8:k1": 4.5931,
+    "passage_46:k4": 4.3368,
+    "passage_8:k3": 5.5645,
+    "passage_41:k6": 4.3878
+  },
+  "total_payment": 29.6969
+}

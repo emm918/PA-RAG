@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_18:q2",
+  "question": "How does the experimental method used in the study demonstrate the functional role of the investigated biological component?",
+  "gold_answer": "A",
+  "options": {
+    "A": "By directly measuring changes in activity under controlled experimental conditions.",
+    "B": "By relying solely on theoretical predictions.",
+    "C": "By ignoring experimental data.",
+    "D": "By using unrelated control experiments."
+  },
+  "winners": [
+    {
+      "k_id": "passage_18:k1",
+      "text": "The properties of the functional groups in a protein can be used as built-in-probes of the structure of the protein. We have developed a general procedure whereby the ionization constant and chemical reactivity of solitary functional groups in proteins may be determined. The method may be applied to the side chain of histidine, tyrosine, lysine, and cysteine, as well as to the amino terminus of the protein.",
+      "bid": 5.3128,
+      "v": 0.43291,
+      "ratio": 12.272292
+    }
+  ],
+  "payments": {
+    "passage_18:k1": 5.3128
+  },
+  "total_payment": 5.3128
+}

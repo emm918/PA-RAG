@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_7:q1",
+  "question": "What do guinea-pig epidermal glycosidase properties indicate about their lysosomal origin, and how do beta-galactosidase and beta-acetylglucosaminidase activities compare with whole skin?",
+  "gold_answer": "C",
+  "options": {
+    "A": "They are of cytoplasmic origin, with all enzyme activities being uniformly high in epidermis.",
+    "B": "They are of mitochondrial origin, with beta-galactosidase and beta-acetylglucosaminidase activities being low compared to whole skin.",
+    "C": "They are of lysosomal origin, with beta-galactosidase and beta-acetylglucosaminidase activities being very high relative to whole skin.",
+    "D": "They are of nuclear origin, with the profile being identical to that of whole skin."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

@@ -1,0 +1,80 @@
+{
+  "q_id": "passage_21:q1",
+  "question": "How does bovine liver dihydrofolate reductase differ from many other vertebrate reductases in its response to mercurials and in its pH-activity profile?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It is strongly inhibited by mercurials and has a broad pH optimum extending above 9.5.",
+    "B": "It is insensitive to mercurials and retains activity over the whole alkaline range without a clear optimum.",
+    "C": "It is less sensitive to mercurials than many other reductases and shows an optimum between pH 6.5 and 7.0 with marked inactivation below 6.0 and above 9.5.",
+    "D": "It is activated by mercurials and has maximum activity only at pH 5.0."
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 2.1058,
+      "v": 0.786116,
+      "ratio": 2.678707
+    },
+    {
+      "k_id": "passage_22:k3",
+      "text": "The unresolved enzyme exhibits two pH optima (pH 4.5 and pH 7.0) with dihydrofolate as a substrate. Highest activities are observed in buffers containing large organic cations. In 100 mM imidazolium chloride (pH 7), the specific activity is 47 mumol of dihydrofolate reduced per min per mg at 30 degrees. Folic acid also serves as a substrate with a single pH optimum of pH 4.5. At this pH the Km for folate is 16 muM, and the Vmax is 1/1000 of the rate observed with dihydrofolate as the substrate.",
+      "bid": 3.189,
+      "v": 0.638797,
+      "ratio": 4.99226
+    },
+    {
+      "k_id": "passage_21:k1",
+      "text": "A purification procedure is reported for obtaining bovine liver dihydrofolate reductase in high yield and amounts of 100-200 mg. A key step in the procedure is the use of an affinity gel prepared by coupling pteroyl-L-lysine to Sepharose.",
+      "bid": 4.1534,
+      "v": 0.587552,
+      "ratio": 7.068998
+    },
+    {
+      "k_id": "passage_22:k4",
+      "text": "Monovalent cations (Na+, K+, Rb+, and Cs+) inhibit dihydrofolate reductase; at a given ionic strength the degree of inhibition is a function of the ionic radius of the cation. Divalent cations are more potent inhibitors; the I50 of BaCl2 is 250 muM, as compared to 125 mM for KCl. Anions neither inhibit nor activate the enzyme.",
+      "bid": 4.2437,
+      "v": 0.570162,
+      "ratio": 7.442925
+    },
+    {
+      "k_id": "passage_50:k3",
+      "text": "2. The catalytic activity of yeast glutathione reductase at pH 5.5 is affected by the sodium acetate buffer concentration. The stability of the oxidized and reduced forms of the enzyme at pH 5.5 and 25 degrees C in the absence of bovine serum albumin was studied as a function of sodium acetate concentration.",
+      "bid": 5.4565,
+      "v": 0.567373,
+      "ratio": 9.617063
+    },
+    {
+      "k_id": "passage_50:k2",
+      "text": "The principal effect of low pH on the kinetics of the enzyme-catalyzed reaction is the observation of a pH-dependent substrate inhibition by oxidized glutathione at pH less than or equal 7, which is shown to correlate with the binding of oxidized glutathione to the oxidized form of the enzyme.",
+      "bid": 5.181,
+      "v": 0.539151,
+      "ratio": 9.609518
+    },
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 2.1079,
+      "v": 0.53194,
+      "ratio": 3.962635
+    },
+    {
+      "k_id": "passage_22:k1",
+      "text": "Dihydrofolate reductase has been purified 40-fold to apparent homogeneity from a trimethoprim-resistant strain of Escherichia coli (RT 500) using a procedure that includes methotrexate affinity column chromatography.",
+      "bid": 3.0055,
+      "v": 0.5218,
+      "ratio": 5.759886
+    }
+  ],
+  "payments": {
+    "passage_21:k4": 2.1058,
+    "passage_22:k3": 3.189,
+    "passage_21:k1": 4.1534,
+    "passage_22:k4": 4.2437,
+    "passage_50:k3": 5.4565,
+    "passage_50:k2": 5.181,
+    "passage_25:k3": 2.1079,
+    "passage_22:k1": 3.0055
+  },
+  "total_payment": 29.4427
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "q_id": "passage_42:q1",
+    "question": "Based on the study of phenobarbital-induced cytoplasmic aldehyde dehydrogenase in rat liver, which combination of findings best characterizes the enzyme's activity and inhibition profile?",
+    "options": {
+      "A": "The enzyme shows increased activity with high acetaldehyde and propionaldehyde in cytoplasm and mitochondria, is inhibited by disulfiram, and is unaffected by steroid hormones.",
+      "B": "The enzyme has higher activity in reactor animals only with specific aldehydes, is active with aromatic aldehydes but inhibited by them at high concentrations, and is affected by disulfiram and steroid hormones.",
+      "C": "The enzyme is purified 70-fold, has a pI of 7.0, shows no activity with formaldehyde or glycolaldehyde, and is inhibited only by disulfiram without any effect from other compounds.",
+      "D": "The enzyme exhibits similar activity across all cellular fractions, has Km-values in the micromolar range for propionaldehyde, and is strongly inhibited by aromatic aldehydes but not by disulfiram."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_42:k1",
+      "passage_42:k2",
+      "passage_42:k4",
+      "passage_42:k5"
+    ]
+  },
+  {
+    "q_id": "passage_42:q2",
+    "question": "In comparing the induced aldehyde dehydrogenase to the normal enzyme in rat liver cytoplasm, what distinguishes the induced enzyme in terms of its properties and regulatory effects?",
+    "options": {
+      "A": "The induced enzyme has the same molecular properties as the main high-Km enzyme, shows activity with formaldehyde and glycolaldehyde, and is inhibited by disulfiram but not by steroid hormones.",
+      "B": "The induced enzyme is purified 70-fold, has different molecular and enzymic properties, a pI of about 7.0, is inactive with certain aldehydes, and its activity is affected by disulfiram and steroid hormones.",
+      "C": "The induced enzyme shows no differences in activity across cellular fractions, has Km-values in the nanomolar range, and is inhibited only by aromatic aldehydes without any substrate inhibition.",
+      "D": "The induced enzyme is found only in the microsomal fraction, is active with all tested aldehydes including D-glyceraldehyde, and is unaffected by disulfiram or steroid compounds."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_42:k3",
+      "passage_42:k4",
+      "passage_42:k5"
+    ]
+  }
+]

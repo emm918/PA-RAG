@@ -1,0 +1,1990 @@
+[
+  {
+    "q_id": "passage_1:q1",
+    "question": "Once the courtroom proceedings end and people begin moving toward the door, what final result for Spear does the narration make explicit?",
+    "options": {
+      "A": "Spear was set free.",
+      "B": "Spear was sentenced again.",
+      "C": "Spear was taken to another courtroom.",
+      "D": "Spear asked for a new trial."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_1:k1",
+        "text": "\"The judge leaned back in his chair and beckoned to Mr. Andrews .\nIt was finished .\nSpear was free , and from different parts of the courtroom people were moving toward the door .\nTheir numbers showed that the friends of the young man had been many .\""
+      },
+      {
+        "k_id": "passage_1:k2",
+        "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\""
+      }
+    ]
+  },
+  {
+    "q_id": "passage_1:q2",
+    "question": "In the judge's public remarks to Mr. Thorndike, what principle does he explicitly state about whether justice can be influenced by wealth or by political and social standing?",
+    "options": {
+      "A": "The law can be swayed by wealth and influence.",
+      "B": "The law should favor people of high standing.",
+      "C": "The law cannot be swayed by wealth or political or social influence.",
+      "D": "The law is mainly vindictive."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_1:k3",
+        "text": "\" His honor , \" he said impressively , \" wishes to speak to you . \" The judge leaned over his desk and shook Mr. Thorndike by the hand .\nThen he made a speech .\nThe speech was about public - spirited citizens who , to the neglect of their own interests , came to assist the ends of justice , and fellow - creatures in misfortune .\nHe purposely spoke in a loud voice , and every one stopped to listen .\n\" The law , Mr. Thorndike , is not vindictive , \" he said .\n\" It wishes only to be just .\nNor can it be swayed by wealth or political or social influences .\nBut when there is good in a man , I , personally , want to know it , and when gentlemen like yourself , of your standing in this city , come here to speak a good word for a man , we would stultify the purpose of justice if we did not listen .\nI thank you for coming , and I wish more of our citizens were as unselfish and public - spirited . \" It was all quite absurd and most embarrassing , but inwardly Mr. Thorndike glowed with pleasure .\nIt was a long time since any one had had the audacity to tell him he had done well .\""
+      }
+    ]
+  },
+  {
+    "q_id": "passage_2:q1",
+    "question": "When Mr. Andrews directs the banker toward one of the oak chairs reserved for members of the bar, what instruction does he give and what exception does he claim applies?",
+    "options": {
+      "A": "He points to an oak chair, orders the banker to sit there, and says the privilege is allowed because the banker is with him.",
+      "B": "He tells the banker to wait outside until the judge arrives.",
+      "C": "He refuses to let the banker sit in the reserved area.",
+      "D": "He leaves the banker to find a seat on his own."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_2:k1",
+        "text": "Mr. Andrews pointed to one of the oak chairs ."
+      },
+      {
+        "k_id": "passage_2:k2",
+        "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right ."
+      },
+      {
+        "k_id": "passage_2:k3",
+        "text": "You 're with ME ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_2:q2",
+    "question": "Although the seating was reserved for members of the bar, why was the banker nevertheless tolerated in that area?",
+    "options": {
+      "A": "Because of Andrews.",
+      "B": "Because the judge personally invited him.",
+      "C": "Because the chair was open to everyone.",
+      "D": "Because the banker bought the chair."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_2:k1",
+        "text": "Mr. Andrews pointed to one of the oak chairs ."
+      },
+      {
+        "k_id": "passage_2:k2",
+        "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right ."
+      },
+      {
+        "k_id": "passage_2:k4",
+        "text": "Because of Andrews he was tolerated ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_3:q1",
+    "question": "After the initial whoosh of air escaping during the shuttle malfunction, what visual phenomenon occurred without the sound that would normally accompany it?",
+    "options": {
+      "A": "There was thunder after the lightning.",
+      "B": "There was lightning but no thunder.",
+      "C": "There were screams everywhere.",
+      "D": "Nothing at all could be seen."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_3:k1",
+        "text": "Hotel California Fact : Sound is a vibration .\nSound travels as a mechanical wave through a medium , and in space , there is no medium ."
+      },
+      {
+        "k_id": "passage_3:k2",
+        "text": "So when my shuttle malfunctioned and the airlocks did n't keep the air in , I heard nothing .\nAfter the first whoosh of the air being sucked away , there was lightning , but no thunder .\nEyes bulging in panic , but no screams .\nQuiet and peaceful , right ?"
+      }
+    ]
+  },
+  {
+    "q_id": "passage_3:q2",
+    "question": "According to the passage, if someone manages to get into a space suit before all the air is gone, roughly how much survival time does that suit buy?",
+    "options": {
+      "A": "Less than twenty-four hours.",
+      "B": "Exactly twenty-four days.",
+      "C": "Only a few seconds.",
+      "D": "An unlimited amount of time."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_3:k4",
+        "text": "Fact : If , before all the air is sucked out of the ship , a person is so lucky to have stuffed him or herself into a space suit , that person has less than twenty - four hours to live .\nThis is more than the person would have sans space suit .\nMe , I found a space suit , but it was statistically unlikely that I , and whomever else has followed suit ( pun intended ) , would manage to repair our ship before the less - than - twenty - four hours are up ; yes , studies have been done .\nSo , twenty - four hours .\nGive or take .\nAbout the time I was composing my last words in my head , trying not to think too much about what suffocating felt like , that 's when I heard a bell ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_4:q1",
+    "question": "Just before Sarah pulls the narrator away from the bar to make more introductions, what does she do with the narrator's glass?",
+    "options": {
+      "A": "She transfers the glass to the narrator's free hand.",
+      "B": "She drops the glass on the floor.",
+      "C": "She gives the glass to Alexis.",
+      "D": "She places the glass back on the bar."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_4:k3",
+        "text": "Sarah transferred the glass to my free hand and pulled me away from the bar for more introductions , with Alexis trailing after us . I spent the evening listening , mostly . Listening and stuffing my face with all the bits of fine food provided . No one minded ; Sarah 's inner circle was content to fill our circle of couches with plenty of chatter ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_4:q2",
+    "question": "After being introduced to Sarah's inner circle, what memory strategy does the narrator use in hopes of recognizing the people again later in the crowd?",
+    "options": {
+      "A": "The narrator leaves immediately and makes no effort to remember anyone.",
+      "B": "The narrator memorizes their names by writing them down.",
+      "C": "The narrator categorizes the group by their appearances after Sarah pulls him away for introductions.",
+      "D": "Alexis introduces everyone again later one by one."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_4:k3",
+        "text": "Sarah transferred the glass to my free hand and pulled me away from the bar for more introductions , with Alexis trailing after us . I spent the evening listening , mostly . Listening and stuffing my face with all the bits of fine food provided . No one minded ; Sarah 's inner circle was content to fill our circle of couches with plenty of chatter ."
+      },
+      {
+        "k_id": "passage_4:k4",
+        "text": "Ray , a plump man who was grey where he was n't bald . Zheng , short and dark and lean , with a very intense gaze . He made me a little uncomfortable . Kishori , petite , her hair strung out in a series of braids that reached nearly to her waist . I categorized them based on their appearances , hoping I 'd be able to pick them out of the crowd again later ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_5:q1",
+    "question": "On the morning of the promised beach trip, what exact clock-hand positions does Sam's mother say will indicate it is time for the family to leave?",
+    "options": {
+      "A": "They would leave when the big hand on the clock was pointing to the 10, and the little hand was pointing to the 12.",
+      "B": "They would leave when Sam finished counting the sandwiches.",
+      "C": "They would leave after finishing the sandwiches.",
+      "D": "They would leave in the afternoon."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_5:k4",
+        "text": "It was Sunday , the day that Sam 's mom and dad had promised to take Sam to the beach .\nSam 's grandma had given a pail and shovel to Sam to use in the sand .\nAt breakfast Sam was so excited he was wiggling in his seat !\nMom told Sam that they would leave when the big hand on the clock was pointing to the 10 , and the little had was pointing to the 12 .\nMom asked Sam if he would like to help make sandwiches for the trip , and Sam said that he wanted to help .\nDad said , \" let 's make a game of it , we need to make a sandwich for each of us .\nThere are three of us , so we need three sandwiches .\nLet 's count as we make the sandwiches ! \"\nSam counted as mom made the sandwiches , one for dad , one for mom and one for Sam .\nThen mom started to make another sandwich !\n\" Mom ! \"\nsaid Sam , \" we have three sandwiches and that makes one sandwich for each of us . \"\nSam 's mom laughed , \" You 're right Sam ! \"\nSam 's mom said she was being silly ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_5:q2",
+    "question": "When Dad turns sandwich-making into a counting game for the beach trip, how many sandwiches does he say the family needs in total?",
+    "options": {
+      "A": "Two sandwiches.",
+      "B": "Three sandwiches.",
+      "C": "Four sandwiches.",
+      "D": "Five sandwiches."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_5:k4",
+        "text": "It was Sunday , the day that Sam 's mom and dad had promised to take Sam to the beach .\nSam 's grandma had given a pail and shovel to Sam to use in the sand .\nAt breakfast Sam was so excited he was wiggling in his seat !\nMom told Sam that they would leave when the big hand on the clock was pointing to the 10 , and the little had was pointing to the 12 .\nMom asked Sam if he would like to help make sandwiches for the trip , and Sam said that he wanted to help .\nDad said , \" let 's make a game of it , we need to make a sandwich for each of us .\nThere are three of us , so we need three sandwiches .\nLet 's count as we make the sandwiches ! \"\nSam counted as mom made the sandwiches , one for dad , one for mom and one for Sam .\nThen mom started to make another sandwich !\n\" Mom ! \"\nsaid Sam , \" we have three sandwiches and that makes one sandwich for each of us . \"\nSam 's mom laughed , \" You 're right Sam ! \"\nSam 's mom said she was being silly ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_6:q1",
+    "question": "Which two sports does Timothy spend his after-school time playing, according to the passage?",
+    "options": {
+      "A": "Basketball and baseball.",
+      "B": "Soccer and tennis.",
+      "C": "Football and hockey.",
+      "D": "Swimming and baseball."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_6:k1",
+        "text": "Timothy likes to play sports . He spends his time after school playing basketball and baseball ."
+      },
+      {
+        "k_id": "passage_6:k2",
+        "text": "Sometimes Timothy pretends he is a famous baseball pitcher for his favorite team with his friends . He plays with his friends Mandy and Andrew ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_6:q2",
+    "question": "When Timothy plays pretend alone rather than with Mandy and Andrew, who is Sean described as being?",
+    "options": {
+      "A": "Timothy's imaginary elephant friend.",
+      "B": "Andrew's pet dog.",
+      "C": "A famous baseball pitcher.",
+      "D": "Mandy's brother."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_6:k2",
+        "text": "Sometimes Timothy pretends he is a famous baseball pitcher for his favorite team with his friends . He plays with his friends Mandy and Andrew ."
+      },
+      {
+        "k_id": "passage_6:k3",
+        "text": "Timothy also plays pretend when he is alone . He has an imaginary friend named Sean . Sean is an elephant who watches television with Timothy ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_7:q1",
+    "question": "After traveling to Aunt Julie's pond and seeing Jack Rabbit on the way, what activity do Joey and Jimmy spend several hours doing there?",
+    "options": {
+      "A": "They swam for several hours.",
+      "B": "They fished until evening.",
+      "C": "They built a boat.",
+      "D": "They stayed on shore and ate lunch."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_7:k2",
+        "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast ."
+      },
+      {
+        "k_id": "passage_7:k3",
+        "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them ."
+      },
+      {
+        "k_id": "passage_7:k4",
+        "text": "When they got home , they dried off , and Jimmy put on his favorite purple shirt .\nJoey put on a blue shirt with red and green dots .\nThe two squirrels ate some food that Joey 's mom , Jasmine , made and went off to bed ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_7:q2",
+    "question": "Before Joey and Jimmy head to Aunt Julie's pond, what does Joey actually end up eating for breakfast after failing to find his usual foods?",
+    "options": {
+      "A": "Pie.",
+      "B": "Cereal and fruit.",
+      "C": "Oatmeal.",
+      "D": "Nothing."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_7:k2",
+        "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast ."
+      },
+      {
+        "k_id": "passage_7:k3",
+        "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_8:q1",
+    "question": "When Lucy's mother brings home Oliver, the brown dog she is pet-sitting, under what condition does she say Lucy may play with him?",
+    "options": {
+      "A": "Lucy cannot play with Oliver at all.",
+      "B": "Oliver is a white dog.",
+      "C": "Lucy can play with Oliver as long as she takes good care of him.",
+      "D": "Oliver barks at Lucy when she tries to play."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_8:k4",
+        "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !"
+      }
+    ]
+  },
+  {
+    "q_id": "passage_8:q2",
+    "question": "After Lucy finishes drawing a family picture at the kitchen table, what does her mother do with the picture immediately afterward?",
+    "options": {
+      "A": "She hangs it on the refrigerator.",
+      "B": "She throws it away.",
+      "C": "She mails it to a friend.",
+      "D": "She puts it in a drawer."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_8:k2",
+        "text": "One Saturday afternoon , she sits at the kitchen table . She draws a picture of her family ."
+      },
+      {
+        "k_id": "passage_8:k4",
+        "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !"
+      }
+    ]
+  },
+  {
+    "q_id": "passage_9:q1",
+    "question": "Just as the narrator is about to extinguish his candle and conclude the inspection, what makes him decide to take one more look around the cellars?",
+    "options": {
+      "A": "He hears a strange noise from the cellar.",
+      "B": "He suddenly remembers forgetting to lock the cellar door.",
+      "C": "A thought occurs to him to take another look at the cellars before finishing.",
+      "D": "Someone tells him to inspect the cellars again."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_9:k1",
+        "text": "The day was just breaking , as I left the tower ; though it was still too dark in the house to be able to see without a light , and I took one of the study candles with me on my ' round . By the time I had finished the ground floor , the daylight was creeping in , wanly , through the barred windows ."
+      },
+      {
+        "k_id": "passage_9:k3",
+        "text": "Everything appeared to be in order , and I was on the point of extinguishing my candle , when the thought suggested itself to me to have another glance ' round the cellars . I had not , if I remember rightly , been into them since my hasty search on the evening of the attack ."
+      },
+      {
+        "k_id": "passage_9:k4",
+        "text": "For , perhaps , the half of a minute , I hesitated . I would have been very willing to forego the task -- as , indeed , I am inclined to think any man well might -- for of all the great , awe - inspiring rooms in this house , the cellars are the hugest and weirdest . Great , gloomy caverns of places , unlit by any ray of daylight . Yet , I would not shirk the work . I felt that to do so would smack of sheer cowardice . Besides , as I reassured myself , the cellars were really the most unlikely places in which to come across anything dangerous ; considering that they can be entered , only through a heavy oaken door , the key of which , I carry always on my person ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_9:q2",
+    "question": "When the narrator hesitates before entering the cellars again, how does he describe those rooms, and what reasoning finally persuades him not to avoid the task?",
+    "options": {
+      "A": "The cellars are ordinary and bright, so he decides to wait until daylight.",
+      "B": "The cellars are the hugest and weirdest rooms in the house, but he decides not to shirk the task because they seem unlikely to contain danger.",
+      "C": "The cellars are safe and familiar, and he had already searched them after the attack.",
+      "D": "The cellars terrify him so much that he immediately abandons the inspection."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_9:k4",
+        "text": "For , perhaps , the half of a minute , I hesitated . I would have been very willing to forego the task -- as , indeed , I am inclined to think any man well might -- for of all the great , awe - inspiring rooms in this house , the cellars are the hugest and weirdest . Great , gloomy caverns of places , unlit by any ray of daylight . Yet , I would not shirk the work . I felt that to do so would smack of sheer cowardice . Besides , as I reassured myself , the cellars were really the most unlikely places in which to come across anything dangerous ; considering that they can be entered , only through a heavy oaken door , the key of which , I carry always on my person ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_10:q1",
+    "question": "Once the coarse cloth has been spread on the table, what dish does the old woman produce by lifting the large black saucepan from the stove?",
+    "options": {
+      "A": "A smoking stew.",
+      "B": "Roasted fish.",
+      "C": "Bread and cheese.",
+      "D": "A bowl of soup."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_10:k2",
+        "text": "A thick red curtain hung over the door , and a cheery log fire burnt in the stove . A man and woman sat over it ; the man , a tall , repulsive - looking creature , with unkempt hair and matted beard , his age apparently about fifty . The woman looked seventy or more . She too had once been tall , but now old age gave her a withered , witch - like appearance , in spite of her great height . She was dressed in limp , faded garments , with a tattered shawl crossed over her chest , and had a scared , miserable look in her bleared old eyes . She spread a coarse cloth on the wooden table , and when all was ready , lifted a large black saucepan from the stove and turned out a smoking , savoury - looking stew ."
+      },
+      {
+        "k_id": "passage_10:k3",
+        "text": "There were a few words of explanation from the man who had come home , and then , in gruff but not unkindly tones , he bade Babette be seated , and told his mother to get some supper speedily . The youngest son produced a bottle containing the thin acid wine of the country , and another of spirits . As he set them on the table , Babette noticed that across one of his hands , which were much smaller and whiter than those of his brothers , there ran a dull red scar that looked as if he had had a bad cut there . Then they all sat down , excepting the old mother , who busied herself in waiting on them ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_10:q2",
+    "question": "After the rest of the household sits down, what does the old mother continue doing instead of joining them as an equal diner?",
+    "options": {
+      "A": "She is the oldest person in the household.",
+      "B": "She waits on the others instead of eating.",
+      "C": "She sits at the table and eats with them.",
+      "D": "She prepared the stew."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_10:k3",
+        "text": "There were a few words of explanation from the man who had come home , and then , in gruff but not unkindly tones , he bade Babette be seated , and told his mother to get some supper speedily . The youngest son produced a bottle containing the thin acid wine of the country , and another of spirits . As he set them on the table , Babette noticed that across one of his hands , which were much smaller and whiter than those of his brothers , there ran a dull red scar that looked as if he had had a bad cut there . Then they all sat down , excepting the old mother , who busied herself in waiting on them ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_11:q1",
+    "question": "Even though they lack a formal organization like those of the major leagues, how does the passage evaluate the writers of the Southern Association?",
+    "options": {
+      "A": "As ineffective and careless.",
+      "B": "As clever and hard-working.",
+      "C": "As retired major league players.",
+      "D": "As uninterested in Base Ball."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_11:k1",
+        "text": "While the Base Ball writers of the cities which comprise the Southern Association have no organized membership similar to the Base Ball Writers ' Association of the major leagues and the organizations which are best known as the class AA leagues , they are a clever , hard - working group of young men , who have labored in season and out of season , not only to build up Base Ball but to build it up on the right lines ."
+      },
+      {
+        "k_id": "passage_11:k2",
+        "text": "Experience of more than a quarter of a century has most abundantly proved that the standard of Base Ball has steadily been elevated . It needs no compilation of fact nor any dogmatic assertion on the part of the Editor of the GUIDE to attest that fact . It is a present condition which speaks for itself ."
+      },
+      {
+        "k_id": "passage_11:k4",
+        "text": "In the earlier history of the sport there was a tendency to win by any means that did not actually cross the line of dishonesty . Later there came a season when the commercial end of the game tended to encroach upon the limits of the pastime . This has been repressed in the last two seasons and to - day the morale of Base Ball is of a higher type than it ever has been in the history of the pastime ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_11:q2",
+    "question": "What sequence of moral development in Base Ball does the passage trace, from its earlier habits, through commercial pressure, to the more recent improvement in standards?",
+    "options": {
+      "A": "The game moved from strict honesty to total lawlessness.",
+      "B": "The game first had a tendency to win by questionable means, later saw commerce encroach on the pastime, and more recently that trend was repressed.",
+      "C": "The game was always purely commercial and never changed.",
+      "D": "The game changed only in literary style, not in ethos."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_11:k2",
+        "text": "Experience of more than a quarter of a century has most abundantly proved that the standard of Base Ball has steadily been elevated . It needs no compilation of fact nor any dogmatic assertion on the part of the Editor of the GUIDE to attest that fact . It is a present condition which speaks for itself ."
+      },
+      {
+        "k_id": "passage_11:k4",
+        "text": "In the earlier history of the sport there was a tendency to win by any means that did not actually cross the line of dishonesty . Later there came a season when the commercial end of the game tended to encroach upon the limits of the pastime . This has been repressed in the last two seasons and to - day the morale of Base Ball is of a higher type than it ever has been in the history of the pastime ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_12:q1",
+    "question": "When Mr. Steadman returns to the long-distance booth in desperation, what does he learn both about the line and about the expected delay before communication can be restored?",
+    "options": {
+      "A": "The line was still out of order and communication would take several days to restore.",
+      "B": "The line had been repaired and full details were available immediately.",
+      "C": "Mr. Driggs had already sent him the newspaper.",
+      "D": "The storm had caused no damage."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_12:k1",
+        "text": "He read the telegram again .\nIn desperation he went back to the long distance booth , but found the line still out of order , and a wire had come giving the details of the damage done by the storm .\nIt would be several days before communication could be established ."
+      },
+      {
+        "k_id": "passage_12:k3",
+        "text": "Mr. Driggs was delighted to give him the paper -- he had it some place , though he very seldom opened any of his exchanges .\nHe evidently bore Mr. Steadman no ill - will for his plain talk two weeks ago .\nWith some difficulty he found it , with its wrapper still intact .\nIt was a loose wrapper , which slipped off and on easily .\nMr. Steadman remarked carelessly that there was an editorial in it to which his attention had been drawn , on hearing which Mr. Driggs turned his head and winked at an imaginary accomplice ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_12:q2",
+    "question": "When Mr. Steadman reluctantly goes to the printing office in search of the paper, how does Mr. Driggs react both to the request itself and to their earlier disagreement?",
+    "options": {
+      "A": "Mr. Driggs refuses to provide the paper.",
+      "B": "Mr. Driggs is pleased to provide the paper and appears to bear Mr. Steadman no ill will for his earlier plain talk.",
+      "C": "Headquarters sends the requested details before the paper is found.",
+      "D": "Mr. Steadman angrily tears the wrapper off the paper."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_12:k2",
+        "text": "There was no help coming from headquarters , and from the wording of the telegram there seemed to be a reason for their not giving clear details . He must get a copy of the paper . Reluctantly he went to the printing office and made known his errand ."
+      },
+      {
+        "k_id": "passage_12:k3",
+        "text": "Mr. Driggs was delighted to give him the paper -- he had it some place , though he very seldom opened any of his exchanges .\nHe evidently bore Mr. Steadman no ill - will for his plain talk two weeks ago .\nWith some difficulty he found it , with its wrapper still intact .\nIt was a loose wrapper , which slipped off and on easily .\nMr. Steadman remarked carelessly that there was an editorial in it to which his attention had been drawn , on hearing which Mr. Driggs turned his head and winked at an imaginary accomplice ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_13:q1",
+    "question": "After forcing Tibo into the cave and replacing the saplings, how does Bukawai physically seize him as he drags him deeper along the rocky passage?",
+    "options": {
+      "A": "He seizes Tibo roughly by the arm.",
+      "B": "He carries Tibo gently on his back.",
+      "C": "He releases Tibo immediately.",
+      "D": "He leads Tibo by the hand."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_13:k2",
+        "text": "Bukawai removed the primitive door and pushed Tibo within . The hyenas , snarling , rushed past him and were lost to view in the blackness of the interior . Bukawai replaced the saplings and seizing Tibo roughly by the arm , dragged him along a narrow , rocky passage ."
+      },
+      {
+        "k_id": "passage_13:k3",
+        "text": "The floor was comparatively smooth , for the dirt which lay thick upon it had been trodden and tramped by many feet until few inequalities remained . The passage was tortuous , and as it was very dark and the walls rough and rocky , Tibo was scratched and bruised from the many bumps he received . Bukawai walked as rapidly through the winding gallery as one would traverse a familiar lane by daylight . He knew every twist and turn as a mother knows the face of her child , and he seemed to be in a hurry ."
+      },
+      {
+        "k_id": "passage_13:k4",
+        "text": "He jerked poor little Tibo possibly a trifle more ruthlessly than necessary even at the pace Bukawai set ; but the old witch - doctor , an outcast from the society of man , diseased , shunned , hated , feared , was far from possessing an angelic temper . Nature had given him few of the kindlier characteristics of man , and these few Fate had eradicated entirely . Shrewd , cunning , cruel , vindictive , was Bukawai , the witch - doctor."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_13:q2",
+    "question": "How are both the cave entrance and the interior path described when Bukawai takes Tibo inside and the hyenas rush into the darkness?",
+    "options": {
+      "A": "The cave is brightly lit and easy to cross.",
+      "B": "The entrance is low and narrow, and the cave inside is dark.",
+      "C": "The entrance is blocked by water, and the cave is silent.",
+      "D": "The entrance is hidden by trees, and the cave is full of treasure."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_13:k1",
+        "text": "After what seemed an eternity to Tibo , they arrived at the mouth of a cave between two rocky hills . The opening was low and narrow . A few saplings bound together with strips of rawhide closed it against stray beasts ."
+      },
+      {
+        "k_id": "passage_13:k2",
+        "text": "Bukawai removed the primitive door and pushed Tibo within . The hyenas , snarling , rushed past him and were lost to view in the blackness of the interior . Bukawai replaced the saplings and seizing Tibo roughly by the arm , dragged him along a narrow , rocky passage ."
+      },
+      {
+        "k_id": "passage_13:k3",
+        "text": "The floor was comparatively smooth , for the dirt which lay thick upon it had been trodden and tramped by many feet until few inequalities remained . The passage was tortuous , and as it was very dark and the walls rough and rocky , Tibo was scratched and bruised from the many bumps he received . Bukawai walked as rapidly through the winding gallery as one would traverse a familiar lane by daylight . He knew every twist and turn as a mother knows the face of her child , and he seemed to be in a hurry ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_14:q1",
+    "question": "After leaving the army because his liberal views made him suspect to the government, what kind of work did Cavour devote himself to during the following twelve years?",
+    "options": {
+      "A": "He immediately became prime minister.",
+      "B": "He managed a family estate and devoted himself to agricultural work and improvements.",
+      "C": "He left Italy permanently.",
+      "D": "He returned to military service for life."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_14:k1",
+        "text": "Cavour was a younger son of a noble Piedmontese family , and entered the army in 1826 , serving in the engineers . His liberal sentiments made him distrusted by the government of Charles Felix as a dangerous man , and he was doomed to an inactive life in an unimportant post . He soon quitted the army , and embarked in business operations as manager of one of the estates of his family . For twelve years he confined himself to agricultural labors , making himself acquainted with all the details of business and with the science of agriculture , introducing such improvements as the use of guano , and promoting agricultural associations ; but he was not indifferent at the same time to public affairs , being one of the most zealous advocates of constitutional liberty ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_14:q2",
+    "question": "According to the political timeline in the passage, which office did Cavour obtain in 1850, and which higher office did he then rise to in 1852?",
+    "options": {
+      "A": "Minister of commerce in 1850 and prime minister in 1852.",
+      "B": "Minister of war in 1850 and foreign minister in 1852.",
+      "C": "Governor in 1850 and minister of justice in 1852.",
+      "D": "King in 1850 and prime minister in 1852."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_14:k2",
+        "text": "A residence in England gave him much valuable knowledge as to the working of representative institutions . He established in 1847 a political newspaper , and went into parliament as a member of the Chamber of Deputies . In 1848 he used all his influence to induce the government to make war with Austria ; and when Charles Albert abdicated , and Victor Emmanuel became king , Cavour 's great talents were rewarded . In 1850 he became minister of commerce ; in 1852 , prime minister . After that , his history is the history of Italy itself ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_15:q1",
+    "question": "What decisive break in Poe's early life follows the dispute with Mr. Allan over his college debts?",
+    "options": {
+      "A": "He reconciled with Mr. Allan and remained at the university.",
+      "B": "After an angry scene with his foster father over college debts, he was told to leave the university and go into the counting-room.",
+      "C": "He inherited money and began teaching at the university.",
+      "D": "He married and abandoned writing."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_15:k2",
+        "text": "Mr. Allan did not have that affection for him which Mrs. Allan had . He did not understand the boy 's peculiar and erratic nature , and was particularly displeased when he found that Edgar had run into debt at college ."
+      },
+      {
+        "k_id": "passage_15:k3",
+        "text": "There was an angry scene between the two , and Edgar was told that he must leave the university and go into the counting - room ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_15:q2",
+    "question": "After going to Boston, what publication step did Poe take there, and what claim does the passage say appeared in the preface regarding when the poems had been written?",
+    "options": {
+      "A": "He published a volume of poetry, and the preface said the poems were written before he was fourteen.",
+      "B": "He published a novel, and the preface said it was written in New York.",
+      "C": "He stopped writing, and the preface denied his authorship.",
+      "D": "He published a newspaper, and the preface praised his fame."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_15:k5",
+        "text": "He went to Boston , where he published a volume of poetry . In the preface to this volume , Poe says that the poems were written before he was fourteen . Though this may not be strictly true , there is little doubt that some of them were ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_16:q1",
+    "question": "Under whose command were the volunteers under Captains O. C. Applegate and Kelley placed?",
+    "options": {
+      "A": "General Wheaton.",
+      "B": "General John E. Ross.",
+      "C": "Colonel John Green.",
+      "D": "Governor Grover."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_16:k1",
+        "text": "In the meantime the Indians had retreated to the lava beds and bade defiance to the soldiers."
+      },
+      {
+        "k_id": "passage_16:k2",
+        "text": "General Wheaton , commanding the district of the Lakes , ordered the concentration of troops from Camps Warner and Bidwell , while General Canby sent the forces under Colonel John Green and Major Mason from Ft . Vancouver to join the command under General Wheaton ."
+      },
+      {
+        "k_id": "passage_16:k3",
+        "text": "As soon as the settlers could fort up for mutual protection , the entire forces of regulars and volunteers were concentrated at Van Bremer 's ranch west of the lava beds under General Wheaton and at Land 's ranch on the east side of Tule Lake and directly north of the stronghold ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_16:q2",
+    "question": "About how many men were in the two volunteer companies?",
+    "options": {
+      "A": "About 225 men.",
+      "B": "About 50 men.",
+      "C": "About 100 men.",
+      "D": "About 500 men."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_16:k4",
+        "text": "Such was the disposition of the forces when I arrived at headquarters at Van Bremer 's ranch . By orders of Governor Grover of Oregon the volunteers under Captains O. C. Applegate and Kelley were placed under the command of General Wheaton . The two companies numbered about 225 men , and were commanded by General John E. Ross , a veteran Indian fighter , but too old to withstand the hardships of a winter campaign against Indians . The men were all poorly provided with clothing and bedding , most all having taken only what they could strap behind their saddles , but in spite of this and a temperature often below zero , no murmur was heard , and all anxiously , eagerly looked forward to a meeting with the brutal savage murderers of their fellow citizens . Such were the conditions when I arrived at headquarters ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_17:q1",
+    "question": "What does Mrs. Bolton want to do to protect her daughter from evil?",
+    "options": {
+      "A": "Send her daughter to travel widely through the world.",
+      "B": "Shut her daughter away from the reach of evil.",
+      "C": "Encourage her daughter to join a convent for papistical observances.",
+      "D": "Have her daughter work for the old banker."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_17:k1",
+        "text": "If there were any words capable of conveying horror to the mind of the old banker , they were convents , priests , and papacy,--of which the lawyer was well aware when speaking thus of his sister ."
+      },
+      {
+        "k_id": "passage_17:k2",
+        "text": "Mrs. Bolton was certainly not addicted to papistical observances , nor was she at all likely to recommend the seclusion of her daughter in a convent . All her religious doctrines were those of the Low Church . But she had a tendency to arrive at similar results by other means . She was so afraid of the world , the flesh , and the devil , that she would fain shut up her child so as to keep her from the reach of all evil ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_17:q2",
+    "question": "What is stated about Mrs. Bolton's religion and her attitude toward convent seclusion?",
+    "options": {
+      "A": "She was devoted to papistical observances and favored sending her daughter to a convent.",
+      "B": "She followed Low Church doctrines and was not likely to recommend convent seclusion for her daughter.",
+      "C": "She had no religious beliefs and wanted her daughter to live freely in the world.",
+      "D": "She opposed all religion because of the lawyer's advice."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_17:k1",
+        "text": "If there were any words capable of conveying horror to the mind of the old banker , they were convents , priests , and papacy,--of which the lawyer was well aware when speaking thus of his sister ."
+      },
+      {
+        "k_id": "passage_17:k2",
+        "text": "Mrs. Bolton was certainly not addicted to papistical observances , nor was she at all likely to recommend the seclusion of her daughter in a convent . All her religious doctrines were those of the Low Church . But she had a tendency to arrive at similar results by other means . She was so afraid of the world , the flesh , and the devil , that she would fain shut up her child so as to keep her from the reach of all evil ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_18:q1",
+    "question": "Where did Sally go during her summer vacation?",
+    "options": {
+      "A": "Summer camp.",
+      "B": "A shopping mall.",
+      "C": "A full-time job.",
+      "D": "A different country by herself."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_18:k1",
+        "text": "Sally had a very exciting summer vacation . She went to summer camp for the first time . She made friends with a girl named Tina . They shared a bunk bed in their cabin . Sally 's favorite activity was walking in the woods because she enjoyed nature . Tina liked arts and crafts . Together , they made some art using leaves they found in the woods ."
+      },
+      {
+        "k_id": "passage_18:k2",
+        "text": "Even after she fell in the water , Sally still enjoyed canoeing . She was sad when the camp was over , but promised to keep in touch with her new friend . Sally went to the beach with her family in the summer as well . She loves the beach . Sally collected shells and mailed some to her friend , Tina , so she could make some arts and crafts with them . Sally liked fishing with her brothers , cooking on the grill with her dad , and swimming in the ocean with her mother . The summer was fun , but Sally was very excited to go back to school . She missed her friends and teachers . She was excited to tell them about her summer vacation ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_18:q2",
+    "question": "What did Sally promise to do when camp was over?",
+    "options": {
+      "A": "She promised to keep in touch with her new friend.",
+      "B": "She promised to return to camp immediately.",
+      "C": "She promised never to go to the beach again.",
+      "D": "She promised to stop talking to Tina."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_18:k2",
+        "text": "Even after she fell in the water , Sally still enjoyed canoeing . She was sad when the camp was over , but promised to keep in touch with her new friend . Sally went to the beach with her family in the summer as well . She loves the beach . Sally collected shells and mailed some to her friend , Tina , so she could make some arts and crafts with them . Sally liked fishing with her brothers , cooking on the grill with her dad , and swimming in the ocean with her mother . The summer was fun , but Sally was very excited to go back to school . She missed her friends and teachers . She was excited to tell them about her summer vacation ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_19:q1",
+    "question": "What does Cowboy do when he is feeling mean?",
+    "options": {
+      "A": "He carries a blanket in his mouth.",
+      "B": "He bites bright red tomatoes.",
+      "C": "He hides and jumps out to bite and scratch the little kids' feet.",
+      "D": "He sleeps quietly all day."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_19:k3",
+        "text": "When Cowboy was hungry he liked to bite bright red tomatoes and suck out all the juice and seeds . And when Cowboy was feeling mean he liked to hide . Cowboy would hide , curled up tight in a ball under a blanket or behind a corner and wait for one of the little kids to pass by . When they did pass by Cowboy would jump at their feet and try to bite and scratch them . He did not know that what he was doing was not very nice . Cowboy was only a cat . A great big cat that did not know any better ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_19:q2",
+    "question": "How does Cowboy behave when he is happy, hungry, and feeling mean?",
+    "options": {
+      "A": "When happy he sleeps, when hungry he hides, and when mean he eats tomatoes.",
+      "B": "When happy he carries a blanket or soft toy, when hungry he bites tomatoes and sucks out the juice and seeds, and when mean he hides and attacks passing kids' feet.",
+      "C": "When happy he bites children, when hungry he plays with toys, and when mean he drinks milk.",
+      "D": "Cowboy behaves the same way in every mood."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_19:k2",
+        "text": "And Cowboy was not a very nice cat . Cowboy liked to bite and chew and scratch a great many things . When Cowboy was happy , which was not very often , Cowboy liked to bite in to a blanket or soft toy and carry it around in his mouth ."
+      },
+      {
+        "k_id": "passage_19:k3",
+        "text": "When Cowboy was hungry he liked to bite bright red tomatoes and suck out all the juice and seeds . And when Cowboy was feeling mean he liked to hide . Cowboy would hide , curled up tight in a ball under a blanket or behind a corner and wait for one of the little kids to pass by . When they did pass by Cowboy would jump at their feet and try to bite and scratch them . He did not know that what he was doing was not very nice . Cowboy was only a cat . A great big cat that did not know any better ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_20:q1",
+    "question": "How many friends showed up on the day of Susan's party?",
+    "options": {
+      "A": "Five friends.",
+      "B": "Four friends.",
+      "C": "Three friends.",
+      "D": "No friends."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_20:k3",
+        "text": "Susan was a little sad . On the day of the party , all five friends showed up ."
+      },
+      {
+        "k_id": "passage_20:k4",
+        "text": "Each friend had a present for Susan . Susan was happy and sent each friend a thank you card the next week ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_20:q2",
+    "question": "Which friend could go to Susan's party for sure?",
+    "options": {
+      "A": "The first friend.",
+      "B": "The third friend.",
+      "C": "The fourth friend.",
+      "D": "The fifth friend."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_20:k2",
+        "text": "Her first friend could not go to the party because she was sick . Her second friend was going out of town . Her third friend was not so sure if her parents would let her . The fourth friend said maybe . The fifth friend could go to the party for sure ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_21:q1",
+    "question": "What did the Romans build across the waist of Scotland after driving the Picts north?",
+    "options": {
+      "A": "Hadrian's Wall",
+      "B": "Antonine's Wall",
+      "C": "Arthur's Seat",
+      "D": "Din Eidyn"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_21:k3",
+        "text": "Romans and Britons The Romans invaded Scotland in a.d . 78–84 , where they met a fierce group called the Picts , whom they drove north . They consolidated their gains by building Antonine 's Wall across the waist of Scotland between the Firth of Forth and the River Clyde in about a.d ."
+      },
+      {
+        "k_id": "passage_21:k4",
+        "text": "Roman legions encountered the strongholds of the Castle Rock and Arthur 's Seat , held by a tribe of ancient Britons known as the Votadini . Little is recorded about this group , but they were probably the ancestors of the Gododdin , whose feats are told in a seventh - century Old Welsh manuscript . The capital of the Gododdin was Din Eidyn ( the \\\" Fort of Eidyn , \\\" almost certainly the Castle Rock ) , whose name lives on in the Edin- of Edinburgh ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_21:q2",
+    "question": "What connection is stated among Din Eidyn, the Gododdin, and modern Edinburgh?",
+    "options": {
+      "A": "Din Eidyn was the Gododdin capital, likely on Castle Rock, and its name survives in the Edin- of Edinburgh.",
+      "B": "Din Eidyn was a Roman fort whose name disappeared completely.",
+      "C": "Din Eidyn was founded by Malcolm II and renamed Edinburgh later.",
+      "D": "Din Eidyn was unrelated to Edinburgh."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_21:k3",
+        "text": "Romans and Britons The Romans invaded Scotland in a.d . 78–84 , where they met a fierce group called the Picts , whom they drove north . They consolidated their gains by building Antonine 's Wall across the waist of Scotland between the Firth of Forth and the River Clyde in about a.d ."
+      },
+      {
+        "k_id": "passage_21:k4",
+        "text": "Roman legions encountered the strongholds of the Castle Rock and Arthur 's Seat , held by a tribe of ancient Britons known as the Votadini . Little is recorded about this group , but they were probably the ancestors of the Gododdin , whose feats are told in a seventh - century Old Welsh manuscript . The capital of the Gododdin was Din Eidyn ( the \\\" Fort of Eidyn , \\\" almost certainly the Castle Rock ) , whose name lives on in the Edin- of Edinburgh ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_22:q1",
+    "question": "What did Henry VIII do after Mary Stuart was crowned Queen of Scots as a baby?",
+    "options": {
+      "A": "He supported her claim to the English crown.",
+      "B": "He proposed marriage between his son Edward and Mary to unite England and Scotland.",
+      "C": "He invited her to rule from London immediately.",
+      "D": "He declared Scotland independent from England."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_22:k1",
+        "text": "Mary , Queen of Scots : The baby was Mary Stuart , who at the age of nine months was crowned Queen of Scots at the Chapel Royal , Stirling .\nWhen the news reached London , Henry VIII saw his chance to subdue Scotland again and negotiated a marriage between the infant Mary and his son Edward .\nThe Scots refused , and Henry sent an army rampaging through Scotland on a campaign known as the \" Rough Wooing .\n\" The English king ordered his general to \" burn Edinburgh town so there may remain forever a perpetual memory of the vengeance of God lightened upon the Scots .\n\" But more was at stake than simply Scotland 's independence : there was now a religious schism within Britain ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_22:q2",
+    "question": "What is stated about Mary's claim to the English crown and Elizabeth's attitude toward her?",
+    "options": {
+      "A": "Mary had no claim and Elizabeth fully trusted her.",
+      "B": "Mary had a claim through her Tudor blood, and Elizabeth saw her as a threat.",
+      "C": "Mary had already taken the English crown by force.",
+      "D": "Elizabeth wanted Mary to succeed her immediately."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_22:k3",
+        "text": "In 1561 the 18-year - old Mary returned to a Scotland in the grip of the Reformation , as Protestant leaders had taken control of the Scottish parliament and abolished the authority of the pope .\nHer Protestant cousin , Elizabeth Tudor , was on the English throne , but Elizabeth — the \" Virgin Queen \" — had no heir .\nMary was next in line for the English crown , and Elizabeth was suspicious of her intentions .\nThe six years of Mary 's reign were turbulent ones .\nShe clashed early on with Edinburgh 's famous Protestant reformer , John Knox , who held sway in St. Giles but later adopted an uneasy policy of religious tolerance ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_23:q1",
+    "question": "In the Roman foundation legend, what is said about Romulus and Remus?",
+    "options": {
+      "A": "They were twin brothers sired by Mars, abandoned on the Palatine Hill, and suckled by a she-wolf.",
+      "B": "They were Greek kings who jointly ruled Rome from birth.",
+      "C": "They were descendants of Caesar who founded Rome in 753 A.D.",
+      "D": "They were brothers raised in a palace by priests."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_23:k1",
+        "text": "The Romans : Legend says Rome was founded by Romulus , sired with twin brother Remus by Mars of a Vestal Virgin and abandoned on the Palatine Hill to be suckled by a she - wolf ."
+      },
+      {
+        "k_id": "passage_23:k2",
+        "text": "Historians agree with the mythmakers that the site and traditional founding date of 753 b.c . are just about right ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_23:q2",
+    "question": "How is Rome's traditional founding date described?",
+    "options": {
+      "A": "It is traditionally given as 753 BC.",
+      "B": "It is said to be 476 AD.",
+      "C": "It is unknown and never estimated.",
+      "D": "It is tied to the fall of the Roman Empire."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_23:k1",
+        "text": "The Romans : Legend says Rome was founded by Romulus , sired with twin brother Remus by Mars of a Vestal Virgin and abandoned on the Palatine Hill to be suckled by a she - wolf ."
+      },
+      {
+        "k_id": "passage_23:k2",
+        "text": "Historians agree with the mythmakers that the site and traditional founding date of 753 b.c . are just about right ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_24:q1",
+    "question": "Which event is said to have taken place in 1492 under Ferdinand and Isabella?",
+    "options": {
+      "A": "Charles I assumed the throne in Spain.",
+      "B": "The comuneros revolt broke out in Madrid.",
+      "C": "The final conquest over the Moors and the discovery of the New World.",
+      "D": "The rebels occupied the alcázar after Charles V inherited the imperial title."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_24:k1",
+        "text": "Spain 's Golden Age : Under Ferdinand and Isabella , Spain underwent a dramatic transformation .\nIn 1492 the royal pair presided over the final conquest over the Moors and discovery of the New World , including the great wealth that feat brought to Spain .\nSpain flourished during a Golden Age , a century of Spanish economic and political supremacy in international affairs , accompanied by marvels of art and literature .\nFerdinand and Isabella were consummate Spaniards , committed to the expansion of the crown ."
+      },
+      {
+        "k_id": "passage_24:k2",
+        "text": "By contrast , their grandson , who assumed the throne in 1516 , was born in Flanders in 1500 , and Charles I could barely express himself in Spanish .\nThe first of the Habsburgs , he packed his retinue with Burgundian and Flemish nobles .\nSoon after his arrival in Spain , the young man inherited the title of Holy Roman Emperor , as Charles V. The responsibilities of the crown kept him busy away from the royal residences of Toledo , Segovia , Valladolid , and Madrid .\nWhile the monarch was away on one of his many business trips , his increasingly dissatisfied subjects protested violently .\nA revolt of the comuneros , or townsmen , broke out in a number of Spanish cities , including Madrid .\nThe rebels occupied the alcázar , which had by then been converted to a royal palace .\nThe insurrection was quashed and its leaders executed , but the king got the message .\nHe tried thereafter to pay more attention to his Spanish constituency ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_24:q2",
+    "question": "What happened after the insurrection of the comuneros was quashed?",
+    "options": {
+      "A": "Charles I abandoned Spain permanently.",
+      "B": "The king tried to pay more attention to his Spanish constituency.",
+      "C": "The rebels were rewarded with new powers in Madrid.",
+      "D": "Spain immediately entered its Golden Age for the first time."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_24:k2",
+        "text": "By contrast , their grandson , who assumed the throne in 1516 , was born in Flanders in 1500 , and Charles I could barely express himself in Spanish .\nThe first of the Habsburgs , he packed his retinue with Burgundian and Flemish nobles .\nSoon after his arrival in Spain , the young man inherited the title of Holy Roman Emperor , as Charles V. The responsibilities of the crown kept him busy away from the royal residences of Toledo , Segovia , Valladolid , and Madrid .\nWhile the monarch was away on one of his many business trips , his increasingly dissatisfied subjects protested violently .\nA revolt of the comuneros , or townsmen , broke out in a number of Spanish cities , including Madrid .\nThe rebels occupied the alcázar , which had by then been converted to a royal palace .\nThe insurrection was quashed and its leaders executed , but the king got the message .\nHe tried thereafter to pay more attention to his Spanish constituency ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_25:q1",
+    "question": "When did the rest of Europe begin sun-seeking pilgrimages to Spain according to the passage?",
+    "options": {
+      "A": "In the 1920s",
+      "B": "In the late 1950s",
+      "C": "In 1975",
+      "D": "By the late 1990s"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_25:k2",
+        "text": "There had been a foretaste of elite foreign tourism in the 1920s , but it was the late 1950s when the rest of Europe began sun - seeking pilgrimages to Spain ."
+      },
+      {
+        "k_id": "passage_25:k4",
+        "text": "To the dismay of Franco diehards , the king brilliantly managed the transition to democracy , then stood back to allow it full rein , even intervening during a brief attempt at a military coup ."
+      },
+      {
+        "k_id": "passage_25:k5",
+        "text": "By the late 1990s , a new emphasis on quality and , especially in the Balearics , on safeguarding the environment had finally taken root — too late for many environmentalists , but hopefully still in time to preserve much of the natural beauty and unique character of the Las Islas Baleares ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_25:q2",
+    "question": "Who was enthroned as king when Franco died in 1975?",
+    "options": {
+      "A": "Alfonso XIII",
+      "B": "Charles V",
+      "C": "Juan Carlos I",
+      "D": "Ferdinand"
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_25:k3",
+        "text": "Franco named as his successor the grandson of Alfonso XIII , who was enthroned as King Juan Carlos I when the dictator died in 1975 ."
+      },
+      {
+        "k_id": "passage_25:k4",
+        "text": "To the dismay of Franco diehards , the king brilliantly managed the transition to democracy , then stood back to allow it full rein , even intervening during a brief attempt at a military coup ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_26:q1",
+    "question": "What event causes Chris Rock to start thinking about hair in a new way?",
+    "options": {
+      "A": "A fashion show",
+      "B": "A chance encounter with Oprah",
+      "C": "A hair-styling competition",
+      "D": "An innocent carpool ride that gave him an idea he could not shake"
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_26:k3",
+        "text": "It 's a detour he took after an innocent carpool ride left Rock with an idea he just could n't shake ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_26:q2",
+    "question": "What new role is Chris Rock introduced as in the article?",
+    "options": {
+      "A": "Politician",
+      "B": "Hair expert",
+      "C": "Doctor",
+      "D": "Athlete"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_26:k1",
+        "text": "( OPRAH.com ) -- Chris Rock is an Emmy - winning comedian , devoted husband and loving father --but it 's time to get to know a new side of this funnyman ."
+      },
+      {
+        "k_id": "passage_26:k2",
+        "text": "Meet Chris Rock , hair expert ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_27:q1",
+    "question": "What is stated about the federal raid on Melgen's clinic and the agencies involved?",
+    "options": {
+      "A": "A local police inspection with no federal agencies involved.",
+      "B": "A federal raid involving the FBI, Health and Human Services, and other agencies at Melgen's clinic.",
+      "C": "A tax audit of Menendez's office only.",
+      "D": "A military operation unrelated to health care."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_27:k2",
+        "text": "Both members of the federal Health and Human Services department and the Federal Bureau of Investigation took part in the search , which FBI Special Agent Michael Leverock said was the second at the same Melgen clinic -- the other coming last January ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_27:q2",
+    "question": "What did Tuesday's raid suggest about Melgen's legal troubles?",
+    "options": {
+      "A": "They were far from over.",
+      "B": "They had completely ended.",
+      "C": "They were unrelated to any investigation.",
+      "D": "They had already resulted in a conviction."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_27:k4",
+        "text": "That means no official details as to what authorities were looking for . Even if it has nothing to do with his record as a generous political donor , Tuesday 's raid suggests Melgen 's legal troubles and perhaps their negative impact on Menendez , the senior U.S. senator from New Jersey are far from over . Confessions show sex claims were ' false smears , ' senator says The doctor 's lawyer contended that Tuesday 's search was the government 's way of getting back at Melgen , after he sued over Medicare payments . Even so , Matthew Menchel , the attorney , said that Melgen will continue to work with authorities . \" While we believe that today 's intrusion was in retaliation and there was no legitimate need for the search , the FBI 's actions will not prevent Dr. Melgen from continuing his full cooperation with the government , \" Menchel said . The doctor first came to the attention of many around Washington when The Daily Caller , a conservative website , published a report shortly before the November 2012 election citing several Dominican women who claimed they 'd had sex with Menendez for money . The New Jersey Democrat staunchly denied the accusation . And in March , Dominican police announced three women had been paid to claim -- falsely -- that they had sex with Menendez . While that part of the story died down , the episode raised questions about why and how Menendez admittedly flew to the Dominican Republic three times in 2010 on Melgen 's private plane ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_28:q1",
+    "question": "What did Ralph Mata do with a drug trafficking organization regarding a murder plot and obtaining guns?",
+    "options": {
+      "A": "He helped the organization discuss a murder plot and obtain guns.",
+      "B": "He warned police in time and prevented any weapons purchase.",
+      "C": "He refused to speak with the organization at all.",
+      "D": "He only sold them legal hunting equipment."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_28:k2",
+        "text": "Outside the office , authorities allege that the 45-year - old longtime officer worked with a drug trafficking organization to help plan a murder plot and get guns ."
+      },
+      {
+        "k_id": "passage_28:k4",
+        "text": "In one instance , the complaint alleges , Mata arranged to pay two assassins to kill rival drug dealers . The killers would pose as cops , pulling over their targets before shooting them , according to the complaint ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_28:q2",
+    "question": "What nickname is used to identify Mata in connection with this case?",
+    "options": {
+      "A": "The Miami Enforcer",
+      "B": "The Milk Man",
+      "C": "The Watchful Officer",
+      "D": "The Banana Boss"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_28:k3",
+        "text": "A criminal complaint unsealed in U.S. District Court in New Jersey Tuesday accuses Mata , also known as \\\" The Milk Man , \\\\\" of using his role as a police officer to help the drug trafficking organization in exchange for money and gifts , including a Rolex watch."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_29:q1",
+    "question": "Who told CNN that the Hindu man was hacked to death at Raikia?",
+    "options": {
+      "A": "A journalist from New Delhi.",
+      "B": "Krishan Kumar, Kandhamal's top administrative official.",
+      "C": "A church leader from Raikia.",
+      "D": "An unnamed member of the mob."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_29:k1",
+        "text": "NEW DELHI , India ( CNN ) -- A mob killed a Hindu man in the Indian state of Orissa Thursday as another group attacked a church in another part of the state 's troubled Kandhamal district , authorities said Friday ."
+      },
+      {
+        "k_id": "passage_29:k3",
+        "text": "Krishan Kumar , Kandhamal 's top administrative official , told CNN the Hindu man was hacked to death at Raikia ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_29:q2",
+    "question": "Who is identified as Kandhamal's top administrative official?",
+    "options": {
+      "A": "Krishan Kumar.",
+      "B": "Praveen Kumar.",
+      "C": "Madhukar Gupta.",
+      "D": "The Hindu man killed at Raikia."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_29:k3",
+        "text": "Krishan Kumar , Kandhamal 's top administrative official , told CNN the Hindu man was hacked to death at Raikia ."
+      },
+      {
+        "k_id": "passage_29:k4",
+        "text": "Orissa state , which is dominated by tribal people , borders the Bay of Bengal in east - central India , and Kandhamal is located in the center of the state , which has been racked by Hindu - Christian violence . Praveen Kumar , Kandhamal 's superintendent of police , said an investigation is under way in both incidents , and did not say whether any suspects were being sought . Twenty - three civilians , excluding police , have died in the Hindu - Christian violence in Kandhamal this month , according to the administrator . \\\" Arrests are continuing , \\\" Praveen Kumar said when asked how many people have been held so far in connection with the violence . The latest attacks occurred on a day when India 's federal government called upon the state administration to take \\\" effective , focused and firm measures \\\" to control the conflicts . On Thursday , federal Home Secretary Madhukar Gupta asked the Orissa government to ensure effective deployment of paramilitaries in the state . -- CNN 's Harmeet Shah Singh contributed to this report ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_30:q1",
+    "question": "How is García Márquez described as responding to antibiotics?",
+    "options": {
+      "A": "He is responding well to antibiotics.",
+      "B": "He is not responding to treatment.",
+      "C": "He has already finished treatment.",
+      "D": "He refused antibiotics."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_30:k1",
+        "text": "( CNN ) -- Gabriel García Márquez , widely regarded as one of the most important contemporary Latin American authors , was admitted to a hospital in Mexico earlier this week , according to the Ministry of Health . The Nobel Prize recipient , known as \" Gabo , \" had infections in his lungs and his urinary tract .\nHe was suffering from dehydration , the ministry said ."
+      },
+      {
+        "k_id": "passage_30:k2",
+        "text": "García Márquez , 87 , is responding well to antibiotics , but his release date is still to be determined ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_30:q2",
+    "question": "What is explicitly stated about García Márquez's age and his hospital admission in Mexico earlier that week?",
+    "options": {
+      "A": "He was 87 and had been admitted to a hospital in Mexico earlier that week.",
+      "B": "He was 67 and remained in Colombia.",
+      "C": "His age was not given and he was admitted months earlier.",
+      "D": "He was 97 and immediately discharged before any treatment."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_30:k1",
+        "text": "( CNN ) -- Gabriel García Márquez , widely regarded as one of the most important contemporary Latin American authors , was admitted to a hospital in Mexico earlier this week , according to the Ministry of Health . The Nobel Prize recipient , known as \" Gabo , \" had infections in his lungs and his urinary tract .\nHe was suffering from dehydration , the ministry said ."
+      },
+      {
+        "k_id": "passage_30:k2",
+        "text": "García Márquez , 87 , is responding well to antibiotics , but his release date is still to be determined ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_31:q1",
+    "question": "How many trips had Dennis Rodman made to North Korea in less than 12 months?",
+    "options": {
+      "A": "One trip.",
+      "B": "Two trips.",
+      "C": "Four trips.",
+      "D": "No trips."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_31:k2",
+        "text": "It 's his fourth trip in less than 12 months ."
+      },
+      {
+        "k_id": "passage_31:k3",
+        "text": "On Tuesday , an angry Rodman defended his visit in a CNN interview straight from Pyongyang , at one point saying to \" New Day \" anchor Chris Cuomo , \" I do n't give a rat 's ass what the hell you think ... \" in response to question about Kenneth Bae , an American detained in North Korea ."
+      },
+      {
+        "k_id": "passage_31:k4",
+        "text": "Rodman himself seems to be thriving on finding a strange smidgen of relevance through his visits to North Korea ( and perhaps a Paddy Power paycheck ) . Though often described as quite shy , he has always enjoyed challenging the values of Middle America . North Korea is providing him a new avenue to be in the spotlight ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_31:q2",
+    "question": "How does the passage describe the U.S. State Department's response to the timing of Rodman's trip?",
+    "options": {
+      "A": "It praised the timing.",
+      "B": "It ignored the timing completely.",
+      "C": "It criticized the timing.",
+      "D": "It arranged the trip itself."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_31:k4",
+        "text": "Rodman himself seems to be thriving on finding a strange smidgen of relevance through his visits to North Korea ( and perhaps a Paddy Power paycheck ) . Though often described as quite shy , he has always enjoyed challenging the values of Middle America . North Korea is providing him a new avenue to be in the spotlight ."
+      },
+      {
+        "k_id": "passage_31:k5",
+        "text": "The most passive player in this tragicomedy is Rodman 's home country , the United States . The U.S. State Department has deployed the rhetorical equivalent of an embarrassed teenager whose dad has shown up to dance at his prom . Last winter , the State Department criticized Rodman 's timing as it followed a nuclear test and rocket launch ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_32:q1",
+    "question": "How many Oscar nominations does the passage say Mike Leigh received?",
+    "options": {
+      "A": "Five.",
+      "B": "Three.",
+      "C": "One.",
+      "D": "None."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_32:k3",
+        "text": "In that time , he has been nominated for five Oscars , as well as winning the Best Director award at Cannes Film Festival for \" Naked \" in 1993 , the Palme d'Or there for \" Secrets & Lies \" in 1996 and the Leono d'Oro at Venice Film Festival in 2004 for \" Vera Drake . \""
+      }
+    ]
+  },
+  {
+    "q_id": "passage_32:q2",
+    "question": "How does Mike Leigh describe the relationship among writing, actors, and shooting in his filmmaking process?",
+    "options": {
+      "A": "He believes screenwriting should be conventional and separate from directing.",
+      "B": "He thinks industry politics push screenwriters to avoid conventional approaches.",
+      "C": "He describes a process where writing, actors, and shooting are all combined together.",
+      "D": "He believes screenwriting is always a painful solitary experience."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_32:k5",
+        "text": "Mike Leigh : I am a filmmaker who is both a writer and director and I have this way of making films where the writing and the actors and the shooting is all combined together ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_33:q1",
+    "question": "How many captives remained inside the Caterpillar building after one hostage was released?",
+    "options": {
+      "A": "One captive.",
+      "B": "Two captives.",
+      "C": "Four captives.",
+      "D": "No captives."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_33:k3",
+        "text": "The latest incident started Tuesday morning at the office of the construction equipment company in the southeastern city of Grenoble . The workers were angry that Caterpillar had proposed cutting more than 700 jobs and would not negotiate , said Nicolas Benoit , a spokesman for the workers ' union . They did not want to harm the Caterpillar executives , Benoit told CNN . One hostage was released Tuesday evening leaving workers with four captives inside the Caterpillar building . The released man was a human resources director identified only as Mr. Petit , because he has heart problems , union representative Bernard Patrick told CNN . Petit had a heart attack a few weeks ago , Patrick said . The four others still being held are Nicolas Polutnik , the head of operations ; two other executives ; and Petit 's personal assistant , he said . About 500 employees were also outside the building protesting ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_33:q2",
+    "question": "Before the latest hostage situation in Grenoble, what broader pattern of labor unrest in France does the passage explicitly identify?",
+    "options": {
+      "A": "No similar incidents had happened before.",
+      "B": "There had been a series of similar incidents in France during disputes over layoffs and closures.",
+      "C": "Only one unrelated incident had occurred in Germany.",
+      "D": "All previous incidents happened after the Grenoble event."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_33:k1",
+        "text": "Paris , France ( CNN ) -- Hundreds of French workers , angry about proposed layoffs at a Caterpillar factory , were holding executives of the company hostage Tuesday , a spokesman for the workers said . Caterpillar 's French staff say they are angry about a lack of negotiations over layoffs . It is at least the third time this month that French workers threatened with cutbacks have blockaded managers in their offices to demand negotiations ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_34:q1",
+    "question": "According to the museum announcement made the day after Gurlitt's death, whom had he designated as his unrestricted and unfettered sole heir?",
+    "options": {
+      "A": "The German government.",
+      "B": "The Museum of Fine Arts Bern.",
+      "C": "A private art dealer.",
+      "D": "His family."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_34:k2",
+        "text": "One day after Gurlitt 's death at the age of 81 , the Museum of Fine Arts Bern announced that Gurlitt had named it \" his unrestricted and unfettered sole heir . \""
+      },
+      {
+        "k_id": "passage_34:k4",
+        "text": "Gurlitt grabbed the attention of the art world when German prosecutors seized more than 1,200 paintings from his Munich apartment in 2012 , including works by Picasso and Matisse ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_34:q2",
+    "question": "What major action by German prosecutors in 2012 first brought Gurlitt intense attention from the art world, according to the passage?",
+    "options": {
+      "A": "German prosecutors seized more than 1,200 paintings.",
+      "B": "He donated all of his paintings to the museum.",
+      "C": "He sold the collection privately.",
+      "D": "The paintings were destroyed in a fire."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_34:k2",
+        "text": "One day after Gurlitt 's death at the age of 81 , the Museum of Fine Arts Bern announced that Gurlitt had named it \" his unrestricted and unfettered sole heir . \""
+      },
+      {
+        "k_id": "passage_34:k4",
+        "text": "Gurlitt grabbed the attention of the art world when German prosecutors seized more than 1,200 paintings from his Munich apartment in 2012 , including works by Picasso and Matisse ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_35:q1",
+    "question": "Where was Air New Zealand's 'Safety in Paradise' video filmed?",
+    "options": {
+      "A": "The Cook Islands.",
+      "B": "New York.",
+      "C": "London.",
+      "D": "Sydney."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_35:k4",
+        "text": "The \" Safety in Paradise \" video , which rolls out on Air New Zealand flights at the end of February , is beautifully shot and certainly cheerful and fun . It was filmed in the Cook Islands -- home to several stunning beaches -- and coincides with the 50th anniversary of Sports Illustrated 's Swimsuit franchise ."
+      },
+      {
+        "k_id": "passage_35:k5",
+        "text": "Earlier videos have been witty , clever and quirky but the paradise video combines a far less subtle use of eye - catching material -- using four of the planet 's most beautiful , and scantily clad women , to deliver information to passengers . The models include Ariel Meredith , Chrissy Teigen , Hannah Davis and Jessica Gomes . Christie Brinkley makes a cameo ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_35:q2",
+    "question": "According to the description of earlier Air New Zealand safety videos, which types of recognizable figures or themes had previously been featured before the 'Safety in Paradise' version?",
+    "options": {
+      "A": "Hobbits, Bear Grylls, and the All Blacks rugby team.",
+      "B": "Only technical flight diagrams.",
+      "C": "No specific themes or people are mentioned.",
+      "D": "Only politicians and news anchors."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_35:k2",
+        "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_36:q1",
+    "question": "According to the report on the Toronto stage collapse, at what approximate time did the structure come down relative to the scheduled arrival of concert spectators?",
+    "options": {
+      "A": "Around 4 p.m.",
+      "B": "After the concert had started.",
+      "C": "At midnight.",
+      "D": "Early in the morning."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_36:k2",
+        "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead ."
+      },
+      {
+        "k_id": "passage_36:k1",
+        "text": "Crew members ran for their lives when overhanging metalwork crashed onto a stage in a Toronto park Saturday afternoon , pinning and killing one man , authorities said ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_36:q2",
+    "question": "When firefighters reached the scene of the Toronto stage collapse, what did they discover beneath the damaged structure?",
+    "options": {
+      "A": "One man trapped under the structure.",
+      "B": "No one was trapped.",
+      "C": "A fire spreading across the stage.",
+      "D": "Only damaged equipment."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_36:k4",
+        "text": "Firefighters arrived to find one man \\\" trapped under the structure , \\\" said Toronto fire Platoon Chief Tony Bellavance ."
+      },
+      {
+        "k_id": "passage_36:k5",
+        "text": "The victim -- who has not been identified , amid efforts to contact his next of kin -- was pronounced dead at the scene ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_37:q1",
+    "question": "What specific role does gravity play with respect to the Moon, according to the explanatory passage?",
+    "options": {
+      "A": "It pushes the Moon away from space.",
+      "B": "It keeps the Moon from flying off into space.",
+      "C": "It makes the Moon invisible.",
+      "D": "It affects the Moon only when touching it."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_37:k4",
+        "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_37:q2",
+    "question": "How does the passage characterize both the reach of gravity and the way its force changes as the distance between objects increases?",
+    "options": {
+      "A": "Gravity acts only when objects touch, and its force stays the same at all distances.",
+      "B": "Gravity can act over very large distances, but the force becomes weaker as objects get farther apart.",
+      "C": "Gravity acts only inside the atmosphere and becomes stronger with distance.",
+      "D": "Gravity cannot affect planets or moons."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_37:k4",
+        "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_38:q1",
+    "question": "Based on the evidence provided, what kind of information do fossils reveal about ancient climates and environmental conditions?",
+    "options": {
+      "A": "They can indicate whether past climates were warm or cold.",
+      "B": "They only show the exact colors of extinct organisms.",
+      "C": "They provide no information about environments.",
+      "D": "They prove that all ancient climates were the same."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_38:k3",
+        "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time ."
+      },
+      {
+        "k_id": "passage_38:k4",
+        "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_38:q2",
+    "question": "What can fossils tell us about whether ancient organisms lived on land or in marine environments?",
+    "options": {
+      "A": "They cannot tell us anything about where organisms lived.",
+      "B": "They only show that life existed in the past.",
+      "C": "They can indicate whether organisms lived on land or in the sea and whether the water was shallow or deep.",
+      "D": "They only describe the size of ancient organisms."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_38:k4",
+        "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_39:q1",
+    "question": "What causes a change in motion, and what determines how much an object's motion changes?",
+    "options": {
+      "A": "A change in motion happens without force, and only color determines the amount of change.",
+      "B": "A change in motion is caused by a force, and the amount of change depends on the force's strength and the object's mass.",
+      "C": "Only mass causes a change in motion, and force is irrelevant.",
+      "D": "Motion can change only when an object is already moving very fast."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_39:k1",
+        "text": "What causes a change in motion ? The application of a force . Any time an object changes motion , a force has been applied ."
+      },
+      {
+        "k_id": "passage_39:k5",
+        "text": "How much an objects motion changes when a force is applied depends on two things . It depends on the strength of the force . It also depends on the objects mass . Think about some simple tasks you may regularly do . You may pick up a baseball . This requires only a very small force ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_39:q2",
+    "question": "Which situation is described as requiring a force to start motion and depending on force strength and mass for the amount of motion change?",
+    "options": {
+      "A": "A moving ball cannot change direction.",
+      "B": "A ball at rest will start moving without any force if it is light enough.",
+      "C": "Pushing a ball at rest to start moving requires a force, and the amount of motion change depends on the force's strength and the ball's mass.",
+      "D": "The force needed to change motion is always the same regardless of mass."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_39:k2",
+        "text": "In what ways can this happen ? Force can cause an object at rest to start moving . Forces can cause objects to speed up or slow down ."
+      },
+      {
+        "k_id": "passage_39:k5",
+        "text": "How much an objects motion changes when a force is applied depends on two things . It depends on the strength of the force . It also depends on the objects mass . Think about some simple tasks you may regularly do . You may pick up a baseball . This requires only a very small force ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_40:q1",
+    "question": "What do fossils indicate about how life on Earth has changed over time?",
+    "options": {
+      "A": "Life on Earth has remained exactly the same.",
+      "B": "Fossils show that life on Earth has changed over time.",
+      "C": "Fossils only describe modern organisms.",
+      "D": "Fossils prove all organisms lived at the same time."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_40:k3",
+        "text": "Fossils provide evidence about life on Earth . They tell us that life on Earth has changed over time . Fossils in younger rocks look like animals and plants that are living today . Fossils in older rocks are less like living organisms ."
+      },
+      {
+        "k_id": "passage_40:k4",
+        "text": "Fossils can tell us about where the organism lived . Was it land or marine ? Fossils can even tell us if the water was shallow or deep . Fossils can even provide clues to ancient climates ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_40:q2",
+    "question": "How are fossils in younger rocks compared with fossils in older rocks?",
+    "options": {
+      "A": "Fossils cannot tell us where organisms lived.",
+      "B": "Fossils in older rocks look exactly like living organisms.",
+      "C": "Fossils can tell us about ancient climates but not about where organisms lived.",
+      "D": "Fossils in younger rocks look like living organisms today, while fossils in older rocks are less similar to living organisms."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_40:k3",
+        "text": "Fossils provide evidence about life on Earth . They tell us that life on Earth has changed over time . Fossils in younger rocks look like animals and plants that are living today . Fossils in older rocks are less like living organisms ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_41:q1",
+    "question": "What is abrasion in the context of weathering?",
+    "options": {
+      "A": "It occurs only due to wind.",
+      "B": "It is a form of chemical weathering.",
+      "C": "It is a form of mechanical weathering in which one rock bumps against another.",
+      "D": "It changes the rock into another type of rock."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_41:k1",
+        "text": "Abrasion is another type of weathering . Like ice wedging , it is a form of mechanical weathering . Like ice wedging , abrasion does not change the rock into another type of rock . With abrasion , one rock or piece of sediment bumps against another rock ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_41:q2",
+    "question": "How is abrasion linked to mechanical weathering and to strong winds carrying sediment?",
+    "options": {
+      "A": "Abrasion changes rock into a different type of rock, and wind has no role.",
+      "B": "Abrasion is a form of mechanical weathering in which one rock bumps against another, and strong winds can cause abrasion by throwing sediment against rocks.",
+      "C": "Gravity is the only force moving rocks.",
+      "D": "Abrasion occurs only due to water movement."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_41:k1",
+        "text": "Abrasion is another type of weathering . Like ice wedging , it is a form of mechanical weathering . Like ice wedging , abrasion does not change the rock into another type of rock . With abrasion , one rock or piece of sediment bumps against another rock ."
+      },
+      {
+        "k_id": "passage_41:k3",
+        "text": "As they collide , they begin to chip away at each other . Angular rocks become more rounded with each collision . Strong winds cause abrasion . The wind carries sediment . This sediment is thrown against other rocky surfaces by the wind . It is like sand - blasting a rock ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_42:q1",
+    "question": "Which heat-transfer process involves particle movement within a fluid and forms convection currents?",
+    "options": {
+      "A": "Thermal insulators are poor conductors of heat.",
+      "B": "Convection transfers energy within a fluid via particles moving from warmer to cooler areas and involves convection currents.",
+      "C": "Radiation transfers energy by waves through empty space.",
+      "D": "Conduction transfers energy through touching objects."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_42:k4",
+        "text": "Convection is the transfer of thermal energy . This occurs as particles move within a fluid . The fluid may be a liquid or a gas . The particles within the fluid transfer energy by moving from warmer to cooler areas . They move in loops . These loops are called convection currents ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_42:q2",
+    "question": "How are convection and convection currents described?",
+    "options": {
+      "A": "Convection is thermal energy transfer in a fluid as particles move from warmer to cooler areas in loops called convection currents.",
+      "B": "Convection is heat transfer only in solids by direct contact.",
+      "C": "Convection is energy transfer by light through empty space only.",
+      "D": "Convection happens only when particles stop moving."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_42:k4",
+        "text": "Convection is the transfer of thermal energy . This occurs as particles move within a fluid . The fluid may be a liquid or a gas . The particles within the fluid transfer energy by moving from warmer to cooler areas . They move in loops . These loops are called convection currents ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_43:q1",
+    "question": "If you wave with your right hand in front of a mirror, what hand does the reflection wave with, and where does the reflected person appear to stand?",
+    "options": {
+      "A": "Left hand; on the same side as you.",
+      "B": "Right hand; on the same side as you.",
+      "C": "Right hand; on the opposite side of the mirror.",
+      "D": "Left hand; on the opposite side of the mirror."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_43:k1",
+        "text": "You have seen your own reflection in a mirror . The person looking back at you looks just like you . Where does that reflected person appear to be standing ? Yes , they appear to be on the other side of the mirror . That is really strange to think about , but very cool ."
+      },
+      {
+        "k_id": "passage_43:k2",
+        "text": "Have you ever waved at your reflection in a mirror ? The reflected image will wave back at you . Here is something to try next time you stand in front of a mirror . Wave to your reflection with your right hand . What hand do you think the reflection will wave back with ? The same hand ? A different hand ? You will notice something interesting . The reflection waves back with the hand on the same side as you , but it is their left hand . The image in a reflection is reversed . This is just like the image of the sign above . Light rays strike flat shiny surfaces and are reflected . The reflections are reversed ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_43:q2",
+    "question": "What is stated about a mirror reflection and the hand that waves in the reflection?",
+    "options": {
+      "A": "The reflected person appears on the other side of the mirror, and when you wave your right hand the reflection appears to wave its left hand because the image is reversed.",
+      "B": "The reflected person stands on your side of the mirror and waves the same right hand.",
+      "C": "The reflection does not reverse images and cannot appear to wave back.",
+      "D": "The reflection appears behind you rather than in the mirror."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_43:k1",
+        "text": "You have seen your own reflection in a mirror . The person looking back at you looks just like you . Where does that reflected person appear to be standing ? Yes , they appear to be on the other side of the mirror . That is really strange to think about , but very cool ."
+      },
+      {
+        "k_id": "passage_43:k2",
+        "text": "Have you ever waved at your reflection in a mirror ? The reflected image will wave back at you . Here is something to try next time you stand in front of a mirror . Wave to your reflection with your right hand . What hand do you think the reflection will wave back with ? The same hand ? A different hand ? You will notice something interesting . The reflection waves back with the hand on the same side as you , but it is their left hand . The image in a reflection is reversed . This is just like the image of the sign above . Light rays strike flat shiny surfaces and are reflected . The reflections are reversed ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_44:q1",
+    "question": "How is the energy of leaves described when they are attached to a tree and when they are falling?",
+    "options": {
+      "A": "Attached leaves have no energy, but falling leaves have potential energy only.",
+      "B": "Attached leaves have stored energy called potential energy, and falling leaves have kinetic energy.",
+      "C": "Attached leaves have kinetic energy, and falling leaves have no energy.",
+      "D": "Both attached and falling leaves are said to have no energy."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_44:k3",
+        "text": "When the leaves are attached they are not in motion , so how can they have energy ?\nInstead of kinetic energy , they have stored energy .\nThis stored energy is called potential energy ."
+      },
+      {
+        "k_id": "passage_44:k2",
+        "text": "As the leaves are falling , they have kinetic energy .\nWhile they are still attached to the trees they also have energy ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_44:q2",
+    "question": "Why do leaves on trees have potential energy?",
+    "options": {
+      "A": "Because they are moving rapidly through the air.",
+      "B": "Because of their position; they could fall due to the pull of gravity.",
+      "C": "Because wind gives them chemical energy.",
+      "D": "Because police measured their speed."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_44:k4",
+        "text": "An object has potential energy because of its position .\nFor example , leaves on trees have potential energy because they could fall .\nThey fall because of the pull of gravity ."
+      },
+      {
+        "k_id": "passage_44:k3",
+        "text": "When the leaves are attached they are not in motion , so how can they have energy ?\nInstead of kinetic energy , they have stored energy .\nThis stored energy is called potential energy ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_45:q1",
+    "question": "To calculate speed, what two quantities does the passage explicitly say you must know about the motion being measured?",
+    "options": {
+      "A": "How far something travels and how long it takes to travel that far.",
+      "B": "Only the color and shape of the object.",
+      "C": "Only the weight of the object.",
+      "D": "The temperature and air pressure."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_45:k3",
+        "text": "To determine speed you must know two things . First , you must know how far something travels . Second , you need to know how long it takes to travel that far ."
+      },
+      {
+        "k_id": "passage_45:k4",
+        "text": "Speed can be calculated using this formula : speed = distance time A familiar example is the speed of a car ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_45:q2",
+    "question": "When the passage gives the familiar example of a car, in what unit does it say speed is usually expressed in the United States?",
+    "options": {
+      "A": "Miles per hour.",
+      "B": "Kilometers per hour.",
+      "C": "Meters per second only.",
+      "D": "Feet per minute."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_45:k4",
+        "text": "Speed can be calculated using this formula : speed = distance time A familiar example is the speed of a car ."
+      },
+      {
+        "k_id": "passage_45:k5",
+        "text": "In the U.S. , this is usually expressed in miles per hour ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_46:q1",
+    "question": "Which examples are given in the passage to illustrate renewable resources, and what does it specifically say about how one of them can be replaced after use?",
+    "options": {
+      "A": "Timber and sunlight are given as renewable resources, and new trees can be planted to replace cut timber.",
+      "B": "Coal and oil are given as renewable resources, and they regrow naturally in one year.",
+      "C": "Only water is listed as renewable, and replacement is impossible.",
+      "D": "Sunlight is nonrenewable, but timber is not discussed."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_46:k1",
+        "text": "Renewable resources can be renewed as they are used .\nAn example is timber , which comes from trees .\nNew trees can be planted to replace those that are cut down ."
+      },
+      {
+        "k_id": "passage_46:k2",
+        "text": "Sunlight is a renewable resource .\nIt seems we will never run out of that !"
+      }
+    ]
+  },
+  {
+    "q_id": "passage_46:q2",
+    "question": "What can happen when water is polluted and renewable resources are overused?",
+    "options": {
+      "A": "Polluting water can make it unusable, and overused renewable resources may not be able to recover.",
+      "B": "Polluting water has no effect on its use, and overused renewables always recover immediately.",
+      "C": "Only timber is affected by pollution.",
+      "D": "Fish populations are unaffected by pollution and overfishing."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_46:k4",
+        "text": "Water is one example .\nIf we pollute a water source it may not be usable for drinking , bathing , or any other type of use .\nWe can also overuse resources that should be renewable .\nIn this case , the resources may not be able to recover .\nFor example , fish are renewable resources .\nThat s because they can reproduce and make more fish .\nBut water pollution and overfishing can cause them to die out if their population becomes too low .\nFigure 2.16 shows another example ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_47:q1",
+    "question": "What does universal gravitation mean in the passage?",
+    "options": {
+      "A": "Only planets are affected by gravity.",
+      "B": "Only objects on Earth are affected by gravity.",
+      "C": "All objects are affected by gravity in the same way.",
+      "D": "Gravity is not a universal law."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_47:k1",
+        "text": "Newton was the first one to suggest that gravity is universal . That s why his law of gravity is called the law of universal gravitation ."
+      },
+      {
+        "k_id": "passage_47:k2",
+        "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_47:q2",
+    "question": "According to the passage, how does gravity act between Earth, you, and other masses?",
+    "options": {
+      "A": "Only Earth exerts gravity; you exert none in return.",
+      "B": "Earth exerts a pull on you, you exert a pull on Earth, and gravity exists between you and every mass around you.",
+      "C": "Gravity exists only between planets, not nearby objects.",
+      "D": "Gravity works only when objects are touching."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_47:k3",
+        "text": "Universal gravitation also means that while Earth exerts a pull on you , you exert a pull on Earth . In fact , there is gravity between you and every mass around you ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_48:q1",
+    "question": "How are the mixed-up LEGO pieces classified, and what kind of change would melting them together cause?",
+    "options": {
+      "A": "The mixed-up LEGO pieces form a mixture and the mixing is a physical change; melting them together would be a chemical change.",
+      "B": "The mixed-up LEGO pieces form a solution and the mixing is a chemical change; melting them together would be a physical change.",
+      "C": "The mixed-up LEGO pieces are not a mixture, and melting them together would still let you sort them back into order easily.",
+      "D": "The mixed-up LEGO pieces form a mixture and the mixing is a chemical change; melting them together would also be a physical change."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_48:k1",
+        "text": "Oh no !\nYour younger sister just mixed up all of your LEGO parts .\nNow you have to put them all back into the original categories .\nHow will you do this ?\nYou sort them by size and shape until they are each back into their specific place in the tray .\nWhat do you think you could have called the mess your younger sister created ?\nThat s right , it is a mixture ."
+      },
+      {
+        "k_id": "passage_48:k2",
+        "text": "Fortunately , it was a physical change and she just made a simple mixture .\nYou are able to separate them back into order .\nIts a good thing she did not toss them into the fireplace .\nThat would have caused a chemical change as they all melted together .\nIf your LEGOs were melted , you would be out of luck for building that next big project ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_48:q2",
+    "question": "What kind of change does the passage say melting the LEGO pieces together would cause?",
+    "options": {
+      "A": "A physical change.",
+      "B": "A chemical change.",
+      "C": "No change at all.",
+      "D": "A reversible sorting change."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_48:k1",
+        "text": "Oh no !\nYour younger sister just mixed up all of your LEGO parts .\nNow you have to put them all back into the original categories .\nHow will you do this ?\nYou sort them by size and shape until they are each back into their specific place in the tray .\nWhat do you think you could have called the mess your younger sister created ?\nThat s right , it is a mixture ."
+      },
+      {
+        "k_id": "passage_48:k2",
+        "text": "Fortunately , it was a physical change and she just made a simple mixture .\nYou are able to separate them back into order .\nIts a good thing she did not toss them into the fireplace .\nThat would have caused a chemical change as they all melted together .\nIf your LEGOs were melted , you would be out of luck for building that next big project ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_49:q1",
+    "question": "What happens in the Northern Hemisphere on June 21 according to the passage?",
+    "options": {
+      "A": "It is the longest day and shortest night of the year.",
+      "B": "It is the shortest day of the year.",
+      "C": "Winter begins.",
+      "D": "The North Pole points away from the Sun."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_49:k1",
+        "text": "The Earth is tilted 23 1/2 on its axis .\nThis means that as the Earth rotates , one hemisphere has longer days with shorter nights .\nAt the same time the other hemisphere has shorter days and longer nights ."
+      },
+      {
+        "k_id": "passage_49:k2",
+        "text": "For example , in the Northern hemisphere summer begins on June 21 .\nOn this date , the North Pole is pointed directly toward the Sun .\nThis is the longest day and shortest night of the year in the Northern Hemisphere ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_49:q2",
+    "question": "How does the passage describe the seasons at the equator?",
+    "options": {
+      "A": "They alternate between extreme winter and summer.",
+      "B": "They never change, and average daily temperatures remain the same.",
+      "C": "They are opposite to the Northern Hemisphere.",
+      "D": "They are longer than in both hemispheres."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_49:k3",
+        "text": "As Earth orbits the Sun , the Northern Hemisphere goes from winter to spring , then summer and fall .\nThe Southern Hemisphere does the opposite from summer to fall to winter to spring .\nWhen it is winter in the Northern hemisphere , it is summer in the Southern hemisphere , and vice versa ."
+      },
+      {
+        "k_id": "passage_49:k4",
+        "text": "At the equator , the seasons never change .\nAs a result , the average daily temperatures remain the same .\nThere is no summer and winter as we know them ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_50:q1",
+    "question": "What main structural reform is proposed for concentrating responsibility and legal authority in the United States?",
+    "options": {
+      "A": "The United States should concentrate responsibility and the necessary legal authorities in one entity.",
+      "B": "The United States should divide responsibility across more separate entities with fewer shared authorities.",
+      "C": "The United States should rely mainly on temporary joint teams instead of a single responsible entity.",
+      "D": "The United States should reduce legal authority rather than concentrate it."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_50:k4",
+        "text": "The United States should concentrate responsibility and necessary legal authorities in one entity ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_50:q2",
+    "question": "Which statement explicitly proposes a legislative action about intelligence funding?",
+    "options": {
+      "A": "The specifics of the intelligence appropriation would remain classified , as they are today .",
+      "B": "It is a problem to be resolved in policy guidance and agency management , not in the creation of redundant , overlapping capabilities and authorities in such sensitive work .",
+      "C": "Finally , to combat the secrecy and complexity we have described , the overall amounts of money being appropriated for national intelligence and to its component agencies should no longer be kept secret .",
+      "D": "Congress should pass a separate appropriations act for intelligence , defending the broad allocation of how these tens of billions of dollars have been assigned among the varieties of intelligence work ."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_50:k5",
+        "text": "The post-9/11 Afghanistan precedent of using joint CIA - military teams for covert and clandestine operations was a good one . We believe this proposal to be consistent with it . Each agency would concentrate on its comparative advantages in building capabilities for joint missions . The operation itself would be planned in common . The CIA has a reputation for agility in operations . The military has a reputation for being methodical and cumbersome . We do not know if these stereotypes match current reality ; they may also be one more symptom of the civil - military misunderstandings we described in chapter 4 . It is a problem to be resolved in policy guidance and agency management , not in the creation of redundant , overlapping capabilities and authorities in such sensitive work . The CIA 's experts should be integrated into the military 's training , exercises , and planning . To quote a CIA official now serving in the field:\"One fight , one team . \" Finally , to combat the secrecy and complexity we have described , the overall amounts of money being appropriated for national intelligence and to its component agencies should no longer be kept secret . Congress should pass a separate appropriations act for intelligence , defending the broad allocation of how these tens of billions of dollars have been assigned among the varieties of intelligence work . The specifics of the intelligence appropriation would remain classified , as they are today ."
+      }
+    ]
+  }
+]

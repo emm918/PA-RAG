@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_27:q2",
+  "question": "What does the comparison between using whole IgG antibody versus Fab' or F(ab')2 fragments for binding SIII polysaccharide reveal about the mechanism of ligand-induced CPL changes?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Whole IgG shows decreased conformational changes compared to fragments, suggesting Fc portion stabilizes the structure",
+    "B": "Fab' fragments induce larger CPL changes than whole IgG, indicating Fc portion inhibits conformational changes",
+    "C": "Fragments show decreased conformational changes, implying interactions between Fab and Fc portions are necessary for full changes",
+    "D": "Both fragments and whole IgG produce identical CPL changes, showing Fc portion has no role in structural changes"
+  },
+  "winners": [
+    {
+      "k_id": "passage_27:k2",
+      "text": "When Fab' or F(ab')2 fragments were used instead of the antibody IgG for binding of SIII polysaccharide, the extent of conformational changes was decreased. This suggests interactions between Fab and Fc portions in the IgG molecule and subsequent conformational changes in Fc part upon antigen binding.",
+      "bid": 5.11,
+      "v": 0.8298,
+      "ratio": 6.158106
+    },
+    {
+      "k_id": "passage_27:k4",
+      "text": "Small monovalent ligands, i.e., the tetra-, hexa-, and octasaccharides, were capable of inducing CPL changes in the Fab part of the antibody molecule as well as CPL changes attributed to the Fc portion. A multivalent ligand containing about 16 sugar residues appears to be the minimal antigenic size required for triggering conformational changes attributed to the Fc part, similar to those seen in the interaction with the whole polysaccharide antigen.",
+      "bid": 5.4176,
+      "v": 0.75433,
+      "ratio": 7.18194
+    },
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 4.4883,
+      "v": 0.731623,
+      "ratio": 6.134652
+    },
+    {
+      "k_id": "passage_26:k4",
+      "text": "All homogeneous antibodies studied exhibited fluorescence quenching upon oligosaccharide binding and a blue shift of the emission maximum. This property allowed the determination of the binding constant of one selected antibody to be made.",
+      "bid": 4.8803,
+      "v": 0.533213,
+      "ratio": 9.152669
+    }
+  ],
+  "payments": {
+    "passage_27:k2": 5.11,
+    "passage_27:k4": 5.4176,
+    "passage_26:k5": 4.4883,
+    "passage_26:k4": 4.8803
+  },
+  "total_payment": 19.8961
+}

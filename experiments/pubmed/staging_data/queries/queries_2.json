@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_2:q1",
+    "question": "Based on the experimental results in DS carcinosarcoma-bearing Wistar rats, how do the recovery rates and lethality of BA 1 compare to ifosfamide (IF) when considering their respective dosages and the effect of hyperglycemia?",
+    "options": {
+      "A": "BA 1 at 12% LD50 achieves a 40% recovery rate with negligible lethality without hyperglycemia, and 80% with hyperglycemia, while IF at 47% LD50 achieves 25% recovery with 18% lethality without hyperglycemia, and hyperglycemia does not improve IF's recovery rate.",
+      "B": "BA 1 at 12% LD50 achieves a 25% recovery rate with 18% lethality without hyperglycemia, and hyperglycemia increases it to 40%, while IF at 47% LD50 achieves 40% recovery with negligible lethality without hyperglycemia, and hyperglycemia does not affect IF.",
+      "C": "BA 1 at 47% LD50 achieves a 40% recovery rate with 18% lethality without hyperglycemia, and 80% with hyperglycemia, while IF at 12% LD50 achieves 25% recovery with negligible lethality without hyperglycemia, and hyperglycemia improves IF's recovery rate.",
+      "D": "BA 1 at 12% LD50 achieves a 40% recovery rate with 18% lethality without hyperglycemia, and hyperglycemia reduces it to 25%, while IF at 47% LD50 achieves 80% recovery with negligible lethality without hyperglycemia, and hyperglycemia has no effect on IF."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_2:k2",
+      "passage_2:k3"
+    ]
+  },
+  {
+    "q_id": "passage_2:q2",
+    "question": "What do the findings regarding leucocyte counts and blood pictures suggest about the immunological mechanisms and potential applications of BA 1 compared to standard cancerostatics?",
+    "options": {
+      "A": "BA 1 and IF both show pronounced stimulation of leucocytes, unlike standard cancerostatics which suppress them, and blood pictures combined with plaque tests indicate BA 1's potential for immunity assessment and prophylactic use, supported by numerical values from tumour-free rats.",
+      "B": "BA 1 shows suppression of leucocytes similar to standard cancerostatics, while IF stimulates them, and blood pictures are only useful for IF to assess immunity status, with no implications for prophylactic use of BA 1.",
+      "C": "BA 1 and IF both suppress leucocytes in the post-therapeutic interval like standard cancerostatics, and blood pictures are irrelevant for immunity conclusions, with numerical values suggesting BA 1 is not promising for further research.",
+      "D": "BA 1 stimulates leucocytes while IF suppresses them, contrasting with standard cancerostatics, and blood pictures are solely used for IF to determine recovery rates, with no data on prophylactic potential for BA 1."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_2:k4",
+      "passage_2:k5",
+      "passage_2:k6"
+    ]
+  }
+]

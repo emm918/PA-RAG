@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_44:q2",
+  "question": "What determines the enzymic activity in 50% solvent mixtures with citrate buffers, and what does the high p-nitrophenol liberation in the presence of glucose imply about transphosphorylation?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Activity depends on the pH of the hydro-organic mixture; transphosphorylation is inhibited at low water activity.",
+    "B": "Activity depends on the immobilization method; transphosphorylation is enhanced only in free solution.",
+    "C": "Activity depends on the solvent type only; transphosphorylation is unaffected by water activity.",
+    "D": "Activity depends on the pH of the aqueous buffer component; transphosphorylation is facilitated at low water activity."
+  },
+  "winners": [
+    {
+      "k_id": "passage_44:k6",
+      "text": "The relatively high rates of p-nitrophenol liberation in the presence of glucose even at high organic solvent concentrations suggest that transphosphorylation is facilitated at low water activity.",
+      "bid": 5.1812,
+      "v": 0.833617,
+      "ratio": 6.215289
+    },
+    {
+      "k_id": "passage_44:k3",
+      "text": "The highest enzyme activity was obtained in acetone and acetonitrile mixed with citrate buffer over a wide range of organic solvent concentration.",
+      "bid": 4.6731,
+      "v": 0.655625,
+      "ratio": 7.127725
+    }
+  ],
+  "payments": {
+    "passage_44:k6": 8.9691,
+    "passage_44:k3": 7.054
+  },
+  "total_payment": 16.0231
+}

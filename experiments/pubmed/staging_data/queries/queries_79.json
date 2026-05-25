@@ -1,0 +1,36 @@
+[
+  {
+    "q_id": "passage_79:q1",
+    "question": "Based on the investigation of Hb Rahere, which combination of findings explains why it was detected despite having similar electrophoretic properties to haemoglobin A under certain conditions, and what was the primary cause of the patient's raised haemoglobin concentration?",
+    "options": {
+      "A": "It was detected by whole blood oxygen affinity measurement due to increased oxygen affinity from a substitution affecting DPG binding, and the raised haemoglobin was due to absolute polycythaemia.",
+      "B": "It was detected by electrophoresis at acid pH due to abnormal haem-haem interaction, and the raised haemoglobin was due to a reduction in plasma volume.",
+      "C": "It was detected by whole blood oxygen affinity measurement due to increased oxygen affinity from a substitution affecting DPG binding, and the raised haemoglobin was due to a reduction in plasma volume.",
+      "D": "It was detected by electrophoresis at alkaline pH due to abnormal Bohr effect, and the raised haemoglobin was due to a persistently raised white blood count."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_79:k1",
+      "passage_79:k2",
+      "passage_79:k3",
+      "passage_79:k4"
+    ]
+  },
+  {
+    "q_id": "passage_79:q2",
+    "question": "What are the key functional and diagnostic characteristics of Hb Rahere that differentiate it from normal haemoglobin A, and what broader clinical implication does this case highlight for patients with polycythaemia?",
+    "options": {
+      "A": "Hb Rahere has normal oxygen affinity and abnormal haem-haem interaction, detected by electrophoresis at alkaline pH, highlighting the need for routine blood counts in polycythaemia.",
+      "B": "Hb Rahere has increased oxygen affinity due to a substitution affecting DPG binding but normal haem-haem interaction and Bohr effect, detected by oxygen affinity measurement or acid pH electrophoresis, highlighting the need to measure oxygen affinity in polycythaemia without obvious cause.",
+      "C": "Hb Rahere has decreased oxygen affinity and abnormal Bohr effect, detected by whole blood oxygen affinity, highlighting the need for plasma volume measurement in polycythaemia.",
+      "D": "Hb Rahere has the same mobility as haemoglobin A in all electrophoretic conditions, detected only by raised white blood count, highlighting the need for persistent monitoring in polycythaemia."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_79:k1",
+      "passage_79:k2",
+      "passage_79:k3",
+      "passage_79:k5"
+    ]
+  }
+]

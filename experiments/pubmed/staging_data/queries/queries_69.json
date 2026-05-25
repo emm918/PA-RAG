@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_69:q1",
+    "question": "Based on the investigation of poly(L-glutamic acid), which combination of methods and conditions was used to study the helix to coil transition, and how does the polymer concentration range relate to the observed dependence?",
+    "options": {
+      "A": "Potentiometric titration and circular dichroism in 0.05 M KCl only, with dependence observed from 0.006 to 0.04 monomol/e in 0.005 M KG1.",
+      "B": "Potentiometric titration and circular dichroism in 0.05 and 0.005 M KCl, with dependence observed from 0.006 to 0.04 monomol/e in 0.005 M KG1.",
+      "C": "Only circular dichroism in 0.005 M KCl, with dependence observed from 0.006 to 0.04 monomol/e in 0.05 M KG1.",
+      "D": "Potentiometric titration only in 0.05 M KCl, with dependence observed from 0.006 to 0.04 monomol/e in 0.005 M KG1."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_69:k1",
+      "passage_69:k2"
+    ]
+  },
+  {
+    "q_id": "passage_69:q2",
+    "question": "How can the polymer concentration dependence of the helix to coil transition in poly(L-glutamic acid) be interpreted according to the passage, and what specific theories are involved?",
+    "options": {
+      "A": "It is interpreted by theories of neutral polypeptides only, without considering polymer concentration effects.",
+      "B": "It is interpreted by current theories of the transition of charged polypeptides and titration curves of linear weak polyelectrolytes, taking polymer concentration into account.",
+      "C": "It is interpreted solely by titration curve theories for strong polyelectrolytes, ignoring polymer concentration.",
+      "D": "It is interpreted by outdated theories of coil transitions, with no mention of polymer concentration effects."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_69:k3"
+    ]
+  }
+]

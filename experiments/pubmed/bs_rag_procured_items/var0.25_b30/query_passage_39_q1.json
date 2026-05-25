@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_39:q1",
+  "question": "How are 9-D- and 13-L-linoleic acid hydroperoxide isomers converted by potato tuber enzyme preparations at pH 5-7, and how do EDTA and boiling affect product formation?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Product formation from hydroperoxide isomers is enhanced by sulphydryl reagents, and the major products include only trihydroxy derivatives without epoxy groups.",
+    "B": "Both 9-D- and 13-L-hydroperoxide isomers are converted at similar rates to isomeric products at pH 5-7, and product formation is unaffected by EDTA but reduced by boiling.",
+    "C": "The enzyme system specifically converts 9-hydroperoxide isomers to divinyl ether derivatives, and partial purification separates activities for different products.",
+    "D": "The enzyme system converts only 13-L-hydroperoxide isomers at pH 5-7, producing monohydroxydienoic acid derivatives, and its activity is inhibited by EDTA."
+  },
+  "winners": [
+    {
+      "k_id": "passage_39:k1",
+      "text": "1. Crude extracts and partially purified enzyme preparations from potato tubers catalyse, at pH 5-7, the conversion of linoleic acid hydroperoxides to a range of oxygenated fatty acid derivatives. 2. 9-D- and 13-L-hydroperoxide isomers are converted at similar rates to equivalent (isomeric) products.",
+      "bid": 4.361,
+      "v": 0.818367,
+      "ratio": 5.328944
+    },
+    {
+      "k_id": "passage_39:k2",
+      "text": "3. The major products from the 13-hydroperoxide isomer were identified as the corresponding monohydroxydienoic acid derivative, threo-11-hydroxy-trans12,13-epoxy-octadec-cis9-enoic acid and 9,12,13-trihydroxy-octadec-trans10-enoic acid. The corresponding products from the 9-hydroperoxide were the monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid and 9,10,13-trihydroxy-octadec-11-enoic acid.",
+      "bid": 5.0863,
+      "v": 0.698184,
+      "ratio": 7.28503
+    },
+    {
+      "k_id": "passage_39:k4",
+      "text": "6. This system is compared with the 9-hydroperoxide-specific enzymic formation of divinyl ether derivatives by potato extracts.",
+      "bid": 5.08,
+      "v": 0.679821,
+      "ratio": 7.472555
+    },
+    {
+      "k_id": "passage_39:k3",
+      "text": "4. No separation of activities forming the different products was achieved by partial purification of enzyme extracts. 5. Product formation was unaffected by EDTA, CN-, sulphydryl reagents or glutathione but was reduced by boiling the extracts.",
+      "bid": 5.7895,
+      "v": 0.573375,
+      "ratio": 10.097312
+    },
+    {
+      "k_id": "passage_44:k1",
+      "text": "The hydrolysis of p-nitrophenyl phosphate by wheat germ acid phosphatase (orthophosphoric monoester phosphohydrolase, EC 3.1.3.2) has been investigated in mixtures of aqueous buffers with acetone, dioxane and acetonitrile.",
+      "bid": 4.8027,
+      "v": 0.559813,
+      "ratio": 8.579111
+    },
+    {
+      "k_id": "passage_41:k1",
+      "text": "Rabbit liver microsomal preparations fortified with 0.1 mM NADPH effectively promote hydroxylation of [3beta-3H]- or [24-14C]allochenodeoxycholic acid or [5alpha,6alpha-3H2]5alpha-cholestane-3alpha,7alpha-diol to their respective 12alpha-hydroxyl derivatives in yields of about 25 or 65% in 60 min.",
+      "bid": 4.7945,
+      "v": 0.53605,
+      "ratio": 8.9442
+    }
+  ],
+  "payments": {
+    "passage_39:k1": 4.361,
+    "passage_39:k2": 5.0863,
+    "passage_39:k4": 5.08,
+    "passage_39:k3": 5.7895,
+    "passage_44:k1": 4.8027,
+    "passage_41:k1": 4.7945
+  },
+  "total_payment": 29.9141
+}

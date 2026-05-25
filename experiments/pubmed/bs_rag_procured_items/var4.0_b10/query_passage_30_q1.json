@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_30:q1",
+  "question": "Under which specific experimental conditions does the basic phospholipase from Agkistrodon halys blomhifii induce both hydrolysis of membrane phospholipids and total cell hemolysis in human erythrocytes, and what role does glucose play in modulating this process?",
+  "gold_answer": "A",
+  "options": {
+    "A": "At pH 8.0 and/or 40 mM Ca2+, with glucose addition preventing stage (b) from occurring under any conditions.",
+    "B": "At pH 7.4 and 40 mM Ca2+, with glucose addition enhancing both stages (a) and (b).",
+    "C": "At pH 8.0 and 10 mM Ca2+, with glucose addition having no effect on the enzyme's action.",
+    "D": "At pH 7.4 and 10 mM Ca2+, with glucose addition limiting the action to stage (a) only."
+  },
+  "winners": [
+    {
+      "k_id": "passage_30:k1",
+      "text": "The action of snake venom phospholipases A2 in intact human erythrocytes was investigated in detail. The basis phospholipase from Agkistrodon halys blomhifii was found to induce both hydrolysis of membrane phospholipids and total cell hemolysis under certain experimental conditions.",
+      "bid": 2.9688,
+      "v": 0.766759,
+      "ratio": 3.871935
+    },
+    {
+      "k_id": "passage_30:k2",
+      "text": "The hydrolytic action of the basic enzyme was found to consist of two sequential events: (a) hydrolysis of 70% of the total cell phosphatidylcholine without any evident hemolysis; and (b) complete hydrolysis of the remaining phosphatidylcholine, followed closely by extensive phosphatidylethanolamine hydrolysis and finally with onset of hemolysis, attack on the phosphatidylserine.",
+      "bid": 5.627,
+      "v": 0.656801,
+      "ratio": 8.567324
+    }
+  ],
+  "payments": {
+    "passage_30:k1": 2.9688,
+    "passage_30:k2": 5.627
+  },
+  "total_payment": 8.5959
+}

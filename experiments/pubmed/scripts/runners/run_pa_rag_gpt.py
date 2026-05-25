@@ -1,0 +1,34 @@
+﻿from __future__ import annotations
+
+import argparse
+import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from core.answering_core import run_answering
+from core.experiment_paths import PA_RAG_PROCURED_DIR, PA_RAG_RESULTS_GPT_DIR
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--workers', type=int, default=8)
+    args = ap.parse_args()
+
+    api_key = os.environ.get('OPENAI_API_KEY', '')
+    if not api_key:
+        raise RuntimeError('Set OPENAI_API_KEY')
+
+    run_answering(
+        procured_root=PA_RAG_PROCURED_DIR,
+        results_root=PA_RAG_RESULTS_GPT_DIR,
+        model='gpt-5-nano',
+        api_key=api_key,
+        base_url=None,
+        suffix='',
+        workers=args.workers,
+    )
+
+
+if __name__ == '__main__':
+    main()

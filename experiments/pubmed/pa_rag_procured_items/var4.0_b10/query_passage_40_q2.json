@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_40:q2",
+  "question": "Which ionic and environmental conditions dissociate phosphatidate phosphohydrolase fraction FB and increase its activity, and how do fluoride and divalent ions affect FA and FB?",
+  "gold_answer": "B",
+  "options": {
+    "A": "FB is dissociated and activated by high ionic strength and organic solvents; fluoride and divalent ions inhibit both FA and FB similarly.",
+    "B": "FB is dissociated and activated by high ionic strength and detergents, while fluoride and divalent ions affect FA and FB differently.",
+    "C": "FB is activated only by low salt and low temperature, and fluoride has no effect on either fraction.",
+    "D": "FA but not FB is dissociated by ionic changes, and divalent ions stimulate both fractions equally."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k4",
+      "text": "Dissociation was time- and temperature-dependent. F- was inhibitory. Divalent ions were not required for the activity of FA or FB and inhibited at concentrations exceeding 1 mM.",
+      "bid": 5.4388,
+      "v": 0.756086,
+      "ratio": 7.193317
+    }
+  ],
+  "payments": {
+    "passage_40:k4": 5.9376
+  },
+  "total_payment": 5.9376
+}
