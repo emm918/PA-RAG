@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_42:q2",
+  "question": "How are convection and convection currents described?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Convection is thermal energy transfer in a fluid as particles move from warmer to cooler areas in loops called convection currents.",
+    "B": "Convection is heat transfer only in solids by direct contact.",
+    "C": "Convection is energy transfer by light through empty space only.",
+    "D": "Convection happens only when particles stop moving."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k4",
+      "text": "Convection is the transfer of thermal energy . This occurs as particles move within a fluid . The fluid may be a liquid or a gas . The particles within the fluid transfer energy by moving from warmer to cooler areas . They move in loops . These loops are called convection currents .",
+      "bid": 3.5495,
+      "score": 0.69945,
+      "bid_per_score": 5.074773,
+      "v": 0.69945,
+      "ratio": 5.074773
+    },
+    {
+      "k_id": "passage_42:k2",
+      "text": "Thermal conductors are materials that are good conductors of heat .",
+      "bid": 2.6301,
+      "score": 0.47266,
+      "bid_per_score": 5.564491,
+      "v": 0.47266,
+      "ratio": 5.564491
+    },
+    {
+      "k_id": "passage_42:k1",
+      "text": "Conduction is the transfer of thermal energy . It occurs between objects or substances that are touching .",
+      "bid": 4.0014,
+      "score": 0.545063,
+      "bid_per_score": 7.341182,
+      "v": 0.545063,
+      "ratio": 7.341182
+    },
+    {
+      "k_id": "passage_42:k3",
+      "text": "Thermal insulators are materials that are poor conductors of heat .",
+      "bid": 3.0698,
+      "score": 0.413457,
+      "bid_per_score": 7.424625,
+      "v": 0.413457,
+      "ratio": 7.424625
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.485247,
+      "bid_per_score": 7.605248,
+      "v": 0.485247,
+      "ratio": 7.605248
+    }
+  ],
+  "payments": {
+    "passage_42:k4": 5.3477,
+    "passage_42:k2": 3.6138,
+    "passage_42:k1": 4.1673,
+    "passage_42:k3": 3.1611,
+    "passage_45:k2": 3.71
+  },
+  "total_payment": 20.0
+}

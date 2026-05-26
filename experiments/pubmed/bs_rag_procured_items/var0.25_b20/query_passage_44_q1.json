@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_44:q1",
+  "question": "Which solvent-buffer combinations produce the highest wheat germ acid phosphatase activity, and how does immobilization change V, Km, and Ki in 50% acetone?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Highest activity occurs in purely aqueous buffer, and immobilization decreases V while leaving Km and Ki unchanged in 50% acetone.",
+    "B": "Highest activity occurs in selected solvent-buffer mixtures, and immobilization in 50% acetone alters V, Km, and Ki relative to the soluble enzyme.",
+    "C": "Highest activity occurs only in pure acetone, and immobilization abolishes substrate binding.",
+    "D": "The enzyme shows no activity in organic solvent-buffer mixtures, so immobilization effects cannot be assessed."
+  },
+  "winners": [
+    {
+      "k_id": "passage_44:k4",
+      "text": "In 50% (v/v) acetone both V and Km of the immobilized enzyme were about half of the values in the neat aqueous buffer, but the Ki for inorganic phosphate was unchanged.",
+      "bid": 5.1688,
+      "v": 0.806762,
+      "ratio": 6.406827
+    },
+    {
+      "k_id": "passage_44:k3",
+      "text": "The highest enzyme activity was obtained in acetone and acetonitrile mixed with citrate buffer over a wide range of organic solvent concentration.",
+      "bid": 4.9183,
+      "v": 0.718248,
+      "ratio": 6.84761
+    },
+    {
+      "k_id": "passage_44:k5",
+      "text": "In 50% (v/v) mixtures of various solvents and citrate buffers of different pH, the enzymic activity was found to depend on the pH of the aqueous buffer component rather than the pH of the hydro-organic mixture as measured with the glass-calomel electrode.",
+      "bid": 5.7037,
+      "v": 0.655024,
+      "ratio": 8.707677
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 0.450281,
+      "ratio": 8.736706
+    }
+  ],
+  "payments": {
+    "passage_44:k4": 5.1688,
+    "passage_44:k3": 4.9183,
+    "passage_44:k5": 5.7037,
+    "passage_31:k2": 3.934
+  },
+  "total_payment": 19.7248
+}

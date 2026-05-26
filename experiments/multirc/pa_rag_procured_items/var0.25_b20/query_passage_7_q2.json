@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_7:q2",
+  "question": "Before Joey and Jimmy head to Aunt Julie's pond, what does Joey actually end up eating for breakfast after failing to find his usual foods?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Pie.",
+    "B": "Cereal and fruit.",
+    "C": "Oatmeal.",
+    "D": "Nothing."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k2",
+      "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast .",
+      "bid": 4.8239,
+      "score": 0.889071,
+      "bid_per_score": 5.425815,
+      "v": 0.889071,
+      "ratio": 5.425815
+    },
+    {
+      "k_id": "passage_7:k3",
+      "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them .",
+      "bid": 5.2662,
+      "score": 0.716218,
+      "bid_per_score": 7.352724,
+      "v": 0.716218,
+      "ratio": 7.352724
+    },
+    {
+      "k_id": "passage_7:k1",
+      "text": "Once upon a time , there was a squirrel named Joey .\nJoey loved to go outside and play with his cousin Jimmy .\nJoey and Jimmy played silly games together , and were always laughing .",
+      "bid": 4.7858,
+      "score": 0.630923,
+      "bid_per_score": 7.58545,
+      "v": 0.630923,
+      "ratio": 7.58545
+    }
+  ],
+  "payments": {
+    "passage_7:k2": 6.9114,
+    "passage_7:k3": 5.5677,
+    "passage_7:k1": 4.9046
+  },
+  "total_payment": 17.3837
+}

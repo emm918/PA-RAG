@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_12:q1",
+  "question": "How does pelleted barley supplementation affect rumen pH, grass disappearance rate, and intake compared to whole barley?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Pelleted barley increases rumen pH, accelerates grass disappearance, and increases intake compared to whole barley.",
+    "B": "Pelleted barley decreases rumen pH, slows grass disappearance, and reduces intake compared to whole barley.",
+    "C": "Pelleted barley has no effect on rumen pH, grass disappearance, or intake compared to whole barley.",
+    "D": "Pelleted barley increases rumen pH, slows grass disappearance, and reduces intake compared to whole barley."
+  },
+  "winners": [
+    {
+      "k_id": "passage_12:k1",
+      "text": "1. In one experiment the effect on rumen pH of feeding with restricted amounts of whole or pelleted barley was studied. With whole barley there was little variation in rumen pH associated with feeding time, but with pelleted barley the pH decreased from about 7-0 before feeding to about 5-3, 2--3 h after feeding.",
+      "bid": 5.4472,
+      "v": 0.827062,
+      "ratio": 6.586196
+    }
+  ],
+  "payments": {
+    "passage_12:k1": 5.8577
+  },
+  "total_payment": 5.8577
+}

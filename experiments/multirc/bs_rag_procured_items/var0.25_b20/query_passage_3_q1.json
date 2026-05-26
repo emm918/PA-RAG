@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_3:q1",
+  "question": "After the initial whoosh of air escaping during the shuttle malfunction, what visual phenomenon occurred without the sound that would normally accompany it?",
+  "gold_answer": "B",
+  "options": {
+    "A": "There was thunder after the lightning.",
+    "B": "There was lightning but no thunder.",
+    "C": "There were screams everywhere.",
+    "D": "Nothing at all could be seen."
+  },
+  "winners": [
+    {
+      "k_id": "passage_3:k2",
+      "text": "So when my shuttle malfunctioned and the airlocks did n't keep the air in , I heard nothing .\nAfter the first whoosh of the air being sucked away , there was lightning , but no thunder .\nEyes bulging in panic , but no screams .\nQuiet and peaceful , right ?",
+      "bid": 4.9916,
+      "score": 0.793671,
+      "bid_per_score": 6.289258,
+      "v": 0.793671,
+      "ratio": 6.289258
+    },
+    {
+      "k_id": "passage_35:k2",
+      "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers .",
+      "bid": 4.5367,
+      "score": 0.504272,
+      "bid_per_score": 8.996562,
+      "v": 0.504272,
+      "ratio": 8.996562
+    },
+    {
+      "k_id": "passage_33:k2",
+      "text": "Executives were released unharmed in both previous situations .",
+      "bid": 5.0896,
+      "score": 0.492551,
+      "bid_per_score": 10.333227,
+      "v": 0.492551,
+      "ratio": 10.333227
+    },
+    {
+      "k_id": "passage_10:k1",
+      "text": "Heavy wooden shutters dulled the noise of the boisterous gale outside .",
+      "bid": 4.943,
+      "score": 0.482642,
+      "bid_per_score": 10.241601,
+      "v": 0.482642,
+      "ratio": 10.241601
+    }
+  ],
+  "payments": {
+    "passage_3:k2": 4.9916,
+    "passage_35:k2": 4.5367,
+    "passage_33:k2": 5.0896,
+    "passage_10:k1": 4.943
+  },
+  "total_payment": 19.561
+}

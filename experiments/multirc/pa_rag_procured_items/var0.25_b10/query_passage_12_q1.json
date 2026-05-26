@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_12:q1",
+  "question": "When Mr. Steadman returns to the long-distance booth in desperation, what does he learn both about the line and about the expected delay before communication can be restored?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The line was still out of order and communication would take several days to restore.",
+    "B": "The line had been repaired and full details were available immediately.",
+    "C": "Mr. Driggs had already sent him the newspaper.",
+    "D": "The storm had caused no damage."
+  },
+  "winners": [
+    {
+      "k_id": "passage_12:k1",
+      "text": "He read the telegram again .\nIn desperation he went back to the long distance booth , but found the line still out of order , and a wire had come giving the details of the damage done by the storm .\nIt would be several days before communication could be established .",
+      "bid": 5.1161,
+      "score": 0.693055,
+      "bid_per_score": 7.381931,
+      "v": 0.693055,
+      "ratio": 7.381931
+    }
+  ],
+  "payments": {
+    "passage_12:k1": 6.1473
+  },
+  "total_payment": 6.1473
+}

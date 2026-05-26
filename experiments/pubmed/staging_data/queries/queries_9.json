@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_9:q1",
+    "question": "Based on the passage, what is the relationship between the newly reported serum agglutinin and the previously described type, and what experimental evidence supports the role of polycarboxyl groups and metal ions in agglutination?",
+    "options": {
+      "A": "The new agglutinin is identical to the previous type, and evidence shows polycarboxyl groups inhibit agglutination while calcium enhances it.",
+      "B": "The new agglutinin is an additional example of the previous type, and evidence indicates free polycarboxyl groups potentiate agglutination, but metal ions like calcium that chelate with them are inhibitory.",
+      "C": "The new agglutinin is unrelated to the previous type, and evidence suggests polycarboxyl groups have no effect, but calcium is essential for agglutination.",
+      "D": "The new agglutinin replaces the previous type, and evidence demonstrates that polycarboxyl groups and calcium both independently inhibit agglutination."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_9:k1",
+      "passage_9:k2",
+      "passage_9:k3"
+    ]
+  },
+  {
+    "q_id": "passage_9:q2",
+    "question": "What does the passage imply about the conditions under which the serum agglutinin reacts with red cells, and how do polycarboxyl groups and calcium ions influence this reaction according to the experimental evidence?",
+    "options": {
+      "A": "The agglutinin reacts only in the absence of polycarboxyl groups, and calcium ions potentiate agglutination by chelating with these groups.",
+      "B": "The agglutinin reacts in the presence of polycarboxyl groups, and free polycarboxyl groups potentiate agglutination, while calcium ions inhibit it by chelating with these groups.",
+      "C": "The agglutinin reacts regardless of polycarboxyl groups, and both polycarboxyl groups and calcium ions are necessary for agglutination to occur.",
+      "D": "The agglutinin reacts only when calcium ions are present, and polycarboxyl groups have no significant effect on the agglutination process."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_9:k1",
+      "passage_9:k3"
+    ]
+  }
+]

@@ -1,0 +1,136 @@
+{
+  "q_id": "passage_29:q1",
+  "question": "Who told CNN that the Hindu man was hacked to death at Raikia?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A journalist from New Delhi.",
+    "B": "Krishan Kumar, Kandhamal's top administrative official.",
+    "C": "A church leader from Raikia.",
+    "D": "An unnamed member of the mob."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 0.7359,
+      "score": 1.0,
+      "bid_per_score": 0.735907,
+      "v": 1.0,
+      "ratio": 0.735907
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 1.0979,
+      "score": 1.0,
+      "bid_per_score": 1.09793,
+      "v": 1.0,
+      "ratio": 1.09793
+    },
+    {
+      "k_id": "passage_30:k4",
+      "text": "García Márquez has spent many years in Mexico and has a huge following there.",
+      "bid": 1.5454,
+      "score": 1.0,
+      "bid_per_score": 1.545359,
+      "v": 1.0,
+      "ratio": 1.545359
+    },
+    {
+      "k_id": "passage_27:k1",
+      "text": "Federal agents on Tuesday raided a South Florida office of Dr. Salomon Melgen , an eye doctor whose past issues with authorities had already entangled Sen. Robert Menendez .\nWith yellow crime tape strung up outside , men and women lugged box after box of materials from Melgen 's West Palm Beach office into awaiting minivans .",
+      "bid": 1.6253,
+      "score": 1.0,
+      "bid_per_score": 1.625331,
+      "v": 1.0,
+      "ratio": 1.625331
+    },
+    {
+      "k_id": "passage_16:k4",
+      "text": "Such was the disposition of the forces when I arrived at headquarters at Van Bremer 's ranch . By orders of Governor Grover of Oregon the volunteers under Captains O. C. Applegate and Kelley were placed under the command of General Wheaton . The two companies numbered about 225 men , and were commanded by General John E. Ross , a veteran Indian fighter , but too old to withstand the hardships of a winter campaign against Indians . The men were all poorly provided with clothing and bedding , most all having taken only what they could strap behind their saddles , but in spite of this and a temperature often below zero , no murmur was heard , and all anxiously , eagerly looked forward to a meeting with the brutal savage murderers of their fellow citizens . Such were the conditions when I arrived at headquarters .",
+      "bid": 1.6343,
+      "score": 1.0,
+      "bid_per_score": 1.63426,
+      "v": 1.0,
+      "ratio": 1.63426
+    },
+    {
+      "k_id": "passage_40:k2",
+      "text": "Still , scientists learn a lot from fossils . Fossils are our best clues about the history of life on Earth .",
+      "bid": 1.6506,
+      "score": 1.0,
+      "bid_per_score": 1.650634,
+      "v": 1.0,
+      "ratio": 1.650634
+    },
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 2.0584,
+      "score": 1.0,
+      "bid_per_score": 2.058387,
+      "v": 1.0,
+      "ratio": 2.058387
+    },
+    {
+      "k_id": "passage_15:k1",
+      "text": "At the age of eighteen there came a change in Poe 's life . Until then he had been a petted child in a wealthy family .",
+      "bid": 2.0857,
+      "score": 1.0,
+      "bid_per_score": 2.085688,
+      "v": 1.0,
+      "ratio": 2.085688
+    },
+    {
+      "k_id": "passage_27:k2",
+      "text": "Both members of the federal Health and Human Services department and the Federal Bureau of Investigation took part in the search , which FBI Special Agent Michael Leverock said was the second at the same Melgen clinic -- the other coming last January .",
+      "bid": 2.1058,
+      "score": 1.0,
+      "bid_per_score": 2.105775,
+      "v": 1.0,
+      "ratio": 2.105775
+    },
+    {
+      "k_id": "passage_31:k4",
+      "text": "Rodman himself seems to be thriving on finding a strange smidgen of relevance through his visits to North Korea ( and perhaps a Paddy Power paycheck ) . Though often described as quite shy , he has always enjoyed challenging the values of Middle America . North Korea is providing him a new avenue to be in the spotlight .",
+      "bid": 2.1079,
+      "score": 1.0,
+      "bid_per_score": 2.107884,
+      "v": 1.0,
+      "ratio": 2.107884
+    },
+    {
+      "k_id": "passage_35:k4",
+      "text": "The \" Safety in Paradise \" video , which rolls out on Air New Zealand flights at the end of February , is beautifully shot and certainly cheerful and fun . It was filmed in the Cook Islands -- home to several stunning beaches -- and coincides with the 50th anniversary of Sports Illustrated 's Swimsuit franchise .",
+      "bid": 2.2466,
+      "score": 1.0,
+      "bid_per_score": 2.246628,
+      "v": 1.0,
+      "ratio": 2.246628
+    },
+    {
+      "k_id": "passage_50:k1",
+      "text": "Before 9/11 , the CIA did not invest in developing a robust capability to conduct paramilitary operations with U.S. personnel . It relied on proxies instead , organized by CIA operatives without the requisite military training .",
+      "bid": 2.2637,
+      "score": 1.0,
+      "bid_per_score": 2.263682,
+      "v": 1.0,
+      "ratio": 2.263682
+    }
+  ],
+  "payments": {
+    "passage_38:k1": 2.3546,
+    "passage_2:k2": 2.3546,
+    "passage_30:k4": 2.3546,
+    "passage_27:k1": 2.3546,
+    "passage_16:k4": 2.3546,
+    "passage_40:k2": 2.3546,
+    "passage_36:k2": 2.3546,
+    "passage_15:k1": 2.3546,
+    "passage_27:k2": 2.3546,
+    "passage_31:k4": 2.3546,
+    "passage_35:k4": 2.3546,
+    "passage_50:k1": 2.3546
+  },
+  "total_payment": 28.2552
+}

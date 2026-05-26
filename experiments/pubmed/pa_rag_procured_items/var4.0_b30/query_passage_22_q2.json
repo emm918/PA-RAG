@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_22:q2",
+  "question": "How do monovalent and divalent cations differ in their inhibition of dihydrofolate reductase, and what role do anions play in this inhibition?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Divalent cations inhibit more strongly than monovalent cations, and anions are required for inhibition.",
+    "B": "Monovalent cations inhibit at one-tenth the concentration required for divalent cations, and the associated anion has little influence on inhibition.",
+    "C": "Only monovalent cations inhibit the enzyme, and anions determine the full extent of inhibition.",
+    "D": "Neither monovalent nor divalent cations inhibits the enzyme directly; the effect is entirely due to anions."
+  },
+  "winners": [
+    {
+      "k_id": "passage_22:k4",
+      "text": "Monovalent cations (Na+, K+, Rb+, and Cs+) inhibit dihydrofolate reductase; at a given ionic strength the degree of inhibition is a function of the ionic radius of the cation. Divalent cations are more potent inhibitors; the I50 of BaCl2 is 250 muM, as compared to 125 mM for KCl. Anions neither inhibit nor activate the enzyme.",
+      "bid": 4.2437,
+      "v": 0.816184,
+      "ratio": 5.199413
+    },
+    {
+      "k_id": "passage_24:k1",
+      "text": "Kinetic analyses of monoanion inhibition and 15Cl nuclear magnetic resonance at 5.88 MHz were employed to study monoanion interactions with the zinc metalloenzyme, renal dipeptidase. The enzyme-catalyzed hydrolysis of glycyldehydrophenylalanine exhibited competitive inhibition when the reaction rate was determined in the presence of the monovalent anions fluoride, chloride, bromide, iodide, azide, nitrate, or thiocyanate or upon the addition of the divalent anion, sulfate. Competitive inhibition was produced by these anions. One anion was bound per enzyme molecule, and except in the case of fluoride all of the anions appeared to bind at the same site.",
+      "bid": 4.3219,
+      "v": 0.687904,
+      "ratio": 6.282758
+    },
+    {
+      "k_id": "passage_24:k2",
+      "text": "Cyanide ion produced a much more effective inhibition of renal dipeptidase than the other monoanions, and it was shown that two cyanide ions were bound per enzyme molecule. An investigation of the effect of pH upon monoanion inhibition suggested that the anion inhibitors bind to the group with a pK of approximately 7.8. Complete dissociation of this group (approximately pH 8.4) eliminates the inhibitory effect of anions.",
+      "bid": 6.6806,
+      "v": 0.624556,
+      "ratio": 10.696577
+    }
+  ],
+  "payments": {
+    "passage_22:k4": 11.5029,
+    "passage_24:k1": 9.695,
+    "passage_24:k2": 8.8022
+  },
+  "total_payment": 30.0
+}

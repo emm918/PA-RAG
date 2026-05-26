@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_36:q2",
+  "question": "When firefighters reached the scene of the Toronto stage collapse, what did they discover beneath the damaged structure?",
+  "gold_answer": "A",
+  "options": {
+    "A": "One man trapped under the structure.",
+    "B": "No one was trapped.",
+    "C": "A fire spreading across the stage.",
+    "D": "Only damaged equipment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k4",
+      "text": "Firefighters arrived to find one man \\\" trapped under the structure , \\\" said Toronto fire Platoon Chief Tony Bellavance .",
+      "bid": 5.1568,
+      "score": 0.725898,
+      "bid_per_score": 7.10397,
+      "v": 0.725898,
+      "ratio": 7.10397
+    },
+    {
+      "k_id": "passage_36:k3",
+      "text": "Several people were on the stage at the time , preparing for the show , when scaffolding - like material towering about 50 feet above collapsed .",
+      "bid": 4.4922,
+      "score": 0.610473,
+      "bid_per_score": 7.358579,
+      "v": 0.610473,
+      "ratio": 7.358579
+    }
+  ],
+  "payments": {
+    "passage_36:k4": 5.4319,
+    "passage_36:k3": 4.5681
+  },
+  "total_payment": 10.0
+}

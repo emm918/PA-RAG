@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_28:q2",
+  "question": "What nickname is used to identify Mata in connection with this case?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The Miami Enforcer",
+    "B": "The Milk Man",
+    "C": "The Watchful Officer",
+    "D": "The Banana Boss"
+  },
+  "winners": [
+    {
+      "k_id": "passage_28:k1",
+      "text": "Ralph Mata was an internal affairs lieutenant for the Miami - Dade Police Department , working in the division that investigates allegations of wrongdoing by cops .",
+      "bid": 5.1999,
+      "score": 0.577298,
+      "bid_per_score": 9.007284,
+      "v": 0.577298,
+      "ratio": 9.007284
+    },
+    {
+      "k_id": "passage_28:k4",
+      "text": "In one instance , the complaint alleges , Mata arranged to pay two assassins to kill rival drug dealers . The killers would pose as cops , pulling over their targets before shooting them , according to the complaint .",
+      "bid": 5.6496,
+      "score": 0.560825,
+      "bid_per_score": 10.073762,
+      "v": 0.560825,
+      "ratio": 10.073762
+    },
+    {
+      "k_id": "passage_28:k3",
+      "text": "A criminal complaint unsealed in U.S. District Court in New Jersey Tuesday accuses Mata , also known as \\\" The Milk Man , \\\\\" of using his role as a police officer to help the drug trafficking organization in exchange for money and gifts , including a Rolex watch.",
+      "bid": 4.8109,
+      "score": 0.55895,
+      "bid_per_score": 8.607069,
+      "v": 0.55895,
+      "ratio": 8.607069
+    }
+  ],
+  "payments": {
+    "passage_28:k1": 5.1999,
+    "passage_28:k4": 5.6496,
+    "passage_28:k3": 4.8109
+  },
+  "total_payment": 15.6604
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "q_id": "passage_48:q1",
+    "question": "How are the mixed-up LEGO pieces classified, and what kind of change would melting them together cause?",
+    "options": {
+      "A": "The mixed-up LEGO pieces form a mixture and the mixing is a physical change; melting them together would be a chemical change.",
+      "B": "The mixed-up LEGO pieces form a solution and the mixing is a chemical change; melting them together would be a physical change.",
+      "C": "The mixed-up LEGO pieces are not a mixture, and melting them together would still let you sort them back into order easily.",
+      "D": "The mixed-up LEGO pieces form a mixture and the mixing is a chemical change; melting them together would also be a physical change."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_48:k1",
+        "text": "Oh no !\nYour younger sister just mixed up all of your LEGO parts .\nNow you have to put them all back into the original categories .\nHow will you do this ?\nYou sort them by size and shape until they are each back into their specific place in the tray .\nWhat do you think you could have called the mess your younger sister created ?\nThat s right , it is a mixture ."
+      },
+      {
+        "k_id": "passage_48:k2",
+        "text": "Fortunately , it was a physical change and she just made a simple mixture .\nYou are able to separate them back into order .\nIts a good thing she did not toss them into the fireplace .\nThat would have caused a chemical change as they all melted together .\nIf your LEGOs were melted , you would be out of luck for building that next big project ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_48:q2",
+    "question": "What kind of change does the passage say melting the LEGO pieces together would cause?",
+    "options": {
+      "A": "A physical change.",
+      "B": "A chemical change.",
+      "C": "No change at all.",
+      "D": "A reversible sorting change."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_48:k1",
+        "text": "Oh no !\nYour younger sister just mixed up all of your LEGO parts .\nNow you have to put them all back into the original categories .\nHow will you do this ?\nYou sort them by size and shape until they are each back into their specific place in the tray .\nWhat do you think you could have called the mess your younger sister created ?\nThat s right , it is a mixture ."
+      },
+      {
+        "k_id": "passage_48:k2",
+        "text": "Fortunately , it was a physical change and she just made a simple mixture .\nYou are able to separate them back into order .\nIts a good thing she did not toss them into the fireplace .\nThat would have caused a chemical change as they all melted together .\nIf your LEGOs were melted , you would be out of luck for building that next big project ."
+      }
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "q_id": "passage_33:q1",
+  "question": "How do CN- and OH- affect reduction of metmyoglobin by FeCDTA2-, and what does this show about the reactivity of the corresponding metmyoglobin complexes?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Both ligands accelerate reduction, showing that the bound complexes are more reactive than aquometmyoglobin.",
+    "B": "Both ligands inhibit reduction, indicating that the cyanide and hydroxide complexes are much less reactive than aquometmyoglobin.",
+    "C": "CN- inhibits while OH- accelerates reduction, showing opposite ligand effects on metmyoglobin reactivity.",
+    "D": "Neither ligand affects reduction, implying that FeCDTA2- reacts independently of metmyoglobin ligation state."
+  },
+  "winners": [
+    {
+      "k_id": "passage_33:k2",
+      "text": "Both CN- and OH- inhibit the reduction because of the relatively low reactivity of cyanometmyoglobin (Mb+CN-) and ionized metmyglobin (Mb+OH-). The rate constant for the reduction of Mb+CN- by FeCDTA2- is 4.0 X 10(-2) M-1 sec-1 and that for reduction of Mb+OH- is 4.8 M-1 sec-1. The nitric oxide complex of metmyoglobin is reduced with a rate constant of 10 M-1 sec-1.",
+      "bid": 1.6506,
+      "v": 0.87453,
+      "ratio": 1.887453
+    },
+    {
+      "k_id": "passage_33:k1",
+      "text": "The reduction of metmyoglobin by the iron(II) complex of trans-1,2-diaminocyclohexane-N,N,N'N'-tetraacetate (FeCDTA2-) has been investigated. The equilibrium constant, measured spectrophotometrically, is 0.21 with a resulting reduction potential of 0.050 V for Mb0. The rate constant for the reduction is 28 M-1 sec-1 with a deltaH ++ of 13 kcal M-1 and deltaS ++ of -11 eu.",
+      "bid": 2.9287,
+      "v": 0.732551,
+      "ratio": 3.997938
+    },
+    {
+      "k_id": "passage_33:k3",
+      "text": "The kinetics of oxidation of oxymyoglobin by FeCDTA- were studied. The data are consistent with a mechanism where oxidation takes place entirely through the deoxy form. A rate constant of 1.45 X 10(2) M-1 sec-1 was calculated for the oxidation of deoxymyoglobin by FeCDTA-, in equilibrium constant and rate constant for reduction. The above data are discussed in terms of a simple outer-sphere reduction reaction.",
+      "bid": 4.0274,
+      "v": 0.659128,
+      "ratio": 6.110166
+    },
+    {
+      "k_id": "passage_32:k4",
+      "text": "When CO replaces O2 as the ligand, the dissociation rate increases by a factor of four. The met is about 20 times faster than the initial oxyhemoglobin dissociation rate, but perhaps more relevant for comparing dissociation of the hexamer, the met rate was respectively 100 times and 500 times faster than that for the assumed hexameric forms of CO- and oxy-hemoglobin.",
+      "bid": 5.3141,
+      "v": 0.550082,
+      "ratio": 9.660547
+    },
+    {
+      "k_id": "passage_36:k3",
+      "text": "3. The reaction has an activation energy of 20 kJ mol-1 and an enthalpy of activation at 25 degrees C of 18 kJ mol-1 both above and below pH 7.45. It is suggested that O2- may reduce cytochrome c through a track composed of aromatic amino acids, and that little protein rearrangement is required for the formation of the activated complex.",
+      "bid": 3.3572,
+      "v": 0.542243,
+      "ratio": 6.191375
+    },
+    {
+      "k_id": "passage_17:k3",
+      "text": "Analysis of methylated ferricytochrome c suggests that protonation of a carboxylate ion, most likely a heme propionate residue, is responsible for displacement of the methionine ligand.",
+      "bid": 5.2849,
+      "v": 0.537146,
+      "ratio": 9.838759
+    },
+    {
+      "k_id": "passage_36:k1",
+      "text": "1. The superoxide anion radical (O2-) reacts with ferricytochrome c to form ferrocytochrome c. No intermediate complexes are observable. No reaction could be detected between O2- and ferrocytochrome c.",
+      "bid": 3.5495,
+      "v": 0.501562,
+      "ratio": 7.076982
+    },
+    {
+      "k_id": "passage_32:k1",
+      "text": "The kinetics of the pH-induced dissociation of the 3 X 10(6) mol wt hemoglobin from Lumbricus terrestris (the earthworm) have been studied in a light-scattering stopped-flow apparatus. The ligand dependent dissociation data were fit well by a simple sequential model. The data for CO and oxyhemoglobin are consistent with Hb12 leads to 2Hb6 leads to 12Hb. Methemoglobin at pH 7 appears to be hexameric and the dissociation is consistent with the model: Hb6 leads to 6Hb.",
+      "bid": 3.7758,
+      "v": 0.453133,
+      "ratio": 8.332661
+    }
+  ],
+  "payments": {
+    "passage_33:k2": 1.6506,
+    "passage_33:k1": 2.9287,
+    "passage_33:k3": 4.0274,
+    "passage_32:k4": 5.3141,
+    "passage_36:k3": 3.3572,
+    "passage_17:k3": 5.2849,
+    "passage_36:k1": 3.5495,
+    "passage_32:k1": 3.7758
+  },
+  "total_payment": 29.8882
+}

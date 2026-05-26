@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_38:q2",
+  "question": "What can fossils tell us about whether ancient organisms lived on land or in marine environments?",
+  "gold_answer": "C",
+  "options": {
+    "A": "They cannot tell us anything about where organisms lived.",
+    "B": "They only show that life existed in the past.",
+    "C": "They can indicate whether organisms lived on land or in the sea and whether the water was shallow or deep.",
+    "D": "They only describe the size of ancient organisms."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k4",
+      "text": "Fossils can tell us about where the organism lived . Was it land or marine ? Fossils can even tell us if the water was shallow or deep . Fossils can even provide clues to ancient climates .",
+      "bid": 4.8924,
+      "score": 0.814214,
+      "bid_per_score": 6.008784,
+      "v": 0.814214,
+      "ratio": 6.008784
+    },
+    {
+      "k_id": "passage_38:k4",
+      "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past .",
+      "bid": 4.1693,
+      "score": 0.747441,
+      "bid_per_score": 5.578079,
+      "v": 0.747441,
+      "ratio": 5.578079
+    },
+    {
+      "k_id": "passage_38:k3",
+      "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time .",
+      "bid": 3.3741,
+      "score": 0.658707,
+      "bid_per_score": 5.122333,
+      "v": 0.658707,
+      "ratio": 5.122333
+    },
+    {
+      "k_id": "passage_40:k3",
+      "text": "Fossils provide evidence about life on Earth . They tell us that life on Earth has changed over time . Fossils in younger rocks look like animals and plants that are living today . Fossils in older rocks are less like living organisms .",
+      "bid": 4.0274,
+      "score": 0.648452,
+      "bid_per_score": 6.210769,
+      "v": 0.648452,
+      "ratio": 6.210769
+    },
+    {
+      "k_id": "passage_40:k2",
+      "text": "Still , scientists learn a lot from fossils . Fossils are our best clues about the history of life on Earth .",
+      "bid": 1.6506,
+      "score": 0.596888,
+      "bid_per_score": 2.765399,
+      "v": 0.596888,
+      "ratio": 2.765399
+    },
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 0.7359,
+      "score": 0.453885,
+      "bid_per_score": 1.62135,
+      "v": 0.453885,
+      "ratio": 1.62135
+    }
+  ],
+  "payments": {
+    "passage_40:k4": 4.8924,
+    "passage_38:k4": 4.1693,
+    "passage_38:k3": 3.3741,
+    "passage_40:k3": 4.0274,
+    "passage_40:k2": 1.6506,
+    "passage_38:k1": 0.7359
+  },
+  "total_payment": 18.8498
+}

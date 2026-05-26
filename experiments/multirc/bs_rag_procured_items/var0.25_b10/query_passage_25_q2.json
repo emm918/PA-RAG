@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_25:q2",
+  "question": "Who was enthroned as king when Franco died in 1975?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Alfonso XIII",
+    "B": "Charles V",
+    "C": "Juan Carlos I",
+    "D": "Ferdinand"
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k3",
+      "text": "Franco named as his successor the grandson of Alfonso XIII , who was enthroned as King Juan Carlos I when the dictator died in 1975 .",
+      "bid": 5.2404,
+      "score": 0.739769,
+      "bid_per_score": 7.083801,
+      "v": 0.739769,
+      "ratio": 7.083801
+    }
+  ],
+  "payments": {
+    "passage_25:k3": 5.2404
+  },
+  "total_payment": 5.2404
+}

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_5:q2",
+  "question": "When Dad turns sandwich-making into a counting game for the beach trip, how many sandwiches does he say the family needs in total?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Two sandwiches.",
+    "B": "Three sandwiches.",
+    "C": "Four sandwiches.",
+    "D": "Five sandwiches."
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k4",
+      "text": "It was Sunday , the day that Sam 's mom and dad had promised to take Sam to the beach .\nSam 's grandma had given a pail and shovel to Sam to use in the sand .\nAt breakfast Sam was so excited he was wiggling in his seat !\nMom told Sam that they would leave when the big hand on the clock was pointing to the 10 , and the little had was pointing to the 12 .\nMom asked Sam if he would like to help make sandwiches for the trip , and Sam said that he wanted to help .\nDad said , \" let 's make a game of it , we need to make a sandwich for each of us .\nThere are three of us , so we need three sandwiches .\nLet 's count as we make the sandwiches ! \"\nSam counted as mom made the sandwiches , one for dad , one for mom and one for Sam .\nThen mom started to make another sandwich !\n\" Mom ! \"\nsaid Sam , \" we have three sandwiches and that makes one sandwich for each of us . \"\nSam 's mom laughed , \" You 're right Sam ! \"\nSam 's mom said she was being silly .",
+      "bid": 5.4392,
+      "score": 0.672003,
+      "bid_per_score": 8.094054,
+      "v": 0.672003,
+      "ratio": 8.094054
+    }
+  ],
+  "payments": {
+    "passage_5:k4": 6.0073
+  },
+  "total_payment": 6.0073
+}

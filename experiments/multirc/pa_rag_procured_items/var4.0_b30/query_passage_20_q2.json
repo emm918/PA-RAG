@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_20:q2",
+  "question": "Which friend could go to Susan's party for sure?",
+  "gold_answer": "D",
+  "options": {
+    "A": "The first friend.",
+    "B": "The third friend.",
+    "C": "The fourth friend.",
+    "D": "The fifth friend."
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 2.4486,
+      "score": 0.683966,
+      "bid_per_score": 3.580041,
+      "v": 0.683966,
+      "ratio": 3.580041
+    },
+    {
+      "k_id": "passage_20:k4",
+      "text": "Each friend had a present for Susan . Susan was happy and sent each friend a thank you card the next week .",
+      "bid": 2.7334,
+      "score": 0.614281,
+      "bid_per_score": 4.449801,
+      "v": 0.614281,
+      "ratio": 4.449801
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 2.3956,
+      "score": 0.417685,
+      "bid_per_score": 5.735517,
+      "v": 0.417685,
+      "ratio": 5.735517
+    },
+    {
+      "k_id": "passage_20:k2",
+      "text": "Her first friend could not go to the party because she was sick . Her second friend was going out of town . Her third friend was not so sure if her parents would let her . The fourth friend said maybe . The fifth friend could go to the party for sure .",
+      "bid": 4.6174,
+      "score": 0.720925,
+      "bid_per_score": 6.404816,
+      "v": 0.720925,
+      "ratio": 6.404816
+    },
+    {
+      "k_id": "passage_20:k1",
+      "text": "Susan wanted to have a birthday party . She called all of her friends . She has five friends . Her mom said that Susan can invite them all to the party .",
+      "bid": 6.716,
+      "score": 0.70671,
+      "bid_per_score": 9.503117,
+      "v": 0.70671,
+      "ratio": 9.503117
+    }
+  ],
+  "payments": {
+    "passage_20:k3": 6.5273,
+    "passage_20:k4": 5.8623,
+    "passage_2:k3": 3.9861,
+    "passage_20:k2": 6.88,
+    "passage_20:k1": 6.7443
+  },
+  "total_payment": 30.0
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_27:q1",
+    "question": "Based on the study using CPL to measure structural changes in a type III pneumococcal antibody, which combination of factors is necessary to observe maximal conformational changes in the Fc portion upon antigen binding?",
+    "options": {
+      "A": "Use of Fab' fragments and small monovalent ligands like tetra- or hexasaccharides",
+      "B": "Presence of interchain disulfide bonds and binding with a multivalent ligand of at least 16 sugar residues",
+      "C": "Reduction of disulfide bonds and interaction with intact SIII polysaccharide",
+      "D": "Use of F(ab')2 fragments and ligands derived by partial acid hydrolysis"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_27:k3",
+      "passage_27:k4"
+    ]
+  },
+  {
+    "q_id": "passage_27:q2",
+    "question": "What does the comparison between using whole IgG antibody versus Fab' or F(ab')2 fragments for binding SIII polysaccharide reveal about the mechanism of ligand-induced CPL changes?",
+    "options": {
+      "A": "Fab' fragments induce larger CPL changes than whole IgG, indicating Fc portion inhibits conformational changes",
+      "B": "Whole IgG shows decreased conformational changes compared to fragments, suggesting Fc portion stabilizes the structure",
+      "C": "Fragments show decreased conformational changes, implying interactions between Fab and Fc portions are necessary for full changes",
+      "D": "Both fragments and whole IgG produce identical CPL changes, showing Fc portion has no role in structural changes"
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_27:k2"
+    ]
+  }
+]

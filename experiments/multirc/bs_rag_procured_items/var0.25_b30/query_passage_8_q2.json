@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_8:q2",
+  "question": "After Lucy finishes drawing a family picture at the kitchen table, what does her mother do with the picture immediately afterward?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She hangs it on the refrigerator.",
+    "B": "She throws it away.",
+    "C": "She mails it to a friend.",
+    "D": "She puts it in a drawer."
+  },
+  "winners": [
+    {
+      "k_id": "passage_8:k2",
+      "text": "One Saturday afternoon , she sits at the kitchen table . She draws a picture of her family .",
+      "bid": 5.2154,
+      "score": 0.692033,
+      "bid_per_score": 7.536364,
+      "v": 0.692033,
+      "ratio": 7.536364
+    },
+    {
+      "k_id": "passage_8:k4",
+      "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !",
+      "bid": 4.7968,
+      "score": 0.678529,
+      "bid_per_score": 7.069398,
+      "v": 0.678529,
+      "ratio": 7.069398
+    },
+    {
+      "k_id": "passage_8:k1",
+      "text": "Lucy is an eight year old girl who lives with her parents and pet bird .",
+      "bid": 5.2064,
+      "score": 0.61983,
+      "bid_per_score": 8.399672,
+      "v": 0.61983,
+      "ratio": 8.399672
+    },
+    {
+      "k_id": "passage_8:k3",
+      "text": "She makes sure to draw her mom named Martha wearing a purple dress , because that is her favorite . She draws many yellow feathers for her pet bird named Andy .",
+      "bid": 6.0708,
+      "score": 0.540971,
+      "bid_per_score": 11.22209,
+      "v": 0.540971,
+      "ratio": 11.22209
+    },
+    {
+      "k_id": "passage_6:k5",
+      "text": "When Andrew goes home after baseball , he likes to eat a snack . He eats carrots and bananas . If he is a good boy his mom , Mrs. Smith , sometimes gives him milk and cookies . Afterwards , Andrew finishes his homework .",
+      "bid": 4.9227,
+      "score": 0.449217,
+      "bid_per_score": 10.958467,
+      "v": 0.449217,
+      "ratio": 10.958467
+    }
+  ],
+  "payments": {
+    "passage_8:k2": 5.2154,
+    "passage_8:k4": 4.7968,
+    "passage_8:k1": 5.2064,
+    "passage_8:k3": 6.0708,
+    "passage_6:k5": 4.9227
+  },
+  "total_payment": 26.2121
+}

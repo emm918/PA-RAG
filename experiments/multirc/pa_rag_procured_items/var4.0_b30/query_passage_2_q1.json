@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_2:q1",
+  "question": "When Mr. Andrews directs the banker toward one of the oak chairs reserved for members of the bar, what instruction does he give and what exception does he claim applies?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He points to an oak chair, orders the banker to sit there, and says the privilege is allowed because the banker is with him.",
+    "B": "He tells the banker to wait outside until the judge arrives.",
+    "C": "He refuses to let the banker sit in the reserved area.",
+    "D": "He leaves the banker to find a seat on his own."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 1.0979,
+      "score": 0.629186,
+      "bid_per_score": 1.745001,
+      "v": 0.629186,
+      "ratio": 1.745001
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\"",
+      "bid": 2.92,
+      "score": 0.446142,
+      "bid_per_score": 6.545075,
+      "v": 0.446142,
+      "ratio": 6.545075
+    },
+    {
+      "k_id": "passage_10:k3",
+      "text": "There were a few words of explanation from the man who had come home , and then , in gruff but not unkindly tones , he bade Babette be seated , and told his mother to get some supper speedily . The youngest son produced a bottle containing the thin acid wine of the country , and another of spirits . As he set them on the table , Babette noticed that across one of his hands , which were much smaller and whiter than those of his brothers , there ran a dull red scar that looked as if he had had a bad cut there . Then they all sat down , excepting the old mother , who busied herself in waiting on them .",
+      "bid": 3.351,
+      "score": 0.418594,
+      "bid_per_score": 8.005467,
+      "v": 0.418594,
+      "ratio": 8.005467
+    },
+    {
+      "k_id": "passage_2:k1",
+      "text": "Mr. Andrews pointed to one of the oak chairs .",
+      "bid": 6.8811,
+      "score": 0.744999,
+      "bid_per_score": 9.236426,
+      "v": 0.744999,
+      "ratio": 9.236426
+    },
+    {
+      "k_id": "passage_1:k1",
+      "text": "\"The judge leaned back in his chair and beckoned to Mr. Andrews .\nIt was finished .\nSpear was free , and from different parts of the courtroom people were moving toward the door .\nTheir numbers showed that the friends of the young man had been many .\"",
+      "bid": 5.6094,
+      "score": 0.572382,
+      "bid_per_score": 9.800152,
+      "v": 0.572382,
+      "ratio": 9.800152
+    }
+  ],
+  "payments": {
+    "passage_2:k2": 6.4025,
+    "passage_1:k2": 4.5399,
+    "passage_10:k3": 4.2596,
+    "passage_2:k1": 7.5811,
+    "passage_1:k1": 5.8245
+  },
+  "total_payment": 28.6076
+}

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_26:q2",
+  "question": "What new role is Chris Rock introduced as in the article?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Politician",
+    "B": "Hair expert",
+    "C": "Doctor",
+    "D": "Athlete"
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k2",
+      "text": "Meet Chris Rock , hair expert .",
+      "bid": 4.7884,
+      "score": 0.699713,
+      "bid_per_score": 6.843309,
+      "v": 0.699713,
+      "ratio": 6.843309
+    }
+  ],
+  "payments": {
+    "passage_26:k2": 5.2746
+  },
+  "total_payment": 5.2746
+}

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_18:q1",
+  "question": "Where did Sally go during her summer vacation?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Summer camp.",
+    "B": "A shopping mall.",
+    "C": "A full-time job.",
+    "D": "A different country by herself."
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.442374,
+      "bid_per_score": 7.417747,
+      "v": 0.442374,
+      "ratio": 7.417747
+    },
+    {
+      "k_id": "passage_3:k3",
+      "text": "Such a relief to never again hear my crewmate Jesse natter about his girl back on Earth and that all - expenses - paid vacation - for - two she won last time he was on leave .\nI swore , if I ever had to see a photo of him in a skimpy bathing suit again , giving the camera a cheesy thumbs - up from a lounge chair on one of those white sandy beaches , I 'd kiss a monkey .\nMetaphorically , of course .",
+      "bid": 3.2939,
+      "score": 0.408162,
+      "bid_per_score": 8.070106,
+      "v": 0.408162,
+      "ratio": 8.070106
+    }
+  ],
+  "payments": {
+    "passage_5:k1": 3.9497,
+    "passage_3:k3": 3.6442
+  },
+  "total_payment": 7.5939
+}

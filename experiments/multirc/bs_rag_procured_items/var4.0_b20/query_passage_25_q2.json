@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_25:q2",
+  "question": "Who was enthroned as king when Franco died in 1975?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Alfonso XIII",
+    "B": "Charles V",
+    "C": "Juan Carlos I",
+    "D": "Ferdinand"
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k3",
+      "text": "Franco named as his successor the grandson of Alfonso XIII , who was enthroned as King Juan Carlos I when the dictator died in 1975 .",
+      "bid": 5.9615,
+      "score": 0.739769,
+      "bid_per_score": 8.058592,
+      "v": 0.739769,
+      "ratio": 8.058592
+    },
+    {
+      "k_id": "passage_25:k4",
+      "text": "To the dismay of Franco diehards , the king brilliantly managed the transition to democracy , then stood back to allow it full rein , even intervening during a brief attempt at a military coup .",
+      "bid": 5.8931,
+      "score": 0.63151,
+      "bid_per_score": 9.331707,
+      "v": 0.63151,
+      "ratio": 9.331707
+    },
+    {
+      "k_id": "passage_24:k2",
+      "text": "By contrast , their grandson , who assumed the throne in 1516 , was born in Flanders in 1500 , and Charles I could barely express himself in Spanish .\nThe first of the Habsburgs , he packed his retinue with Burgundian and Flemish nobles .\nSoon after his arrival in Spain , the young man inherited the title of Holy Roman Emperor , as Charles V. The responsibilities of the crown kept him busy away from the royal residences of Toledo , Segovia , Valladolid , and Madrid .\nWhile the monarch was away on one of his many business trips , his increasingly dissatisfied subjects protested violently .\nA revolt of the comuneros , or townsmen , broke out in a number of Spanish cities , including Madrid .\nThe rebels occupied the alcázar , which had by then been converted to a royal palace .\nThe insurrection was quashed and its leaders executed , but the king got the message .\nHe tried thereafter to pay more attention to his Spanish constituency .",
+      "bid": 5.9739,
+      "score": 0.412118,
+      "bid_per_score": 14.495708,
+      "v": 0.412118,
+      "ratio": 14.495708
+    }
+  ],
+  "payments": {
+    "passage_25:k3": 5.9615,
+    "passage_25:k4": 5.8931,
+    "passage_24:k2": 5.9739
+  },
+  "total_payment": 17.8285
+}

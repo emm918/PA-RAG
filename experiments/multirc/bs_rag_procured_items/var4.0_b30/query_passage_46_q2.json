@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_46:q2",
+  "question": "What can happen when water is polluted and renewable resources are overused?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Polluting water can make it unusable, and overused renewable resources may not be able to recover.",
+    "B": "Polluting water has no effect on its use, and overused renewables always recover immediately.",
+    "C": "Only timber is affected by pollution.",
+    "D": "Fish populations are unaffected by pollution and overfishing."
+  },
+  "winners": [
+    {
+      "k_id": "passage_46:k4",
+      "text": "Water is one example .\nIf we pollute a water source it may not be usable for drinking , bathing , or any other type of use .\nWe can also overuse resources that should be renewable .\nIn this case , the resources may not be able to recover .\nFor example , fish are renewable resources .\nThat s because they can reproduce and make more fish .\nBut water pollution and overfishing can cause them to die out if their population becomes too low .\nFigure 2.16 shows another example .",
+      "bid": 5.32,
+      "score": 0.810809,
+      "bid_per_score": 6.561325,
+      "v": 0.810809,
+      "ratio": 6.561325
+    },
+    {
+      "k_id": "passage_46:k3",
+      "text": "Just because a resource is renewable , it nt mean we should use it carelessly .\nIf we are n't careful , we can pollute resources .\nThen they may no longer be fit for use .",
+      "bid": 8.1582,
+      "score": 0.752756,
+      "bid_per_score": 10.837749,
+      "v": 0.752756,
+      "ratio": 10.837749
+    },
+    {
+      "k_id": "passage_46:k1",
+      "text": "Renewable resources can be renewed as they are used .\nAn example is timber , which comes from trees .\nNew trees can be planted to replace those that are cut down .",
+      "bid": 2.4441,
+      "score": 0.536968,
+      "bid_per_score": 4.551713,
+      "v": 0.536968,
+      "ratio": 4.551713
+    },
+    {
+      "k_id": "passage_46:k2",
+      "text": "Sunlight is a renewable resource .\nIt seems we will never run out of that !",
+      "bid": 5.3452,
+      "score": 0.530049,
+      "bid_per_score": 10.084314,
+      "v": 0.530049,
+      "ratio": 10.084314
+    },
+    {
+      "k_id": "passage_41:k3",
+      "text": "As they collide , they begin to chip away at each other . Angular rocks become more rounded with each collision . Strong winds cause abrasion . The wind carries sediment . This sediment is thrown against other rocky surfaces by the wind . It is like sand - blasting a rock .",
+      "bid": 6.9655,
+      "score": 0.432284,
+      "bid_per_score": 16.113212,
+      "v": 0.432284,
+      "ratio": 16.113212
+    }
+  ],
+  "payments": {
+    "passage_46:k4": 5.32,
+    "passage_46:k3": 8.1582,
+    "passage_46:k1": 2.4441,
+    "passage_46:k2": 5.3452,
+    "passage_41:k3": 6.9655
+  },
+  "total_payment": 28.2329
+}

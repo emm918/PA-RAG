@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_3:q1",
+  "question": "After the initial whoosh of air escaping during the shuttle malfunction, what visual phenomenon occurred without the sound that would normally accompany it?",
+  "gold_answer": "B",
+  "options": {
+    "A": "There was thunder after the lightning.",
+    "B": "There was lightning but no thunder.",
+    "C": "There were screams everywhere.",
+    "D": "Nothing at all could be seen."
+  },
+  "winners": [
+    {
+      "k_id": "passage_3:k2",
+      "text": "So when my shuttle malfunctioned and the airlocks did n't keep the air in , I heard nothing .\nAfter the first whoosh of the air being sucked away , there was lightning , but no thunder .\nEyes bulging in panic , but no screams .\nQuiet and peaceful , right ?",
+      "bid": 4.9916,
+      "score": 0.793671,
+      "bid_per_score": 6.289258,
+      "v": 0.793671,
+      "ratio": 6.289258
+    },
+    {
+      "k_id": "passage_35:k2",
+      "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers .",
+      "bid": 4.5367,
+      "score": 0.504272,
+      "bid_per_score": 8.996562,
+      "v": 0.504272,
+      "ratio": 8.996562
+    },
+    {
+      "k_id": "passage_33:k2",
+      "text": "Executives were released unharmed in both previous situations .",
+      "bid": 5.0896,
+      "score": 0.492551,
+      "bid_per_score": 10.333227,
+      "v": 0.492551,
+      "ratio": 10.333227
+    },
+    {
+      "k_id": "passage_10:k1",
+      "text": "Heavy wooden shutters dulled the noise of the boisterous gale outside .",
+      "bid": 4.943,
+      "score": 0.482642,
+      "bid_per_score": 10.241601,
+      "v": 0.482642,
+      "ratio": 10.241601
+    },
+    {
+      "k_id": "passage_36:k3",
+      "text": "Several people were on the stage at the time , preparing for the show , when scaffolding - like material towering about 50 feet above collapsed .",
+      "bid": 4.4922,
+      "score": 0.471645,
+      "bid_per_score": 9.524562,
+      "v": 0.471645,
+      "ratio": 9.524562
+    },
+    {
+      "k_id": "passage_3:k4",
+      "text": "Fact : If , before all the air is sucked out of the ship , a person is so lucky to have stuffed him or herself into a space suit , that person has less than twenty - four hours to live .\nThis is more than the person would have sans space suit .\nMe , I found a space suit , but it was statistically unlikely that I , and whomever else has followed suit ( pun intended ) , would manage to repair our ship before the less - than - twenty - four hours are up ; yes , studies have been done .\nSo , twenty - four hours .\nGive or take .\nAbout the time I was composing my last words in my head , trying not to think too much about what suffocating felt like , that 's when I heard a bell .",
+      "bid": 5.4397,
+      "score": 0.470281,
+      "bid_per_score": 11.566923,
+      "v": 0.470281,
+      "ratio": 11.566923
+    }
+  ],
+  "payments": {
+    "passage_3:k2": 4.9916,
+    "passage_35:k2": 4.5367,
+    "passage_33:k2": 5.0896,
+    "passage_10:k1": 4.943,
+    "passage_36:k3": 4.4922,
+    "passage_3:k4": 5.4397
+  },
+  "total_payment": 29.4929
+}

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_14:q2",
+  "question": "According to the political timeline in the passage, which office did Cavour obtain in 1850, and which higher office did he then rise to in 1852?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Minister of commerce in 1850 and prime minister in 1852.",
+    "B": "Minister of war in 1850 and foreign minister in 1852.",
+    "C": "Governor in 1850 and minister of justice in 1852.",
+    "D": "King in 1850 and prime minister in 1852."
+  },
+  "winners": [
+    {
+      "k_id": "passage_14:k1",
+      "text": "Cavour was a younger son of a noble Piedmontese family , and entered the army in 1826 , serving in the engineers . His liberal sentiments made him distrusted by the government of Charles Felix as a dangerous man , and he was doomed to an inactive life in an unimportant post . He soon quitted the army , and embarked in business operations as manager of one of the estates of his family . For twelve years he confined himself to agricultural labors , making himself acquainted with all the details of business and with the science of agriculture , introducing such improvements as the use of guano , and promoting agricultural associations ; but he was not indifferent at the same time to public affairs , being one of the most zealous advocates of constitutional liberty .",
+      "bid": 5.5782,
+      "score": 0.711088,
+      "bid_per_score": 7.844657,
+      "v": 0.711088,
+      "ratio": 7.844657
+    },
+    {
+      "k_id": "passage_14:k2",
+      "text": "A residence in England gave him much valuable knowledge as to the working of representative institutions . He established in 1847 a political newspaper , and went into parliament as a member of the Chamber of Deputies . In 1848 he used all his influence to induce the government to make war with Austria ; and when Charles Albert abdicated , and Victor Emmanuel became king , Cavour 's great talents were rewarded . In 1850 he became minister of commerce ; in 1852 , prime minister . After that , his history is the history of Italy itself .",
+      "bid": 6.2626,
+      "score": 0.712752,
+      "bid_per_score": 8.786475,
+      "v": 0.712752,
+      "ratio": 8.786475
+    }
+  ],
+  "payments": {
+    "passage_14:k1": 9.9883,
+    "passage_14:k2": 10.0117
+  },
+  "total_payment": 20.0
+}

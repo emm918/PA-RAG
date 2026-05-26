@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_37:q1",
+    "question": "Based on the passage, under what experimental condition is the 120 mus phase in delayed fluorescence most prominent, and what is the proposed mechanism linking this phase to Z+ as described by the authors?",
+    "options": {
+      "A": "The phase is high when oxygen evolution is inhibited at the donor side of Photosystem II, and it is explained by the intrinsic back reaction of the excited reaction center in the presence of Z+.",
+      "B": "The phase is high under normal oxygen evolution conditions, and it is correlated with EPR signal IIf due to Z+ as a direct cause.",
+      "C": "The phase is high in digitonin-prepared particles only, and it is explained by the redox state of Z+ being independent of pH.",
+      "D": "The phase is high when the internal pH is low, and it is explained by comparison with ms region results without reference to Z+."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_37:k2",
+      "passage_37:k4"
+    ]
+  },
+  {
+    "q_id": "passage_37:q2",
+    "question": "What evidence from the passage supports the correlation between the 120 mus phase and Z+, and how does the redox state of Z+ relate to experimental factors mentioned?",
+    "options": {
+      "A": "The correlation is supported by comparison with Babcock and Sauer's EPR signal IIf, and the redox state of Z+ is dependent on the internal pH of thylakoids, with pH effects compared across time regions.",
+      "B": "The correlation is supported by Van Gorkom and Donze's prediction, and the redox state of Z+ is independent of pH, as shown in ms region studies.",
+      "C": "The correlation is supported by the inhibition of oxygen evolution, and the redox state of Z+ is solely determined by digitonin preparation methods.",
+      "D": "The correlation is supported by the visibility of the phase in spinach chloroplasts, and the redox state of Z+ is linked to laser flash duration only."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_37:k3",
+      "passage_37:k5"
+    ]
+  }
+]

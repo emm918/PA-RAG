@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_47:q2",
+  "question": "According to the passage, how does gravity act between Earth, you, and other masses?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Only Earth exerts gravity; you exert none in return.",
+    "B": "Earth exerts a pull on you, you exert a pull on Earth, and gravity exists between you and every mass around you.",
+    "C": "Gravity exists only between planets, not nearby objects.",
+    "D": "Gravity works only when objects are touching."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k3",
+      "text": "Universal gravitation also means that while Earth exerts a pull on you , you exert a pull on Earth . In fact , there is gravity between you and every mass around you .",
+      "bid": 5.653,
+      "score": 0.821233,
+      "bid_per_score": 6.883551,
+      "v": 0.821233,
+      "ratio": 6.883551
+    }
+  ],
+  "payments": {
+    "passage_47:k3": 5.653
+  },
+  "total_payment": 5.653
+}

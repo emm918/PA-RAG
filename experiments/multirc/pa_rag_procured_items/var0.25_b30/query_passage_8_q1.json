@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_8:q1",
+  "question": "When Lucy's mother brings home Oliver, the brown dog she is pet-sitting, under what condition does she say Lucy may play with him?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Lucy cannot play with Oliver at all.",
+    "B": "Oliver is a white dog.",
+    "C": "Lucy can play with Oliver as long as she takes good care of him.",
+    "D": "Oliver barks at Lucy when she tries to play."
+  },
+  "winners": [
+    {
+      "k_id": "passage_8:k4",
+      "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !",
+      "bid": 4.7968,
+      "score": 0.898845,
+      "bid_per_score": 5.336618,
+      "v": 0.898845,
+      "ratio": 5.336618
+    },
+    {
+      "k_id": "passage_8:k1",
+      "text": "Lucy is an eight year old girl who lives with her parents and pet bird .",
+      "bid": 5.2064,
+      "score": 0.674571,
+      "bid_per_score": 7.718042,
+      "v": 0.674571,
+      "ratio": 7.718042
+    },
+    {
+      "k_id": "passage_6:k3",
+      "text": "Timothy also plays pretend when he is alone . He has an imaginary friend named Sean . Sean is an elephant who watches television with Timothy .",
+      "bid": 4.6595,
+      "score": 0.443795,
+      "bid_per_score": 10.499301,
+      "v": 0.443795,
+      "ratio": 10.499301
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 4.3489,
+      "score": 0.409464,
+      "bid_per_score": 10.62099,
+      "v": 0.409464,
+      "ratio": 10.62099
+    }
+  ],
+  "payments": {
+    "passage_8:k4": 10.145,
+    "passage_8:k1": 7.6137,
+    "passage_6:k3": 5.009,
+    "passage_2:k3": 4.6215
+  },
+  "total_payment": 27.3891
+}

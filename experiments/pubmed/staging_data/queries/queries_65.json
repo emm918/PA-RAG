@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_65:q1",
+    "question": "Based on the ribonuclease activity of rat liver plasma membrane fragments, which combination of conditions and substrates leads to the production of oligonucleotides with terminal 3'-phosphate groups as the primary products?",
+    "options": {
+      "A": "pH 7.8 with 10 mM EDTA, using poly(U) as substrate",
+      "B": "pH 7.8 without EDTA, using poly(A) as substrate",
+      "C": "pH 8.8 without EDTA, using poly(U) as substrate",
+      "D": "pH 7.8 with 10 mM EDTA, using poly(C) as substrate"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_65:k1",
+      "passage_65:k2"
+    ]
+  },
+  {
+    "q_id": "passage_65:q2",
+    "question": "Considering the degradation of uridine trinucleotide by rat liver plasma membrane, how does the presence of a terminal 3'-phosphate group affect the reaction rate and products compared to its absence?",
+    "options": {
+      "A": "With the terminal 3'-phosphate, degradation is rapid and yields nucleoside directly; without it, degradation is slow and produces intermediate oligonucleotides.",
+      "B": "With the terminal 3'-phosphate, degradation is slow and yields nucleoside directly; without it, degradation is rapid and produces intermediate oligonucleotides.",
+      "C": "Both forms degrade rapidly to nucleoside, but only the form without the terminal 3'-phosphate produces intermediate products.",
+      "D": "Both forms degrade slowly to nucleoside, but only the form with the terminal 3'-phosphate produces intermediate products."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_65:k4"
+    ]
+  }
+]

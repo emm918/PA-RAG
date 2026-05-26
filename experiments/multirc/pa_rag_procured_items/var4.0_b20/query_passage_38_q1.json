@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_38:q1",
+  "question": "Based on the evidence provided, what kind of information do fossils reveal about ancient climates and environmental conditions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They can indicate whether past climates were warm or cold.",
+    "B": "They only show the exact colors of extinct organisms.",
+    "C": "They provide no information about environments.",
+    "D": "They prove that all ancient climates were the same."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k2",
+      "text": "Still , scientists learn a lot from fossils . Fossils are our best clues about the history of life on Earth .",
+      "bid": 1.6506,
+      "score": 0.679679,
+      "bid_per_score": 2.428548,
+      "v": 0.679679,
+      "ratio": 2.428548
+    },
+    {
+      "k_id": "passage_38:k3",
+      "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time .",
+      "bid": 3.3741,
+      "score": 0.753316,
+      "bid_per_score": 4.47902,
+      "v": 0.753316,
+      "ratio": 4.47902
+    },
+    {
+      "k_id": "passage_38:k4",
+      "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past .",
+      "bid": 4.1693,
+      "score": 0.802585,
+      "bid_per_score": 5.19482,
+      "v": 0.802585,
+      "ratio": 5.19482
+    },
+    {
+      "k_id": "passage_40:k1",
+      "text": "There have been many organisms that have lived in Earths past . Only a tiny number of them became fossils .",
+      "bid": 2.9287,
+      "score": 0.552095,
+      "bid_per_score": 5.304689,
+      "v": 0.552095,
+      "ratio": 5.304689
+    }
+  ],
+  "payments": {
+    "passage_40:k2": 3.9104,
+    "passage_38:k3": 4.334,
+    "passage_38:k4": 4.6175,
+    "passage_40:k1": 3.1763
+  },
+  "total_payment": 16.0382
+}

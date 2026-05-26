@@ -1,0 +1,37 @@
+[
+  {
+    "q_id": "passage_97:q1",
+    "question": "Based on the in vivo and in vitro effects of HgCl2 on fatty acid synthetase activity in chicks, which combination of conditions best explains the differential sensitivity of the enzyme to mercury inhibition?",
+    "options": {
+      "A": "In vivo injections depress activity due to direct enzyme inhibition, while in vitro inhibition requires higher mercury concentrations because of protective cellular components.",
+      "B": "In vivo injections depress activity without affecting eating behavior, while in vitro inhibition is enhanced by the absence of sulfhydryl-protecting agents like 2-mercaptoethanol.",
+      "C": "In vivo injections depress activity and stimulate mitochondrial elongation, while in vitro inhibition is prevented by dithiothreitol only when added before mercury exposure.",
+      "D": "In vivo injections depress activity mediated by sulfhydryl group interaction, while in vitro inhibition varies with the presence of agents like 2-mercaptoethanol or dithiothreitol that protect sulfhydryl groups."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      "passage_97:k1",
+      "passage_97:k2",
+      "passage_97:k3",
+      "passage_97:k5"
+    ]
+  },
+  {
+    "q_id": "passage_97:q2",
+    "question": "Considering the experimental findings on HgCl2 effects and protective measures, what is the most accurate conclusion about the mechanism of fatty acid synthetase inhibition and recovery?",
+    "options": {
+      "A": "HgCl2 inhibition is irreversible in vivo because chicks continue eating, but reversible in vitro through dialysis with dithiothreitol and EDTA.",
+      "B": "HgCl2 inhibition involves sulfhydryl group interactions, as shown by in vivo depression, in vitro sensitivity to mercury concentration changes with protective agents, and activity recovery after dialysis with dithiothreitol.",
+      "C": "HgCl2 stimulates mitochondrial fatty acid elongation in vivo, while in vitro inhibition is only partial unless dithiothreitol is added after mercury exposure.",
+      "D": "HgCl2 has no effect on acetyl-CoA carboxylase in vivo, and in vitro inhibition is completely prevented by 2-mercaptoethanol at all mercury concentrations."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_97:k1",
+      "passage_97:k2",
+      "passage_97:k3",
+      "passage_97:k4",
+      "passage_97:k5"
+    ]
+  }
+]

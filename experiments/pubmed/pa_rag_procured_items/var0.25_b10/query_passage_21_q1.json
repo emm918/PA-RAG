@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_21:q1",
+  "question": "How does bovine liver dihydrofolate reductase differ from many other vertebrate reductases in its response to mercurials and in its pH-activity profile?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It is strongly inhibited by mercurials and has a broad pH optimum extending above 9.5.",
+    "B": "It is insensitive to mercurials and retains activity over the whole alkaline range without a clear optimum.",
+    "C": "It is less sensitive to mercurials than many other reductases and shows an optimum between pH 6.5 and 7.0 with marked inactivation below 6.0 and above 9.5.",
+    "D": "It is activated by mercurials and has maximum activity only at pH 5.0."
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 4.2764,
+      "v": 0.786116,
+      "ratio": 5.439964
+    }
+  ],
+  "payments": {
+    "passage_21:k4": 5.5959
+  },
+  "total_payment": 5.5959
+}

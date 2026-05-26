@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_44:q2",
+  "question": "Why do leaves on trees have potential energy?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Because they are moving rapidly through the air.",
+    "B": "Because of their position; they could fall due to the pull of gravity.",
+    "C": "Because wind gives them chemical energy.",
+    "D": "Because police measured their speed."
+  },
+  "winners": [
+    {
+      "k_id": "passage_44:k3",
+      "text": "When the leaves are attached they are not in motion , so how can they have energy ?\nInstead of kinetic energy , they have stored energy .\nThis stored energy is called potential energy .",
+      "bid": 5.1925,
+      "score": 0.749626,
+      "bid_per_score": 6.92675,
+      "v": 0.749626,
+      "ratio": 6.92675
+    },
+    {
+      "k_id": "passage_44:k4",
+      "text": "An object has potential energy because of its position .\nFor example , leaves on trees have potential energy because they could fall .\nThey fall because of the pull of gravity .",
+      "bid": 4.9217,
+      "score": 0.666017,
+      "bid_per_score": 7.389723,
+      "v": 0.666017,
+      "ratio": 7.389723
+    },
+    {
+      "k_id": "passage_44:k2",
+      "text": "As the leaves are falling , they have kinetic energy .\nWhile they are still attached to the trees they also have energy .",
+      "bid": 5.4658,
+      "score": 0.71958,
+      "bid_per_score": 7.595802,
+      "v": 0.71958,
+      "ratio": 7.595802
+    }
+  ],
+  "payments": {
+    "passage_44:k3": 7.0215,
+    "passage_44:k4": 6.2384,
+    "passage_44:k2": 6.7401
+  },
+  "total_payment": 20.0
+}

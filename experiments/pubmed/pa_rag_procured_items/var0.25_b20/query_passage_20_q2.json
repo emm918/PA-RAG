@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_20:q2",
+  "question": "What reversible conformational and solubility change occurs in pepsinogen above pH 8.5 that prevents activation to pepsin at low pH?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It undergoes a reversible conformational change and becomes a form of limited solubility that precipitates at low pH, the condition under which activation is normally observed.",
+    "B": "It is permanently denatured and cannot regain activity under any pH conditions.",
+    "C": "It becomes more stable and is more easily activated at low pH.",
+    "D": "It forms a new active conformation that is independent of pH changes."
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k1",
+      "text": "Above pH 8.5, pepsinogen is converted into a form which cannot be activated to pepsin on exposure to low pH.",
+      "bid": 5.0062,
+      "v": 0.829479,
+      "ratio": 6.035415
+    },
+    {
+      "k_id": "passage_20:k5",
+      "text": "The results are interpreted in terms of the peculiar structure of the pepsinogen molecule. Titration of the basic NH2-terminal region produced an open form, which can return to the native form at neutral pH, but which is maintained at low pH by neutralization of carboxylate groups in the pepsin portion.",
+      "bid": 4.9508,
+      "v": 0.698919,
+      "ratio": 7.083452
+    },
+    {
+      "k_id": "passage_20:k4",
+      "text": "At the same time, the molecule is converted to a form of limited solubility, which is precipitated at low pH, where activation is normally seen.",
+      "bid": 5.3327,
+      "v": 0.751601,
+      "ratio": 7.095111
+    }
+  ],
+  "payments": {
+    "passage_20:k1": 6.1242,
+    "passage_20:k5": 5.1603,
+    "passage_20:k4": 5.5492
+  },
+  "total_payment": 16.8337
+}

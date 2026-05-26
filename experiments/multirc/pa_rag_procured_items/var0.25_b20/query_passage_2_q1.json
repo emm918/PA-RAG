@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_2:q1",
+  "question": "When Mr. Andrews directs the banker toward one of the oak chairs reserved for members of the bar, what instruction does he give and what exception does he claim applies?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He points to an oak chair, orders the banker to sit there, and says the privilege is allowed because the banker is with him.",
+    "B": "He tells the banker to wait outside until the judge arrives.",
+    "C": "He refuses to let the banker sit in the reserved area.",
+    "D": "He leaves the banker to find a seat on his own."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 0.629186,
+      "bid_per_score": 6.396332,
+      "v": 0.629186,
+      "ratio": 6.396332
+    },
+    {
+      "k_id": "passage_2:k1",
+      "text": "Mr. Andrews pointed to one of the oak chairs .",
+      "bid": 5.4703,
+      "score": 0.744999,
+      "bid_per_score": 7.34267,
+      "v": 0.744999,
+      "ratio": 7.34267
+    },
+    {
+      "k_id": "passage_1:k1",
+      "text": "\"The judge leaned back in his chair and beckoned to Mr. Andrews .\nIt was finished .\nSpear was free , and from different parts of the courtroom people were moving toward the door .\nTheir numbers showed that the friends of the young man had been many .\"",
+      "bid": 5.1524,
+      "score": 0.572382,
+      "bid_per_score": 9.001604,
+      "v": 0.572382,
+      "ratio": 9.001604
+    }
+  ],
+  "payments": {
+    "passage_2:k2": 6.2282,
+    "passage_2:k1": 7.3746,
+    "passage_1:k1": 5.6659
+  },
+  "total_payment": 19.2686
+}

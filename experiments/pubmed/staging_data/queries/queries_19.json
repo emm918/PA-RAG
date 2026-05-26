@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_19:q1",
+    "question": "Based on the reaction kinetics and conditions described, which statement correctly compares the modification of lysine and arginine in lysozyme using 2,4-pentanedione under different pH and time conditions?",
+    "options": {
+      "A": "At pH 7, lysine modification is minimal, while arginine modification is extensive over 24 hours.",
+      "B": "At pH 9, lysine modification is favored for short times, but arginine modification requires long times and hydroxylamine treatment to be selective.",
+      "C": "At pH 9, both lysine and arginine modifications occur at similar rates, with hydroxylamine enhancing arginine modification.",
+      "D": "At pH 7, arginine modification exceeds lysine modification, and hydroxylamine treatment reverses both modifications."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_19:k3",
+      "passage_19:k4",
+      "passage_19:k5"
+    ]
+  },
+  {
+    "q_id": "passage_19:q2",
+    "question": "Considering the regeneration effects and catalytic implications, what can be inferred about the role of arginine in lysozyme after modification with 2,4-pentanedione?",
+    "options": {
+      "A": "Arginine modification is reversible with hydroxylamine, indicating it is not essential for enzyme activity.",
+      "B": "Arginine modification is irreversible and one residue is essential for catalytic activity, as shown by the lack of change with hydroxylamine.",
+      "C": "Lysine modification is irreversible and critical for activity, while arginine modification has no effect on catalysis.",
+      "D": "Both lysine and arginine modifications are reversible, but only lysine regeneration affects enzyme function."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_19:k5"
+    ]
+  }
+]

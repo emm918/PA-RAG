@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_7:q1",
+  "question": "After traveling to Aunt Julie's pond and seeing Jack Rabbit on the way, what activity do Joey and Jimmy spend several hours doing there?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They swam for several hours.",
+    "B": "They fished until evening.",
+    "C": "They built a boat.",
+    "D": "They stayed on shore and ate lunch."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k2",
+      "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast .",
+      "bid": 4.2957,
+      "score": 0.76864,
+      "bid_per_score": 5.588742,
+      "v": 0.76864,
+      "ratio": 5.588742
+    },
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 2.4486,
+      "score": 0.405092,
+      "bid_per_score": 6.044617,
+      "v": 0.405092,
+      "ratio": 6.044617
+    },
+    {
+      "k_id": "passage_7:k1",
+      "text": "Once upon a time , there was a squirrel named Joey .\nJoey loved to go outside and play with his cousin Jimmy .\nJoey and Jimmy played silly games together , and were always laughing .",
+      "bid": 4.1433,
+      "score": 0.674361,
+      "bid_per_score": 6.144103,
+      "v": 0.674361,
+      "ratio": 6.144103
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.445146,
+      "bid_per_score": 7.371544,
+      "v": 0.445146,
+      "ratio": 7.371544
+    },
+    {
+      "k_id": "passage_3:k3",
+      "text": "Such a relief to never again hear my crewmate Jesse natter about his girl back on Earth and that all - expenses - paid vacation - for - two she won last time he was on leave .\nI swore , if I ever had to see a photo of him in a skimpy bathing suit again , giving the camera a cheesy thumbs - up from a lounge chair on one of those white sandy beaches , I 'd kiss a monkey .\nMetaphorically , of course .",
+      "bid": 3.2939,
+      "score": 0.443378,
+      "bid_per_score": 7.429128,
+      "v": 0.443378,
+      "ratio": 7.429128
+    },
+    {
+      "k_id": "passage_7:k3",
+      "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them .",
+      "bid": 6.0646,
+      "score": 0.794532,
+      "bid_per_score": 7.632946,
+      "v": 0.794532,
+      "ratio": 7.632946
+    }
+  ],
+  "payments": {
+    "passage_7:k2": 5.9307,
+    "passage_20:k3": 3.1256,
+    "passage_7:k1": 5.2033,
+    "passage_5:k1": 3.4347,
+    "passage_3:k3": 3.421,
+    "passage_7:k3": 6.1305
+  },
+  "total_payment": 27.2459
+}

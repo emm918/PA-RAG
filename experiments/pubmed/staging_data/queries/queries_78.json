@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_78:q1",
+    "question": "Based on the study's findings, which operation is most effective in reducing postoperative duodenogastric reflux and associated symptoms, and what specific histological evidence supports the correlation between reflux and gastritis?",
+    "options": {
+      "A": "PGV is most effective, with reflux correlating to severe superficial gastritis and glandular atrophy.",
+      "B": "TV+P is most effective, with reflux correlating to bile vomiting and epigastric pain.",
+      "C": "TV+A is most effective, with reflux correlating to endoscopic biopsy findings.",
+      "D": "All operations are equally effective, with reflux correlating to preoperative bilirubin levels."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_78:k3",
+      "passage_78:k4"
+    ]
+  },
+  {
+    "q_id": "passage_78:q2",
+    "question": "How did the study assess duodenogastric reflux and postoperative symptoms, and what was the key protective factor identified against reflux, gastritis, and symptoms?",
+    "options": {
+      "A": "Assessed via radiological technique and bilirubin measurement; protection requires truncal vagotomy.",
+      "B": "Assessed via endoscopic biopsy and symptomatic score; protection requires antrectomy removal.",
+      "C": "Assessed via radiological technique and bilirubin measurement; protection requires preserving an innervated and intact antrum and pylorus.",
+      "D": "Assessed via Visick grading only; protection requires pyloroplasty."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_78:k2",
+      "passage_78:k4"
+    ]
+  }
+]

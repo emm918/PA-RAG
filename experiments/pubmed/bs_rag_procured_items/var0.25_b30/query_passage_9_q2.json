@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_9:q2",
+  "question": "Under what conditions does the serum agglutinin react with red cells, and how do free polycarboxyl groups and calcium ions affect red-cell agglutination?",
+  "gold_answer": "D",
+  "options": {
+    "A": "The agglutinin reacts only in the absence of polycarboxyl groups, and calcium ions potentiate agglutination by chelating with these groups.",
+    "B": "The agglutinin reacts regardless of polycarboxyl groups, and both polycarboxyl groups and calcium ions are necessary for agglutination to occur.",
+    "C": "The agglutinin reacts only when calcium ions are present, and polycarboxyl groups have no significant effect on the agglutination process.",
+    "D": "The agglutinin reacts in the presence of polycarboxyl groups, and free polycarboxyl groups potentiate agglutination, while calcium ions inhibit it by chelating with these groups."
+  },
+  "winners": [
+    {
+      "k_id": "passage_9:k3",
+      "text": "Experimental evidence is presented indicating that it is free polycarboxyl groups that potentiate agglutination and that any metal ion, such as calcium, capable of chelating with these groups will prove to be inhibitory.",
+      "bid": 4.5878,
+      "v": 0.802379,
+      "ratio": 5.717694
+    },
+    {
+      "k_id": "passage_9:k1",
+      "text": "A serum agglutinin reactive with red cells in the presence of polycarboxyl groups is reported.",
+      "bid": 4.943,
+      "v": 0.760146,
+      "ratio": 6.50273
+    },
+    {
+      "k_id": "passage_9:k2",
+      "text": "It is likely that this represents an additional example of the type of agglutinin previously described as agglutinating red cells in the absence of ionized calcium.",
+      "bid": 4.5799,
+      "v": 0.730977,
+      "ratio": 6.26548
+    },
+    {
+      "k_id": "passage_29:k3",
+      "text": "Besides hydrophobic probably also polar interactions contribute to the binding process.",
+      "bid": 5.3176,
+      "v": 0.469402,
+      "ratio": 11.328399
+    },
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 4.2646,
+      "v": 0.462101,
+      "ratio": 9.228713
+    },
+    {
+      "k_id": "passage_10:k1",
+      "text": "Stroma from either normal or PNH-like red cells is capable of inhibiting, to some extent, lysis in the sucrose test and enhancing lysis in the acidified-serum test.",
+      "bid": 5.3253,
+      "v": 0.449331,
+      "ratio": 11.851614
+    }
+  ],
+  "payments": {
+    "passage_9:k3": 4.5878,
+    "passage_9:k1": 4.943,
+    "passage_9:k2": 4.5799,
+    "passage_29:k3": 5.3176,
+    "passage_29:k5": 4.2646,
+    "passage_10:k1": 5.3253
+  },
+  "total_payment": 29.0182
+}

@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_49:q2",
+  "question": "How does the passage describe the seasons at the equator?",
+  "gold_answer": "B",
+  "options": {
+    "A": "They alternate between extreme winter and summer.",
+    "B": "They never change, and average daily temperatures remain the same.",
+    "C": "They are opposite to the Northern Hemisphere.",
+    "D": "They are longer than in both hemispheres."
+  },
+  "winners": [
+    {
+      "k_id": "passage_49:k4",
+      "text": "At the equator , the seasons never change .\nAs a result , the average daily temperatures remain the same .\nThere is no summer and winter as we know them .",
+      "bid": 2.5511,
+      "score": 0.730998,
+      "bid_per_score": 3.489837,
+      "v": 0.730998,
+      "ratio": 3.489837
+    },
+    {
+      "k_id": "passage_49:k3",
+      "text": "As Earth orbits the Sun , the Northern Hemisphere goes from winter to spring , then summer and fall .\nThe Southern Hemisphere does the opposite from summer to fall to winter to spring .\nWhen it is winter in the Northern hemisphere , it is summer in the Southern hemisphere , and vice versa .",
+      "bid": 5.3665,
+      "score": 0.616393,
+      "bid_per_score": 8.70625,
+      "v": 0.616393,
+      "ratio": 8.70625
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.485306,
+      "bid_per_score": 6.761539,
+      "v": 0.485306,
+      "ratio": 6.761539
+    },
+    {
+      "k_id": "passage_49:k2",
+      "text": "For example , in the Northern hemisphere summer begins on June 21 .\nOn this date , the North Pole is pointed directly toward the Sun .\nThis is the longest day and shortest night of the year in the Northern Hemisphere .",
+      "bid": 8.0715,
+      "score": 0.479074,
+      "bid_per_score": 16.848137,
+      "v": 0.479074,
+      "ratio": 16.848137
+    },
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.5717,
+      "score": 0.429176,
+      "bid_per_score": 12.982195,
+      "v": 0.429176,
+      "ratio": 12.982195
+    },
+    {
+      "k_id": "passage_44:k1",
+      "text": "In many parts of the world , trees lose their leaves in autumn .\nThe leaves turn color .\nThen fall from the trees to the ground .",
+      "bid": 3.1941,
+      "score": 0.422068,
+      "bid_per_score": 7.567849,
+      "v": 0.422068,
+      "ratio": 7.567849
+    }
+  ],
+  "payments": {
+    "passage_49:k4": 2.5511,
+    "passage_49:k3": 5.3665,
+    "passage_5:k1": 3.2814,
+    "passage_49:k2": 8.0715,
+    "passage_47:k2": 5.5717,
+    "passage_44:k1": 3.1941
+  },
+  "total_payment": 28.0363
+}

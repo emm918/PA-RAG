@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_7:q1",
+  "question": "After traveling to Aunt Julie's pond and seeing Jack Rabbit on the way, what activity do Joey and Jimmy spend several hours doing there?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They swam for several hours.",
+    "B": "They fished until evening.",
+    "C": "They built a boat.",
+    "D": "They stayed on shore and ate lunch."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k3",
+      "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them .",
+      "bid": 6.0646,
+      "score": 0.794532,
+      "bid_per_score": 7.632946,
+      "v": 0.794532,
+      "ratio": 7.632946
+    },
+    {
+      "k_id": "passage_6:k3",
+      "text": "Timothy also plays pretend when he is alone . He has an imaginary friend named Sean . Sean is an elephant who watches television with Timothy .",
+      "bid": 3.6381,
+      "score": 0.471514,
+      "bid_per_score": 7.715874,
+      "v": 0.471514,
+      "ratio": 7.715874
+    }
+  ],
+  "payments": {
+    "passage_7:k3": 6.0646,
+    "passage_6:k3": 3.6381
+  },
+  "total_payment": 9.7028
+}

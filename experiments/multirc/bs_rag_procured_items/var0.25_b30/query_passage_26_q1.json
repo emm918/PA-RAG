@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_26:q1",
+  "question": "What event causes Chris Rock to start thinking about hair in a new way?",
+  "gold_answer": "D",
+  "options": {
+    "A": "A fashion show",
+    "B": "A chance encounter with Oprah",
+    "C": "A hair-styling competition",
+    "D": "An innocent carpool ride that gave him an idea he could not shake"
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k2",
+      "text": "Meet Chris Rock , hair expert .",
+      "bid": 4.7884,
+      "score": 0.825284,
+      "bid_per_score": 5.802061,
+      "v": 0.825284,
+      "ratio": 5.802061
+    },
+    {
+      "k_id": "passage_26:k1",
+      "text": "( OPRAH.com ) -- Chris Rock is an Emmy - winning comedian , devoted husband and loving father --but it 's time to get to know a new side of this funnyman .",
+      "bid": 4.9508,
+      "score": 0.630639,
+      "bid_per_score": 7.850376,
+      "v": 0.630639,
+      "ratio": 7.850376
+    },
+    {
+      "k_id": "passage_26:k3",
+      "text": "It 's a detour he took after an innocent carpool ride left Rock with an idea he just could n't shake .",
+      "bid": 4.9601,
+      "score": 0.536634,
+      "bid_per_score": 9.243056,
+      "v": 0.536634,
+      "ratio": 9.243056
+    },
+    {
+      "k_id": "passage_4:k4",
+      "text": "Ray , a plump man who was grey where he was n't bald . Zheng , short and dark and lean , with a very intense gaze . He made me a little uncomfortable . Kishori , petite , her hair strung out in a series of braids that reached nearly to her waist . I categorized them based on their appearances , hoping I 'd be able to pick them out of the crowd again later .",
+      "bid": 5.2338,
+      "score": 0.454255,
+      "bid_per_score": 11.521633,
+      "v": 0.454255,
+      "ratio": 11.521633
+    },
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 4.2646,
+      "score": 0.442731,
+      "bid_per_score": 9.632483,
+      "v": 0.442731,
+      "ratio": 9.632483
+    },
+    {
+      "k_id": "passage_3:k3",
+      "text": "Such a relief to never again hear my crewmate Jesse natter about his girl back on Earth and that all - expenses - paid vacation - for - two she won last time he was on leave .\nI swore , if I ever had to see a photo of him in a skimpy bathing suit again , giving the camera a cheesy thumbs - up from a lounge chair on one of those white sandy beaches , I 'd kiss a monkey .\nMetaphorically , of course .",
+      "bid": 4.5735,
+      "score": 0.421256,
+      "bid_per_score": 10.856775,
+      "v": 0.421256,
+      "ratio": 10.856775
+    }
+  ],
+  "payments": {
+    "passage_26:k2": 4.7884,
+    "passage_26:k1": 4.9508,
+    "passage_26:k3": 4.9601,
+    "passage_4:k4": 5.2338,
+    "passage_36:k2": 4.2646,
+    "passage_3:k3": 4.5735
+  },
+  "total_payment": 28.7711
+}

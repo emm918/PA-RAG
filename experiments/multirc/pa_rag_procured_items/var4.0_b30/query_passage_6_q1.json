@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_6:q1",
+  "question": "Which two sports does Timothy spend his after-school time playing, according to the passage?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Basketball and baseball.",
+    "B": "Soccer and tennis.",
+    "C": "Football and hockey.",
+    "D": "Swimming and baseball."
+  },
+  "winners": [
+    {
+      "k_id": "passage_6:k1",
+      "text": "Timothy likes to play sports . He spends his time after school playing basketball and baseball .",
+      "bid": 4.9001,
+      "score": 0.866936,
+      "bid_per_score": 5.65226,
+      "v": 0.866936,
+      "ratio": 5.65226
+    },
+    {
+      "k_id": "passage_6:k2",
+      "text": "Sometimes Timothy pretends he is a famous baseball pitcher for his favorite team with his friends . He plays with his friends Mandy and Andrew .",
+      "bid": 4.6303,
+      "score": 0.741206,
+      "bid_per_score": 6.246944,
+      "v": 0.741206,
+      "ratio": 6.246944
+    },
+    {
+      "k_id": "passage_6:k3",
+      "text": "Timothy also plays pretend when he is alone . He has an imaginary friend named Sean . Sean is an elephant who watches television with Timothy .",
+      "bid": 3.6381,
+      "score": 0.578022,
+      "bid_per_score": 6.294117,
+      "v": 0.578022,
+      "ratio": 6.294117
+    },
+    {
+      "k_id": "passage_7:k1",
+      "text": "Once upon a time , there was a squirrel named Joey .\nJoey loved to go outside and play with his cousin Jimmy .\nJoey and Jimmy played silly games together , and were always laughing .",
+      "bid": 4.1433,
+      "score": 0.422587,
+      "bid_per_score": 9.80472,
+      "v": 0.422587,
+      "ratio": 9.80472
+    }
+  ],
+  "payments": {
+    "passage_6:k1": 8.8554,
+    "passage_6:k2": 7.5711,
+    "passage_6:k3": 5.9043,
+    "passage_7:k1": 4.3166
+  },
+  "total_payment": 26.6473
+}

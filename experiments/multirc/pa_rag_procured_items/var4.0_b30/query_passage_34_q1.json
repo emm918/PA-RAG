@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_34:q1",
+  "question": "According to the museum announcement made the day after Gurlitt's death, whom had he designated as his unrestricted and unfettered sole heir?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The German government.",
+    "B": "The Museum of Fine Arts Bern.",
+    "C": "A private art dealer.",
+    "D": "His family."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k5",
+      "text": "Just last month , part of the collection was returned to Gurlitt as part of a deal with Germany 's cultural authorities and the Bavarian Justice Ministry .",
+      "bid": 2.6225,
+      "score": 0.576983,
+      "bid_per_score": 4.545149,
+      "v": 0.576983,
+      "ratio": 4.545149
+    },
+    {
+      "k_id": "passage_34:k2",
+      "text": "One day after Gurlitt 's death at the age of 81 , the Museum of Fine Arts Bern announced that Gurlitt had named it \" his unrestricted and unfettered sole heir . \"",
+      "bid": 6.6702,
+      "score": 0.847301,
+      "bid_per_score": 7.872317,
+      "v": 0.847301,
+      "ratio": 7.872317
+    },
+    {
+      "k_id": "passage_34:k3",
+      "text": "The news came as a surprise , the museum said Wednesday , because Gurlitt had never had any connection to it .",
+      "bid": 5.7137,
+      "score": 0.659662,
+      "bid_per_score": 8.661616,
+      "v": 0.659662,
+      "ratio": 8.661616
+    }
+  ],
+  "payments": {
+    "passage_34:k5": 6.8231,
+    "passage_34:k2": 10.0197,
+    "passage_34:k3": 7.8008
+  },
+  "total_payment": 24.6436
+}

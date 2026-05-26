@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_25:q1",
+  "question": "When did the rest of Europe begin sun-seeking pilgrimages to Spain according to the passage?",
+  "gold_answer": "B",
+  "options": {
+    "A": "In the 1920s",
+    "B": "In the late 1950s",
+    "C": "In 1975",
+    "D": "By the late 1990s"
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k2",
+      "text": "There had been a foretaste of elite foreign tourism in the 1920s , but it was the late 1950s when the rest of Europe began sun - seeking pilgrimages to Spain .",
+      "bid": 5.0062,
+      "score": 0.798949,
+      "bid_per_score": 6.266038,
+      "v": 0.798949,
+      "ratio": 6.266038
+    }
+  ],
+  "payments": {
+    "passage_25:k2": 6.6244
+  },
+  "total_payment": 6.6244
+}

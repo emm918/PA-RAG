@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_7:q1",
+  "question": "After traveling to Aunt Julie's pond and seeing Jack Rabbit on the way, what activity do Joey and Jimmy spend several hours doing there?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They swam for several hours.",
+    "B": "They fished until evening.",
+    "C": "They built a boat.",
+    "D": "They stayed on shore and ate lunch."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k2",
+      "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast .",
+      "bid": 4.2957,
+      "score": 0.76864,
+      "bid_per_score": 5.588742,
+      "v": 0.76864,
+      "ratio": 5.588742
+    },
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 2.4486,
+      "score": 0.405092,
+      "bid_per_score": 6.044617,
+      "v": 0.405092,
+      "ratio": 6.044617
+    },
+    {
+      "k_id": "passage_7:k1",
+      "text": "Once upon a time , there was a squirrel named Joey .\nJoey loved to go outside and play with his cousin Jimmy .\nJoey and Jimmy played silly games together , and were always laughing .",
+      "bid": 4.1433,
+      "score": 0.674361,
+      "bid_per_score": 6.144103,
+      "v": 0.674361,
+      "ratio": 6.144103
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.445146,
+      "bid_per_score": 7.371544,
+      "v": 0.445146,
+      "ratio": 7.371544
+    }
+  ],
+  "payments": {
+    "passage_7:k2": 5.7103,
+    "passage_20:k3": 3.0095,
+    "passage_7:k1": 5.0099,
+    "passage_5:k1": 3.307
+  },
+  "total_payment": 17.0368
+}

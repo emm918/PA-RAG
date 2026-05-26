@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_11:q2",
+  "question": "What does the study reveal about the comparative impact of salicylic acid on the pentose phosphate pathway between different red cell conditions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "G6PD-deficient red cells experience more inhibition of the PPP from salicylic acid than normal red cells across all concentrations.",
+    "B": "Salicylic acid stimulates the PPP in normal cells but inhibits it in G6PD-deficient cells.",
+    "C": "The inhibition of the PPP by salicylic acid is independent of cell type and solely based on concentration.",
+    "D": "Normal red cells are more susceptible to PPP inhibition by salicylic acid than G6PD-deficient cells at low concentrations."
+  },
+  "winners": [
+    {
+      "k_id": "passage_11:k1",
+      "text": "The effect of the major metabolite of aspirin, namely salicylic acid, upon the pentose phosphate pathway (PPP) of normal and G6PD-deficient red cells has been studied.",
+      "bid": 5.2334,
+      "v": 0.85381,
+      "ratio": 6.129436
+    },
+    {
+      "k_id": "passage_11:k3",
+      "text": "At any concentration of this substance there was greater inhibition of the PPP in G6PD-deficient than in normal red cells.",
+      "bid": 6.7429,
+      "v": 0.752616,
+      "ratio": 8.959223
+    },
+    {
+      "k_id": "passage_11:k2",
+      "text": "Salicylic acid was shown to inhibit this pathway in proportion to the amount present.",
+      "bid": 5.4374,
+      "v": 0.627934,
+      "ratio": 8.659156
+    },
+    {
+      "k_id": "passage_10:k1",
+      "text": "Stroma from either normal or PNH-like red cells is capable of inhibiting, to some extent, lysis in the sucrose test and enhancing lysis in the acidified-serum test.",
+      "bid": 6.3012,
+      "v": 0.546487,
+      "ratio": 11.530353
+    },
+    {
+      "k_id": "passage_42:k4",
+      "text": "It was active with several aliphatic and aromatic aldehydes but not with formaldehyde, glycolaldehyde or D-glyceraldehyde. The Km-values for propionaldehyde and acetaldehyde were in the millimolar range. Millimolar concentrations of aromatic aldehydes caused a strong substrate inhibition.",
+      "bid": 4.641,
+      "v": 0.456145,
+      "ratio": 10.174313
+    }
+  ],
+  "payments": {
+    "passage_11:k1": 5.2334,
+    "passage_11:k3": 6.7429,
+    "passage_11:k2": 5.4374,
+    "passage_10:k1": 6.3012,
+    "passage_42:k4": 4.641
+  },
+  "total_payment": 28.3558
+}

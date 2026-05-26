@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_28:q2",
+  "question": "What nickname is used to identify Mata in connection with this case?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The Miami Enforcer",
+    "B": "The Milk Man",
+    "C": "The Watchful Officer",
+    "D": "The Banana Boss"
+  },
+  "winners": [
+    {
+      "k_id": "passage_28:k1",
+      "text": "Ralph Mata was an internal affairs lieutenant for the Miami - Dade Police Department , working in the division that investigates allegations of wrongdoing by cops .",
+      "bid": 5.1999,
+      "score": 0.577298,
+      "bid_per_score": 9.007284,
+      "v": 0.577298,
+      "ratio": 9.007284
+    },
+    {
+      "k_id": "passage_28:k4",
+      "text": "In one instance , the complaint alleges , Mata arranged to pay two assassins to kill rival drug dealers . The killers would pose as cops , pulling over their targets before shooting them , according to the complaint .",
+      "bid": 5.6496,
+      "score": 0.560825,
+      "bid_per_score": 10.073762,
+      "v": 0.560825,
+      "ratio": 10.073762
+    },
+    {
+      "k_id": "passage_28:k3",
+      "text": "A criminal complaint unsealed in U.S. District Court in New Jersey Tuesday accuses Mata , also known as \\\" The Milk Man , \\\\\" of using his role as a police officer to help the drug trafficking organization in exchange for money and gifts , including a Rolex watch.",
+      "bid": 4.8109,
+      "score": 0.55895,
+      "bid_per_score": 8.607069,
+      "v": 0.55895,
+      "ratio": 8.607069
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 4.3489,
+      "score": 0.418476,
+      "bid_per_score": 10.392248,
+      "v": 0.418476,
+      "ratio": 10.392248
+    },
+    {
+      "k_id": "passage_8:k3",
+      "text": "She makes sure to draw her mom named Martha wearing a purple dress , because that is her favorite . She draws many yellow feathers for her pet bird named Andy .",
+      "bid": 6.0708,
+      "score": 0.404398,
+      "bid_per_score": 15.012018,
+      "v": 0.404398,
+      "ratio": 15.012018
+    }
+  ],
+  "payments": {
+    "passage_28:k1": 5.1999,
+    "passage_28:k4": 5.6496,
+    "passage_28:k3": 4.8109,
+    "passage_2:k3": 4.3489,
+    "passage_8:k3": 6.0708
+  },
+  "total_payment": 26.0802
+}

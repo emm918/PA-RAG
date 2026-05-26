@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_28:q2",
+  "question": "What nickname is used to identify Mata in connection with this case?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The Miami Enforcer",
+    "B": "The Milk Man",
+    "C": "The Watchful Officer",
+    "D": "The Banana Boss"
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 2.3956,
+      "score": 0.418476,
+      "bid_per_score": 5.724675,
+      "v": 0.418476,
+      "ratio": 5.724675
+    },
+    {
+      "k_id": "passage_28:k3",
+      "text": "A criminal complaint unsealed in U.S. District Court in New Jersey Tuesday accuses Mata , also known as \\\" The Milk Man , \\\\\" of using his role as a police officer to help the drug trafficking organization in exchange for money and gifts , including a Rolex watch.",
+      "bid": 4.2437,
+      "score": 0.55895,
+      "bid_per_score": 7.592231,
+      "v": 0.55895,
+      "ratio": 7.592231
+    }
+  ],
+  "payments": {
+    "passage_2:k3": 4.204,
+    "passage_28:k3": 5.6152
+  },
+  "total_payment": 9.8192
+}

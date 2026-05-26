@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_31:q2",
+  "question": "How does the passage describe the U.S. State Department's response to the timing of Rodman's trip?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It praised the timing.",
+    "B": "It ignored the timing completely.",
+    "C": "It criticized the timing.",
+    "D": "It arranged the trip itself."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k4",
+      "text": "Rodman himself seems to be thriving on finding a strange smidgen of relevance through his visits to North Korea ( and perhaps a Paddy Power paycheck ) . Though often described as quite shy , he has always enjoyed challenging the values of Middle America . North Korea is providing him a new avenue to be in the spotlight .",
+      "bid": 2.1079,
+      "score": 0.546737,
+      "bid_per_score": 3.85539,
+      "v": 0.546737,
+      "ratio": 3.85539
+    },
+    {
+      "k_id": "passage_27:k1",
+      "text": "Federal agents on Tuesday raided a South Florida office of Dr. Salomon Melgen , an eye doctor whose past issues with authorities had already entangled Sen. Robert Menendez .\nWith yellow crime tape strung up outside , men and women lugged box after box of materials from Melgen 's West Palm Beach office into awaiting minivans .",
+      "bid": 1.6253,
+      "score": 0.414006,
+      "bid_per_score": 3.925866,
+      "v": 0.414006,
+      "ratio": 3.925866
+    },
+    {
+      "k_id": "passage_45:k5",
+      "text": "In the U.S. , this is usually expressed in miles per hour .",
+      "bid": 2.5488,
+      "score": 0.402472,
+      "bid_per_score": 6.332835,
+      "v": 0.402472,
+      "ratio": 6.332835
+    },
+    {
+      "k_id": "passage_31:k3",
+      "text": "On Tuesday , an angry Rodman defended his visit in a CNN interview straight from Pyongyang , at one point saying to \" New Day \" anchor Chris Cuomo , \" I do n't give a rat 's ass what the hell you think ... \" in response to question about Kenneth Bae , an American detained in North Korea .",
+      "bid": 3.8117,
+      "score": 0.573656,
+      "bid_per_score": 6.64457,
+      "v": 0.573656,
+      "ratio": 6.64457
+    },
+    {
+      "k_id": "passage_31:k5",
+      "text": "The most passive player in this tragicomedy is Rodman 's home country , the United States . The U.S. State Department has deployed the rhetorical equivalent of an embarrassed teenager whose dad has shown up to dance at his prom . Last winter , the State Department criticized Rodman 's timing as it followed a nuclear test and rocket launch .",
+      "bid": 5.1443,
+      "score": 0.76394,
+      "bid_per_score": 6.733853,
+      "v": 0.76394,
+      "ratio": 6.733853
+    }
+  ],
+  "payments": {
+    "passage_31:k4": 3.9314,
+    "passage_27:k1": 2.977,
+    "passage_45:k5": 2.8941,
+    "passage_31:k3": 4.125,
+    "passage_31:k5": 5.4933
+  },
+  "total_payment": 19.4208
+}

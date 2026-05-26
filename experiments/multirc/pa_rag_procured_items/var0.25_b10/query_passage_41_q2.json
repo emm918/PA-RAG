@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_41:q2",
+  "question": "How is abrasion linked to mechanical weathering and to strong winds carrying sediment?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Abrasion changes rock into a different type of rock, and wind has no role.",
+    "B": "Abrasion is a form of mechanical weathering in which one rock bumps against another, and strong winds can cause abrasion by throwing sediment against rocks.",
+    "C": "Gravity is the only force moving rocks.",
+    "D": "Abrasion occurs only due to water movement."
+  },
+  "winners": [
+    {
+      "k_id": "passage_41:k3",
+      "text": "As they collide , they begin to chip away at each other . Angular rocks become more rounded with each collision . Strong winds cause abrasion . The wind carries sediment . This sediment is thrown against other rocky surfaces by the wind . It is like sand - blasting a rock .",
+      "bid": 5.4914,
+      "score": 0.802528,
+      "bid_per_score": 6.842594,
+      "v": 0.802528,
+      "ratio": 6.842594
+    }
+  ],
+  "payments": {
+    "passage_41:k3": 5.8009
+  },
+  "total_payment": 5.8009
+}

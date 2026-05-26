@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_6:q1",
+    "question": "Based on the study results comparing Sch 1000, Sch 1000 + oxazepam, oxazepam alone, and placebo, which combination of effects on secretion volume and basal acid amount is correct?",
+    "options": {
+      "A": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid only during the first 30 minutes.",
+      "B": "Sch 1000 and Sch 1000 + oxazepam differed in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid throughout the basal period.",
+      "C": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone reduced secretion volume and basal acid equally to Sch 1000.",
+      "D": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and had no effect on basal acid at any time."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_6:k3",
+      "passage_6:k4"
+    ]
+  },
+  {
+    "q_id": "passage_6:q2",
+    "question": "Considering the effects on acid concentration and pH value during the basal and stimulation periods, which statement accurately summarizes the findings?",
+    "options": {
+      "A": "All three test preparations inhibited acid concentration during the basal period, but none significantly affected it during stimulation; pH was increased only by Sch 1000 and Sch 1000 + oxazepam during the basal period.",
+      "B": "All three test preparations inhibited acid concentration during both basal and stimulation periods; pH was increased by all preparations during the basal period.",
+      "C": "Only Sch 1000 and Sch 1000 + oxazepam inhibited acid concentration during the basal period, and they also increased pH during the stimulation period.",
+      "D": "All three test preparations had no effect on acid concentration during the basal period, but Sch 1000 and Sch 1000 + oxazepam increased pH during both periods."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_6:k5"
+    ]
+  }
+]

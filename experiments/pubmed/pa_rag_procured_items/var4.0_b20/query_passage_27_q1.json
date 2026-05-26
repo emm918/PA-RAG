@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_27:q1",
+  "question": "What ligand size and antibody structural feature are required to produce maximal CPL-detected conformational changes in the Fc portion of a type III pneumococcal antibody?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A monosaccharide ligand and any intact immunoglobulin chain are sufficient.",
+    "B": "An oligosaccharide with at least six sugar residues is required, and the antibody must retain an intact hinge region linking Fab and Fc.",
+    "C": "Only haptens can produce the change, provided the Fc portion is isolated from Fab.",
+    "D": "Any ligand larger than a disaccharide is sufficient, regardless of antibody structure."
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 2.953,
+      "v": 0.689534,
+      "ratio": 4.282612
+    },
+    {
+      "k_id": "passage_27:k1",
+      "text": "The circular polarization of luminescence (CPL) emitted by tryptophan residues was used as a sensitive probe for measuring ligand-induced structural changes in a homogeneous type III pneumococcal antibody. A series of oligosaccharide ligands of increasing size derived from type III polysaccharide by partial acid hydrolysis was assayed. Ligand-induced changes in the circular polarization of fluorescence of the antibody were observed for all antigens tested, including tetra-, hexa-, and octasaccharides and a 16-residue oligomer, the largest changes being recorded upon interaction with the intact soluble type III pneumococcal (SIII) polysaccharide.",
+      "bid": 5.3586,
+      "v": 0.76349,
+      "ratio": 7.018492
+    },
+    {
+      "k_id": "passage_27:k2",
+      "text": "When Fab' or F(ab')2 fragments were used instead of the antibody IgG for binding of SIII polysaccharide, the extent of conformational changes was decreased. This suggests interactions between Fab and Fc portions in the IgG molecule and subsequent conformational changes in Fc part upon antigen binding.",
+      "bid": 5.44,
+      "v": 0.649893,
+      "ratio": 8.370593
+    }
+  ],
+  "payments": {
+    "passage_26:k5": 5.8729,
+    "passage_27:k1": 6.5028,
+    "passage_27:k2": 5.5353
+  },
+  "total_payment": 17.9109
+}

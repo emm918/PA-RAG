@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_16:q2",
+  "question": "What do the inhibition and chemical-intermediate data suggest about the functional group chemistry of the studied enzyme?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The enzyme is sensitive to sulfhydryl-reactive inhibitors, some inhibition can be reversed by dithiothreitol, and a chemically competent acetyl-thioenzyme intermediate can be isolated.",
+    "B": "The enzyme is activated by sulfhydryl-reactive inhibitors and no reversible inhibition is observed.",
+    "C": "The enzyme shows no evidence of reactive thiol involvement or acyl-enzyme intermediate formation.",
+    "D": "The enzyme is characterized only by calcium activation and neutral-pH dependence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_16:k6",
+      "text": "The pKa of the group associated with N-ethylmaleimide inhibition is 8.6 plus or minus 0.3. A chemically competent acetyl-thioenzyme is isolable by Sephadex gel filtration.",
+      "bid": 4.3622,
+      "v": 0.602979,
+      "ratio": 7.234346
+    },
+    {
+      "k_id": "passage_16:k5",
+      "text": "N-Ethylmaleimide, p-chloromercuribenzoate, and dithiobis(2-nitrobenzoic acid) inhibit the enzyme. Dithiothreitol reverses the inhibition produced by the latter two reagents.",
+      "bid": 4.9043,
+      "v": 0.643972,
+      "ratio": 7.615778
+    }
+  ],
+  "payments": {
+    "passage_16:k6": 14.5069,
+    "passage_16:k5": 15.4931
+  },
+  "total_payment": 30.0
+}

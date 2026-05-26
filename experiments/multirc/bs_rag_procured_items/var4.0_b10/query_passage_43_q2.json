@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_43:q2",
+  "question": "What is stated about a mirror reflection and the hand that waves in the reflection?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The reflected person appears on the other side of the mirror, and when you wave your right hand the reflection appears to wave its left hand because the image is reversed.",
+    "B": "The reflected person stands on your side of the mirror and waves the same right hand.",
+    "C": "The reflection does not reverse images and cannot appear to wave back.",
+    "D": "The reflection appears behind you rather than in the mirror."
+  },
+  "winners": [
+    {
+      "k_id": "passage_43:k2",
+      "text": "Have you ever waved at your reflection in a mirror ? The reflected image will wave back at you . Here is something to try next time you stand in front of a mirror . Wave to your reflection with your right hand . What hand do you think the reflection will wave back with ? The same hand ? A different hand ? You will notice something interesting . The reflection waves back with the hand on the same side as you , but it is their left hand . The image in a reflection is reversed . This is just like the image of the sign above . Light rays strike flat shiny surfaces and are reflected . The reflections are reversed .",
+      "bid": 6.677,
+      "score": 0.799382,
+      "bid_per_score": 8.352676,
+      "v": 0.799382,
+      "ratio": 8.352676
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 2.3956,
+      "score": 0.439006,
+      "bid_per_score": 5.456967,
+      "v": 0.439006,
+      "ratio": 5.456967
+    }
+  ],
+  "payments": {
+    "passage_43:k2": 6.677,
+    "passage_2:k3": 2.3956
+  },
+  "total_payment": 9.0726
+}

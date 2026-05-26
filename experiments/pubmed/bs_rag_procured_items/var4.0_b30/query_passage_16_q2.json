@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_16:q2",
+  "question": "What do the inhibition and chemical-intermediate data suggest about the functional group chemistry of the studied enzyme?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The enzyme is sensitive to sulfhydryl-reactive inhibitors, some inhibition can be reversed by dithiothreitol, and a chemically competent acetyl-thioenzyme intermediate can be isolated.",
+    "B": "The enzyme is activated by sulfhydryl-reactive inhibitors and no reversible inhibition is observed.",
+    "C": "The enzyme shows no evidence of reactive thiol involvement or acyl-enzyme intermediate formation.",
+    "D": "The enzyme is characterized only by calcium activation and neutral-pH dependence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_16:k5",
+      "text": "N-Ethylmaleimide, p-chloromercuribenzoate, and dithiobis(2-nitrobenzoic acid) inhibit the enzyme. Dithiothreitol reverses the inhibition produced by the latter two reagents.",
+      "bid": 4.6174,
+      "v": 0.643972,
+      "ratio": 7.170173
+    },
+    {
+      "k_id": "passage_16:k6",
+      "text": "The pKa of the group associated with N-ethylmaleimide inhibition is 8.6 plus or minus 0.3. A chemically competent acetyl-thioenzyme is isolable by Sephadex gel filtration.",
+      "bid": 2.4486,
+      "v": 0.602979,
+      "ratio": 4.060885
+    },
+    {
+      "k_id": "passage_50:k4",
+      "text": "The results show that activation of the catalytic activity of the enzyme at low sodium acetate concentration correlates with an effect of sodium acetate on a reduced form of the enzyme. In contrast, inhibition of the catalytic activity of the enzyme at high sodium acetate concentration correlates with an effect of sodium acetate on the oxidized form of the enzyme.",
+      "bid": 10.0349,
+      "v": 0.598269,
+      "ratio": 16.773302
+    },
+    {
+      "k_id": "passage_43:k3",
+      "text": "The enzyme from eggplant is maximally active at a substrate concentration of 0.15 mM acetylthiocholine and is inhibited at higher substrate concentrations.",
+      "bid": 3.2105,
+      "v": 0.591395,
+      "ratio": 5.428772
+    },
+    {
+      "k_id": "passage_41:k4",
+      "text": "Of a number of enzyme inhibitors studied only p-chloromercuribenzoate demonstrated a marked ability to inhibit the reaction with either tritiated substrate.",
+      "bid": 8.0715,
+      "v": 0.580515,
+      "ratio": 13.904044
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.553193,
+      "ratio": 1.330291
+    }
+  ],
+  "payments": {
+    "passage_16:k5": 4.6174,
+    "passage_16:k6": 2.4486,
+    "passage_50:k4": 10.0349,
+    "passage_43:k3": 3.2105,
+    "passage_41:k4": 8.0715,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 29.1189
+}

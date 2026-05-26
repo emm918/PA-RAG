@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_66:q1",
+    "question": "Based on the experimental findings, which combination of conditions would most likely result in the highest (Na+ +K+)-ATPase activity with two distinct discontinuities in its Arrhenius plot?",
+    "options": {
+      "A": "Using sonicated phosphatidylserine liposomes at pH 7.0 with an Mg2+:ATP ratio of 1:1 and no cholesterol added.",
+      "B": "Using non-sonicated phosphatidylserine liposomes at pH 7.0 with an Mg2+:ATP ratio of 2:1 and cholesterol added at a 1:1 mol ratio.",
+      "C": "Using sonicated phosphatidylcholine liposomes at pH 7.0 with an Mg2+:ATP ratio of 1:1 and no cholesterol added.",
+      "D": "Using sonicated phosphatidylserine liposomes at pH 7.0 with an Mg2+:ATP ratio of 2:1 and cholesterol added at a 1:1 mol ratio."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_66:k1",
+      "passage_66:k3",
+      "passage_66:k4"
+    ]
+  },
+  {
+    "q_id": "passage_66:q2",
+    "question": "How does the addition of cholesterol to phosphatidylserine liposomes affect the Arrhenius plot characteristics of the Mg2+-ATPase compared to its normal state?",
+    "options": {
+      "A": "It changes the plot from linear with an Ea of 8 kcal/mol to having a discontinuity at 20°C with Ea values of 14 kcal/mol above and 6 kcal/mol below, while stimulating activity.",
+      "B": "It changes the plot from having a discontinuity at 17°C to a single discontinuity at 20°C with Ea values of 22 and 68 kcal/mol above and below, while partially inhibiting reactivation.",
+      "C": "It abolishes all discontinuities and results in a linear plot with an Ea of 8 kcal/mol, while inhibiting activity.",
+      "D": "It introduces multiple discontinuities at 8°C and 17°C with very high Ea values, while having no effect on Km for ATP."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_66:k4",
+      "passage_66:k5"
+    ]
+  }
+]

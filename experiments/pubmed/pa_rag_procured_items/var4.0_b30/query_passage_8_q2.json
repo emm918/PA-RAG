@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_8:q2",
+  "question": "Which ester hydrolases are identified in the study, and what is their cellular localization?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Multiple ester hydrolases are identified, including lysosomal enzymes.",
+    "B": "Only one ester hydrolase is identified, and it is cytosolic.",
+    "C": "No ester hydrolases are identified.",
+    "D": "All ester hydrolases are membrane-bound only."
+  },
+  "winners": [
+    {
+      "k_id": "passage_8:k1",
+      "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis.",
+      "bid": 3.3725,
+      "v": 0.660613,
+      "ratio": 5.105041
+    }
+  ],
+  "payments": {
+    "passage_8:k1": 30.0
+  },
+  "total_payment": 30.0
+}

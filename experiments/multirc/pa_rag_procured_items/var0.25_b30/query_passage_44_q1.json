@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_44:q1",
+  "question": "How is the energy of leaves described when they are attached to a tree and when they are falling?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Attached leaves have no energy, but falling leaves have potential energy only.",
+    "B": "Attached leaves have stored energy called potential energy, and falling leaves have kinetic energy.",
+    "C": "Attached leaves have kinetic energy, and falling leaves have no energy.",
+    "D": "Both attached and falling leaves are said to have no energy."
+  },
+  "winners": [
+    {
+      "k_id": "passage_44:k2",
+      "text": "As the leaves are falling , they have kinetic energy .\nWhile they are still attached to the trees they also have energy .",
+      "bid": 5.4658,
+      "score": 0.828017,
+      "bid_per_score": 6.601059,
+      "v": 0.828017,
+      "ratio": 6.601059
+    },
+    {
+      "k_id": "passage_44:k3",
+      "text": "When the leaves are attached they are not in motion , so how can they have energy ?\nInstead of kinetic energy , they have stored energy .\nThis stored energy is called potential energy .",
+      "bid": 5.1925,
+      "score": 0.701401,
+      "bid_per_score": 7.403001,
+      "v": 0.701401,
+      "ratio": 7.403001
+    },
+    {
+      "k_id": "passage_44:k4",
+      "text": "An object has potential energy because of its position .\nFor example , leaves on trees have potential energy because they could fall .\nThey fall because of the pull of gravity .",
+      "bid": 4.9217,
+      "score": 0.624855,
+      "bid_per_score": 7.876513,
+      "v": 0.624855,
+      "ratio": 7.876513
+    },
+    {
+      "k_id": "passage_44:k1",
+      "text": "In many parts of the world , trees lose their leaves in autumn .\nThe leaves turn color .\nThen fall from the trees to the ground .",
+      "bid": 4.5485,
+      "score": 0.509727,
+      "bid_per_score": 8.923466,
+      "v": 0.509727,
+      "ratio": 8.923466
+    }
+  ],
+  "payments": {
+    "passage_44:k2": 9.3245,
+    "passage_44:k3": 7.8987,
+    "passage_44:k4": 7.0367,
+    "passage_44:k1": 5.7402
+  },
+  "total_payment": 30.0
+}

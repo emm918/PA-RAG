@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_43:q2",
+  "question": "What is stated about a mirror reflection and the hand that waves in the reflection?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The reflected person appears on the other side of the mirror, and when you wave your right hand the reflection appears to wave its left hand because the image is reversed.",
+    "B": "The reflected person stands on your side of the mirror and waves the same right hand.",
+    "C": "The reflection does not reverse images and cannot appear to wave back.",
+    "D": "The reflection appears behind you rather than in the mirror."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 3.934,
+      "score": 1.0,
+      "bid_per_score": 3.933977,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 1.0,
+      "bid_per_score": 4.024482,
+      "v": 1.0,
+      "ratio": 4.024482
+    }
+  ],
+  "payments": {
+    "passage_38:k1": 4.1363,
+    "passage_2:k2": 4.1363
+  },
+  "total_payment": 8.2726
+}

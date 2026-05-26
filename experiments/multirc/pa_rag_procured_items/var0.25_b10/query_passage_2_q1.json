@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_2:q1",
+  "question": "When Mr. Andrews directs the banker toward one of the oak chairs reserved for members of the bar, what instruction does he give and what exception does he claim applies?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He points to an oak chair, orders the banker to sit there, and says the privilege is allowed because the banker is with him.",
+    "B": "He tells the banker to wait outside until the judge arrives.",
+    "C": "He refuses to let the banker sit in the reserved area.",
+    "D": "He leaves the banker to find a seat on his own."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 0.629186,
+      "bid_per_score": 6.396332,
+      "v": 0.629186,
+      "ratio": 6.396332
+    }
+  ],
+  "payments": {
+    "passage_2:k2": 4.6199
+  },
+  "total_payment": 4.6199
+}

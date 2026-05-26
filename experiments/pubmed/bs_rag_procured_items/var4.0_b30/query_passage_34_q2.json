@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_34:q2",
+  "question": "What do binding studies show about the receptor sites and membrane actions of tetrodotoxin, veratridine, and scorpion neurotoxin I?",
+  "gold_answer": "B",
+  "options": {
+    "A": "All three agents bind to the same receptor site and block sodium permeability identically.",
+    "B": "Tetrodotoxin, veratridine, and scorpion neurotoxin I act at distinct but interacting membrane sites involved in sodium conductance.",
+    "C": "Only tetrodotoxin binds specifically, while veratridine and scorpion toxin act nonspecifically on membrane lipids.",
+    "D": "Veratridine and scorpion toxin bind the tetrodotoxin receptor directly and competitively displace tetrodotoxin."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k3",
+      "text": "Veratridine, which acts selectively on the resting sodium permeability, binds to the phospholipid part of the axonal membrane. [3H]Veratridine binding to membranes parallels the electrophysiological effect. Veratridine and tetrodotoxin have different receptor sites. Although tetrodotoxin can repolarize the excitable membrane of a giant axon depolarized by veratridine, veratridine does not affect the binding of [3H]tetrodotoxin to purified axonal membranes. Similarly, tetrodotoxin does not affect the binding of [3H]veratridine to axonal membranes. Scorpion neurotoxin I, a presynaptic toxin which affects both the Na+ and the K+ channels, does not interfere with the binding of [3H]tetrodotoxin or [3H]veratridine to axonal membranes. Tetrodotoxin, veratridine, and scorpion neurotoxin I, which have in common the perturbation of the normal functioning of the sodium channel, act upon three different types of receptor sites.",
+      "bid": 5.2605,
+      "v": 0.859499,
+      "ratio": 6.120483
+    },
+    {
+      "k_id": "passage_34:k2",
+      "text": "We confirmed the presence of a nicotine binding component in the axonal membrane of the lobster but we have been unable to find [3H]nicotine binding to crab axonal membranes. The binding to axonal membranes og of the sodium channel, has been studied in detail. The dissociation constant for the binding of [3H]tetrodotoxin to the axonal membrane receptor is 2.9 nM at pH 7.4. The concentration of the tetrodotoxin receptor in crustacean membranes is about 10 pmol/mg of membrane protein, 7 times less than the acetylcholinesterase, 30 times less than the Na+, K+-ATPase, and 30 times less than the nicotine binding component in the lobster membrane. A reasonable estimate indicates that approximately only one peptide chain in 1000 constitutes the tetrodotoxin binding part of the sodium channel in the axonal membrane.",
+      "bid": 8.5359,
+      "v": 0.682474,
+      "ratio": 12.507224
+    },
+    {
+      "k_id": "passage_34:k1",
+      "text": "The purification of axonal membranes of crustaceans was followed by measuring enrichment in [3H]tetrodotoxin binding capacity and in Na+, K+-ATPase activity. A characteristic of these membranes is their high content of lipids and their low content of protein as compared to other types of plasmatic membranes. The axonal membrane contains myosin-like, actin-like, tropomyosin-like, and tubulin-like proteins. It also contains Na+, K+-ATPase and acetylcholinesterase. The molecular weights of these two enzymes after solubilization are 280,000 and 270,000, respectively. The molecular weights of the catalytic subunits are 96,000 for ATPase and 71,000 for acetylcholinesterase.",
+      "bid": 4.8924,
+      "v": 0.517679,
+      "ratio": 9.450719
+    },
+    {
+      "k_id": "passage_48:k4",
+      "text": "The Sepharose-Myosin ATPase is not as sensitive as myosin to alterations in salt concentration and the apparent KM is approximately two-fold higher than that of myosin. These differences are probably due to chemical modification in the region of the attachment site(s) to the agarose beads and hydration and diffusion limitations imposed by the polymeric agarose matrix.",
+      "bid": 3.6081,
+      "v": 0.455592,
+      "ratio": 7.919626
+    },
+    {
+      "k_id": "passage_43:k2",
+      "text": "The enzymes from both species are inhibited by the anti-cholinesterases neostigmine, physostigmine, and 284c51 and by AMO-1618, a plant growth retardant and they both have pH optima near pH 8.0.",
+      "bid": 2.7859,
+      "v": 0.454696,
+      "ratio": 6.12697
+    },
+    {
+      "k_id": "passage_5:k4",
+      "text": "We have also found extrapyramidal effects, as catalepsy, common to many tranquillizers of the kind of the standards used by us. As for vegetative phenomena, the compounds show hypotensive dose related action ranging from moderate to strong, probably due to an a-receptor inhibition.",
+      "bid": 4.6909,
+      "v": 0.454507,
+      "ratio": 10.320939
+    }
+  ],
+  "payments": {
+    "passage_34:k3": 5.2605,
+    "passage_34:k2": 8.5359,
+    "passage_34:k1": 4.8924,
+    "passage_48:k4": 3.6081,
+    "passage_43:k2": 2.7859,
+    "passage_5:k4": 4.6909
+  },
+  "total_payment": 29.7738
+}

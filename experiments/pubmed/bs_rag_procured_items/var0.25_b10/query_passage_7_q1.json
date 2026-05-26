@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_7:q1",
+  "question": "What do guinea-pig epidermal glycosidase properties indicate about their lysosomal origin, and how do beta-galactosidase and beta-acetylglucosaminidase activities compare with whole skin?",
+  "gold_answer": "C",
+  "options": {
+    "A": "They are of cytoplasmic origin, with all enzyme activities being uniformly high in epidermis.",
+    "B": "They are of mitochondrial origin, with beta-galactosidase and beta-acetylglucosaminidase activities being low compared to whole skin.",
+    "C": "They are of lysosomal origin, with beta-galactosidase and beta-acetylglucosaminidase activities being very high relative to whole skin.",
+    "D": "They are of nuclear origin, with the profile being identical to that of whole skin."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k3",
+      "text": "The 'profile' of the epidermal glycosidases is significantly different from that reported for whole skin, the activities of beta-galactosidase and beta-acetylglucosaminidase being very high and those of the remaining enzymes relatively low in epidermis.",
+      "bid": 4.7439,
+      "v": 0.818941,
+      "ratio": 5.792696
+    },
+    {
+      "k_id": "passage_8:k1",
+      "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis.",
+      "bid": 4.5931,
+      "v": 0.630536,
+      "ratio": 7.284463
+    }
+  ],
+  "payments": {
+    "passage_7:k3": 4.7439,
+    "passage_8:k1": 4.5931
+  },
+  "total_payment": 9.337
+}

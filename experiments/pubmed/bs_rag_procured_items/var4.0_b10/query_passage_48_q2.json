@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_48:q2",
+  "question": "What do the electrophoresis results and binding predictions reveal about the structural and functional integrity of Sepharose-Myosin?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The binding procedure causes complete loss of ATPase activity, and electrophoresis reveals attachment only through light chains.",
+    "B": "Electrophoresis shows 85% attachment through heavy chains, supporting predictions based on lysine content, and the retained ATPase activity indicates functional preservation despite binding.",
+    "C": "Predictions based on molecular weights are inaccurate, and the complex shows no ATPase activity due to denaturation during electrophoresis.",
+    "D": "Electrophoresis indicates equal attachment through heavy and light chains, contradicting predictions, but ATPase activity is fully retained."
+  },
+  "winners": [
+    {
+      "k_id": "passage_48:k2",
+      "text": "Under optimal binding conditions, approximately 33% of the specific ATPase activity of the bound myosin is retained. Polyacrylamide gel electrophoresis of polypeptides released from denatured Sepharose-Myosin indicates that 85% of the myosin is attached to the agarose beads through the heavy chains and the remainder through the light chains, in agreement with predictions of binding and release based upon either the lysine contents or molecular weights of themyosin subunits.",
+      "bid": 7.6748,
+      "v": 0.788681,
+      "ratio": 9.731182
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.407399,
+      "ratio": 1.806353
+    }
+  ],
+  "payments": {
+    "passage_48:k2": 7.6748,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 8.4107
+}

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_13:q2",
+  "question": "How are both the cave entrance and the interior path described when Bukawai takes Tibo inside and the hyenas rush into the darkness?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The cave is brightly lit and easy to cross.",
+    "B": "The entrance is low and narrow, and the cave inside is dark.",
+    "C": "The entrance is blocked by water, and the cave is silent.",
+    "D": "The entrance is hidden by trees, and the cave is full of treasure."
+  },
+  "winners": [
+    {
+      "k_id": "passage_13:k2",
+      "text": "Bukawai removed the primitive door and pushed Tibo within . The hyenas , snarling , rushed past him and were lost to view in the blackness of the interior . Bukawai replaced the saplings and seizing Tibo roughly by the arm , dragged him along a narrow , rocky passage .",
+      "bid": 5.1118,
+      "score": 0.829394,
+      "bid_per_score": 6.163289,
+      "v": 0.829394,
+      "ratio": 6.163289
+    }
+  ],
+  "payments": {
+    "passage_13:k2": 6.2385
+  },
+  "total_payment": 6.2385
+}

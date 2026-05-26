@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_88:q1",
+    "question": "What is the role of Pseudomonas atlantica in the decomposition of agarose, and which specific enzymes does it produce to facilitate the final step?",
+    "options": {
+      "A": "Pseudomonas atlantica hydrolyzes agarose directly to monosaccharides using p-nitrophenyl alpha-galactose hydrolase only.",
+      "B": "Pseudomonas atlantica provides hydrolytic enzymes for agarose decomposition, producing neoagarobiose hydrolase for the final step, but not p-nitrophenyl alpha-galactose hydrolase.",
+      "C": "Pseudomonas atlantica supplies hydrolytic enzymes for agarose decomposition, producing both p-nitrophenyl alpha-galactose hydrolase and neoagarobiose hydrolase, with neoagarobiose hydrolase involved in the final step.",
+      "D": "Pseudomonas atlantica degrades agarose without specific enzymes, and the final step is catalyzed by an unrelated bacterial enzyme."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_88:k1",
+      "passage_88:k2",
+      "passage_88:k3"
+    ]
+  },
+  {
+    "q_id": "passage_88:q2",
+    "question": "What are the products of agarose hydrolysis and the specific dissaccharide involved in the final degradative step?",
+    "options": {
+      "A": "D-galactose and 3,6-anhydro-L-galactose from the hydrolysis of neoagarobiose.",
+      "B": "D-galactose and 3,6-anhydro-L-galactose from the direct hydrolysis of agarose.",
+      "C": "Only D-galactose from the hydrolysis of neoagarobiose.",
+      "D": "3,6-anhydro-L-galactose and glucose from the hydrolysis of an unspecified polysaccharide."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_88:k1",
+      "passage_88:k2"
+    ]
+  }
+]

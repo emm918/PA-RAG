@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_36:q1",
+  "question": "According to the report on the Toronto stage collapse, at what approximate time did the structure come down relative to the scheduled arrival of concert spectators?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Around 4 p.m.",
+    "B": "After the concert had started.",
+    "C": "At midnight.",
+    "D": "Early in the morning."
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k3",
+      "text": "Several people were on the stage at the time , preparing for the show , when scaffolding - like material towering about 50 feet above collapsed .",
+      "bid": 2.9688,
+      "score": 0.658916,
+      "bid_per_score": 4.505645,
+      "v": 0.658916,
+      "ratio": 4.505645
+    },
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 2.0584,
+      "score": 0.652446,
+      "bid_per_score": 3.154879,
+      "v": 0.652446,
+      "ratio": 3.154879
+    },
+    {
+      "k_id": "passage_36:k1",
+      "text": "Crew members ran for their lives when overhanging metalwork crashed onto a stage in a Toronto park Saturday afternoon , pinning and killing one man , authorities said .",
+      "bid": 4.5556,
+      "score": 0.593576,
+      "bid_per_score": 7.674765,
+      "v": 0.593576,
+      "ratio": 7.674765
+    },
+    {
+      "k_id": "passage_36:k4",
+      "text": "Firefighters arrived to find one man \\\" trapped under the structure , \\\" said Toronto fire Platoon Chief Tony Bellavance .",
+      "bid": 5.627,
+      "score": 0.485118,
+      "bid_per_score": 11.599292,
+      "v": 0.485118,
+      "ratio": 11.599292
+    }
+  ],
+  "payments": {
+    "passage_36:k3": 2.9688,
+    "passage_36:k2": 2.0584,
+    "passage_36:k1": 4.5556,
+    "passage_36:k4": 5.627
+  },
+  "total_payment": 15.2098
+}

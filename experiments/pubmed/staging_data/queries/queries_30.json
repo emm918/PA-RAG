@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_30:q1",
+    "question": "Under which specific experimental conditions does the basic phospholipase from Agkistrodon halys blomhifii induce both hydrolysis of membrane phospholipids and total cell hemolysis in human erythrocytes, and what role does glucose play in modulating this process?",
+    "options": {
+      "A": "At pH 7.4 and 10 mM Ca2+, with glucose addition limiting the action to stage (a) only.",
+      "B": "At pH 8.0 and/or 40 mM Ca2+, with glucose addition preventing stage (b) from occurring under any conditions.",
+      "C": "At pH 7.4 and 40 mM Ca2+, with glucose addition enhancing both stages (a) and (b).",
+      "D": "At pH 8.0 and 10 mM Ca2+, with glucose addition having no effect on the enzyme's action."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_30:k2",
+      "passage_30:k3"
+    ]
+  },
+  {
+    "q_id": "passage_30:q2",
+    "question": "Which snake venom phospholipases produce effects similar to the basic enzyme from Agkistrodon venom in human erythrocytes, and how do the responses of different erythrocyte species compare to human cells in terms of hydrolysis and hemolysis?",
+    "options": {
+      "A": "Only Naja naja venom yields similar results, and guinea pig erythrocytes behave similarly to human cells, while others show limited effects.",
+      "B": "Both Crotalus adamanteus and the acidic Agkistrodon enzyme yield similar results, and all tested species behave similarly to human cells.",
+      "C": "Only the basic Agkistrodon enzyme yields results, and monkey erythrocytes behave similarly to human cells, while others show limited effects.",
+      "D": "Naja naja venom and Crotalus adamanteus yield similar results, and pig erythrocytes behave similarly to human cells, while others show limited effects."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_30:k5",
+      "passage_30:k6"
+    ]
+  }
+]

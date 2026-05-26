@@ -1,0 +1,96 @@
+{
+  "q_id": "passage_40:q1",
+  "question": "What do fossils indicate about how life on Earth has changed over time?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Life on Earth has remained exactly the same.",
+    "B": "Fossils show that life on Earth has changed over time.",
+    "C": "Fossils only describe modern organisms.",
+    "D": "Fossils prove all organisms lived at the same time."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k3",
+      "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time .",
+      "bid": 3.3741,
+      "score": 0.827646,
+      "bid_per_score": 4.076766,
+      "v": 0.827646,
+      "ratio": 4.076766
+    },
+    {
+      "k_id": "passage_40:k3",
+      "text": "Fossils provide evidence about life on Earth . They tell us that life on Earth has changed over time . Fossils in younger rocks look like animals and plants that are living today . Fossils in older rocks are less like living organisms .",
+      "bid": 4.0274,
+      "score": 0.779029,
+      "bid_per_score": 5.169751,
+      "v": 0.779029,
+      "ratio": 5.169751
+    },
+    {
+      "k_id": "passage_40:k4",
+      "text": "Fossils can tell us about where the organism lived . Was it land or marine ? Fossils can even tell us if the water was shallow or deep . Fossils can even provide clues to ancient climates .",
+      "bid": 4.8924,
+      "score": 0.693361,
+      "bid_per_score": 7.056118,
+      "v": 0.693361,
+      "ratio": 7.056118
+    },
+    {
+      "k_id": "passage_38:k4",
+      "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past .",
+      "bid": 4.1693,
+      "score": 0.673427,
+      "bid_per_score": 6.191148,
+      "v": 0.673427,
+      "ratio": 6.191148
+    },
+    {
+      "k_id": "passage_40:k2",
+      "text": "Still , scientists learn a lot from fossils . Fossils are our best clues about the history of life on Earth .",
+      "bid": 1.6506,
+      "score": 0.666771,
+      "bid_per_score": 2.475565,
+      "v": 0.666771,
+      "ratio": 2.475565
+    },
+    {
+      "k_id": "passage_38:k2",
+      "text": "If not for fossils , we would know little about species that did not survive .",
+      "bid": 5.5354,
+      "score": 0.559976,
+      "bid_per_score": 9.885109,
+      "v": 0.559976,
+      "ratio": 9.885109
+    },
+    {
+      "k_id": "passage_40:k1",
+      "text": "There have been many organisms that have lived in Earths past . Only a tiny number of them became fossils .",
+      "bid": 2.9287,
+      "score": 0.549965,
+      "bid_per_score": 5.325235,
+      "v": 0.549965,
+      "ratio": 5.325235
+    },
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 0.7359,
+      "score": 0.455274,
+      "bid_per_score": 1.616403,
+      "v": 0.455274,
+      "ratio": 1.616403
+    }
+  ],
+  "payments": {
+    "passage_38:k3": 3.3741,
+    "passage_40:k3": 4.0274,
+    "passage_40:k4": 4.8924,
+    "passage_38:k4": 4.1693,
+    "passage_40:k2": 1.6506,
+    "passage_38:k2": 5.5354,
+    "passage_40:k1": 2.9287,
+    "passage_38:k1": 0.7359
+  },
+  "total_payment": 27.3139
+}

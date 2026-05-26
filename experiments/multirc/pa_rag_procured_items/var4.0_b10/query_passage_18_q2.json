@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_18:q2",
+  "question": "What did Sally promise to do when camp was over?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She promised to keep in touch with her new friend.",
+    "B": "She promised to return to camp immediately.",
+    "C": "She promised never to go to the beach again.",
+    "D": "She promised to stop talking to Tina."
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 2.4486,
+      "score": 0.422729,
+      "bid_per_score": 5.792426,
+      "v": 0.422729,
+      "ratio": 5.792426
+    },
+    {
+      "k_id": "passage_3:k3",
+      "text": "Such a relief to never again hear my crewmate Jesse natter about his girl back on Earth and that all - expenses - paid vacation - for - two she won last time he was on leave .\nI swore , if I ever had to see a photo of him in a skimpy bathing suit again , giving the camera a cheesy thumbs - up from a lounge chair on one of those white sandy beaches , I 'd kiss a monkey .\nMetaphorically , of course .",
+      "bid": 3.2939,
+      "score": 0.450751,
+      "bid_per_score": 7.307605,
+      "v": 0.450751,
+      "ratio": 7.307605
+    }
+  ],
+  "payments": {
+    "passage_20:k3": 4.235,
+    "passage_3:k3": 4.5157
+  },
+  "total_payment": 8.7507
+}

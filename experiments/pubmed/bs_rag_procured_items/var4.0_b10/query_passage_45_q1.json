@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_45:q1",
+  "question": "What pH optimum, temperature optimum, substrate range, stability range, and sulfhydryl dependence characterize the chitosanase carbohydrolase enzyme?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It has acidic pH and low-temperature optima, acts on many polysaccharides, is unstable over most pH ranges, and is independent of sulfhydryl groups.",
+    "B": "It shows defined pH and temperature optima, hydrolyzes chitosan-related substrates selectively, remains stable over a limited range, and requires sulfhydryl groups for activity.",
+    "C": "It is active only at neutral pH, degrades cellulose preferentially, and is activated by sulfhydryl-blocking reagents.",
+    "D": "It has no clear optimum conditions and broad nonspecific carbohydrolase activity."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k4",
+      "text": "The enzyme was most active at pH 5.6 and at 40 degrees C with either Rhizopus cell wall or glycol chitosan as substrate, and was stable over a range of pH 4.5 to 7.5 at 40 degrees C for 3 h.",
+      "bid": 3.3135,
+      "v": 0.722313,
+      "ratio": 4.587398
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 0.8997,
+      "v": 0.682423,
+      "ratio": 1.318326
+    },
+    {
+      "k_id": "passage_45:k5",
+      "text": "The activity was lost by sulfhydryl reagents and restored by either reduced glutathione of L-cysteine. An abrupt decrease in viscosity of the reaction mixture suggested an endowise cleavage of chitosan by this enzyme.",
+      "bid": 2.5624,
+      "v": 0.62978,
+      "ratio": 4.068684
+    },
+    {
+      "k_id": "passage_22:k3",
+      "text": "The unresolved enzyme exhibits two pH optima (pH 4.5 and pH 7.0) with dihydrofolate as a substrate. Highest activities are observed in buffers containing large organic cations. In 100 mM imidazolium chloride (pH 7), the specific activity is 47 mumol of dihydrofolate reduced per min per mg at 30 degrees. Folic acid also serves as a substrate with a single pH optimum of pH 4.5. At this pH the Km for folate is 16 muM, and the Vmax is 1/1000 of the rate observed with dihydrofolate as the substrate.",
+      "bid": 3.189,
+      "v": 0.567796,
+      "ratio": 5.616532
+    }
+  ],
+  "payments": {
+    "passage_45:k4": 3.3135,
+    "passage_45:k2": 0.8997,
+    "passage_45:k5": 2.5624,
+    "passage_22:k3": 3.189
+  },
+  "total_payment": 9.9646
+}

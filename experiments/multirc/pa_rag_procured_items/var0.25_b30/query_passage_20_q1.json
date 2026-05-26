@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_20:q1",
+  "question": "How many friends showed up on the day of Susan's party?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Five friends.",
+    "B": "Four friends.",
+    "C": "Three friends.",
+    "D": "No friends."
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 4.3622,
+      "score": 0.810439,
+      "bid_per_score": 5.382459,
+      "v": 0.810439,
+      "ratio": 5.382459
+    },
+    {
+      "k_id": "passage_20:k4",
+      "text": "Each friend had a present for Susan . Susan was happy and sent each friend a thank you card the next week .",
+      "bid": 4.4334,
+      "score": 0.67658,
+      "bid_per_score": 6.552594,
+      "v": 0.67658,
+      "ratio": 6.552594
+    },
+    {
+      "k_id": "passage_20:k1",
+      "text": "Susan wanted to have a birthday party . She called all of her friends . She has five friends . Her mom said that Susan can invite them all to the party .",
+      "bid": 5.429,
+      "score": 0.76675,
+      "bid_per_score": 7.080516,
+      "v": 0.76675,
+      "ratio": 7.080516
+    },
+    {
+      "k_id": "passage_20:k2",
+      "text": "Her first friend could not go to the party because she was sick . Her second friend was going out of town . Her third friend was not so sure if her parents would let her . The fourth friend said maybe . The fifth friend could go to the party for sure .",
+      "bid": 4.9043,
+      "score": 0.637998,
+      "bid_per_score": 7.687084,
+      "v": 0.637998,
+      "ratio": 7.687084
+    }
+  ],
+  "payments": {
+    "passage_20:k3": 8.1086,
+    "passage_20:k4": 6.7693,
+    "passage_20:k1": 7.6714,
+    "passage_20:k2": 6.3833
+  },
+  "total_payment": 28.9326
+}

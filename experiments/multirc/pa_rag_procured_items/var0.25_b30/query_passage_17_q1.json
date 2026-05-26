@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_17:q1",
+  "question": "What does Mrs. Bolton want to do to protect her daughter from evil?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Send her daughter to travel widely through the world.",
+    "B": "Shut her daughter away from the reach of evil.",
+    "C": "Encourage her daughter to join a convent for papistical observances.",
+    "D": "Have her daughter work for the old banker."
+  },
+  "winners": [
+    {
+      "k_id": "passage_17:k2",
+      "text": "Mrs. Bolton was certainly not addicted to papistical observances , nor was she at all likely to recommend the seclusion of her daughter in a convent . All her religious doctrines were those of the Low Church . But she had a tendency to arrive at similar results by other means . She was so afraid of the world , the flesh , and the devil , that she would fain shut up her child so as to keep her from the reach of all evil .",
+      "bid": 5.0814,
+      "score": 0.770199,
+      "bid_per_score": 6.597484,
+      "v": 0.770199,
+      "ratio": 6.597484
+    },
+    {
+      "k_id": "passage_8:k4",
+      "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !",
+      "bid": 4.7968,
+      "score": 0.414092,
+      "bid_per_score": 11.583887,
+      "v": 0.414092,
+      "ratio": 11.583887
+    }
+  ],
+  "payments": {
+    "passage_17:k2": 19.5104,
+    "passage_8:k4": 10.4896
+  },
+  "total_payment": 30.0
+}

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_1:q1",
+  "question": "Once the courtroom proceedings end and people begin moving toward the door, what final result for Spear does the narration make explicit?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Spear was set free.",
+    "B": "Spear was sentenced again.",
+    "C": "Spear was taken to another courtroom.",
+    "D": "Spear asked for a new trial."
+  },
+  "winners": [
+    {
+      "k_id": "passage_1:k1",
+      "text": "\"The judge leaned back in his chair and beckoned to Mr. Andrews .\nIt was finished .\nSpear was free , and from different parts of the courtroom people were moving toward the door .\nTheir numbers showed that the friends of the young man had been many .\"",
+      "bid": 5.6094,
+      "score": 0.759577,
+      "bid_per_score": 7.384946,
+      "v": 0.759577,
+      "ratio": 7.384946
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "There was an angry scene between the two , and Edgar was told that he must leave the university and go into the counting - room .",
+      "bid": 4.0593,
+      "score": 0.447099,
+      "bid_per_score": 9.079094,
+      "v": 0.447099,
+      "ratio": 9.079094
+    }
+  ],
+  "payments": {
+    "passage_1:k1": 5.6094,
+    "passage_15:k3": 4.0593
+  },
+  "total_payment": 9.6687
+}

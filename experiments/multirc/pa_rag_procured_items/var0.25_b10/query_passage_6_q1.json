@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_6:q1",
+  "question": "Which two sports does Timothy spend his after-school time playing, according to the passage?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Basketball and baseball.",
+    "B": "Soccer and tennis.",
+    "C": "Football and hockey.",
+    "D": "Swimming and baseball."
+  },
+  "winners": [
+    {
+      "k_id": "passage_6:k1",
+      "text": "Timothy likes to play sports . He spends his time after school playing basketball and baseball .",
+      "bid": 4.975,
+      "score": 0.866936,
+      "bid_per_score": 5.738643,
+      "v": 0.866936,
+      "ratio": 5.738643
+    }
+  ],
+  "payments": {
+    "passage_6:k1": 5.74
+  },
+  "total_payment": 5.74
+}

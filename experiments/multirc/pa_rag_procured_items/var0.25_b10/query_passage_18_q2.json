@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_18:q2",
+  "question": "What did Sally promise to do when camp was over?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She promised to keep in touch with her new friend.",
+    "B": "She promised to return to camp immediately.",
+    "C": "She promised never to go to the beach again.",
+    "D": "She promised to stop talking to Tina."
+  },
+  "winners": [
+    {
+      "k_id": "passage_18:k2",
+      "text": "Even after she fell in the water , Sally still enjoyed canoeing . She was sad when the camp was over , but promised to keep in touch with her new friend . Sally went to the beach with her family in the summer as well . She loves the beach . Sally collected shells and mailed some to her friend , Tina , so she could make some arts and crafts with them . Sally liked fishing with her brothers , cooking on the grill with her dad , and swimming in the ocean with her mother . The summer was fun , but Sally was very excited to go back to school . She missed her friends and teachers . She was excited to tell them about her summer vacation .",
+      "bid": 5.3556,
+      "score": 0.628192,
+      "bid_per_score": 8.525435,
+      "v": 0.628192,
+      "ratio": 8.525435
+    }
+  ],
+  "payments": {
+    "passage_18:k2": 5.3968
+  },
+  "total_payment": 5.3968
+}

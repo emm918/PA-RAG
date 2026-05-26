@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_29:q2",
+  "question": "What experimental evidence and structural features demonstrate the involvement of the N-terminal sequence in the lipid-water interface interaction, and what additional types of interactions contribute to this binding process?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Ultraviolet difference spectroscopy showed the N-terminal sequence is involved, with only hydrophobic interactions contributing.",
+    "B": "Measurements of intrinsic fluorescence proved the N-terminal sequence is irrelevant, and only metal ions facilitate the interaction.",
+    "C": "Using nondegradable substrate analogues revealed the N-terminal sequence's role, and both hydrophobic and polar interactions contribute.",
+    "D": "Protection experiments against tryptic hydrolysis indicated the IRS location, with salt bridges being the sole contributor at all pH levels."
+  },
+  "winners": [
+    {
+      "k_id": "passage_29:k2",
+      "text": "Using the enzymically nondegradable substrate analogues: CnH(2n+1)(0-)OOCH2CH2N+(CH3)3-(H,OH), it is shown that the rather hydrophobic N-terminal sequence of the enzyme, viz., Ala-Leu-Trp-Gln-Phe-Arg, is directly involved in the interaction with the lipid-water interface.",
+      "bid": 4.3117,
+      "v": 0.673298,
+      "ratio": 6.403788
+    },
+    {
+      "k_id": "passage_29:k3",
+      "text": "Besides hydrophobic probably also polar interactions contribute to the binding process.",
+      "bid": 5.3176,
+      "v": 0.642174,
+      "ratio": 8.280586
+    },
+    {
+      "k_id": "passage_29:k1",
+      "text": "The localization of the previously postulated interface recognition site (IRS) in porcine pancreatic phospholipase A2, required for a specific interaction between the enzyme and organized lipid-water interfaces, was investigated by ultraviolet difference spectroscopy, by measurements of the intrinsic fluorescence of the unique Trp residue, and by protection experiments against specific tryptic hydrolysis.",
+      "bid": 4.8051,
+      "v": 0.564985,
+      "ratio": 8.504822
+    },
+    {
+      "k_id": "passage_29:k4",
+      "text": "At neutral or acidic pH the presence of a salt bridge between the N-terminal alpha-NH3+ group and a negatively charged side chain stablizes the interface recognition site and allows the enzyme to penetrate micellar surfaces, even in the absence of metal ion.",
+      "bid": 4.8889,
+      "v": 0.543357,
+      "ratio": 8.99756
+    }
+  ],
+  "payments": {
+    "passage_29:k2": 4.3117,
+    "passage_29:k3": 5.3176,
+    "passage_29:k1": 4.8051,
+    "passage_29:k4": 4.8889
+  },
+  "total_payment": 19.3232
+}

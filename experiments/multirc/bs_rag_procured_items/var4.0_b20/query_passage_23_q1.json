@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_23:q1",
+  "question": "In the Roman foundation legend, what is said about Romulus and Remus?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They were twin brothers sired by Mars, abandoned on the Palatine Hill, and suckled by a she-wolf.",
+    "B": "They were Greek kings who jointly ruled Rome from birth.",
+    "C": "They were descendants of Caesar who founded Rome in 753 A.D.",
+    "D": "They were brothers raised in a palace by priests."
+  },
+  "winners": [
+    {
+      "k_id": "passage_23:k1",
+      "text": "The Romans : Legend says Rome was founded by Romulus , sired with twin brother Remus by Mars of a Vestal Virgin and abandoned on the Palatine Hill to be suckled by a she - wolf .",
+      "bid": 5.9135,
+      "score": 0.753973,
+      "bid_per_score": 7.843184,
+      "v": 0.753973,
+      "ratio": 7.843184
+    },
+    {
+      "k_id": "passage_21:k2",
+      "text": "A few shadowy details have been left to us by the Romans and by an epic poem from the seventh century .",
+      "bid": 5.9943,
+      "score": 0.539959,
+      "bid_per_score": 11.101443,
+      "v": 0.539959,
+      "ratio": 11.101443
+    },
+    {
+      "k_id": "passage_23:k3",
+      "text": "Under Etruscan domination , Rome had been a monarchy until a revolt in 510 b.c . established a patrician republic , which lasted five centuries .",
+      "bid": 4.2739,
+      "score": 0.498116,
+      "bid_per_score": 8.580121,
+      "v": 0.498116,
+      "ratio": 8.580121
+    },
+    {
+      "k_id": "passage_23:k2",
+      "text": "Historians agree with the mythmakers that the site and traditional founding date of 753 b.c . are just about right .",
+      "bid": 3.6761,
+      "score": 0.409222,
+      "bid_per_score": 8.983267,
+      "v": 0.409222,
+      "ratio": 8.983267
+    }
+  ],
+  "payments": {
+    "passage_23:k1": 5.9135,
+    "passage_21:k2": 5.9943,
+    "passage_23:k3": 4.2739,
+    "passage_23:k2": 3.6761
+  },
+  "total_payment": 19.8579
+}

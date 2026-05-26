@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_48:q2",
+  "question": "What kind of change does the passage say melting the LEGO pieces together would cause?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A physical change.",
+    "B": "A chemical change.",
+    "C": "No change at all.",
+    "D": "A reversible sorting change."
+  },
+  "winners": [
+    {
+      "k_id": "passage_48:k1",
+      "text": "Oh no !\nYour younger sister just mixed up all of your LEGO parts .\nNow you have to put them all back into the original categories .\nHow will you do this ?\nYou sort them by size and shape until they are each back into their specific place in the tray .\nWhat do you think you could have called the mess your younger sister created ?\nThat s right , it is a mixture .",
+      "bid": 4.1781,
+      "score": 0.58954,
+      "bid_per_score": 7.087133,
+      "v": 0.58954,
+      "ratio": 7.087133
+    },
+    {
+      "k_id": "passage_36:k3",
+      "text": "Several people were on the stage at the time , preparing for the show , when scaffolding - like material towering about 50 feet above collapsed .",
+      "bid": 2.9688,
+      "score": 0.402713,
+      "bid_per_score": 7.372105,
+      "v": 0.402713,
+      "ratio": 7.372105
+    },
+    {
+      "k_id": "passage_38:k3",
+      "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time .",
+      "bid": 3.3741,
+      "score": 0.434679,
+      "bid_per_score": 7.762314,
+      "v": 0.434679,
+      "ratio": 7.762314
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.453456,
+      "bid_per_score": 8.138449,
+      "v": 0.453456,
+      "ratio": 8.138449
+    }
+  ],
+  "payments": {
+    "passage_48:k1": 5.1603,
+    "passage_36:k3": 3.525,
+    "passage_38:k3": 3.8048,
+    "passage_45:k2": 3.9691
+  },
+  "total_payment": 16.4591
+}

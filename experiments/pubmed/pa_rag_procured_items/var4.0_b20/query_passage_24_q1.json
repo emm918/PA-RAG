@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_24:q1",
+  "question": "Which conditions strongly inhibit renal dipeptidase and decrease the 35Cl NMR line width of the metalloenzyme?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Low pH and addition of neutral amino acids, both of which broaden the 35Cl NMR signal.",
+    "B": "Low pH and addition of anions such as phosphate or fluoride, both of which inhibit the enzyme and reduce 35Cl NMR line width.",
+    "C": "High pH and removal of chloride, which activate the enzyme and reduce line width.",
+    "D": "Only substrate binding affects both enzyme activity and 35Cl NMR line width."
+  },
+  "winners": [
+    {
+      "k_id": "passage_24:k3",
+      "text": "The 35Cl line broadening produced by renal dipeptidase in 0.5 M NaCl solutions was 100 times more effective than that produced by equivalent concentrations of aquozinc(II). The line broadening was dependent upon the concentration of the metalloenzyme and independent of the frequency of the exciting radiation. When zinc ion was removed from the metalloenzyme by dialysis or when chloride was titrated from the metalloenzyme by cyanide, line broadening was decreased. Treatment of renal dipeptidase with saturating concentrations of the competitive inhibitor, guanosine triphosphate, in the presence of 0.5 M NaCl also produced a significant decrease in the 35Cl line width.",
+      "bid": 1.5454,
+      "v": 0.780167,
+      "ratio": 1.980807
+    },
+    {
+      "k_id": "passage_24:k1",
+      "text": "Kinetic analyses of monoanion inhibition and 15Cl nuclear magnetic resonance at 5.88 MHz were employed to study monoanion interactions with the zinc metalloenzyme, renal dipeptidase. The enzyme-catalyzed hydrolysis of glycyldehydrophenylalanine exhibited competitive inhibition when the reaction rate was determined in the presence of the monovalent anions fluoride, chloride, bromide, iodide, azide, nitrate, or thiocyanate or upon the addition of the divalent anion, sulfate. Competitive inhibition was produced by these anions. One anion was bound per enzyme molecule, and except in the case of fluoride all of the anions appeared to bind at the same site.",
+      "bid": 4.3219,
+      "v": 0.63342,
+      "ratio": 6.823177
+    },
+    {
+      "k_id": "passage_24:k4",
+      "text": "The 35Cl line broadening produced by renal dipeptidase was shown to decrease with increasing pH through the range pH 5.8-10.8. This line-width variation with pH appeared to result from the titration of a site on the metalloprotein with an approximate pK of 7.4. Temperature studies of 35Cl line broadening by the metalloenzyme in the presence of chloride and cyanide inhibitors suggest that the fast exchange process pertains and that the dominant relaxation mechanism is quadrupolar in nature.",
+      "bid": 5.8688,
+      "v": 0.765436,
+      "ratio": 7.667324
+    }
+  ],
+  "payments": {
+    "passage_24:k3": 7.1607,
+    "passage_24:k1": 5.8138,
+    "passage_24:k4": 7.0255
+  },
+  "total_payment": 20.0
+}

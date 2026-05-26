@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_37:q1",
+  "question": "Under what experimental condition is the 120 mus phase in delayed fluorescence most prominent, and what is the proposed mechanism linking this phase to Z+ as described by the authors?",
+  "gold_answer": "C",
+  "options": {
+    "A": "The phase is high under normal oxygen evolution conditions, and it is correlated with EPR signal IIf due to Z+ as a direct cause.",
+    "B": "The phase is high in digitonin-prepared particles only, and it is explained by the redox state of Z+ being independent of pH.",
+    "C": "The phase is high when oxygen evolution is inhibited at the donor side of Photosystem II, and it is explained by the intrinsic back reaction of the excited reaction center in the presence of Z+.",
+    "D": "The phase is high when the internal pH is low, and it is explained by comparison with ms region results without reference to Z+."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

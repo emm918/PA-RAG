@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_18:q1",
+  "question": "Where did Sally go during her summer vacation?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Summer camp.",
+    "B": "A shopping mall.",
+    "C": "A full-time job.",
+    "D": "A different country by herself."
+  },
+  "winners": [
+    {
+      "k_id": "passage_18:k2",
+      "text": "Even after she fell in the water , Sally still enjoyed canoeing . She was sad when the camp was over , but promised to keep in touch with her new friend . Sally went to the beach with her family in the summer as well . She loves the beach . Sally collected shells and mailed some to her friend , Tina , so she could make some arts and crafts with them . Sally liked fishing with her brothers , cooking on the grill with her dad , and swimming in the ocean with her mother . The summer was fun , but Sally was very excited to go back to school . She missed her friends and teachers . She was excited to tell them about her summer vacation .",
+      "bid": 5.3556,
+      "score": 0.71933,
+      "bid_per_score": 7.445276,
+      "v": 0.71933,
+      "ratio": 7.445276
+    },
+    {
+      "k_id": "passage_18:k1",
+      "text": "Sally had a very exciting summer vacation . She went to summer camp for the first time . She made friends with a girl named Tina . They shared a bunk bed in their cabin . Sally 's favorite activity was walking in the woods because she enjoyed nature . Tina liked arts and crafts . Together , they made some art using leaves they found in the woods .",
+      "bid": 5.2931,
+      "score": 0.68455,
+      "bid_per_score": 7.73225,
+      "v": 0.68455,
+      "ratio": 7.73225
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 4.5704,
+      "score": 0.442374,
+      "bid_per_score": 10.331436,
+      "v": 0.442374,
+      "ratio": 10.331436
+    },
+    {
+      "k_id": "passage_8:k2",
+      "text": "One Saturday afternoon , she sits at the kitchen table . She draws a picture of her family .",
+      "bid": 5.2154,
+      "score": 0.433113,
+      "bid_per_score": 12.041691,
+      "v": 0.433113,
+      "ratio": 12.041691
+    },
+    {
+      "k_id": "passage_3:k3",
+      "text": "Such a relief to never again hear my crewmate Jesse natter about his girl back on Earth and that all - expenses - paid vacation - for - two she won last time he was on leave .\nI swore , if I ever had to see a photo of him in a skimpy bathing suit again , giving the camera a cheesy thumbs - up from a lounge chair on one of those white sandy beaches , I 'd kiss a monkey .\nMetaphorically , of course .",
+      "bid": 4.5735,
+      "score": 0.408162,
+      "bid_per_score": 11.205052,
+      "v": 0.408162,
+      "ratio": 11.205052
+    }
+  ],
+  "payments": {
+    "passage_18:k2": 5.3556,
+    "passage_18:k1": 5.2931,
+    "passage_5:k1": 4.5704,
+    "passage_8:k2": 5.2154,
+    "passage_3:k3": 4.5735
+  },
+  "total_payment": 25.008
+}

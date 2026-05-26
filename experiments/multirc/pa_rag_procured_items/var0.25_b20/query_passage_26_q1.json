@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_26:q1",
+  "question": "What event causes Chris Rock to start thinking about hair in a new way?",
+  "gold_answer": "D",
+  "options": {
+    "A": "A fashion show",
+    "B": "A chance encounter with Oprah",
+    "C": "A hair-styling competition",
+    "D": "An innocent carpool ride that gave him an idea he could not shake"
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k2",
+      "text": "Meet Chris Rock , hair expert .",
+      "bid": 4.7884,
+      "score": 0.825284,
+      "bid_per_score": 5.802061,
+      "v": 0.825284,
+      "ratio": 5.802061
+    },
+    {
+      "k_id": "passage_26:k1",
+      "text": "( OPRAH.com ) -- Chris Rock is an Emmy - winning comedian , devoted husband and loving father --but it 's time to get to know a new side of this funnyman .",
+      "bid": 4.9508,
+      "score": 0.630639,
+      "bid_per_score": 7.850376,
+      "v": 0.630639,
+      "ratio": 7.850376
+    },
+    {
+      "k_id": "passage_26:k3",
+      "text": "It 's a detour he took after an innocent carpool ride left Rock with an idea he just could n't shake .",
+      "bid": 4.9601,
+      "score": 0.536634,
+      "bid_per_score": 9.243056,
+      "v": 0.536634,
+      "ratio": 9.243056
+    }
+  ],
+  "payments": {
+    "passage_26:k2": 7.9495,
+    "passage_26:k1": 6.0746,
+    "passage_26:k3": 5.1691
+  },
+  "total_payment": 19.1933
+}

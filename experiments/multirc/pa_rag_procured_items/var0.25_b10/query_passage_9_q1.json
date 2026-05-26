@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_9:q1",
+  "question": "Just as the narrator is about to extinguish his candle and conclude the inspection, what makes him decide to take one more look around the cellars?",
+  "gold_answer": "C",
+  "options": {
+    "A": "He hears a strange noise from the cellar.",
+    "B": "He suddenly remembers forgetting to lock the cellar door.",
+    "C": "A thought occurs to him to take another look at the cellars before finishing.",
+    "D": "Someone tells him to inspect the cellars again."
+  },
+  "winners": [
+    {
+      "k_id": "passage_9:k3",
+      "text": "Everything appeared to be in order , and I was on the point of extinguishing my candle , when the thought suggested itself to me to have another glance ' round the cellars . I had not , if I remember rightly , been into them since my hasty search on the evening of the attack .",
+      "bid": 5.308,
+      "score": 0.686889,
+      "bid_per_score": 7.727579,
+      "v": 0.686889,
+      "ratio": 7.727579
+    }
+  ],
+  "payments": {
+    "passage_9:k3": 6.5161
+  },
+  "total_payment": 6.5161
+}

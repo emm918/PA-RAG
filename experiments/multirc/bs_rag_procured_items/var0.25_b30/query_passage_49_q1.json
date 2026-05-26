@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_49:q1",
+  "question": "What happens in the Northern Hemisphere on June 21 according to the passage?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It is the longest day and shortest night of the year.",
+    "B": "It is the shortest day of the year.",
+    "C": "Winter begins.",
+    "D": "The North Pole points away from the Sun."
+  },
+  "winners": [
+    {
+      "k_id": "passage_49:k2",
+      "text": "For example , in the Northern hemisphere summer begins on June 21 .\nOn this date , the North Pole is pointed directly toward the Sun .\nThis is the longest day and shortest night of the year in the Northern Hemisphere .",
+      "bid": 5.7679,
+      "score": 0.717826,
+      "bid_per_score": 8.035199,
+      "v": 0.717826,
+      "ratio": 8.035199
+    },
+    {
+      "k_id": "passage_49:k3",
+      "text": "As Earth orbits the Sun , the Northern Hemisphere goes from winter to spring , then summer and fall .\nThe Southern Hemisphere does the opposite from summer to fall to winter to spring .\nWhen it is winter in the Northern hemisphere , it is summer in the Southern hemisphere , and vice versa .",
+      "bid": 5.0916,
+      "score": 0.622871,
+      "bid_per_score": 8.174428,
+      "v": 0.622871,
+      "ratio": 8.174428
+    },
+    {
+      "k_id": "passage_49:k1",
+      "text": "The Earth is tilted 23 1/2 on its axis .\nThis means that as the Earth rotates , one hemisphere has longer days with shorter nights .\nAt the same time the other hemisphere has shorter days and longer nights .",
+      "bid": 5.2144,
+      "score": 0.520115,
+      "bid_per_score": 10.025439,
+      "v": 0.520115,
+      "ratio": 10.025439
+    },
+    {
+      "k_id": "passage_49:k4",
+      "text": "At the equator , the seasons never change .\nAs a result , the average daily temperatures remain the same .\nThere is no summer and winter as we know them .",
+      "bid": 4.3878,
+      "score": 0.493483,
+      "bid_per_score": 8.891416,
+      "v": 0.493483,
+      "ratio": 8.891416
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 4.5704,
+      "score": 0.449061,
+      "bid_per_score": 10.177579,
+      "v": 0.449061,
+      "ratio": 10.177579
+    }
+  ],
+  "payments": {
+    "passage_49:k2": 5.7679,
+    "passage_49:k3": 5.0916,
+    "passage_49:k1": 5.2144,
+    "passage_49:k4": 4.3878,
+    "passage_5:k1": 4.5704
+  },
+  "total_payment": 25.032
+}

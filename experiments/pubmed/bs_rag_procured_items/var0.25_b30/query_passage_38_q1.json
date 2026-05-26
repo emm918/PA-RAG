@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_38:q1",
+  "question": "What observations indicate reduction of the primary acceptor in Photosystem II particles, and how was the oxidized form of the terminal electron donor detected and characterized?",
+  "gold_answer": "A",
+  "options": {
+    "A": "A decrease in variable fluorescence indicated acceptor reduction, and the oxidized donor was detected by a reversible absorbance change near 820 nm.",
+    "B": "Oxygen evolution directly showed acceptor reduction, and the oxidized donor was identified only by electron microscopy.",
+    "C": "A loss of chlorophyll content indicated acceptor reduction, and the donor was characterized by SDS-PAGE.",
+    "D": "Only EPR evidence was used for both acceptor reduction and donor oxidation, without any optical measurements."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k4",
+      "text": "Illumination in the presence of ferricyanide induced absorbance and ESR changes, rapidly reversed upon darkening, which may be ascribed to the oxidation of a chlorophyll a dimer, possibly the primary electron donor of photosystem II. In addition an ESR signal with 15 to 20 gauss linewidth and a slower dark decay was observed, which may have been caused by a secondary donor.",
+      "bid": 4.3872,
+      "v": 0.650612,
+      "ratio": 6.743186
+    },
+    {
+      "k_id": "passage_38:k1",
+      "text": "Photosystem II reaction center components have been studied in small system II particles prepared with digitonin. Upon illumination the reduction of the primary acceptor was indicated by absorbance changes due to the reduction of a plastoquinone to the semiquinone anion and by a small blue shifts of absorption bands near 545 nm (C550) and 685 nm. The semiquinone to chlorophyll ratio was between 1/20 and 1/70 in various preparations.",
+      "bid": 4.6726,
+      "v": 0.641658,
+      "ratio": 7.282082
+    },
+    {
+      "k_id": "passage_37:k2",
+      "text": "The level of this phase is high in the case of inhibition of oxygen evolution at the donor side of Photosystem II.",
+      "bid": 5.4658,
+      "v": 0.593105,
+      "ratio": 9.215548
+    },
+    {
+      "k_id": "passage_37:k3",
+      "text": "Comparison with the results of Babcock and Sauer (1975) Biochim. Bio-phys. Acta 376, 329-344, indicates that their EPR signal IIf which they suppose to be due to Z+, the oxidized first secondary donor of Photosystem II, is well correlated with a large amplitude of our 120 mus phase.",
+      "bid": 5.1925,
+      "v": 0.569221,
+      "ratio": 9.122077
+    },
+    {
+      "k_id": "passage_38:k2",
+      "text": "The terminal electron donor in this reaction did not cause large absorbance changes but its oxidized form was revealed by a hitherto unknown electron spin resonance (ESR) signal, which had some properties of the well-known signal II but a linewidth and g-value much nearer to those of signal I.",
+      "bid": 5.223,
+      "v": 0.565262,
+      "ratio": 9.240023
+    },
+    {
+      "k_id": "passage_38:k3",
+      "text": "Upon darkening absorbance and ESR changes decayed together in a cyclic or back reaction which was stimulated by 3-(3,4 dichlorophenyl)-1,1-dimethylurea. The donor could be oxidized by ferricyanide in the dark.",
+      "bid": 4.7725,
+      "v": 0.533968,
+      "ratio": 8.93781
+    }
+  ],
+  "payments": {
+    "passage_38:k4": 4.3872,
+    "passage_38:k1": 4.6726,
+    "passage_37:k2": 5.4658,
+    "passage_37:k3": 5.1925,
+    "passage_38:k2": 5.223,
+    "passage_38:k3": 4.7725
+  },
+  "total_payment": 29.7136
+}

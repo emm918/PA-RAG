@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_26:q2",
+  "question": "What new role is Chris Rock introduced as in the article?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Politician",
+    "B": "Hair expert",
+    "C": "Doctor",
+    "D": "Athlete"
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k2",
+      "text": "Meet Chris Rock , hair expert .",
+      "bid": 4.1534,
+      "score": 0.699713,
+      "bid_per_score": 5.935868,
+      "v": 0.699713,
+      "ratio": 5.935868
+    },
+    {
+      "k_id": "passage_26:k1",
+      "text": "( OPRAH.com ) -- Chris Rock is an Emmy - winning comedian , devoted husband and loving father --but it 's time to get to know a new side of this funnyman .",
+      "bid": 4.803,
+      "score": 0.656754,
+      "bid_per_score": 7.31329,
+      "v": 0.656754,
+      "ratio": 7.31329
+    },
+    {
+      "k_id": "passage_26:k3",
+      "text": "It 's a detour he took after an innocent carpool ride left Rock with an idea he just could n't shake .",
+      "bid": 4.8406,
+      "score": 0.422406,
+      "bid_per_score": 11.459493,
+      "v": 0.422406,
+      "ratio": 11.459493
+    }
+  ],
+  "payments": {
+    "passage_26:k2": 11.8004,
+    "passage_26:k1": 11.0759,
+    "passage_26:k3": 7.1237
+  },
+  "total_payment": 30.0
+}

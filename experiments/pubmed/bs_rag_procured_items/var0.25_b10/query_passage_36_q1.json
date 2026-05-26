@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_36:q1",
+  "question": "At which pH condition is the rate constant for reduction of ferricytochrome c by superoxide highest?",
+  "gold_answer": "A",
+  "options": {
+    "A": "pH 5.0",
+    "B": "pH 7.0",
+    "C": "pH 8.0",
+    "D": "pH 10.0"
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k4",
+      "text": "4. No reduction of ferricytochrome c by HO2 radicals could be demonstrated at pH 1.2-6.2 but at pH 5.3, HO2 radicals oxidize ferrocytochrome c with a rate constant of about 5-10(5)-5-10(6) M-1 - S-1.",
+      "bid": 5.4192,
+      "v": 0.750769,
+      "ratio": 7.218256
+    },
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 4.277,
+      "v": 0.617066,
+      "ratio": 6.931144
+    }
+  ],
+  "payments": {
+    "passage_36:k4": 5.4192,
+    "passage_25:k3": 4.277
+  },
+  "total_payment": 9.6962
+}

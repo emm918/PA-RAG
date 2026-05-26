@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_7:q1",
+  "question": "After traveling to Aunt Julie's pond and seeing Jack Rabbit on the way, what activity do Joey and Jimmy spend several hours doing there?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They swam for several hours.",
+    "B": "They fished until evening.",
+    "C": "They built a boat.",
+    "D": "They stayed on shore and ate lunch."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k3",
+      "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them .",
+      "bid": 6.0646,
+      "score": 0.794532,
+      "bid_per_score": 7.632946,
+      "v": 0.794532,
+      "ratio": 7.632946
+    },
+    {
+      "k_id": "passage_7:k2",
+      "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast .",
+      "bid": 4.2957,
+      "score": 0.76864,
+      "bid_per_score": 5.588742,
+      "v": 0.76864,
+      "ratio": 5.588742
+    },
+    {
+      "k_id": "passage_7:k1",
+      "text": "Once upon a time , there was a squirrel named Joey .\nJoey loved to go outside and play with his cousin Jimmy .\nJoey and Jimmy played silly games together , and were always laughing .",
+      "bid": 4.1433,
+      "score": 0.674361,
+      "bid_per_score": 6.144103,
+      "v": 0.674361,
+      "ratio": 6.144103
+    },
+    {
+      "k_id": "passage_7:k4",
+      "text": "When they got home , they dried off , and Jimmy put on his favorite purple shirt .\nJoey put on a blue shirt with red and green dots .\nThe two squirrels ate some food that Joey 's mom , Jasmine , made and went off to bed .",
+      "bid": 5.7309,
+      "score": 0.620841,
+      "bid_per_score": 9.23085,
+      "v": 0.620841,
+      "ratio": 9.23085
+    },
+    {
+      "k_id": "passage_18:k1",
+      "text": "Sally had a very exciting summer vacation . She went to summer camp for the first time . She made friends with a girl named Tina . They shared a bunk bed in their cabin . Sally 's favorite activity was walking in the woods because she enjoyed nature . Tina liked arts and crafts . Together , they made some art using leaves they found in the woods .",
+      "bid": 6.1724,
+      "score": 0.488609,
+      "bid_per_score": 12.632681,
+      "v": 0.488609,
+      "ratio": 12.632681
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.445146,
+      "bid_per_score": 7.371544,
+      "v": 0.445146,
+      "ratio": 7.371544
+    }
+  ],
+  "payments": {
+    "passage_7:k3": 6.0646,
+    "passage_7:k2": 4.2957,
+    "passage_7:k1": 4.1433,
+    "passage_7:k4": 5.7309,
+    "passage_18:k1": 6.1724,
+    "passage_5:k1": 3.2814
+  },
+  "total_payment": 29.6884
+}

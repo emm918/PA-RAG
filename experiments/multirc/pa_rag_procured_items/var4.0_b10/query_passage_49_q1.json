@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_49:q1",
+  "question": "What happens in the Northern Hemisphere on June 21 according to the passage?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It is the longest day and shortest night of the year.",
+    "B": "It is the shortest day of the year.",
+    "C": "Winter begins.",
+    "D": "The North Pole points away from the Sun."
+  },
+  "winners": [
+    {
+      "k_id": "passage_49:k4",
+      "text": "At the equator , the seasons never change .\nAs a result , the average daily temperatures remain the same .\nThere is no summer and winter as we know them .",
+      "bid": 2.5511,
+      "score": 0.493483,
+      "bid_per_score": 5.169501,
+      "v": 0.493483,
+      "ratio": 5.169501
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.449061,
+      "bid_per_score": 7.307281,
+      "v": 0.449061,
+      "ratio": 7.307281
+    }
+  ],
+  "payments": {
+    "passage_49:k4": 4.2517,
+    "passage_5:k1": 3.869
+  },
+  "total_payment": 8.1207
+}

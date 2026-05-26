@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_24:q1",
+  "question": "Which event is said to have taken place in 1492 under Ferdinand and Isabella?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Charles I assumed the throne in Spain.",
+    "B": "The comuneros revolt broke out in Madrid.",
+    "C": "The final conquest over the Moors and the discovery of the New World.",
+    "D": "The rebels occupied the alcázar after Charles V inherited the imperial title."
+  },
+  "winners": [
+    {
+      "k_id": "passage_24:k1",
+      "text": "Spain 's Golden Age : Under Ferdinand and Isabella , Spain underwent a dramatic transformation .\nIn 1492 the royal pair presided over the final conquest over the Moors and discovery of the New World , including the great wealth that feat brought to Spain .\nSpain flourished during a Golden Age , a century of Spanish economic and political supremacy in international affairs , accompanied by marvels of art and literature .\nFerdinand and Isabella were consummate Spaniards , committed to the expansion of the crown .",
+      "bid": 2.6083,
+      "score": 0.630118,
+      "bid_per_score": 4.139419,
+      "v": 0.630118,
+      "ratio": 4.139419
+    }
+  ],
+  "payments": {
+    "passage_24:k1": 7.5072
+  },
+  "total_payment": 7.5072
+}

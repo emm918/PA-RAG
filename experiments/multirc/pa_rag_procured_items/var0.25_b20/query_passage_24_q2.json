@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_24:q2",
+  "question": "What happened after the insurrection of the comuneros was quashed?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Charles I abandoned Spain permanently.",
+    "B": "The king tried to pay more attention to his Spanish constituency.",
+    "C": "The rebels were rewarded with new powers in Madrid.",
+    "D": "Spain immediately entered its Golden Age for the first time."
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k1",
+      "text": "New Horizons : Exhausted after the Civil War , Spain remained on the sidelines during World War II and began to recover economically under the oppressive , law - and - order regime of Franco .",
+      "bid": 4.7653,
+      "score": 0.443609,
+      "bid_per_score": 10.742118,
+      "v": 0.443609,
+      "ratio": 10.742118
+    },
+    {
+      "k_id": "passage_33:k2",
+      "text": "Executives were released unharmed in both previous situations .",
+      "bid": 5.0896,
+      "score": 0.455584,
+      "bid_per_score": 11.171689,
+      "v": 0.455584,
+      "ratio": 11.171689
+    },
+    {
+      "k_id": "passage_25:k4",
+      "text": "To the dismay of Franco diehards , the king brilliantly managed the transition to democracy , then stood back to allow it full rein , even intervening during a brief attempt at a military coup .",
+      "bid": 5.2233,
+      "score": 0.466124,
+      "bid_per_score": 11.20574,
+      "v": 0.466124,
+      "ratio": 11.20574
+    }
+  ],
+  "payments": {
+    "passage_25:k1": 5.1255,
+    "passage_33:k2": 5.2639,
+    "passage_25:k4": 5.3857
+  },
+  "total_payment": 15.7751
+}

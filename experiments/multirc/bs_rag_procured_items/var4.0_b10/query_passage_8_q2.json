@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_8:q2",
+  "question": "After Lucy finishes drawing a family picture at the kitchen table, what does her mother do with the picture immediately afterward?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She hangs it on the refrigerator.",
+    "B": "She throws it away.",
+    "C": "She mails it to a friend.",
+    "D": "She puts it in a drawer."
+  },
+  "winners": [
+    {
+      "k_id": "passage_8:k2",
+      "text": "One Saturday afternoon , she sits at the kitchen table . She draws a picture of her family .",
+      "bid": 5.8616,
+      "score": 0.692033,
+      "bid_per_score": 8.470179,
+      "v": 0.692033,
+      "ratio": 8.470179
+    },
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 2.4486,
+      "score": 0.426636,
+      "bid_per_score": 5.739381,
+      "v": 0.426636,
+      "ratio": 5.739381
+    }
+  ],
+  "payments": {
+    "passage_8:k2": 5.8616,
+    "passage_20:k3": 2.4486
+  },
+  "total_payment": 8.3103
+}

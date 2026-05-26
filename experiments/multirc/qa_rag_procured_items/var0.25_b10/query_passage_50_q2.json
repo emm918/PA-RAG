@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_50:q2",
+  "question": "Which statement explicitly proposes a legislative action about intelligence funding?",
+  "gold_answer": "D",
+  "options": {
+    "A": "The specifics of the intelligence appropriation would remain classified , as they are today .",
+    "B": "It is a problem to be resolved in policy guidance and agency management , not in the creation of redundant , overlapping capabilities and authorities in such sensitive work .",
+    "C": "Finally , to combat the secrecy and complexity we have described , the overall amounts of money being appropriated for national intelligence and to its component agencies should no longer be kept secret .",
+    "D": "Congress should pass a separate appropriations act for intelligence , defending the broad allocation of how these tens of billions of dollars have been assigned among the varieties of intelligence work ."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 3.934,
+      "score": 1.0,
+      "bid_per_score": 3.933977,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 1.0,
+      "bid_per_score": 4.024482,
+      "v": 1.0,
+      "ratio": 4.024482
+    }
+  ],
+  "payments": {
+    "passage_38:k1": 4.1363,
+    "passage_2:k2": 4.1363
+  },
+  "total_payment": 8.2726
+}

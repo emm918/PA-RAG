@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_23:q1",
+  "question": "In the Roman foundation legend, what is said about Romulus and Remus?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They were twin brothers sired by Mars, abandoned on the Palatine Hill, and suckled by a she-wolf.",
+    "B": "They were Greek kings who jointly ruled Rome from birth.",
+    "C": "They were descendants of Caesar who founded Rome in 753 A.D.",
+    "D": "They were brothers raised in a palace by priests."
+  },
+  "winners": [
+    {
+      "k_id": "passage_23:k1",
+      "text": "The Romans : Legend says Rome was founded by Romulus , sired with twin brother Remus by Mars of a Vestal Virgin and abandoned on the Palatine Hill to be suckled by a she - wolf .",
+      "bid": 5.2284,
+      "score": 0.753973,
+      "bid_per_score": 6.934449,
+      "v": 0.753973,
+      "ratio": 6.934449
+    },
+    {
+      "k_id": "passage_21:k2",
+      "text": "A few shadowy details have been left to us by the Romans and by an epic poem from the seventh century .",
+      "bid": 5.2486,
+      "score": 0.539959,
+      "bid_per_score": 9.720336,
+      "v": 0.539959,
+      "ratio": 9.720336
+    },
+    {
+      "k_id": "passage_23:k3",
+      "text": "Under Etruscan domination , Rome had been a monarchy until a revolt in 510 b.c . established a patrician republic , which lasted five centuries .",
+      "bid": 4.8185,
+      "score": 0.498116,
+      "bid_per_score": 9.673403,
+      "v": 0.498116,
+      "ratio": 9.673403
+    },
+    {
+      "k_id": "passage_23:k4",
+      "text": "In contrast to other Italian cities weakened by internal rivalries and unstable government , Rome drew strength from a solid aristocracy of consuls and senate ruling over plebeians proud of their Roman citizenship and only rarely rebellious .",
+      "bid": 4.8091,
+      "score": 0.497163,
+      "bid_per_score": 9.67315,
+      "v": 0.497163,
+      "ratio": 9.67315
+    },
+    {
+      "k_id": "passage_21:k3",
+      "text": "Romans and Britons The Romans invaded Scotland in a.d . 78–84 , where they met a fierce group called the Picts , whom they drove north . They consolidated their gains by building Antonine 's Wall across the waist of Scotland between the Firth of Forth and the River Clyde in about a.d .",
+      "bid": 5.0712,
+      "score": 0.444226,
+      "bid_per_score": 11.415832,
+      "v": 0.444226,
+      "ratio": 11.415832
+    },
+    {
+      "k_id": "passage_23:k2",
+      "text": "Historians agree with the mythmakers that the site and traditional founding date of 753 b.c . are just about right .",
+      "bid": 4.669,
+      "score": 0.409222,
+      "bid_per_score": 11.409553,
+      "v": 0.409222,
+      "ratio": 11.409553
+    }
+  ],
+  "payments": {
+    "passage_23:k1": 5.2284,
+    "passage_21:k2": 5.2486,
+    "passage_23:k3": 4.8185,
+    "passage_23:k4": 4.8091,
+    "passage_21:k3": 5.0712,
+    "passage_23:k2": 4.669
+  },
+  "total_payment": 29.8448
+}

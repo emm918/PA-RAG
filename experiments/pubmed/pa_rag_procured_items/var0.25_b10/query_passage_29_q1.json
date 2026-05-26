@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_29:q1",
+  "question": "What structural condition allows porcine pancreatic phospholipase A2 to interact with micellar interfaces at neutral or acidic pH, and what additional requirement appears at alkaline pH?",
+  "gold_answer": "C",
+  "options": {
+    "A": "At all pH levels, the N-terminal sequence and substrate analogues are sufficient for interaction without additional factors.",
+    "B": "At neutral pH, Ca2+ ions are essential for stabilization; at alkaline pH, the salt bridge becomes irrelevant and hydrophobic interactions dominate.",
+    "C": "At neutral pH, a salt bridge stabilizes the IRS and allows penetration without metal ions; at alkaline pH, Ca2+ or Ba2+ ions are required.",
+    "D": "At acidic pH, hydrophobic interactions alone enable penetration; at alkaline pH, polar interactions and Ca2+ ions are necessary."
+  },
+  "winners": [
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 4.2646,
+      "v": 0.737397,
+      "ratio": 5.783309
+    }
+  ],
+  "payments": {
+    "passage_29:k5": 5.366
+  },
+  "total_payment": 5.366
+}

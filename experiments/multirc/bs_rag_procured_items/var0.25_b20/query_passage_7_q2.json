@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_7:q2",
+  "question": "Before Joey and Jimmy head to Aunt Julie's pond, what does Joey actually end up eating for breakfast after failing to find his usual foods?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Pie.",
+    "B": "Cereal and fruit.",
+    "C": "Oatmeal.",
+    "D": "Nothing."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k2",
+      "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast .",
+      "bid": 4.8239,
+      "score": 0.889071,
+      "bid_per_score": 5.425815,
+      "v": 0.889071,
+      "ratio": 5.425815
+    },
+    {
+      "k_id": "passage_7:k3",
+      "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them .",
+      "bid": 5.2662,
+      "score": 0.716218,
+      "bid_per_score": 7.352724,
+      "v": 0.716218,
+      "ratio": 7.352724
+    },
+    {
+      "k_id": "passage_7:k4",
+      "text": "When they got home , they dried off , and Jimmy put on his favorite purple shirt .\nJoey put on a blue shirt with red and green dots .\nThe two squirrels ate some food that Joey 's mom , Jasmine , made and went off to bed .",
+      "bid": 5.1827,
+      "score": 0.666697,
+      "bid_per_score": 7.77373,
+      "v": 0.666697,
+      "ratio": 7.77373
+    },
+    {
+      "k_id": "passage_6:k3",
+      "text": "Timothy also plays pretend when he is alone . He has an imaginary friend named Sean . Sean is an elephant who watches television with Timothy .",
+      "bid": 4.6595,
+      "score": 0.444109,
+      "bid_per_score": 10.491874,
+      "v": 0.444109,
+      "ratio": 10.491874
+    }
+  ],
+  "payments": {
+    "passage_7:k2": 4.8239,
+    "passage_7:k3": 5.2662,
+    "passage_7:k4": 5.1827,
+    "passage_6:k3": 4.6595
+  },
+  "total_payment": 19.9323
+}

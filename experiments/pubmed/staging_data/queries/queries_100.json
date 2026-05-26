@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_100:q1",
+    "question": "Based on the study in anesthetized baboons, which combination of interventions and their effects on cerebral blood flow during hemorrhagic hypotension is correctly described?",
+    "options": {
+      "A": "Acute surgical sympathectomy and alpha-receptor blockade both enhanced cerebral blood flow maintenance, allowing it to remain constant until mean arterial blood pressure dropped to about 35% of baseline, unlike normal conditions where it decreased at 65%.",
+      "B": "Superior cervical sympathectomy of 2-3 weeks duration improved cerebral blood flow maintenance, similar to acute surgical sympathectomy, by extending the threshold to 35% of baseline pressure.",
+      "C": "Normal baboons maintained cerebral blood flow until mean arterial blood pressure fell to 35% of baseline, and acute sympathectomy further enhanced this to 65%, indicating a protective role of the sympathetic system.",
+      "D": "Alpha-receptor blockade alone had no effect on cerebral blood flow during hypotension, while acute surgical sympathectomy caused an earlier decrease at 50% of baseline pressure compared to normal."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_100:k2",
+      "passage_100:k4"
+    ]
+  },
+  {
+    "q_id": "passage_100:q2",
+    "question": "What does the study conclude about the role of the sympathetic nervous system in cerebral autoregulation during hemorrhagic hypotension, based on the experimental results?",
+    "options": {
+      "A": "The sympathetic nervous system is essential for maintaining cerebral blood flow, as shown by the detrimental effects of sympathectomy and alpha-blockade on autoregulation.",
+      "B": "The sympathetic nervous system has no involvement in cerebral blood flow maintenance during hypotension, and its activation is actually harmful to autoregulation.",
+      "C": "Only chronic sympathectomy affects cerebral autoregulation, while acute interventions have no impact, indicating a time-dependent role of the sympathetic system.",
+      "D": "The sympathetic nervous system enhances cerebral blood flow by extending the autoregulatory range to lower pressures, as evidenced by the improved response with alpha-receptor blockade."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_100:k5"
+    ]
+  }
+]

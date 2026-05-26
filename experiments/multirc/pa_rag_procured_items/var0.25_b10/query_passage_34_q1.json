@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_34:q1",
+  "question": "According to the museum announcement made the day after Gurlitt's death, whom had he designated as his unrestricted and unfettered sole heir?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The German government.",
+    "B": "The Museum of Fine Arts Bern.",
+    "C": "A private art dealer.",
+    "D": "His family."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k2",
+      "text": "One day after Gurlitt 's death at the age of 81 , the Museum of Fine Arts Bern announced that Gurlitt had named it \" his unrestricted and unfettered sole heir . \"",
+      "bid": 5.4176,
+      "score": 0.847301,
+      "bid_per_score": 6.393898,
+      "v": 0.847301,
+      "ratio": 6.393898
+    }
+  ],
+  "payments": {
+    "passage_34:k2": 6.4697
+  },
+  "total_payment": 6.4697
+}

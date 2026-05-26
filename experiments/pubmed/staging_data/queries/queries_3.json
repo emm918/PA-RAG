@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_3:q1",
+    "question": "Based on the study of blood flow distribution in anaesthetized dogs, which condition resulted in a persistent transmural gradient with higher subendocardial flow, and what does this contrast with in terms of vasodilation effects?",
+    "options": {
+      "A": "Hypoxia resulted in a persistent gradient, contrasting with pharmacologically induced vasodilation which decreased the gradient.",
+      "B": "Normoxia resulted in a persistent gradient, contrasting with hypoxia which eliminated the gradient.",
+      "C": "Pharmacologically induced vasodilation resulted in a persistent gradient, contrasting with normoxia which increased the gradient.",
+      "D": "Hypoxia resulted in a decreased gradient, contrasting with normoxia which maintained the gradient."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_3:k3",
+      "passage_3:k4",
+      "passage_3:k5"
+    ]
+  },
+  {
+    "q_id": "passage_3:q2",
+    "question": "What do the experiments demonstrate about vasodilatory capacity in the myocardium, and how does this relate to the observed differences in flow distribution under hypoxia versus drug-induced vasodilation?",
+    "options": {
+      "A": "They demonstrate limited vasodilatory capacity in subendocardial layers only, explaining why hypoxia maintains the gradient while drugs do not.",
+      "B": "They demonstrate considerable vasodilatory capacity in all layers utilizable by drugs, with differences in flow patterns supporting a hypothesis about regional metabolism gradients.",
+      "C": "They demonstrate no vasodilatory capacity in any layers, making the flow patterns under hypoxia and drugs identical.",
+      "D": "They demonstrate vasodilatory capacity only in subepicardial layers, leading to decreased gradients under drug-induced vasodilation compared to hypoxia."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_3:k6",
+      "passage_3:k7"
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_14:q1",
+  "question": "What do the competitive inhibition studies and pH-dependent binding data indicate about active-center ionizable groups in human liver alanine aminopeptidase?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They indicate two active-center ionizable groups with pKa values near 6.0 and 7.5 that are involved in substrate or inhibitor binding rather than catalysis.",
+    "B": "They indicate one catalytic group near pKa 7.5 that controls Vmax across all tested pH values.",
+    "C": "They indicate that the inhibitors bind noncompetitively and therefore do not identify active-center groups.",
+    "D": "They indicate that substrate binding is pH-independent and unrelated to any ionizable active-center groups."
+  },
+  "winners": [
+    {
+      "k_id": "passage_14:k1",
+      "text": "The presence of at least two ionizable active center groups has been detected by a study of the effect of pH upon catalysis of hydrolysis of L-alanyl-beta-naphthylamide by human liver alanine aminopeptidase and upon the inhibition of hydrolysis by inhibitors and substrate analogs.",
+      "bid": 4.6806,
+      "v": 0.821159,
+      "ratio": 5.699942
+    },
+    {
+      "k_id": "passage_14:k4",
+      "text": "Similar plots of pKm vs. pH for L-alanyl-p-nitroanilide (as substrate) and pKi vs. pH for L-Leu-L-Leu-L-Leu and D-Leu-L-Tyr (as inhibitors) gave pairs of pKa values of 5.8 and 7.4, 6.0 and 7.5, and 5.7 and 7.5, respectively. All the above substrates (and D-Leu-L-Tyr) have pKa values near 7.5; therefore, the binding-dependent group with a pKa value near 7.5 is possibly this substrate group.",
+      "bid": 4.5671,
+      "v": 0.706265,
+      "ratio": 6.466529
+    },
+    {
+      "k_id": "passage_14:k5",
+      "text": "Similar plots of pKi vs. pH for the inhibitors L-Phe, L-Met, L-Leu, octylamine, and octanoic acid had only one bending point at 7.7, 7.6, 7.4, 6.3, and 5.9, respectively. Amino acid inhibitors, octylamine, and octanoic acid have no groups with pKa values between 5 and 9. These data indicate that there are two active center ionizable groups with pKa values of approximately 6.0 and 7.5 which are involved in substrate binding or inhibitory amino acid binding but not in catalysis since Vmax was constant at all pH values tested.",
+      "bid": 5.4841,
+      "v": 0.784548,
+      "ratio": 6.990193
+    },
+    {
+      "k_id": "passage_14:k2",
+      "text": "Octanoic acid, octylamine, and peptide inhibitors have been found to be competitive inhibitors and are therefore thought to bind the active center. L-Phe was previously shown to bind the active center since it was found to be a competitive inhibitor of the hydrolysis of tripeptide substrates (Garner, C. W., and Behal, F. J. (1975), Biochemistry 14, 3208).",
+      "bid": 4.8624,
+      "v": 0.669941,
+      "ratio": 7.257995
+    }
+  ],
+  "payments": {
+    "passage_14:k1": 6.8133,
+    "passage_14:k4": 5.86,
+    "passage_14:k5": 6.5095,
+    "passage_14:k2": 5.5586
+  },
+  "total_payment": 24.7413
+}

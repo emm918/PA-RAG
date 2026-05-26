@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_5:q2",
+  "question": "When Dad turns sandwich-making into a counting game for the beach trip, how many sandwiches does he say the family needs in total?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Two sandwiches.",
+    "B": "Three sandwiches.",
+    "C": "Four sandwiches.",
+    "D": "Five sandwiches."
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k4",
+      "text": "It was Sunday , the day that Sam 's mom and dad had promised to take Sam to the beach .\nSam 's grandma had given a pail and shovel to Sam to use in the sand .\nAt breakfast Sam was so excited he was wiggling in his seat !\nMom told Sam that they would leave when the big hand on the clock was pointing to the 10 , and the little had was pointing to the 12 .\nMom asked Sam if he would like to help make sandwiches for the trip , and Sam said that he wanted to help .\nDad said , \" let 's make a game of it , we need to make a sandwich for each of us .\nThere are three of us , so we need three sandwiches .\nLet 's count as we make the sandwiches ! \"\nSam counted as mom made the sandwiches , one for dad , one for mom and one for Sam .\nThen mom started to make another sandwich !\n\" Mom ! \"\nsaid Sam , \" we have three sandwiches and that makes one sandwich for each of us . \"\nSam 's mom laughed , \" You 're right Sam ! \"\nSam 's mom said she was being silly .",
+      "bid": 5.4392,
+      "score": 0.672003,
+      "bid_per_score": 8.094054,
+      "v": 0.672003,
+      "ratio": 8.094054
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 4.5704,
+      "score": 0.511261,
+      "bid_per_score": 8.93938,
+      "v": 0.511261,
+      "ratio": 8.93938
+    },
+    {
+      "k_id": "passage_6:k5",
+      "text": "When Andrew goes home after baseball , he likes to eat a snack . He eats carrots and bananas . If he is a good boy his mom , Mrs. Smith , sometimes gives him milk and cookies . Afterwards , Andrew finishes his homework .",
+      "bid": 4.9227,
+      "score": 0.456027,
+      "bid_per_score": 10.794843,
+      "v": 0.456027,
+      "ratio": 10.794843
+    }
+  ],
+  "payments": {
+    "passage_5:k4": 8.1028,
+    "passage_5:k1": 6.1646,
+    "passage_6:k5": 5.4986
+  },
+  "total_payment": 19.7661
+}

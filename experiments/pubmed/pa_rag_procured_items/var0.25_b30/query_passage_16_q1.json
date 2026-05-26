@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_16:q1",
+  "question": "Which purification and molecular-weight determination methods were used to compare human brain caudate nucleus choline acetyltransferase with human placental choline acetyltransferase?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Purification using ion-exchange and affinity chromatography, followed by molecular weight determination with gel filtration and SDS electrophoresis.",
+    "B": "Measurement of enzymatic activity only under varying pH conditions without structural analysis.",
+    "C": "Observation of substrate binding without any purification or molecular characterization.",
+    "D": "Analysis of inhibition effects alone without comparison of physical properties."
+  },
+  "winners": [
+    {
+      "k_id": "passage_16:k3",
+      "text": "Human brain caudate nucleus and human placental choline acetyltransferase were purified to electrophoretic homogeneity using ion-exchange and blue dextran-Sepharose affinity chromatography.",
+      "bid": 4.7688,
+      "v": 0.808642,
+      "ratio": 5.897324
+    }
+  ],
+  "payments": {
+    "passage_16:k3": 30.0
+  },
+  "total_payment": 30.0
+}

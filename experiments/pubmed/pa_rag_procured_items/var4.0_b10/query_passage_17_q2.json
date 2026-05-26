@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_17:q2",
+  "question": "What structural changes occur at the pK 1.2 transition of the protein, and how do they differ from the changes observed at the pK 2.1 transition?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The pK 1.2 transition causes histidine displacement and unfolding, whereas the pK 2.1 transition displaces methionine without major unfolding.",
+    "B": "Both transitions produce identical ligand displacement and identical unfolding of the protein.",
+    "C": "The pK 1.2 transition stabilizes the native globular conformation, whereas the pK 2.1 transition unfolds the protein.",
+    "D": "Neither transition affects ligand coordination or overall protein conformation."
+  },
+  "winners": [
+    {
+      "k_id": "passage_17:k4",
+      "text": "Addition of a proton to a second group having an apparent pK of 1.2 +/- 0.1 displaces the histidine ligand and unfolds the protein from a globular conformation into a random coil.",
+      "bid": 6.381,
+      "v": 0.750171,
+      "ratio": 8.506018
+    }
+  ],
+  "payments": {
+    "passage_17:k4": 6.4154
+  },
+  "total_payment": 6.4154
+}

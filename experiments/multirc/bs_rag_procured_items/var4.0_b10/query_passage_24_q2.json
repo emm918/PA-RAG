@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_24:q2",
+  "question": "What happened after the insurrection of the comuneros was quashed?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Charles I abandoned Spain permanently.",
+    "B": "The king tried to pay more attention to his Spanish constituency.",
+    "C": "The rebels were rewarded with new powers in Madrid.",
+    "D": "Spain immediately entered its Golden Age for the first time."
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k4",
+      "text": "To the dismay of Franco diehards , the king brilliantly managed the transition to democracy , then stood back to allow it full rein , even intervening during a brief attempt at a military coup .",
+      "bid": 5.8931,
+      "score": 0.466124,
+      "bid_per_score": 12.642687,
+      "v": 0.466124,
+      "ratio": 12.642687
+    },
+    {
+      "k_id": "passage_25:k1",
+      "text": "New Horizons : Exhausted after the Civil War , Spain remained on the sidelines during World War II and began to recover economically under the oppressive , law - and - order regime of Franco .",
+      "bid": 4.0612,
+      "score": 0.443609,
+      "bid_per_score": 9.1549,
+      "v": 0.443609,
+      "ratio": 9.1549
+    }
+  ],
+  "payments": {
+    "passage_25:k4": 5.8931,
+    "passage_25:k1": 4.0612
+  },
+  "total_payment": 9.9543
+}

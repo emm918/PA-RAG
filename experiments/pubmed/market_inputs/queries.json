@@ -1,0 +1,2218 @@
+[
+  {
+    "q_id": "passage_1:q1",
+    "question": "Based on the passage, what conditions and mechanisms are required for bisabolol to effectively inhibit pepsin activity, and what specific quantitative effect does it have?",
+    "options": {
+      "A": "Bisabolol reduces pepsin activity by 50% at a 1/0.5 ratio only if it contacts the substrate after pH alteration, maintaining effect indefinitely.",
+      "B": "Bisabolol reduces pepsin activity by 50% at a 1/0.5 ratio through direct contact, without pH alteration, but loses effect if substrate contact occurs first.",
+      "C": "Bisabolol reduces pepsin activity by 100% at a 1/0.5 ratio through any contact method, regardless of pH changes or substrate timing.",
+      "D": "Bisabolol reduces pepsin activity by 50% at a 1/0.5 ratio only if it alters the pH-value and contacts the substrate beforehand."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_1:k1",
+        "text": "(--)-alpha-Bisabolol has a primary antipeptic action depending on dosage, which is not caused by an alteration of the pH-value."
+      },
+      {
+        "k_id": "passage_1:k2",
+        "text": "The proteolytic activity of pepsin is reduced by 50 percent through addition of bisabolol in the ratio of 1/0.5."
+      },
+      {
+        "k_id": "passage_1:k3",
+        "text": "The antipeptic action of bisabolol only occurs in case of direct contact. In case of a previous contact with the substrate, the inhibiting effect is lost."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_1:q2",
+    "question": "What are the key characteristics of bisabolol's antipeptic action as described in the passage, including its dependency and limitations?",
+    "options": {
+      "A": "The action is dosage-dependent, caused by pH alteration, effective only with indirect contact, and temporary even without substrate interaction.",
+      "B": "The action is dosage-dependent, not caused by pH alteration, effective only with direct contact, and lost if substrate contact occurs first.",
+      "C": "The action is independent of dosage, caused by pH alteration, effective with any contact method, and enhanced by prior substrate contact.",
+      "D": "The action is dosage-dependent, caused by pH alteration, effective with direct contact, and permanent regardless of substrate interaction."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_1:k1",
+        "text": "(--)-alpha-Bisabolol has a primary antipeptic action depending on dosage, which is not caused by an alteration of the pH-value."
+      },
+      {
+        "k_id": "passage_1:k3",
+        "text": "The antipeptic action of bisabolol only occurs in case of direct contact. In case of a previous contact with the substrate, the inhibiting effect is lost."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_2:q1",
+    "question": "Based on the experimental results in DS carcinosarcoma-bearing Wistar rats, how do the recovery rates and lethality of BA 1 compare to ifosfamide (IF) when considering their respective dosages and the effect of hyperglycemia?",
+    "options": {
+      "A": "BA 1 at 12% LD50 achieves a 25% recovery rate with 18% lethality without hyperglycemia, and hyperglycemia increases it to 40%, while IF at 47% LD50 achieves 40% recovery with negligible lethality without hyperglycemia, and hyperglycemia does not affect IF.",
+      "B": "BA 1 at 12% LD50 achieves a 40% recovery rate with 18% lethality without hyperglycemia, and hyperglycemia reduces it to 25%, while IF at 47% LD50 achieves 80% recovery with negligible lethality without hyperglycemia, and hyperglycemia has no effect on IF.",
+      "C": "BA 1 at 47% LD50 achieves a 40% recovery rate with 18% lethality without hyperglycemia, and 80% with hyperglycemia, while IF at 12% LD50 achieves 25% recovery with negligible lethality without hyperglycemia, and hyperglycemia improves IF's recovery rate.",
+      "D": "BA 1 at 12% LD50 achieves a 40% recovery rate with negligible lethality without hyperglycemia, and 80% with hyperglycemia, while IF at 47% LD50 achieves 25% recovery with 18% lethality without hyperglycemia, and hyperglycemia does not improve IF's recovery rate."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_2:k2",
+        "text": "Experiments in 214 DS carcinosarcoma bearing Wistar rats have shown that BA 1, at a dosage of only about 12 percent LD50 (150 mg kg) and negligible lethality (1.7 percent), results in a recovery rate of 40 percent without hyperglycemia and, in one test, of 80 percent with hyperglycemia."
+      },
+      {
+        "k_id": "passage_2:k3",
+        "text": "Under otherwise unchanged conditions the reference substance ifosfamide (IF) -- a further development of cyclophosphamide -- applied without hyperglycemia in its most efficient dosage of 47 percent LD50 (150 mg kg) brought about a recovery rate of 25 percent at a lethality of 18 percent. (Contrary to BA 1, 250-min hyperglycemia caused no further improvement of the recovery rate.)"
+      }
+    ]
+  },
+  {
+    "q_id": "passage_2:q2",
+    "question": "What do the findings regarding leucocyte counts and blood pictures suggest about the immunological mechanisms and potential applications of BA 1 compared to standard cancerostatics?",
+    "options": {
+      "A": "BA 1 and IF both show pronounced stimulation of leucocytes, unlike standard cancerostatics which suppress them, and blood pictures combined with plaque tests indicate BA 1's potential for immunity assessment and prophylactic use, supported by numerical values from tumour-free rats.",
+      "B": "BA 1 stimulates leucocytes while IF suppresses them, contrasting with standard cancerostatics, and blood pictures are solely used for IF to determine recovery rates, with no data on prophylactic potential for BA 1.",
+      "C": "BA 1 and IF both suppress leucocytes in the post-therapeutic interval like standard cancerostatics, and blood pictures are irrelevant for immunity conclusions, with numerical values suggesting BA 1 is not promising for further research.",
+      "D": "BA 1 shows suppression of leucocytes similar to standard cancerostatics, while IF stimulates them, and blood pictures are only useful for IF to assess immunity status, with no implications for prophylactic use of BA 1."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_2:k4",
+        "text": "However this comparison is characterized by the fact that both substances exhibit two quite different (complementary) mechanisms of action. Leucocyte counts made after application of the said cancerostatics and dosages have shown a pronounced stimulation with BA 1 and with ifosfamide, the known suppression in the post-therapeutic interval usually found with standard cancerostatics."
+      },
+      {
+        "k_id": "passage_2:k5",
+        "text": "In combination with the cited plaque test for BA 1, blood pictures then allow conclusions on the immunity status. Since IF can be taken as one of the most efficient cancerostatics--there is no other chemotherapeutic known up to now that has a more significant effect on the DS carcinosarcoma in rats -- these findings are of special importance."
+      },
+      {
+        "k_id": "passage_2:k6",
+        "text": "Finally, the total amount of leucocytes and lymphocytes as well as their time behaviour was determined from the blood picture of tumour-free rats after i.v. application of BA 1. The thus obtained numerical values clearly show that further research work on the prophylactic use of this substance seems to be necessary and very promising."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_3:q1",
+    "question": "Based on the study of blood flow distribution in anaesthetized dogs, which condition resulted in a persistent transmural gradient with higher subendocardial flow, and what does this contrast with in terms of vasodilation effects?",
+    "options": {
+      "A": "Pharmacologically induced vasodilation resulted in a persistent gradient, contrasting with normoxia which increased the gradient.",
+      "B": "Hypoxia resulted in a decreased gradient, contrasting with normoxia which maintained the gradient.",
+      "C": "Hypoxia resulted in a persistent gradient, contrasting with pharmacologically induced vasodilation which decreased the gradient.",
+      "D": "Normoxia resulted in a persistent gradient, contrasting with hypoxia which eliminated the gradient."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_3:k3",
+        "text": "In normoxia a transmural gradient of flow was observed, with the subendocardial layers receiving a significantly higher flow rate compared with the subepicardial layers."
+      },
+      {
+        "k_id": "passage_3:k4",
+        "text": "In hypoxia induced vasodilation this transmural gradient of flow was persistent."
+      },
+      {
+        "k_id": "passage_3:k5",
+        "text": "In contrast a marked redistribution of regional flow was observed under pharmacologically induced vasodilation. The transmural gradient decreased."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_3:q2",
+    "question": "What do the experiments demonstrate about vasodilatory capacity in the myocardium, and how does this relate to the observed differences in flow distribution under hypoxia versus drug-induced vasodilation?",
+    "options": {
+      "A": "They demonstrate limited vasodilatory capacity in subendocardial layers only, explaining why hypoxia maintains the gradient while drugs do not.",
+      "B": "They demonstrate no vasodilatory capacity in any layers, making the flow patterns under hypoxia and drugs identical.",
+      "C": "They demonstrate considerable vasodilatory capacity in all layers utilizable by drugs, with differences in flow patterns supporting a hypothesis about regional metabolism gradients.",
+      "D": "They demonstrate vasodilatory capacity only in subepicardial layers, leading to decreased gradients under drug-induced vasodilation compared to hypoxia."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_3:k6",
+        "text": "In contrast to some findings these experiments demonstrate that a considerable vasodilatory capacity exists in all layers of the myocardium and can be utilized by drugs."
+      },
+      {
+        "k_id": "passage_3:k7",
+        "text": "The differences observed for the intramural distribution pattern of flow under hypoxia and drug induced vasodilation support the hypothesis that this pattern reflects corresponding gradients of regional myocardial metabolism."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_4:q1",
+    "question": "Based on the analysis of compound 5531's effects on enzyme induction in rat liver, which scenario correctly combines its influence on different induction mechanisms?",
+    "options": {
+      "A": "It has no effect on basic enzyme activity, increases cortisone induction, leaves substrate induction unchanged, and inhibits dexamethasonephosphate induction at doses above 5 mug/ml.",
+      "B": "It enhances cortisone induction and substrate induction equally, while inhibiting dexamethasonephosphate induction at high doses.",
+      "C": "It reduces basic enzyme activity in adrenalectomized animals, decreases cortisone induction, and has no effect on dexamethasonephosphate induction.",
+      "D": "It inhibits all forms of enzyme induction, including cortisone and substrate induction, regardless of dose."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_4:k2",
+        "text": "1. The basic activity of the enzymes was not influenced by the substance either in normal or in adrenalectomized animals."
+      },
+      {
+        "k_id": "passage_4:k3",
+        "text": "2. The induction of the enzymes by cortisone increased in the presence of the compound whereas the substrate induction remained unchanged."
+      },
+      {
+        "k_id": "passage_4:k4",
+        "text": "3. The induction of tyrosine-aminotransferase by dexamethasonephosphate in tissue culture is inhibited if the dose of compound 5531 is higher than 5 mug/ml."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_4:q2",
+    "question": "Considering the differential effects of compound 5531 on enzyme induction pathways, what is a plausible outcome if it is administered at a dose of 10 mug/ml in a tissue culture experiment?",
+    "options": {
+      "A": "It would enhance the induction of tyrosine-aminotransferase by dexamethasonephosphate due to the higher dose.",
+      "B": "It would have no effect on any enzyme induction, as its influence is limited to in vivo conditions.",
+      "C": "It would inhibit the induction of tyrosine-aminotransferase by dexamethasonephosphate, while other induction types remain unaffected as described.",
+      "D": "It would increase the basic activity of the enzymes in normal animals, contradicting the findings."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_4:k4",
+        "text": "3. The induction of tyrosine-aminotransferase by dexamethasonephosphate in tissue culture is inhibited if the dose of compound 5531 is higher than 5 mug/ml."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_5:q1",
+    "question": "Based on the study comparing RMI compounds to CPZ and CPD, which combination of effects demonstrates both their neuropsycholeptic activity and their superiority over CPZ in specific behavioral tests?",
+    "options": {
+      "A": "Reduced spontaneous motility and muscle tone, plus stronger antiaggressive and avoidance inhibition effects than CPZ",
+      "B": "Adrenolytic and antiserotonin effects, plus less impact on dopamine metabolism compared to CPZ",
+      "C": "Increased barbiturate-induced sleep and eyelid ptosis, plus similar effects on electroshock as CPZ and CPD",
+      "D": "Hypotensive action due to a-receptor inhibition, plus extrapyramidal effects like catalepsy"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_5:k1",
+        "text": "RMI 61 140, RMI 61 144 and RMI 61 280 are newly synthetized N-[8-R-dibenzo(b,f)oxepin-10-yl]-N'-methyl-piperazine-maleates which show interesting psychopharmacologic effects. This work contains the results of a study performed with these three compounds, in order to demonstrate their neuropsycholeptic activity in comparison with chloropromazine (CPZ) and chlordiazepoxide (CPD)."
+      },
+      {
+        "k_id": "passage_5:k2",
+        "text": "The inhibition of motility observed in mice shows that the compounds reduce the normal spontaneous motility as well as the muscle tone. The central-depressant activity is evidenced by increased barbiturate-induced sleep and a remarkable eyelid ptosis can also be observed. Our compounds do not show any activity on electroshock just as do CPZ and CPD."
+      },
+      {
+        "k_id": "passage_5:k3",
+        "text": "As to the antipsychotic outline, our compounds show strong reduction of lethality due to amphetamine in grouped mice and a strong antiapomorphine activity. They show also an antiaggressive effect and an inhibitory activity on avoidance behaviour much stronger than CPZ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_5:q2",
+    "question": "Which set of pharmacological properties indicates that the RMI compounds have broader and more potent effects than CPZ, encompassing both autonomic and central mechanisms?",
+    "options": {
+      "A": "Extrapyramidal effects like catalepsy, and similar metabolism of brain catecholamines as CPZ with less dopamine effect",
+      "B": "Inhibition of motility and central-depressant activity, with no activity on electroshock",
+      "C": "Strong reduction of amphetamine lethality and antiapomorphine activity, with hypotensive dose-related action",
+      "D": "Adrenolytic, antiserotonin, and antihistaminic effects, plus hypothermia and analgesia, confirming similar but more potent properties than CPZ"
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_5:k4",
+        "text": "We have also found extrapyramidal effects, as catalepsy, common to many tranquillizers of the kind of the standards used by us. As for vegetative phenomena, the compounds show hypotensive dose related action ranging from moderate to strong, probably due to an a-receptor inhibition."
+      },
+      {
+        "k_id": "passage_5:k5",
+        "text": "Adrenolytic activity against lethal doses of adrenaline, antiserotonin and antihistaminic effects, as well as other actions (hypothermia, analgesia, etc.) confirm that RMI 61 140, RMI 61 144 and RMI 61 280 are endowed with pharmacologic properties similar and more potent than those of CPZ. Studies on the metabolism of brain catecholamines show that they are similar to CPZ, although with less effect on dopamine level."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_6:q1",
+    "question": "Based on the study results comparing Sch 1000, Sch 1000 + oxazepam, oxazepam alone, and placebo, which combination of effects on secretion volume and basal acid amount is correct?",
+    "options": {
+      "A": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone reduced secretion volume and basal acid equally to Sch 1000.",
+      "B": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and had no effect on basal acid at any time.",
+      "C": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid only during the first 30 minutes.",
+      "D": "Sch 1000 and Sch 1000 + oxazepam differed in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid throughout the basal period."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_6:k3",
+        "text": "The results show that Sch 1000 and Sch 1000 + oxazepam were equal in effect on basal and stimulated secretion volume. As compared with placebo, it was not possible to establish an effect on secretion volume for oxazepam alone."
+      },
+      {
+        "k_id": "passage_6:k4",
+        "text": "Sch 1000 and Sch 1000 + oxazepam were found to be equipotent in reducing the amount of basal acid, while oxazepam reduced this quantity only during the first 30 min of basal secretion. None of the three active preparations was capable of inhibiting the stimulated acid, although both Sch 1000 preparations produced a clear trend towards lowered mean values."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_6:q2",
+    "question": "Considering the effects on acid concentration and pH value during the basal and stimulation periods, which statement accurately summarizes the findings?",
+    "options": {
+      "A": "All three test preparations inhibited acid concentration during the basal period, but none significantly affected it during stimulation; pH was increased only by Sch 1000 and Sch 1000 + oxazepam during the basal period.",
+      "B": "Only Sch 1000 and Sch 1000 + oxazepam inhibited acid concentration during the basal period, and they also increased pH during the stimulation period.",
+      "C": "All three test preparations had no effect on acid concentration during the basal period, but Sch 1000 and Sch 1000 + oxazepam increased pH during both periods.",
+      "D": "All three test preparations inhibited acid concentration during both basal and stimulation periods; pH was increased by all preparations during the basal period."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_6:k5",
+        "text": "During the basal secretion period, all three test preparations had an inhibiting action on acid concentration, but none of them had a significant effect during the stimulation period. The pH value was savely increased only by Sch 1000 and Sch 1000 + oxazepam, and this even only during the basal period. The results are discussed."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_7:q1",
+    "question": "Based on the characterization of glycosidases in guinea-pig epidermis, what is their likely cellular origin and how does their activity profile compare to whole skin?",
+    "options": {
+      "A": "They are of cytoplasmic origin, with all enzyme activities being uniformly high in epidermis.",
+      "B": "They are of mitochondrial origin, with beta-galactosidase and beta-acetylglucosaminidase activities being low compared to whole skin.",
+      "C": "They are of lysosomal origin, with beta-galactosidase and beta-acetylglucosaminidase activities being very high relative to whole skin.",
+      "D": "They are of nuclear origin, with the profile being identical to that of whole skin."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_7:k2",
+        "text": "Their properties indicate them to be of lysosomal origin."
+      },
+      {
+        "k_id": "passage_7:k3",
+        "text": "The 'profile' of the epidermal glycosidases is significantly different from that reported for whole skin, the activities of beta-galactosidase and beta-acetylglucosaminidase being very high and those of the remaining enzymes relatively low in epidermis."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_7:q2",
+    "question": "What is the significance of the epidermal glycosidase profile in guinea-pigs, considering the number of enzymes characterized and their properties?",
+    "options": {
+      "A": "It shows that only two glycosidases are present, both with low activities, indicating minimal lysosomal function.",
+      "B": "It reveals that seven glycosidases are characterized, all with high activities, suggesting a non-lysosomal origin.",
+      "C": "It indicates that seven distinct glycosidases are characterized, likely lysosomal, with a profile differing from whole skin due to high activities of specific enzymes.",
+      "D": "It demonstrates that the glycosidases are identical in profile to whole skin, with no significant differences in enzyme activities."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_7:k1",
+        "text": "Seven distinct glycosidases (EC 3.2) have been characterized in guinea-pig epidermis."
+      },
+      {
+        "k_id": "passage_7:k2",
+        "text": "Their properties indicate them to be of lysosomal origin."
+      },
+      {
+        "k_id": "passage_7:k3",
+        "text": "The 'profile' of the epidermal glycosidases is significantly different from that reported for whole skin, the activities of beta-galactosidase and beta-acetylglucosaminidase being very high and those of the remaining enzymes relatively low in epidermis."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_8:q1",
+    "question": "Based on the characterization of ester hydrolases in guinea-pig epidermis, which statement correctly combines the number, types, and properties of these enzymes?",
+    "options": {
+      "A": "Five distinct ester hydrolases, such as carboxylic esterase and pyrophosphatase, are characterized as non-lysosomal enzymes in guinea-pig epidermis.",
+      "B": "Four distinct ester hydrolases, including carboxylic esterase and acid phosphatase, have properties consistent with lysosomal enzymes.",
+      "C": "Five distinct ester hydrolases, including carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B, have properties consistent with lysosomal enzymes.",
+      "D": "Three distinct ester hydrolases, including arylsulphatase A and B, are characterized in guinea-pig epidermis with properties inconsistent with lysosomal enzymes."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_8:k1",
+        "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis."
+      },
+      {
+        "k_id": "passage_8:k2",
+        "text": "These are carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B."
+      },
+      {
+        "k_id": "passage_8:k3",
+        "text": "Their properties are consistent with those of lysosomal enzymes."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_8:q2",
+    "question": "Considering the types and properties of the characterized ester hydrolases in guinea-pig epidermis, which combination of facts is accurately supported by the passage?",
+    "options": {
+      "A": "The enzymes include carboxylic esterase and acid phosphatase, and their properties are inconsistent with lysosomal enzymes.",
+      "B": "The enzymes are five in number, include pyrophosphatase, and have properties consistent with lysosomal enzymes.",
+      "C": "The enzymes are distinct and include acid phosphatase, but their properties are not mentioned in relation to lysosomal enzymes.",
+      "D": "The enzymes are all classified as EC 3-1, but only arylsulphatase A and B have lysosomal properties."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_8:k1",
+        "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis."
+      },
+      {
+        "k_id": "passage_8:k2",
+        "text": "These are carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B."
+      },
+      {
+        "k_id": "passage_8:k3",
+        "text": "Their properties are consistent with those of lysosomal enzymes."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_9:q1",
+    "question": "Based on the passage, what is the relationship between the newly reported serum agglutinin and the previously described type, and what experimental evidence supports the role of polycarboxyl groups and metal ions in agglutination?",
+    "options": {
+      "A": "The new agglutinin is identical to the previous type, and evidence shows polycarboxyl groups inhibit agglutination while calcium enhances it.",
+      "B": "The new agglutinin is an additional example of the previous type, and evidence indicates free polycarboxyl groups potentiate agglutination, but metal ions like calcium that chelate with them are inhibitory.",
+      "C": "The new agglutinin is unrelated to the previous type, and evidence suggests polycarboxyl groups have no effect, but calcium is essential for agglutination.",
+      "D": "The new agglutinin replaces the previous type, and evidence demonstrates that polycarboxyl groups and calcium both independently inhibit agglutination."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_9:k1",
+        "text": "A serum agglutinin reactive with red cells in the presence of polycarboxyl groups is reported."
+      },
+      {
+        "k_id": "passage_9:k2",
+        "text": "It is likely that this represents an additional example of the type of agglutinin previously described as agglutinating red cells in the absence of ionized calcium."
+      },
+      {
+        "k_id": "passage_9:k3",
+        "text": "Experimental evidence is presented indicating that it is free polycarboxyl groups that potentiate agglutination and that any metal ion, such as calcium, capable of chelating with these groups will prove to be inhibitory."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_9:q2",
+    "question": "What does the passage imply about the conditions under which the serum agglutinin reacts with red cells, and how do polycarboxyl groups and calcium ions influence this reaction according to the experimental evidence?",
+    "options": {
+      "A": "The agglutinin reacts only in the absence of polycarboxyl groups, and calcium ions potentiate agglutination by chelating with these groups.",
+      "B": "The agglutinin reacts regardless of polycarboxyl groups, and both polycarboxyl groups and calcium ions are necessary for agglutination to occur.",
+      "C": "The agglutinin reacts only when calcium ions are present, and polycarboxyl groups have no significant effect on the agglutination process.",
+      "D": "The agglutinin reacts in the presence of polycarboxyl groups, and free polycarboxyl groups potentiate agglutination, while calcium ions inhibit it by chelating with these groups."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_9:k1",
+        "text": "A serum agglutinin reactive with red cells in the presence of polycarboxyl groups is reported."
+      },
+      {
+        "k_id": "passage_9:k3",
+        "text": "Experimental evidence is presented indicating that it is free polycarboxyl groups that potentiate agglutination and that any metal ion, such as calcium, capable of chelating with these groups will prove to be inhibitory."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_10:q1",
+    "question": "Based on the passage, what is the relationship between the factor derived from stroma and its effects on complement activation pathways in PNH-like cells?",
+    "options": {
+      "A": "The factor enhances lysis in both sucrose and acidified-serum tests, indicating it activates both complement pathways independently.",
+      "B": "The factor inhibits lysis in the acidified-serum test and enhances it in the sucrose test, suggesting it activates only the classical pathway.",
+      "C": "The factor has no effect on lysis in unacidified serum, and its role in complement activation is not confirmed by immunoelectrophoretic observation.",
+      "D": "The factor shows opposing effects in sucrose and acidified-serum tests, and it induces lysis via the alternate pathway, which can control classical pathway activation."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_10:k1",
+        "text": "Stroma from either normal or PNH-like red cells is capable of inhibiting, to some extent, lysis in the sucrose test and enhancing lysis in the acidified-serum test."
+      },
+      {
+        "k_id": "passage_10:k2",
+        "text": "The same opposing effects are displayed by the exclusion peaks from Sephadex G-200 obtained from each stroma preparation, suggesting that the same factor could be responsible for both activities."
+      },
+      {
+        "k_id": "passage_10:k3",
+        "text": "Stromata and peaks also induce lysis of PNH-like cells in unacidified serum, indicating activation of complement through the alternate pathway."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_10:q2",
+    "question": "What experimental evidence supports the conclusion that the alternate pathway of complement activation can influence the classical pathway in the context of PNH?",
+    "options": {
+      "A": "The exclusion peaks from Sephadex G-200 display opposing effects, suggesting different factors are responsible for each activity in complement activation.",
+      "B": "Immunoelectrophoretic observation confirms that stroma induces lysis in unacidified serum, and using serum activated via the alternate pathway reduces lysis in the sucrose test.",
+      "C": "Stroma from normal red cells enhances lysis in the sucrose test, but not in the acidified-serum test, as shown by Sephadex G-200 peaks.",
+      "D": "PNH-like cells show increased lysis in the acidified-serum test only when the classical pathway is inhibited, without involvement of the alternate pathway."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_10:k3",
+        "text": "Stromata and peaks also induce lysis of PNH-like cells in unacidified serum, indicating activation of complement through the alternate pathway."
+      },
+      {
+        "k_id": "passage_10:k4",
+        "text": "This is confirmed by immunoelectrophoretic observation. When serum previously activated through the alternate pathway is used in the sucrose test the amount of lysis is markedly reduced."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_11:q1",
+    "question": "Based on the study of salicylic acid's effect on the pentose phosphate pathway in red cells, which statement correctly describes the relationship between concentration, inhibition, and cell type?",
+    "options": {
+      "A": "Salicylic acid inhibits the PPP equally in normal and G6PD-deficient cells regardless of concentration.",
+      "B": "Salicylic acid inhibits the PPP proportionally to its concentration, with greater inhibition in G6PD-deficient cells at any concentration.",
+      "C": "Inhibition of the PPP by salicylic acid increases with concentration, but is always higher in normal cells than in G6PD-deficient cells.",
+      "D": "Salicylic acid has no effect on the PPP in normal cells but inhibits it in G6PD-deficient cells only at high concentrations."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_11:k2",
+        "text": "Salicylic acid was shown to inhibit this pathway in proportion to the amount present."
+      },
+      {
+        "k_id": "passage_11:k3",
+        "text": "At any concentration of this substance there was greater inhibition of the PPP in G6PD-deficient than in normal red cells."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_11:q2",
+    "question": "What does the study reveal about the comparative impact of salicylic acid on the pentose phosphate pathway between different red cell conditions?",
+    "options": {
+      "A": "G6PD-deficient red cells experience more inhibition of the PPP from salicylic acid than normal red cells across all concentrations.",
+      "B": "Salicylic acid stimulates the PPP in normal cells but inhibits it in G6PD-deficient cells.",
+      "C": "The inhibition of the PPP by salicylic acid is independent of cell type and solely based on concentration.",
+      "D": "Normal red cells are more susceptible to PPP inhibition by salicylic acid than G6PD-deficient cells at low concentrations."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_11:k3",
+        "text": "At any concentration of this substance there was greater inhibition of the PPP in G6PD-deficient than in normal red cells."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_12:q1",
+    "question": "Based on the experiments described, which combination of effects is most consistent with the findings regarding pelleted barley compared to whole barley?",
+    "options": {
+      "A": "Pelleted barley causes little variation in rumen pH, reduces dried grass disappearance more, and reduces voluntary intake of dried grass less.",
+      "B": "Pelleted barley causes a greater decrease in rumen pH, reduces dried grass disappearance more, and reduces voluntary intake of dried grass more.",
+      "C": "Pelleted barley causes a greater decrease in rumen pH, reduces dried grass disappearance less, and reduces voluntary intake of dried grass more.",
+      "D": "Pelleted barley causes a greater decrease in rumen pH, reduces dried grass disappearance more, and increases voluntary intake of dried grass."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_12:k1",
+        "text": "1. In one experiment the effect on rumen pH of feeding with restricted amounts of whole or pelleted barley was studied. With whole barley there was little variation in rumen pH associated with feeding time, but with pelleted barley the pH decreased from about 7-0 before feeding to about 5-3, 2--3 h after feeding."
+      },
+      {
+        "k_id": "passage_12:k2",
+        "text": "2. The rate of disappearance of dried grass during incubation in the rumens of sheep receiving either whole or pelleted barley was studied in a second experiment. After 24 h incubation only 423 mg/g incubated had disappeared in the rumen of sheep receiving pelleted barley while 625 mg/g incubated had disappeared when it was incubated in the rumen of sheep receiving whole barley."
+      },
+      {
+        "k_id": "passage_12:k3",
+        "text": "3. The voluntary intake of dried grass of lambs was studied in a third experiment when they received supplements of either 25 or 50 g whole or pelleted barley/kg live weight 0-75. At the high level, pelleted barley reduced intake of dried grass by 534 g/kg but whole barley reduced it by only 352 g/kg."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_12:q2",
+    "question": "Considering the digestibility and processing effects, what is the overall impact of pelleting barley on its nutritional properties as inferred from the experiments?",
+    "options": {
+      "A": "Pelleting barley reduces digestibility of acid-detergent fibre and decreases the digestibility of barley, resulting in poorer nutritional value.",
+      "B": "Pelleting barley improves digestibility of acid-detergent fibre and increases the digestibility of barley itself, leading to better overall nutritional value.",
+      "C": "Pelleting barley has no effect on digestibility of acid-detergent fibre but significantly increases the digestibility of barley, enhancing nutritional value.",
+      "D": "Pelleting barley reduces digestibility of acid-detergent fibre but may slightly increase the digestibility of barley, with mixed effects on nutritional value."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_12:k4",
+        "text": "The digestibility of acid-detergent fibre was reduced more by pelleted barley than by whole barley but there was a tendency for a small increase in digestibility of the barley due to processing."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_13:q1",
+    "question": "Under what conditions does poly(8NH2G) form a two-stranded Watson-Crick helix with poly(C), and why does it not form such a helix in neutral solution?",
+    "options": {
+      "A": "In neutral solution, due to the three hydrogen bonds along the purine axis; in alkaline conditions, because the monomer 8NH2GMP forms a triple helix.",
+      "B": "In neutral solution, due to the hemiprotonated G-G self-structure; in alkaline conditions (pH 10-11), because the 8-amino group participates in hydrogen bonding.",
+      "C": "In neutral solution, because of the planar tetrameric array; in alkaline conditions, due to the lack of hydrogen bonding by the 8-amino group.",
+      "D": "In neutral solution, because the 8-amino group prevents interaction; in alkaline conditions (pH 10-11), as titration disrupts the hemiprotonated structure allowing Watson-Crick pairing."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_13:k1",
+        "text": "Poly(8-aminoguanylic acid) has in neutral solution a novel ordered structure of high stability. The 8-amino group permits formation of three hydrogen bonds between two residues along the \"top\", or long axis, of the purines. The usual hydrogen bonding protons and Watson-Crick pairing sites are not involved in the association. The bonding scheme has a twofold rotation axis and is hemiprotonated at N(7)."
+      },
+      {
+        "k_id": "passage_13:k2",
+        "text": "Poly(8NH2G) is converted by alkaline titration (pK = 9.7) to a quite different ordered structure, which is the favored form over the range approximately pH 10-11. The bonding scheme appears to be composed of a planar, tetrameric array of guanine residues, in which the 8-amino group does not participate in interbase hydrogen bonding."
+      },
+      {
+        "k_id": "passage_13:k3",
+        "text": "Poly (8NH2G) does not interact with poly(C) in neutral solution because of the high stability of the hemiprotonated G-G self-structure. Titration to the alkaline plateau, however, permits ready formation of a two-stranded Watson-Crick helix. In contrast to the monomer 8NH2GMP, poly(8NH2G) does not form a triple helix with poly(C) under any conditions."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_13:q2",
+    "question": "How does the role of the 8-amino group in hydrogen bonding differ between the neutral and alkaline ordered structures of poly(8NH2G), and what is a key consequence for its interaction with poly(C)?",
+    "options": {
+      "A": "In neutral solution, it does not participate in hydrogen bonding, leading to a tetrameric array; in alkaline solution, it forms hydrogen bonds that facilitate triple helix formation with poly(C).",
+      "B": "In neutral solution, it forms three hydrogen bonds enabling a stable self-structure that prevents interaction with poly(C); in alkaline solution, it does not participate in hydrogen bonding, allowing Watson-Crick helix formation.",
+      "C": "In neutral solution, it is hemiprotonated and involved in Watson-Crick pairing; in alkaline solution, it forms a third bond that stabilizes interaction with poly(C).",
+      "D": "In both structures, the 8-amino group always forms a third hydrogen bond, but this only affects stability, not interactions with poly(C)."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_13:k1",
+        "text": "Poly(8-aminoguanylic acid) has in neutral solution a novel ordered structure of high stability. The 8-amino group permits formation of three hydrogen bonds between two residues along the \"top\", or long axis, of the purines. The usual hydrogen bonding protons and Watson-Crick pairing sites are not involved in the association. The bonding scheme has a twofold rotation axis and is hemiprotonated at N(7)."
+      },
+      {
+        "k_id": "passage_13:k2",
+        "text": "Poly(8NH2G) is converted by alkaline titration (pK = 9.7) to a quite different ordered structure, which is the favored form over the range approximately pH 10-11. The bonding scheme appears to be composed of a planar, tetrameric array of guanine residues, in which the 8-amino group does not participate in interbase hydrogen bonding."
+      },
+      {
+        "k_id": "passage_13:k3",
+        "text": "Poly (8NH2G) does not interact with poly(C) in neutral solution because of the high stability of the hemiprotonated G-G self-structure. Titration to the alkaline plateau, however, permits ready formation of a two-stranded Watson-Crick helix. In contrast to the monomer 8NH2GMP, poly(8NH2G) does not form a triple helix with poly(C) under any conditions."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_14:q1",
+    "question": "Based on the study of human liver alanine aminopeptidase, what do the pKa values from plots of pKm vs. pH for substrates and pKi vs. pH for inhibitors collectively indicate about the enzyme's active center, and how does this relate to the binding mechanisms of different inhibitors?",
+    "options": {
+      "A": "The active center has no ionizable groups, with binding changes due to substrate pKa values alone, as evidenced by constant Vmax across pH.",
+      "B": "The active center has one ionizable group with a pKa near 7.5, involved in catalysis, as shown by competitive inhibitors like octanoic acid binding at pH 6.3.",
+      "C": "The active center has three ionizable groups with pKa values of 5.9, 7.5, and 7.7, involved in both binding and catalysis, based on plots for L-Phe and octylamine.",
+      "D": "The active center has two ionizable groups with pKa values around 6.0 and 7.5, involved in substrate and inhibitor binding but not catalysis, supported by data from multiple substrates and inhibitors."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_14:k1",
+        "text": "The presence of at least two ionizable active center groups has been detected by a study of the effect of pH upon catalysis of hydrolysis of L-alanyl-beta-naphthylamide by human liver alanine aminopeptidase and upon the inhibition of hydrolysis by inhibitors and substrate analogs."
+      },
+      {
+        "k_id": "passage_14:k4",
+        "text": "Similar plots of pKm vs. pH for L-alanyl-p-nitroanilide (as substrate) and pKi vs. pH for L-Leu-L-Leu-L-Leu and D-Leu-L-Tyr (as inhibitors) gave pairs of pKa values of 5.8 and 7.4, 6.0 and 7.5, and 5.7 and 7.5, respectively. All the above substrates (and D-Leu-L-Tyr) have pKa values near 7.5; therefore, the binding-dependent group with a pKa value near 7.5 is possibly this substrate group."
+      },
+      {
+        "k_id": "passage_14:k5",
+        "text": "Similar plots of pKi vs. pH for the inhibitors L-Phe, L-Met, L-Leu, octylamine, and octanoic acid had only one bending point at 7.7, 7.6, 7.4, 6.3, and 5.9, respectively. Amino acid inhibitors, octylamine, and octanoic acid have no groups with pKa values between 5 and 9. These data indicate that there are two active center ionizable groups with pKa values of approximately 6.0 and 7.5 which are involved in substrate binding or inhibitory amino acid binding but not in catalysis since Vmax was constant at all pH values tested."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_14:q2",
+    "question": "How do the findings from competitive inhibition studies and pH-dependent binding plots for human liver alanine aminopeptidase explain the role of specific inhibitors and substrates in identifying active center groups?",
+    "options": {
+      "A": "Substrates like L-Ala-beta-naphthylamide have pKa values that match inhibitor pKa values, indicating that inhibitors directly alter substrate ionizable groups without affecting enzyme groups.",
+      "B": "Competitive inhibitors like L-Phe bind the active center, and pH plots show binding decreases at specific pH points, indicating ionizable groups with pKa near 6.0 and 7.5 are involved in binding but not catalysis.",
+      "C": "All inhibitors show two bending points in pKi vs. pH plots, proving that ionizable groups with pKa values near 6.0 and 7.5 are essential for catalysis, as Vmax varies with pH.",
+      "D": "Octanoic acid and octylamine are non-competitive inhibitors, and their single bending points in pH plots suggest they bind to a different site than the active center ionizable groups."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_14:k2",
+        "text": "Octanoic acid, octylamine, and peptide inhibitors have been found to be competitive inhibitors and are therefore thought to bind the active center. L-Phe was previously shown to bind the active center since it was found to be a competitive inhibitor of the hydrolysis of tripeptide substrates (Garner, C. W., and Behal, F. J. (1975), Biochemistry 14, 3208)."
+      },
+      {
+        "k_id": "passage_14:k3",
+        "text": "A plot of pKm vs. pH for the substrate L-Ala-beta-naphthylamide showed that binding decreased below pH 5.9 and above 7.5, the points at which the theoretical curve undergoes an integral change in slope. These points are interpreted as the pKa either of substrate ionizable groups or binding-dependent enzyme active center groups."
+      },
+      {
+        "k_id": "passage_14:k5",
+        "text": "Similar plots of pKi vs. pH for the inhibitors L-Phe, L-Met, L-Leu, octylamine, and octanoic acid had only one bending point at 7.7, 7.6, 7.4, 6.3, and 5.9, respectively. Amino acid inhibitors, octylamine, and octanoic acid have no groups with pKa values between 5 and 9. These data indicate that there are two active center ionizable groups with pKa values of approximately 6.0 and 7.5 which are involved in substrate binding or inhibitory amino acid binding but not in catalysis since Vmax was constant at all pH values tested."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_15:q1",
+    "question": "Based on the study of glutamate dehydrogenase with NAD+ and NADP+, which combination of factors correctly describes the rate-limiting steps and the effects of coenzymes on reaction rates and inhibition?",
+    "options": {
+      "A": "The rate-limiting step for (E-NAD(P)H-gl) formation is kg dissociation, and NADP+ shows 50% higher rates than NAD+ with no substrate inhibition for either coenzyme.",
+      "B": "Both rate-limiting steps involve coenzyme dissociation, and NAD+ and NADP+ have equal rates with substrate inhibition for both at high glutamate.",
+      "C": "The rate-limiting steps are reversed for the two complexes, and NADP+ has higher rates than NAD+ with inhibition only for NADP+ at high glutamate.",
+      "D": "The rate-limiting step for (E-NAD(P)H-kg) formation is coenzyme binding to (E-gl), and NAD+ shows 50% higher rates than NADP+ with substrate inhibition only for NAD+ at high glutamate."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_15:k2",
+        "text": "The binding of the coenzyme to (E-gl) is the rate-limiting step in the formation of (E-NAD(P)H-kg) while the dissociation of alpha-ketoglutarate (kg) from this complex is the rate-limiting step in the formation of (E-NAD(P)H-gl). The Km for glutamate was 20-25 mM in the first reaction and 3 mM in the formation of the stable complex. The Km values were independent of the coenzyme."
+      },
+      {
+        "k_id": "passage_15:k3",
+        "text": "The reaction rates with NAD+ were approximately 50% greater than those with NADP+. Furthermore, high glutamate concentration inhibited the formation of (E-NADH-kg) while no substrate inhibition was found with NADP+ as coenzyme. ADP enhanced while GTP reduced the rate of (E-NAD(P)H-gl) formation."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_15:q2",
+    "question": "Considering the regulatory effects of ADP and GTP on complex formation and the interpretation of steady-state assay results, which statement accurately integrates the findings on enzyme activity and substrate inhibition?",
+    "options": {
+      "A": "ADP and GTP both enhance (E-NAD(P)H-gl) formation, and the higher NADP+ activity involves GTP effects, with substrate inhibition significant at Km concentrations.",
+      "B": "ADP enhances (E-NAD(P)H-gl) formation and inhibits (E-NAD(P)H-kg) formation, while GTP has opposite effects, and the higher NAD+ activity does not involve ADP site binding, with substrate inhibition not due to (E-NAD(P)H-gl) formation.",
+      "C": "ADP inhibits both complex formations, while GTP enhances both, and the higher NAD+ activity is due to ADP site binding, with substrate inhibition caused by (E-NAD(P)H-gl) formation.",
+      "D": "ADP reduces (E-NAD(P)H-gl) formation and increases (E-NAD(P)H-kg) formation, while GTP has no effect, and substrate inhibition is directly linked to (E-NAD(P)H-gl) Km values."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_15:k3",
+        "text": "The reaction rates with NAD+ were approximately 50% greater than those with NADP+. Furthermore, high glutamate concentration inhibited the formation of (E-NADH-kg) while no substrate inhibition was found with NADP+ as coenzyme. ADP enhanced while GTP reduced the rate of (E-NAD(P)H-gl) formation."
+      },
+      {
+        "k_id": "passage_15:k4",
+        "text": "The rate of formation of (E-NAD(P)H-kg) was inhibited by ADP, while it increased at high glutamate concentration when small amounts of GTP were added. The results show that the higher activity found with NAD+ compared to NADP+ under steady-state assay conditions do not necessarily involve binding of NAD+ to the ADP activating site of the enzyme."
+      },
+      {
+        "k_id": "passage_15:k5",
+        "text": "Moreover, the substrate inhibition found at high glutamate concentration under steady-state assay condition is not due to the formation of (E-NAD(P)H-gl) as this complex is formed with Km of 3 mM glutamate, and the substrate inhibition is only significant at 20-30 times this concentration."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_16:q1",
+    "question": "Based on the purification and characterization of choline acetyltransferase from human brain and placenta, which combination of techniques and findings supports the conclusion that these enzymes are indistinguishable?",
+    "options": {
+      "A": "Purification using ion-exchange and blue dextran-Sepharose affinity chromatography, and molecular weight determination by Sephadex G-150 gel filtration and SDS gel electrophoresis.",
+      "B": "Catalysis of acetylcholine biosynthesis from acetyl-CoA and choline, and presence in nervous tissue and primate placenta.",
+      "C": "Isolation of a chemically competent acetyl-thioenzyme by Sephadex gel filtration and determination of pKa for N-ethylmaleimide inhibition.",
+      "D": "Inhibition by N-ethylmaleimide, p-chloromercuribenzoate, and dithiobis(2-nitrobenzoic acid), and reversal by dithiothreitol for the latter two."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_16:k3",
+        "text": "Human brain caudate nucleus and human placental choline acetyltransferase were purified to electrophoretic homogeneity using ion-exchange and blue dextran-Sepharose affinity chromatography."
+      },
+      {
+        "k_id": "passage_16:k4",
+        "text": "The molecular weights determined by Sephadex G-150 gel filtration and sodium dodecyl sulfate gel electrophoresis are 67000 plus or minus 3000."
+      },
+      {
+        "k_id": "passage_16:k7",
+        "text": "The enzymes from the brain and placenta are thus far physically and biochemically indistinguishable."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_16:q2",
+    "question": "Considering the inhibitory effects on choline acetyltransferase, which statement accurately describes the relationship between the inhibitors and their reversibility?",
+    "options": {
+      "A": "All three inhibitors (N-ethylmaleimide, p-chloromercuribenzoate, and dithiobis(2-nitrobenzoic acid)) are reversible by dithiothreitol.",
+      "B": "Dithiothreitol reverses the inhibition produced by p-chloromercuribenzoate and dithiobis(2-nitrobenzoic acid), but not by N-ethylmaleimide.",
+      "C": "The inhibition by N-ethylmaleimide has a pKa of 8.6, making it the only inhibitor affected by pH changes.",
+      "D": "N-Ethylmaleimide inhibition is reversible by dithiothreitol, while p-chloromercuribenzoate and dithiobis(2-nitrobenzoic acid) are irreversible."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_16:k5",
+        "text": "N-Ethylmaleimide, p-chloromercuribenzoate, and dithiobis(2-nitrobenzoic acid) inhibit the enzyme. Dithiothreitol reverses the inhibition produced by the latter two reagents."
+      },
+      {
+        "k_id": "passage_16:k6",
+        "text": "The pKa of the group associated with N-ethylmaleimide inhibition is 8.6 plus or minus 0.3. A chemically competent acetyl-thioenzyme is isolable by Sephadex gel filtration."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_17:q1",
+    "question": "Based on the analysis of spectral and viscosity measurements, what are the specific effects and proposed mechanisms for the two protonation events during acidification of ferricytochrome c, and how does chloride influence these processes?",
+    "options": {
+      "A": "Protonation at pK 2.1 displaces histidine and unfolds the protein, likely via a heme propionate; protonation at pK 1.2 displaces methionine without unfolding, likely on the imidazole ring; chloride decreases resolution by destabilizing the globular conformation.",
+      "B": "Protonation at pK 2.1 displaces methionine and unfolds the protein, likely on the imidazole ring; protonation at pK 1.2 displaces histidine without unfolding, likely via a carboxylate ion; chloride has no effect on the transitions.",
+      "C": "Protonation at pK 2.1 displaces methionine without unfolding, likely via a carboxylate ion; protonation at pK 1.2 displaces histidine and unfolds the protein, likely on the imidazole ring; chloride increases resolution of transitions by ligating to the heme and stabilizing the globular conformation.",
+      "D": "Both protonations displace ligands and unfold the protein equally, with chloride inhibiting the transitions by binding to the histidine ligand."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_17:k2",
+        "text": "Analysis of a variety of spectral and viscosity measurements indicates that protonation of a single group having an apparent pK of 2.1 +/- 0.2 and an intrinsic pK of about 5.3 displaces the methionine ligand without significantly perturbing the native globular conformation."
+      },
+      {
+        "k_id": "passage_17:k3",
+        "text": "Analysis of methylated ferricytochrome c suggests that protonation of a carboxylate ion, most likely a heme propionate residue, is responsible for displacement of the methionine ligand."
+      },
+      {
+        "k_id": "passage_17:k4",
+        "text": "Addition of a proton to a second group having an apparent pK of 1.2 +/- 0.1 displaces the histidine ligand and unfolds the protein from a globular conformation into a random coil."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_17:q2",
+    "question": "What experimental observations and analyses support the conclusions about the roles of protonation and chloride in the structural changes of ferricytochrome c during acidification?",
+    "options": {
+      "A": "All structural changes are due to chloride ligation alone, with protonation having minimal effect, as shown by the absence of spectral changes at low pH.",
+      "B": "Chloride decreases spectral resolution, protonation at pK 2.1 displaces histidine based on methylated analysis, protonation at pK 1.2 displaces methionine based on viscosity data, and chloride unfolds the protein by binding to methionine.",
+      "C": "Chloride increases spectral resolution, protonation at pK 2.1 displaces methionine without unfolding based on spectral/viscosity data and methylated analysis, protonation at pK 1.2 displaces histidine and unfolds based on similar data, and chloride stabilizes globular conformation via heme ligation.",
+      "D": "Spectral transitions are unaffected by chloride, protonation events are inferred solely from viscosity measurements without specific ligand assignments, and chloride destabilizes the globular conformation."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_17:k1",
+        "text": "Increasing concentrations of chloride were found to increase the resolution between two visible absorbance spectral transitions associated with acidification of ferricytochrome c."
+      },
+      {
+        "k_id": "passage_17:k2",
+        "text": "Analysis of a variety of spectral and viscosity measurements indicates that protonation of a single group having an apparent pK of 2.1 +/- 0.2 and an intrinsic pK of about 5.3 displaces the methionine ligand without significantly perturbing the native globular conformation."
+      },
+      {
+        "k_id": "passage_17:k3",
+        "text": "Analysis of methylated ferricytochrome c suggests that protonation of a carboxylate ion, most likely a heme propionate residue, is responsible for displacement of the methionine ligand."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_18:q1",
+    "question": "Based on the application of the developed method to specific proteins, which protein's solitary histidine residue exhibits the highest second-order velocity constant for reaction with N2ph-F at 20°C in 0.1 N KCl, and what does this suggest about its microenvironment compared to the others?",
+    "options": {
+      "A": "S.G. trypsin's valyl amino terminus, with a velocity constant of 0.403 M-1 min-1, but this is not a histidine residue, so it does not apply to the comparison of histidine microenvironments.",
+      "B": "S.G. trypsin, with a velocity constant of 0.0328 M-1 min-1, implying a moderately reactive microenvironment similar to alpha-lytic protease.",
+      "C": "Hen egg-white lysozyme, with a velocity constant of 0.188 M-1 min-1, indicating a more reactive microenvironment due to lower pKa.",
+      "D": "Alpha-lytic protease, with a velocity constant of 0.0235 M-1 min-1, suggesting a less reactive microenvironment influenced by pH changes."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_18:k3",
+        "text": "The method has been applied to the solitary histidine residue of lysozyme, alpha-lytic protease, and Streptomyces griseus (S.G.) trypsin, as well as to the amino terminus of the latter protein. The following parameters were obtained for reaction with N2ph-F at 20 degrees C in 0.1 N KCl: the histidine of hen egg-white lysozyme, pKa of 6.4 and second-order velocity constant of 0.188 M-1 min-1; the histidine of alpha-lytic protease, pKa of 6.5 and second-order velocity constant of 0.0235 M-1 min-1; the histidine of S.G. trypsin, pKa of 6.5 and second-order velocity constant of 0.0328 M-1 min-1; the valyl amino terminus of S.G. trypsin, pKa of 8.1 and second-order velocity constant of 0.403 M-1 min-1."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_18:q2",
+    "question": "What key advantage of the double-labeling procedure using N2ph-F allows for the determination of ionization constants and reactivity of solitary functional groups in proteins, and how does this relate to the method's application in studying protein conformational changes?",
+    "options": {
+      "A": "It applies only to histidine residues, limiting its ability to study broader protein structures and microenvironments.",
+      "B": "It uses acid hydrolysis to produce a derivative from a unique protein position, enabling precise measurements that reveal pH-dependent conformational changes affecting reactivity.",
+      "C": "It labels multiple functional groups simultaneously, providing rapid insights into microenvironments without needing to account for pH effects.",
+      "D": "It relies on competitive labeling with isotopes to track reactivity, but does not directly link to conformational changes as described in the results."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_18:k2",
+        "text": "The method, which is an extension of the competitive labeling technique using [3H]- and [14C]1-fluoro-2,4-dinitrobenzene (N2ph-F) in a double-labeling procedure, is rapid and sensitive. Advantage is taken of the fact that after acid hydrolysis of a dinitrophenylated protein, a derivative is obtained which must be derived from a unique position in the protein."
+      },
+      {
+        "k_id": "passage_18:k4",
+        "text": "In addition, the results obtained provide clues as to the microenvironments of these functional groups, and indicate that the proteins studied undergo pH-dependent conformational changes which affect the microenvironment, and hence the chemical reactivity of these groups."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_19:q1",
+    "question": "Based on the reaction kinetics and conditions described, which statement correctly compares the modification of lysine and arginine in lysozyme using 2,4-pentanedione under different pH and time conditions?",
+    "options": {
+      "A": "At pH 9, both lysine and arginine modifications occur at similar rates, with hydroxylamine enhancing arginine modification.",
+      "B": "At pH 7, arginine modification exceeds lysine modification, and hydroxylamine treatment reverses both modifications.",
+      "C": "At pH 7, lysine modification is minimal, while arginine modification is extensive over 24 hours.",
+      "D": "At pH 9, lysine modification is favored for short times, but arginine modification requires long times and hydroxylamine treatment to be selective."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_19:k3",
+        "text": "Selective modification of lysine and arginine side chains in proteins can readily be achieved with 2,4-pentanedione. Modification of lysine is favored by reaction at pH 7 or for short reaction times at pH 9. Selective modification of arginine is achieved by reaction with 2,4-pentanedione for long times at pH 9, followed by treatment of the protein with hydroxylamine."
+      },
+      {
+        "k_id": "passage_19:k4",
+        "text": "The extent of modification of lysine and arginine side chains can readily be measured spectrophotometrically. Modification of lysozyme with 2,4-pentanedione at pH 7 results in modification of 3.8 lysine residues and less than 0.4 arginine residue in 24 hr."
+      },
+      {
+        "k_id": "passage_19:k5",
+        "text": "Modification of lysozyme with 2,4-pentanedione at pH 9 results in modification of 4 lysine residues and 4.5 arginine residues in 100 hr. Treatment of this modified protein with hydroxylamine regenerated the modified lysine residues but caused no change in the modified arginine residues. One arginine residue seems to be essential for the catalytic activity of the enzyme."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_19:q2",
+    "question": "Considering the regeneration effects and catalytic implications, what can be inferred about the role of arginine in lysozyme after modification with 2,4-pentanedione?",
+    "options": {
+      "A": "Lysine modification is irreversible and critical for activity, while arginine modification has no effect on catalysis.",
+      "B": "Arginine modification is reversible with hydroxylamine, indicating it is not essential for enzyme activity.",
+      "C": "Arginine modification is irreversible and one residue is essential for catalytic activity, as shown by the lack of change with hydroxylamine.",
+      "D": "Both lysine and arginine modifications are reversible, but only lysine regeneration affects enzyme function."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_19:k5",
+        "text": "Modification of lysozyme with 2,4-pentanedione at pH 9 results in modification of 4 lysine residues and 4.5 arginine residues in 100 hr. Treatment of this modified protein with hydroxylamine regenerated the modified lysine residues but caused no change in the modified arginine residues. One arginine residue seems to be essential for the catalytic activity of the enzyme."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_20:q1",
+    "question": "Based on the passage, what sequence of pH exposures would allow pepsinogen to be activated to pepsin after being initially exposed to a high pH above 8.5?",
+    "options": {
+      "A": "High pH above 8.5 → neutral pH → low pH → neutral pH",
+      "B": "High pH above 8.5 → low pH → neutral pH",
+      "C": "High pH above 8.5 → low pH → neutral pH → low pH",
+      "D": "High pH above 8.5 → neutral pH → low pH"
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_20:k1",
+        "text": "Above pH 8.5, pepsinogen is converted into a form which cannot be activated to pepsin on exposure to low pH."
+      },
+      {
+        "k_id": "passage_20:k2",
+        "text": "Intermediate exposure to neutral pH, however, returns the protein to a form which can be activated."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_20:q2",
+    "question": "What structural and solubility changes occur in pepsinogen when exposed to high pH above 8.5, and how do these relate to its activation at low pH?",
+    "options": {
+      "A": "It undergoes a reversible conformational change and becomes insoluble, which precipitates at low pH and normally allows activation.",
+      "B": "It undergoes irreversible precipitation at high pH, making it soluble and activatable at low pH.",
+      "C": "It undergoes a reversible conformational change and remains soluble, facilitating activation at low pH through carboxylate neutralization.",
+      "D": "It undergoes irreversible unfolding and becomes soluble, preventing activation at low pH."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_20:k1",
+        "text": "Above pH 8.5, pepsinogen is converted into a form which cannot be activated to pepsin on exposure to low pH."
+      },
+      {
+        "k_id": "passage_20:k3",
+        "text": "Evidence is presented for a reversible, small conformational change in the molecule, distinct from the unfolding of the protein."
+      },
+      {
+        "k_id": "passage_20:k4",
+        "text": "At the same time, the molecule is converted to a form of limited solubility, which is precipitated at low pH, where activation is normally seen."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_21:q1",
+    "question": "Based on the purification and characterization of bovine liver dihydrofolate reductase, which combination of properties distinguishes it from other vertebrate reductases and relates to its structural features?",
+    "options": {
+      "A": "It yields 100-200 mg, has a single pH optimum unaffected by ionic strength, and contributes to the dihydrofolate binding site due to amino-terminal homology.",
+      "B": "It has a molecular weight of about 21500, is inhibited by mercurials, and its pH optimum shifts with increasing ionic strength.",
+      "C": "It is homogeneous by multiple criteria, has a purity of at least 79%, and is not inhibited by antiserum to S. faecium reductase.",
+      "D": "It is purified using an affinity gel with pteroyl-L-lysine, has a specific activity of 100 units/mg, and shows homology to bacterial reductases in the amino-terminal region."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_21:k3",
+        "text": "The reductase has a molecular weight of about 21500 on the basis of amino acid composition and 22100 +/- 300 from equilibrium sedimentation. It is not inhibited by antiserum to the Streptococcus faecium reductase (isoenzyme 2)."
+      },
+      {
+        "k_id": "passage_21:k4",
+        "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_21:q2",
+    "question": "What evidence supports the conclusion that the amino-terminal region of bovine liver dihydrofolate reductase is involved in substrate binding, and how does this relate to its purification and inhibition properties?",
+    "options": {
+      "A": "Automatic Edman degradation identified 34 of 37 residues, showing homology to S. faecium and E. coli reductases, which strengthens the idea of this region contributing to the dihydrofolate binding site, while the enzyme is not inhibited by antiserum to S. faecium reductase.",
+      "B": "The enzyme has a specific activity of 100 units/mg and is homogeneous, with a molecular weight of 21500, suggesting structural uniqueness in binding compared to other vertebrates.",
+      "C": "The purification uses an affinity gel based on pteroyl-L-lysine, and the enzyme is inhibited by mercurials, indicating a role in binding similar to bacterial reductases.",
+      "D": "The pH optimum shifts with ionic strength, and the enzyme is purified in high yield, implying that the binding site is conserved across species including bacteria."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_21:k5",
+        "text": "Automatic Edman degradation has been used to determine 34 of the amino-terminal 37 amino acid residues. Considerable homology exists between this region and the corresponding regions of the reductase from S. faecium and from Escherichia coli. This strengthens the idea that this region contributes to the structure of the binding site for dihydrofolate."
+      },
+      {
+        "k_id": "passage_21:k3",
+        "text": "The reductase has a molecular weight of about 21500 on the basis of amino acid composition and 22100 +/- 300 from equilibrium sedimentation. It is not inhibited by antiserum to the Streptococcus faecium reductase (isoenzyme 2)."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_22:q1",
+    "question": "Based on the purification and characterization of dihydrofolate reductase from Escherichia coli RT 500, which combination of factors best explains the enzyme's structural and functional properties as described?",
+    "options": {
+      "A": "The enzyme was purified using gel filtration, has a single molecular weight of 17,470, and is inhibited by anions but activated by monovalent cations.",
+      "B": "The enzyme was purified using methotrexate affinity chromatography, has molecular weight values around 17,000-18,300, and shows two pH optima with dihydrofolate but one with folic acid.",
+      "C": "The enzyme was purified from a trimethoprim-sensitive strain, has molecular weight values over 20,000, and shows highest activity with divalent cations as inhibitors.",
+      "D": "The enzyme was purified using sodium dodecyl sulfate electrophoresis, forms aggregates with high specific activity, and has a single pH optimum of 7.0 for all substrates."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_22:k1",
+        "text": "Dihydrofolate reductase has been purified 40-fold to apparent homogeneity from a trimethoprim-resistant strain of Escherichia coli (RT 500) using a procedure that includes methotrexate affinity column chromatography."
+      },
+      {
+        "k_id": "passage_22:k2",
+        "text": "Determinations of the molecular weight of the enzyme based on its amino acid composition, sedimentation velocity, and sodium dodecyl sulfate gel electrophoresis gave values of 17680, 17470 and 18300, respectively. An aggregated form of the enzyme with a low specific activity can be separated from the monomer by gel filtration; treatment of the aggregate with mercaptoethanol or dithiothreitol results in an increase in enzymic activity and a regeneration of the monomer. Also, multiple molecular forms of the monomer have been detected by polyacrylamide gel electrophoresis."
+      },
+      {
+        "k_id": "passage_22:k3",
+        "text": "The unresolved enzyme exhibits two pH optima (pH 4.5 and pH 7.0) with dihydrofolate as a substrate. Highest activities are observed in buffers containing large organic cations. In 100 mM imidazolium chloride (pH 7), the specific activity is 47 mumol of dihydrofolate reduced per min per mg at 30 degrees. Folic acid also serves as a substrate with a single pH optimum of pH 4.5. At this pH the Km for folate is 16 muM, and the Vmax is 1/1000 of the rate observed with dihydrofolate as the substrate."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_22:q2",
+    "question": "Considering the inhibitory effects on dihydrofolate reductase, which statement accurately compares the inhibition by different cations based on the passage?",
+    "options": {
+      "A": "Both monovalent and divalent cations inhibit the enzyme equally, with I50 values of 250 mM for KCl and 125 muM for BaCl2, and anions also contribute to inhibition.",
+      "B": "Monovalent cations inhibit the enzyme with inhibition degree depending on ionic radius at a given ionic strength, while divalent cations are more potent inhibitors, as shown by lower I50 values for BaCl2 compared to KCl.",
+      "C": "Monovalent cations do not affect the enzyme, while divalent cations inhibit it with I50 values higher than for monovalent cations, and anions activate the enzyme at pH 4.5.",
+      "D": "Monovalent cations activate the enzyme with effects varying by ionic radius, while divalent cations have no inhibitory effect, as anions are the primary inhibitors."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_22:k4",
+        "text": "Monovalent cations (Na+, K+, Rb+, and Cs+) inhibit dihydrofolate reductase; at a given ionic strength the degree of inhibition is a function of the ionic radius of the cation. Divalent cations are more potent inhibitors; the I50 of BaCl2 is 250 muM, as compared to 125 mM for KCl. Anions neither inhibit nor activate the enzyme."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_23:q1",
+    "question": "Based on the passage, what is the primary reason why 3-chloroacetol sulfate is considered a better reagent than earlier phosphate esters for determining the pKa of the essential carboxyl group in triosephosphate isomerase, and what key property does it share with inorganic sulfate in terms of pH sensitivity?",
+    "options": {
+      "A": "It is a strong monoprotic acid and its binding is insensitive to pH changes in the neutral range, unlike phosphate esters whose ionization complicates pKa determination.",
+      "B": "It has a changing state of ionization that simplifies pKa estimation, and it binds similarly to 2-phosphoglycolate in the neutral pH range.",
+      "C": "It inactivates the enzyme by esterifying a different carboxyl group than phosphate esters, and its pH sensitivity matches that of inorganic sulfate.",
+      "D": "It is synthesized as a transition state analogue, and its pKa determination is unaffected by the ionization of ligands like 2-phosphoglycolohydroxamate."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_23:k3",
+        "text": "3-Chloroacetol sulfate, synthesized as an active-site-specific reagent for triosephosphate isomerase, is used to provide an indication of the pKa of the essential carboxyl group of this enzyme."
+      },
+      {
+        "k_id": "passage_23:k4",
+        "text": "Previously described active-site-specific reagents for the isomerase were phosphate esters, and their changing state of ionization (accompanied by possible changes in their affinity for the active site) may have complicated earlier attempts to determine the pKa of the essential carboxyl group from the pH dependence of the rate of inactivation."
+      },
+      {
+        "k_id": "passage_23:k5",
+        "text": "Being a strong monoprotic acid, chloroacetol sulfate is better suited to the determination of the pKa of the carboxyl group. Chloroacetol sulfate inactivates triosephosphate isomerase by the selective esterification of the same carboxyl group as that which is esterified by the phosphate esters described earlier."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_23:q2",
+    "question": "What conclusion can be drawn about the influence of pH on Ki for transition state analogues and the pKa of the active-site carboxyl group in triosephosphate isomerase, based on the evidence from ligand ionization and inactivation studies?",
+    "options": {
+      "A": "An ionizing residue at the active site must be involved in pH effects on Ki, and the pKa is higher than 3.9 due to complications from phosphate esters.",
+      "B": "The pKa of the carboxyl group cannot be accurately determined because all reagents, including chloroacetol sulfate, have changing ionization states.",
+      "C": "The pH effects on Ki for analogues are due to ligand ionization alone, and the pKa of the carboxyl group is approximately 3.9, determined using chloroacetol sulfate.",
+      "D": "Inorganic sulfate shows pH sensitivity similar to transition state analogues, and the pKa is estimated from the binding of 2-phosphoglycolate."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_23:k1",
+        "text": "Ionization effects on the binding of the potential transition state analogues 2-phosphoglycolate and 2-phosphoglycolohydroxamate appear to be attributable to the changing state of ionization of the ligands themselves, therefore it is unnecessary to postulate the additional involvement of an ionizing residue at the active site of triosephosphate isomerase to explain the influence of changing pH on Ki in the neutral range."
+      },
+      {
+        "k_id": "passage_23:k3",
+        "text": "3-Chloroacetol sulfate, synthesized as an active-site-specific reagent for triosephosphate isomerase, is used to provide an indication of the pKa of the essential carboxyl group of this enzyme."
+      },
+      {
+        "k_id": "passage_23:k5",
+        "text": "Being a strong monoprotic acid, chloroacetol sulfate is better suited to the determination of the pKa of the carboxyl group. Chloroacetol sulfate inactivates triosephosphate isomerase by the selective esterification of the same carboxyl group as that which is esterified by the phosphate esters described earlier."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_24:q1",
+    "question": "Based on the study of monoanion inhibition and 35Cl NMR line broadening in renal dipeptidase, which combination of conditions would most likely result in the highest level of enzyme inhibition and the greatest decrease in 35Cl line width?",
+    "options": {
+      "A": "Presence of cyanide ions at pH 7.0, with zinc ions removed from the enzyme",
+      "B": "Presence of fluoride ions at pH 7.8, with chloride titrated by cyanide",
+      "C": "Presence of cyanide ions at pH 7.0, with guanosine triphosphate added in 0.5 M NaCl",
+      "D": "Presence of chloride ions at pH 8.5, with guanosine triphosphate added"
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_24:k2",
+        "text": "Cyanide ion produced a much more effective inhibition of renal dipeptidase than the other monoanions, and it was shown that two cyanide ions were bound per enzyme molecule. An investigation of the effect of pH upon monoanion inhibition suggested that the anion inhibitors bind to the group with a pK of approximately 7.8. Complete dissociation of this group (approximately pH 8.4) eliminates the inhibitory effect of anions."
+      },
+      {
+        "k_id": "passage_24:k3",
+        "text": "The 35Cl line broadening produced by renal dipeptidase in 0.5 M NaCl solutions was 100 times more effective than that produced by equivalent concentrations of aquozinc(II). The line broadening was dependent upon the concentration of the metalloenzyme and independent of the frequency of the exciting radiation. When zinc ion was removed from the metalloenzyme by dialysis or when chloride was titrated from the metalloenzyme by cyanide, line broadening was decreased. Treatment of renal dipeptidase with saturating concentrations of the competitive inhibitor, guanosine triphosphate, in the presence of 0.5 M NaCl also produced a significant decrease in the 35Cl line width."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_24:q2",
+    "question": "Considering the mechanisms of anion inhibition and 35Cl NMR line broadening in renal dipeptidase, which statement accurately describes the relationship between pH effects and anion binding?",
+    "options": {
+      "A": "Anion inhibition is unaffected by pH, while 35Cl line broadening decreases with pH due to removal of zinc ions",
+      "B": "Anion inhibition is eliminated at pH 5.8 due to dissociation of a group with pK 7.4, while 35Cl line broadening is independent of pH",
+      "C": "Anion inhibition is eliminated at pH 8.4 due to dissociation of a group with pK 7.8, while 35Cl line broadening decreases with increasing pH due to titration of a site with pK 7.4",
+      "D": "Anion inhibition is strongest at pH 8.4 due to binding to a group with pK 7.8, while 35Cl line broadening increases with pH due to titration of a site with pK 7.4"
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_24:k2",
+        "text": "Cyanide ion produced a much more effective inhibition of renal dipeptidase than the other monoanions, and it was shown that two cyanide ions were bound per enzyme molecule. An investigation of the effect of pH upon monoanion inhibition suggested that the anion inhibitors bind to the group with a pK of approximately 7.8. Complete dissociation of this group (approximately pH 8.4) eliminates the inhibitory effect of anions."
+      },
+      {
+        "k_id": "passage_24:k4",
+        "text": "The 35Cl line broadening produced by renal dipeptidase was shown to decrease with increasing pH through the range pH 5.8-10.8. This line-width variation with pH appeared to result from the titration of a site on the metalloprotein with an approximate pK of 7.4. Temperature studies of 35Cl line broadening by the metalloenzyme in the presence of chloride and cyanide inhibitors suggest that the fast exchange process pertains and that the dominant relaxation mechanism is quadrupolar in nature."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_25:q1",
+    "question": "Based on the mechanism of inactivation of bovine erythrocyte superoxide dismutase by hydrogen peroxide, which combination of factors and compounds would most effectively protect the enzyme while maintaining its catalytic activity under specific pH conditions?",
+    "options": {
+      "A": "Using D2O instead of H2O at pH 10.0, along with xanthine and azide, to raise the pKa and react with bound oxidants.",
+      "B": "Maintaining pH at 10.0 with H2O, and including formate and urate to compete with histidine for oxidation, while avoiding compounds with affinity for singlet oxygen.",
+      "C": "Increasing H2O2 concentration to accelerate inactivation, and using compounds like xanthine and formate without altering the solvent or pH.",
+      "D": "Operating at a pH below 10.2 to avoid essential ionization, and adding alcohols and benzoate to scavenge hydroxyl radicals."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_25:k3",
+        "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0."
+      },
+      {
+        "k_id": "passage_25:k4",
+        "text": "Several compounds, including xanthine, urate, formate, and azide, protected the enzyme against inactivation by H2O2. Alcohols and benzoate, which scavenge hydroxyl radical, did not protect. Compounds with special affinity for singlet oxygen were similarly ineffective."
+      },
+      {
+        "k_id": "passage_25:k5",
+        "text": "The data were interpreted in terms of the reduction of the enzyme-bound Cu2+ to Cu+, by H2O2, followed by a Fenton's type reaction of the Cu+ with additional H2O2. This would generate Cu2+-OH- or its ionized equivalent, Cu2+-O--, which could then oxidatively attack an adjacent histidine and thus inactivate the enzyme. Compounds which protected the enzyme could have done so by reacting with the bound oxidant, in competition with the adjacent histidine."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_25:q2",
+    "question": "What sequence of events and conditions leads to the irreversible inactivation of superoxide dismutase, and how do protective compounds interfere with this process?",
+    "options": {
+      "A": "A bleaching event from Cu2+ reduction is followed by new absorption and activity loss; protective compounds like azide work by lowering the pKa through D2O replacement to enhance stability.",
+      "B": "H2O2 causes slow inactivation dependent on concentration, with a rate constant of 6.7 M-1 sec-1 at pH 10.0; compounds including formate protect by competing with histidine for the bound oxidant generated in the Fenton step.",
+      "C": "Inactivation begins with rapid reduction of Cu2+ to Cu+ by H2O2, followed by a Fenton reaction generating an oxidant that attacks histidine; compounds like xanthine protect by scavenging hydroxyl radicals.",
+      "D": "The enzyme loses activity due to pH-dependent ionization with pKa ~10.2, and compounds such as alcohols protect by reacting with singlet oxygen to prevent oxidative damage."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_25:k1",
+        "text": "Bovine erythrocyte superoxide dismutase was slowly and irreversibly inactivated by hydrogen peroxide. The rate of this inactivation was directly dependent upon the concentrations of both H2O2 and of enzyme, and its second-order rate constant at pH 10.0 and 25 degrees was 6.7 M-1 sec-1."
+      },
+      {
+        "k_id": "passage_25:k2",
+        "text": "Inactivation was preceded by a bleaching due to rapid reduction of Cu2+ on the enzyme, and following this there was a gradual reappearance of a new absorption in the visible region, which was coincident with the loss of catalytic activity."
+      },
+      {
+        "k_id": "passage_25:k5",
+        "text": "The data were interpreted in terms of the reduction of the enzyme-bound Cu2+ to Cu+, by H2O2, followed by a Fenton's type reaction of the Cu+ with additional H2O2. This would generate Cu2+-OH- or its ionized equivalent, Cu2+-O--, which could then oxidatively attack an adjacent histidine and thus inactivate the enzyme. Compounds which protected the enzyme could have done so by reacting with the bound oxidant, in competition with the adjacent histidine."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_26:q1",
+    "question": "Based on the study of anti-type III pneumococcal antibodies, which combination of experimental observations and conclusions is supported by the CD and fluorescence data?",
+    "options": {
+      "A": "The CD spectra of all antibodies were identical in the 260-310-nm range, and ligand binding increased CD amplitude by 18-21% in native antibodies only, with fluorescence showing no shift in emission maximum.",
+      "B": "The CD spectra of native antibodies showed a positive band at 285 nm, and upon ligand addition, heterologous recombinants exhibited a 20% decrease in amplitude, while fluorescence data indicated conformational changes in the Fab fragment.",
+      "C": "Recombinant molecules stabilized by disulfide bonds showed no CD changes upon ligand interaction, and fluorescence data revealed a red shift in emission maximum, contradicting conformational changes in the Fab fragment.",
+      "D": "Homologous reconstituted antibodies had CD spectra similar to native ones despite lacking disulfide bonds, and ligand addition caused a significant CD amplitude decrease in native antibodies and Fab fragments, with fluorescence quenching supporting conformational changes."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_26:k2",
+        "text": "The results indicate that the CD spectra of the native antibodies in the 260-310-nm range are very similar in shape and sign and exhibit a positive band at 285 nm. The homologous reconstituted antibody molecules exhibited CD spectra very similar in shape and sign to those of the native antibody molecules although recombinant molecules are no longer stabilized by interchain disulfide bonds."
+      },
+      {
+        "k_id": "passage_26:k3",
+        "text": "Upon addition of the hexasaccharide ligand, a significant decrease in amplitude of the CD spectra (18-21%) occurred in all three native antibodies and their Fab fragments as well as in the homologous recombinant molecules. No CD spectral changes could be detected upon interaction of the hapten ligand with the heterologous recombinants."
+      },
+      {
+        "k_id": "passage_26:k5",
+        "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_26:q2",
+    "question": "What do the spectroscopic findings imply about the effects of oligosaccharide ligands on antibody structure and binding properties?",
+    "options": {
+      "A": "The CD spectra remained unchanged upon ligand addition across all antibody types, while fluorescence showed a blue shift and quenching, implying conformational changes limited to the Fc region.",
+      "B": "Ligands caused a decrease in CD amplitude in native antibodies and Fab fragments, but not in heterologous recombinants, and fluorescence quenching with a blue shift allowed binding constant determination, suggesting Fab conformational changes.",
+      "C": "Ligands induced CD spectral changes only in heterologous recombinants, with fluorescence quenching indicating no conformational alterations, and the binding constant was determined for all antibodies studied.",
+      "D": "Homologous recombinants exhibited enhanced CD spectra upon ligand binding, and fluorescence data indicated a red shift without quenching, leading to inconclusive results on conformational changes."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_26:k3",
+        "text": "Upon addition of the hexasaccharide ligand, a significant decrease in amplitude of the CD spectra (18-21%) occurred in all three native antibodies and their Fab fragments as well as in the homologous recombinant molecules. No CD spectral changes could be detected upon interaction of the hapten ligand with the heterologous recombinants."
+      },
+      {
+        "k_id": "passage_26:k4",
+        "text": "All homogeneous antibodies studied exhibited fluorescence quenching upon oligosaccharide binding and a blue shift of the emission maximum. This property allowed the determination of the binding constant of one selected antibody to be made."
+      },
+      {
+        "k_id": "passage_26:k5",
+        "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_27:q1",
+    "question": "Based on the study using CPL to measure structural changes in a type III pneumococcal antibody, which combination of factors is necessary to observe maximal conformational changes in the Fc portion upon antigen binding?",
+    "options": {
+      "A": "Presence of interchain disulfide bonds and binding with a multivalent ligand of at least 16 sugar residues",
+      "B": "Reduction of disulfide bonds and interaction with intact SIII polysaccharide",
+      "C": "Use of F(ab')2 fragments and ligands derived by partial acid hydrolysis",
+      "D": "Use of Fab' fragments and small monovalent ligands like tetra- or hexasaccharides"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_27:k3",
+        "text": "Reduction of interchain disulfide bonds abolished the additional spectral changes attributed to the Fc part but not the changes observed in the Fab part, thus suggesting that the presence of the interchain disulfide bond in the hinge region is required for maximal CPL changes to occur."
+      },
+      {
+        "k_id": "passage_27:k4",
+        "text": "Small monovalent ligands, i.e., the tetra-, hexa-, and octasaccharides, were capable of inducing CPL changes in the Fab part of the antibody molecule as well as CPL changes attributed to the Fc portion. A multivalent ligand containing about 16 sugar residues appears to be the minimal antigenic size required for triggering conformational changes attributed to the Fc part, similar to those seen in the interaction with the whole polysaccharide antigen."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_27:q2",
+    "question": "What does the comparison between using whole IgG antibody versus Fab' or F(ab')2 fragments for binding SIII polysaccharide reveal about the mechanism of ligand-induced CPL changes?",
+    "options": {
+      "A": "Whole IgG shows decreased conformational changes compared to fragments, suggesting Fc portion stabilizes the structure",
+      "B": "Fab' fragments induce larger CPL changes than whole IgG, indicating Fc portion inhibits conformational changes",
+      "C": "Fragments show decreased conformational changes, implying interactions between Fab and Fc portions are necessary for full changes",
+      "D": "Both fragments and whole IgG produce identical CPL changes, showing Fc portion has no role in structural changes"
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_27:k2",
+        "text": "When Fab' or F(ab')2 fragments were used instead of the antibody IgG for binding of SIII polysaccharide, the extent of conformational changes was decreased. This suggests interactions between Fab and Fc portions in the IgG molecule and subsequent conformational changes in Fc part upon antigen binding."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_28:q1",
+    "question": "Based on the chemical modification study of Bacillus stearothermophilus protein B-L3, which combination of functional defects is directly linked to the oxidation of histidine residues, and what is the implication for its role in the ribosome?",
+    "options": {
+      "A": "Defects in peptidyltransferase and subunit association, indicating B-L3 may be the peptidyltransferase protein or part of its active site.",
+      "B": "Defects in poly(Phe) synthesis and subunit association, implying B-L3 functions only in ribosomal assembly.",
+      "C": "Defects in EF-G binding and poly(Phe) synthesis, showing B-L3 is critical for elongation factor interactions only.",
+      "D": "Defects in poly(Phe) synthesis and EF-G binding, suggesting B-L3 is primarily involved in translation initiation."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_28:k4",
+        "text": "The rates of loss of the partial functional activities during photooxidation of B-L3 indicate that at least two independent inactivating events are occurring, a faster one, involving oxidation of one or more histidine residues, affecting peptidyltransferase and subunit association activities and a slower one affecting EF-G binding."
+      },
+      {
+        "k_id": "passage_28:k5",
+        "text": "Therefore the protein B-L3 has one or more histidine residues which are essential for peptidyltransferase and subunit association, and another residue which is essential for EF-G-GTP binding. B-L3 may be the ribosomal peptidyltransferase protein, or a part of the active site, and may contribute functional groups to the other active sites as well."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_28:q2",
+    "question": "What experimental approach was used to investigate the functional role of protein B-L3, and which specific activities were found to be impaired in reconstituted ribosomal subunits?",
+    "options": {
+      "A": "Proteolytic digestion of B-L3, affecting only poly(Phe) synthesis and peptidyltransferase activity.",
+      "B": "Chemical modification via photooxidation with rose bengal, resulting in defects in poly(Phe) synthesis, peptidyltransferase, subunit association, and EF-G binding.",
+      "C": "Site-directed mutagenesis of histidine residues, causing impaired peptidyltransferase and subunit association.",
+      "D": "Genetic knockout of B-L3, leading to loss of poly(Phe) synthesis and EF-G binding."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_28:k2",
+        "text": "The complex [B-L3-23S RNA] was photooxidized in the presence of rose bengal and the modified protein incorporated by reconstitution into 50S ribosomal subunits containing all other unmodified components."
+      },
+      {
+        "k_id": "passage_28:k3",
+        "text": "Particles containing photooxidized B-L3 are defective in several functional assays, including (1) poly(U)-directed poly(Phe) synthesis, (2) peptidyltransferase activity, (3) ability to associate with a [30S-poly(U)-Phe-tRNA] complex, and (4) binding of elongation factor G and GTP."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_29:q1",
+    "question": "Based on the investigation methods and findings regarding the interface recognition site (IRS) in porcine pancreatic phospholipase A2, which combination of factors is necessary for the enzyme to interact with micellar interfaces under different pH conditions?",
+    "options": {
+      "A": "At all pH levels, the N-terminal sequence and substrate analogues are sufficient for interaction without additional factors.",
+      "B": "At neutral pH, Ca2+ ions are essential for stabilization; at alkaline pH, the salt bridge becomes irrelevant and hydrophobic interactions dominate.",
+      "C": "At neutral pH, a salt bridge stabilizes the IRS and allows penetration without metal ions; at alkaline pH, Ca2+ or Ba2+ ions are required.",
+      "D": "At acidic pH, hydrophobic interactions alone enable penetration; at alkaline pH, polar interactions and Ca2+ ions are necessary."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_29:k4",
+        "text": "At neutral or acidic pH the presence of a salt bridge between the N-terminal alpha-NH3+ group and a negatively charged side chain stablizes the interface recognition site and allows the enzyme to penetrate micellar surfaces, even in the absence of metal ion."
+      },
+      {
+        "k_id": "passage_29:k5",
+        "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_29:q2",
+    "question": "What experimental evidence and structural features demonstrate the involvement of the N-terminal sequence in the lipid-water interface interaction, and what additional types of interactions contribute to this binding process?",
+    "options": {
+      "A": "Ultraviolet difference spectroscopy showed the N-terminal sequence is involved, with only hydrophobic interactions contributing.",
+      "B": "Measurements of intrinsic fluorescence proved the N-terminal sequence is irrelevant, and only metal ions facilitate the interaction.",
+      "C": "Using nondegradable substrate analogues revealed the N-terminal sequence's role, and both hydrophobic and polar interactions contribute.",
+      "D": "Protection experiments against tryptic hydrolysis indicated the IRS location, with salt bridges being the sole contributor at all pH levels."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_29:k2",
+        "text": "Using the enzymically nondegradable substrate analogues: CnH(2n+1)(0-)OOCH2CH2N+(CH3)3-(H,OH), it is shown that the rather hydrophobic N-terminal sequence of the enzyme, viz., Ala-Leu-Trp-Gln-Phe-Arg, is directly involved in the interaction with the lipid-water interface."
+      },
+      {
+        "k_id": "passage_29:k3",
+        "text": "Besides hydrophobic probably also polar interactions contribute to the binding process."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_30:q1",
+    "question": "Under which specific experimental conditions does the basic phospholipase from Agkistrodon halys blomhifii induce both hydrolysis of membrane phospholipids and total cell hemolysis in human erythrocytes, and what role does glucose play in modulating this process?",
+    "options": {
+      "A": "At pH 8.0 and/or 40 mM Ca2+, with glucose addition preventing stage (b) from occurring under any conditions.",
+      "B": "At pH 7.4 and 40 mM Ca2+, with glucose addition enhancing both stages (a) and (b).",
+      "C": "At pH 8.0 and 10 mM Ca2+, with glucose addition having no effect on the enzyme's action.",
+      "D": "At pH 7.4 and 10 mM Ca2+, with glucose addition limiting the action to stage (a) only."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_30:k2",
+        "text": "The hydrolytic action of the basic enzyme was found to consist of two sequential events: (a) hydrolysis of 70% of the total cell phosphatidylcholine without any evident hemolysis; and (b) complete hydrolysis of the remaining phosphatidylcholine, followed closely by extensive phosphatidylethanolamine hydrolysis and finally with onset of hemolysis, attack on the phosphatidylserine."
+      },
+      {
+        "k_id": "passage_30:k3",
+        "text": "At pH 7.4 and 10 mM Ca2+ only stage (a) occurred. However, a slight elevation of the pH of incubation to pH 8.0 and/or inclusion of 40 mM Ca2+ in the reaction mixture caused both events (a) and (b) to occur. The addition of glucose limited the action of the enzyme to stage (a) under any reaction conditions."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_30:q2",
+    "question": "Which snake venom phospholipases produce effects similar to the basic enzyme from Agkistrodon venom in human erythrocytes, and how do the responses of different erythrocyte species compare to human cells in terms of hydrolysis and hemolysis?",
+    "options": {
+      "A": "Both Crotalus adamanteus and the acidic Agkistrodon enzyme yield similar results, and all tested species behave similarly to human cells.",
+      "B": "Only the basic Agkistrodon enzyme yields results, and monkey erythrocytes behave similarly to human cells, while others show limited effects.",
+      "C": "Only Naja naja venom yields similar results, and guinea pig erythrocytes behave similarly to human cells, while others show limited effects.",
+      "D": "Naja naja venom and Crotalus adamanteus yield similar results, and pig erythrocytes behave similarly to human cells, while others show limited effects."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_30:k5",
+        "text": "Interestingly the phospholipase from Naja naja venom (Pakistan) yielded results similar to those observed with the basic enzyme from Agkistrodon venom. However, the enzyme from Crotalus adamanteus and the acidic enzyme also present in the Agkistrodon venom produced only slight hydrolysis or hemolysis under any of the conditions studied."
+      },
+      {
+        "k_id": "passage_30:k6",
+        "text": "Other species of erythrocytes, e.g., guinea pig, monkey, pig, and rat, were tested but only those from guinea pig behaved similarly to the human cells. Pig, monkey, and rat erythrocytes underwent very limited hydrolysis and hemolysis. It is evident that the use of these phospholipases to probe the localization of phospholipids in erythrocyte membranes must be approached with caution. Certain facets of this problem are discussed."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_31:q1",
+    "question": "Based on the passage, what are the combined effects of perturbances to the protein structure and covalent modification of active-site sulfhydryl groups on the enzyme's behavior?",
+    "options": {
+      "A": "Perturbances alter cooperativity and reactivity without affecting tetrameric state, while covalent modification changes subunit interactions but keeps them strong, both impacting catalytic activity.",
+      "B": "Perturbances result in ligand-induced conformational changes, and covalent modification is discussed in methods for distinguishing binding patterns.",
+      "C": "Perturbances stabilize the apoenzyme with a half-life proportional to enzyme concentration, and covalent modification induces mixed cooperativity in NAD+ binding.",
+      "D": "Perturbances cause irreversible inactivation by dissociating tetramers to dimers, and covalent modification weakens subunit interactions, leading to complete loss of activity."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_31:k2",
+        "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme."
+      },
+      {
+        "k_id": "passage_31:k3",
+        "text": "Covalent modification of two of the four active-site sulfhydryl groups has profound effects on the enzymic activity which are mediated by changes in the subunit interactions. Sedimentation analysis and hybridization studies indicate that the interaction between subunits remains strong after covalent modification."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_31:q2",
+    "question": "What model explains the enzyme's inactivation and NAD+ binding patterns under specified conditions, and what structural feature supports this model?",
+    "options": {
+      "A": "A ligand-induced sequential conformational change model, supported by strong interacting subunit domains and observations of half-of-the-sites reactivity.",
+      "B": "A model of negatively cooperative binding patterns, supported by methods for distinguishing denatured enzyme mixtures.",
+      "C": "A two-state model with tetramer dissociation to dimers causing inactivation, supported by strong subunit interactions after covalent modification.",
+      "D": "A mixed cooperativity model from equilibrium dialysis, supported by the stability of the apoenzyme with a half-life proportional to enzyme concentration."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_31:k1",
+        "text": "The spontaneous inactivation of yeast glyceraldehyde-3-phosphate dehydrogenase was found to fit a simple two-state model at pH 8.5 and 25 degrees. The first step is a relatively rapid dissociation of the tetramer to dimers with the equilibrium largely in favor of the tetramer. In the absence of NAD+ the dimer inactivates irreversibly."
+      },
+      {
+        "k_id": "passage_31:k4",
+        "text": "Under normal physiological and equilibrium dialysis conditions the protein is a tetramer. Equilibrium dialysis studies of NAD+ binding to the enzyme at pH 8.5 and 25 degrees reveal a mixed cooperativity pattern. A model consistent with these observations and the observed half-of-the-sites reactivity is that of ligand induced sequential conformational changes which are transferred across strongly interacting subunit domains."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_32:q1",
+    "question": "Based on the kinetic models and supporting evidence for hemoglobin dissociation, which statement correctly integrates the sequential dissociation pathways, the role of hexameric intermediates, and the comparative dissociation rates across different ligands?",
+    "options": {
+      "A": "The dissociation of oxyhemoglobin follows Hb12 to 2Hb6 to 12Hb, with hexameric intermediates supported by electron microscopy, and methemoglobin dissociates faster than oxyhemoglobin by a factor of 20 for the initial step but 500 times faster for hexamer dissociation.",
+      "B": "Methemoglobin at pH 7 dissociates via Hb12 to 2Hb6 to 12Hb, with activation energies of 30 kcal/mol for all steps, and electron microscopy shows dodecameric forms as intermediates.",
+      "C": "The dissociation of all hemoglobin types involves only dodecamer to monomer steps without intermediates, supported by light-scattering data, and methemoglobin has the slowest dissociation rate due to higher activation energies.",
+      "D": "CO-hemoglobin dissociation is modeled as Hb6 to 6Hb, with hexameric stability at pH 7 confirmed by temperature data, and its dissociation rate is four times slower than oxyhemoglobin when comparing ligand effects."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_32:k1",
+        "text": "The kinetics of the pH-induced dissociation of the 3 X 10(6) mol wt hemoglobin from Lumbricus terrestris (the earthworm) have been studied in a light-scattering stopped-flow apparatus. The ligand dependent dissociation data were fit well by a simple sequential model. The data for CO and oxyhemoglobin are consistent with Hb12 leads to 2Hb6 leads to 12Hb. Methemoglobin at pH 7 appears to be hexameric and the dissociation is consistent with the model: Hb6 leads to 6Hb."
+      },
+      {
+        "k_id": "passage_32:k3",
+        "text": "This assignment is further supported by the following: (1) the same model will fit the data for oxy- and CO-hemoglobin at all three temperatures (a 24-29-fold variation in rate constants), (2) evidence from electron microscopy shows hexameric forms, and (3) methemoglobin is apparently stable as a hexamer at pH 7."
+      },
+      {
+        "k_id": "passage_32:k4",
+        "text": "When CO replaces O2 as the ligand, the dissociation rate increases by a factor of four. The met is about 20 times faster than the initial oxyhemoglobin dissociation rate, but perhaps more relevant for comparing dissociation of the hexamer, the met rate was respectively 100 times and 500 times faster than that for the assumed hexameric forms of CO- and oxy-hemoglobin."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_32:q2",
+    "question": "Considering the evidence for hexameric intermediates in hemoglobin dissociation and the kinetic parameters, which conclusion best combines the support from theoretical curves, experimental observations, and activation energy data?",
+    "options": {
+      "A": "The hexameric intermediate is only inferred from methemoglobin data at pH 7, with activation energies varying significantly between oxy- and CO-hemoglobin, and electron microscopy confirms dodecameric forms as the primary intermediates.",
+      "B": "Theoretical kinetic curves are insensitive to intermediate molecular weights, so hexamer assignment relies solely on temperature-dependent rate constants, with activation energies higher for methemoglobin than for other ligands.",
+      "C": "Hexameric intermediates are assigned based on sensitivity of kinetic curves to molecular weights, supported by electron microscopy and stability at pH 7, with activation energies of about 30 kcal/mol consistent across ligands for dissociation steps involving hexamers.",
+      "D": "Activation energies for dissociation are about 30 kcal/mol only for methemoglobin, with hexameric forms observed in electron microscopy but not supported by model fitting across temperatures, leading to inconsistent dissociation rates."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_32:k2",
+        "text": "In a sequential decay scheme for which light-scattering changes are monitored, the relative amounts of rapid and slow phase are determined by the rate constants as well as the molecular weights of intermediate species. Assignment of the hexameric intermediate is supported by an investigation of the sensitivity of the theoretical kinetic curves to the molecular weights of the intermediates."
+      },
+      {
+        "k_id": "passage_32:k3",
+        "text": "This assignment is further supported by the following: (1) the same model will fit the data for oxy- and CO-hemoglobin at all three temperatures (a 24-29-fold variation in rate constants), (2) evidence from electron microscopy shows hexameric forms, and (3) methemoglobin is apparently stable as a hexamer at pH 7."
+      },
+      {
+        "k_id": "passage_32:k5",
+        "text": "The activation energies for the dodecamer to hexamer dissociation and for the dissociation of the hexamer to smaller forms were about 30 kcal/mol for oxy-, CO-, and methemoglobin."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_33:q1",
+    "question": "Based on the reduction kinetics of metmyoglobin by FeCDTA2- and the inhibitory effects of CN- and OH-, which statement correctly compares the reactivity and inhibition mechanisms?",
+    "options": {
+      "A": "OH- inhibits reduction more strongly than CN- because the rate constant for Mb+OH- reduction is higher than for Mb+CN-, and both inhibitors work by altering the reduction potential of Mb0.",
+      "B": "Neither CN- nor OH- significantly inhibits reduction because their rate constants are comparable to that of Mb0, and inhibition occurs through a different mechanism unrelated to complex formation.",
+      "C": "CN- and OH- have similar inhibition effects because their rate constants for reduction are close in value, and they inhibit by competing with FeCDTA2- for binding to metmyoglobin.",
+      "D": "CN- inhibits reduction more strongly than OH- because the rate constant for Mb+CN- reduction is lower than for Mb+OH-, and both inhibitors work by forming complexes that are less reactive than Mb0."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_33:k1",
+        "text": "The reduction of metmyoglobin by the iron(II) complex of trans-1,2-diaminocyclohexane-N,N,N'N'-tetraacetate (FeCDTA2-) has been investigated. The equilibrium constant, measured spectrophotometrically, is 0.21 with a resulting reduction potential of 0.050 V for Mb0. The rate constant for the reduction is 28 M-1 sec-1 with a deltaH ++ of 13 kcal M-1 and deltaS ++ of -11 eu."
+      },
+      {
+        "k_id": "passage_33:k2",
+        "text": "Both CN- and OH- inhibit the reduction because of the relatively low reactivity of cyanometmyoglobin (Mb+CN-) and ionized metmyglobin (Mb+OH-). The rate constant for the reduction of Mb+CN- by FeCDTA2- is 4.0 X 10(-2) M-1 sec-1 and that for reduction of Mb+OH- is 4.8 M-1 sec-1. The nitric oxide complex of metmyoglobin is reduced with a rate constant of 10 M-1 sec-1."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_33:q2",
+    "question": "Considering the reduction of metmyoglobin by FeCDTA2- and the oxidation of oxymyoglobin by FeCDTA-, what can be inferred about the reaction mechanisms and rate constants?",
+    "options": {
+      "A": "The reduction of metmyoglobin involves a simple outer-sphere mechanism with a rate constant of 28 M-1 sec-1, while oxidation of oxymyoglobin proceeds through the deoxy form with a higher rate constant of 1.45 X 10(2) M-1 sec-1, suggesting different mechanistic pathways.",
+      "B": "Both reduction and oxidation reactions have similar rate constants around 28 M-1 sec-1 and proceed through the same outer-sphere mechanism, indicating symmetrical kinetics.",
+      "C": "The reduction potential data for Mb0 directly determines the rate constants for both reduction and oxidation, with oxidation being faster due to a higher equilibrium constant.",
+      "D": "The oxidation of oxymyoglobin has a lower rate constant than the reduction of metmyoglobin, and both reactions are inhibited by CN- and OH-, implying shared inhibitory effects."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_33:k1",
+        "text": "The reduction of metmyoglobin by the iron(II) complex of trans-1,2-diaminocyclohexane-N,N,N'N'-tetraacetate (FeCDTA2-) has been investigated. The equilibrium constant, measured spectrophotometrically, is 0.21 with a resulting reduction potential of 0.050 V for Mb0. The rate constant for the reduction is 28 M-1 sec-1 with a deltaH ++ of 13 kcal M-1 and deltaS ++ of -11 eu."
+      },
+      {
+        "k_id": "passage_33:k3",
+        "text": "The kinetics of oxidation of oxymyoglobin by FeCDTA- were studied. The data are consistent with a mechanism where oxidation takes place entirely through the deoxy form. A rate constant of 1.45 X 10(2) M-1 sec-1 was calculated for the oxidation of deoxymyoglobin by FeCDTA-, in equilibrium constant and rate constant for reduction. The above data are discussed in terms of a simple outer-sphere reduction reaction."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_34:q1",
+    "question": "Based on the comparative concentrations and molecular properties described in the passage, which statement correctly integrates information about the tetrodotoxin receptor, acetylcholinesterase, Na+, K+-ATPase, and nicotine binding component in crustacean axonal membranes?",
+    "options": {
+      "A": "Acetylcholinesterase has a molecular weight of 270,000 and a catalytic subunit of 71,000, while the tetrodotoxin receptor has a dissociation constant of 2.9 nM, and both are less concentrated than the nicotine binding component in crab membranes.",
+      "B": "The tetrodotoxin receptor has a concentration 7 times higher than acetylcholinesterase and 30 times higher than Na+, K+-ATPase, with its binding part constituting about one peptide chain in 1000 of the sodium channel.",
+      "C": "Na+, K+-ATPase has a molecular weight of 280,000 and a catalytic subunit of 96,000, and its concentration is 30 times higher than the tetrodotoxin receptor, but the nicotine binding component is only found in crab axonal membranes at similar levels.",
+      "D": "The tetrodotoxin receptor concentration is 10 pmol/mg, which is 7 times less than acetylcholinesterase and 30 times less than both Na+, K+-ATPase and the nicotine binding component in lobster, and it makes up approximately one peptide chain in 1000 of the sodium channel."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_34:k2",
+        "text": "We confirmed the presence of a nicotine binding component in the axonal membrane of the lobster but we have been unable to find [3H]nicotine binding to crab axonal membranes. The binding to axonal membranes og of the sodium channel, has been studied in detail. The dissociation constant for the binding of [3H]tetrodotoxin to the axonal membrane receptor is 2.9 nM at pH 7.4. The concentration of the tetrodotoxin receptor in crustacean membranes is about 10 pmol/mg of membrane protein, 7 times less than the acetylcholinesterase, 30 times less than the Na+, K+-ATPase, and 30 times less than the nicotine binding component in the lobster membrane. A reasonable estimate indicates that approximately only one peptide chain in 1000 constitutes the tetrodotoxin binding part of the sodium channel in the axonal membrane."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_34:q2",
+    "question": "Considering the interactions and receptor sites of tetrodotoxin, veratridine, and scorpion neurotoxin I as described, which conclusion about their effects on sodium channel functioning and binding is supported by the passage?",
+    "options": {
+      "A": "Scorpion neurotoxin I binds to the same site as tetrodotoxin and veratridine, causing perturbation of sodium and potassium channels, and it enhances the binding of [3H]tetrodotoxin to membranes.",
+      "B": "Veratridine binds to the phospholipid part and affects resting sodium permeability, while tetrodotoxin has a different receptor site and can repolarize membranes depolarized by veratridine, but neither affects the other's binding, and scorpion neurotoxin I does not interfere with either binding.",
+      "C": "Tetrodotoxin and veratridine share the same receptor site on the axonal membrane, and scorpion neurotoxin I interferes with the binding of both, leading to repolarization effects.",
+      "D": "Tetrodotoxin and veratridine act on identical receptor sites but have opposite effects on membrane polarization, and scorpion neurotoxin I selectively binds to the nicotine binding component without affecting sodium channels."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_34:k3",
+        "text": "Veratridine, which acts selectively on the resting sodium permeability, binds to the phospholipid part of the axonal membrane. [3H]Veratridine binding to membranes parallels the electrophysiological effect. Veratridine and tetrodotoxin have different receptor sites. Although tetrodotoxin can repolarize the excitable membrane of a giant axon depolarized by veratridine, veratridine does not affect the binding of [3H]tetrodotoxin to purified axonal membranes. Similarly, tetrodotoxin does not affect the binding of [3H]veratridine to axonal membranes. Scorpion neurotoxin I, a presynaptic toxin which affects both the Na+ and the K+ channels, does not interfere with the binding of [3H]tetrodotoxin or [3H]veratridine to axonal membranes. Tetrodotoxin, veratridine, and scorpion neurotoxin I, which have in common the perturbation of the normal functioning of the sodium channel, act upon three different types of receptor sites."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_35:q1",
+    "question": "Based on the biochemical characterization and mapping analysis of nitrogenase-derepressed mutants, which class of mutants is most likely to have mutations directly affecting the glutamine synthetase structural gene, and what is a key distinguishing feature of their glutamine synthetase?",
+    "options": {
+      "A": "All classes equally likely, as they all map to the glutamine synthetase region",
+      "B": "Class 3 mutants (SK-25, 26) with no immunologically cross-reactive glutamine synthetase protein",
+      "C": "Class 1 mutants (SK-24, 28, 29) with constitutively synthesized active glutamine synthetase",
+      "D": "Class 2 mutants (SK-27, 37) with catalytically inactive glutamine synthetase protein"
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_35:k3",
+        "text": "3. Biochemical characterization of these nitrogen fixation (nif) derepressed mutants reveals that they fall into three classes. Three mutants (strains SK-24, 28 and 29), requiring glutamate for growth, synthesize nitrogenase and glutamine synthetase constitutively (in the presence of NH4+). A second class of mutants (strains SK-27 and 37) requiring glutamine for growth produces derepressed levels of nitrogenase activity and synthesized catalytically inactive glutamine synthetase protein, as determined immunologically. A third class of glutamine-requiring, nitrogenase-derepressed mutants (strain SK-25 and 26) synthesizes neither a catalytically active glutamine synthetase enzyme nor an immunologically cross-reactive glutamine synthetase protein."
+      },
+      {
+        "k_id": "passage_35:k4",
+        "text": "4. F-prime complementation analysis reveals that the mutant strains SK-25, 26, 27, 37 map in a segment of the Klebsiella chromosome corresponding to the region coding for glutamine synthetase. Since the mutant strains SK-27 and SK-37 produce inactive glutamine synthetase protein, it is concluded that these mutations map within the glutamine synthetase structural gene."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_35:q2",
+    "question": "Considering the nitrogenase activity levels and growth requirements of the mutants, which combination of mutants demonstrates both high nitrogenase activity in the presence of NH4+ and a requirement for glutamine for growth?",
+    "options": {
+      "A": "SK-27 and 37",
+      "B": "SK-24, 28, and 29",
+      "C": "SK-25 and 26",
+      "D": "All mutants except SK-24, 28, and 29"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_35:k2",
+        "text": "2. Nitrogenase levels of the new mutants in the presence of NH4+ were as high as 100% of the nitrogenase activity detected in the absence of NH4+."
+      },
+      {
+        "k_id": "passage_35:k3",
+        "text": "3. Biochemical characterization of these nitrogen fixation (nif) derepressed mutants reveals that they fall into three classes. Three mutants (strains SK-24, 28 and 29), requiring glutamate for growth, synthesize nitrogenase and glutamine synthetase constitutively (in the presence of NH4+). A second class of mutants (strains SK-27 and 37) requiring glutamine for growth produces derepressed levels of nitrogenase activity and synthesized catalytically inactive glutamine synthetase protein, as determined immunologically. A third class of glutamine-requiring, nitrogenase-derepressed mutants (strain SK-25 and 26) synthesizes neither a catalytically active glutamine synthetase enzyme nor an immunologically cross-reactive glutamine synthetase protein."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_36:q1",
+    "question": "Based on the pH-dependent reactivity of superoxide anion radical (O2-) with cytochrome c, which combination of conditions would result in the highest rate constant for the reduction of ferricytochrome c to ferrocytochrome c?",
+    "options": {
+      "A": "pH 5.0 at 20°C with tuna heart cytochrome c",
+      "B": "pH 8.0 at 20°C with any cytochrome c",
+      "C": "pH 10.0 at 20°C with any cytochrome c",
+      "D": "pH 7.0 at 20°C with horse heart cytochrome c"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_36:k2",
+        "text": "2. At 20 degrees C the rate constant for the reaction at pH 4.7 to 6.7 is 1.4-10(6) M-1. S -1 and as the pH increases above 6.7 the rate constant steadily decreases. The dependence on pH is the same for tuna heart and horse heart cytochrome c. No reaction could be demonstrated between O2- and the form of cytochrome c which exists above pH approximately 9.2. The dependence of the rate constant on pH can be explained if cytochrome c has pKs of 7.45 and 9.2, and O2- reacts with the form present below pH 7.45 with k = 1.4-10(6) M-1 - S-1, the form above pH 7.45 with k = 3.0- 10(5) M-1 - S-1, and the form present above pH 9.2 with k = 0."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_36:q2",
+    "question": "Considering the reactions of O2- and HO2 radicals with cytochrome c, which statement correctly describes the oxidation or reduction processes and their pH dependencies?",
+    "options": {
+      "A": "O2- has no reaction with ferrocytochrome c at any pH, and HO2 reduces ferricytochrome c at pH 5.3 with a rate constant of about 5-10(5)-5-10(6) M-1 - S-1.",
+      "B": "O2- reduces ferricytochrome c at pH above 9.2 with a rate constant of 3.0-10(5) M-1 - S-1, and HO2 oxidizes ferrocytochrome c at pH 1.2-6.2 with no reduction demonstrated.",
+      "C": "O2- oxidizes ferrocytochrome c at pH 5.3 with a rate constant of about 5-10(5)-5-10(6) M-1 - S-1, while HO2 reduces ferricytochrome c at pH 1.2-6.2.",
+      "D": "O2- reduces ferricytochrome c at pH below 7.45 with a rate constant of 1.4-10(6) M-1 - S-1, and HO2 oxidizes ferrocytochrome c at pH 5.3 with a rate constant of about 5-10(5)-5-10(6) M-1 - S-1."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_36:k1",
+        "text": "1. The superoxide anion radical (O2-) reacts with ferricytochrome c to form ferrocytochrome c. No intermediate complexes are observable. No reaction could be detected between O2- and ferrocytochrome c."
+      },
+      {
+        "k_id": "passage_36:k2",
+        "text": "2. At 20 degrees C the rate constant for the reaction at pH 4.7 to 6.7 is 1.4-10(6) M-1. S -1 and as the pH increases above 6.7 the rate constant steadily decreases. The dependence on pH is the same for tuna heart and horse heart cytochrome c. No reaction could be demonstrated between O2- and the form of cytochrome c which exists above pH approximately 9.2. The dependence of the rate constant on pH can be explained if cytochrome c has pKs of 7.45 and 9.2, and O2- reacts with the form present below pH 7.45 with k = 1.4-10(6) M-1 - S-1, the form above pH 7.45 with k = 3.0- 10(5) M-1 - S-1, and the form present above pH 9.2 with k = 0."
+      },
+      {
+        "k_id": "passage_36:k4",
+        "text": "4. No reduction of ferricytochrome c by HO2 radicals could be demonstrated at pH 1.2-6.2 but at pH 5.3, HO2 radicals oxidize ferrocytochrome c with a rate constant of about 5-10(5)-5-10(6) M-1 - S-1."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_37:q1",
+    "question": "Based on the passage, under what experimental condition is the 120 mus phase in delayed fluorescence most prominent, and what is the proposed mechanism linking this phase to Z+ as described by the authors?",
+    "options": {
+      "A": "The phase is high under normal oxygen evolution conditions, and it is correlated with EPR signal IIf due to Z+ as a direct cause.",
+      "B": "The phase is high in digitonin-prepared particles only, and it is explained by the redox state of Z+ being independent of pH.",
+      "C": "The phase is high when oxygen evolution is inhibited at the donor side of Photosystem II, and it is explained by the intrinsic back reaction of the excited reaction center in the presence of Z+.",
+      "D": "The phase is high when the internal pH is low, and it is explained by comparison with ms region results without reference to Z+."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_37:k2",
+        "text": "The level of this phase is high in the case of inhibition of oxygen evolution at the donor side of Photosystem II."
+      },
+      {
+        "k_id": "passage_37:k4",
+        "text": "We explain our 120 mus phase by the intrinsic back reaction of the excited reaction center in the presence of Z+, as predicted by Van Gorkom and Donze (1973) Photochem. Photobiol. 17, 333-342."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_37:q2",
+    "question": "What evidence from the passage supports the correlation between the 120 mus phase and Z+, and how does the redox state of Z+ relate to experimental factors mentioned?",
+    "options": {
+      "A": "The correlation is supported by the visibility of the phase in spinach chloroplasts, and the redox state of Z+ is linked to laser flash duration only.",
+      "B": "The correlation is supported by the inhibition of oxygen evolution, and the redox state of Z+ is solely determined by digitonin preparation methods.",
+      "C": "The correlation is supported by Van Gorkom and Donze's prediction, and the redox state of Z+ is independent of pH, as shown in ms region studies.",
+      "D": "The correlation is supported by comparison with Babcock and Sauer's EPR signal IIf, and the redox state of Z+ is dependent on the internal pH of thylakoids, with pH effects compared across time regions."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_37:k3",
+        "text": "Comparison with the results of Babcock and Sauer (1975) Biochim. Bio-phys. Acta 376, 329-344, indicates that their EPR signal IIf which they suppose to be due to Z+, the oxidized first secondary donor of Photosystem II, is well correlated with a large amplitude of our 120 mus phase."
+      },
+      {
+        "k_id": "passage_37:k5",
+        "text": "The redox state of Z+ is dependent on the internal pH of the thylakoids. The results on the effect of pH in the mus region are compared with those obtained in the ms region."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_38:q1",
+    "question": "Based on the study of Photosystem II reaction center components, which combination of observations and conditions correctly describes the evidence for the primary acceptor reduction and the properties of the terminal electron donor's oxidized form?",
+    "options": {
+      "A": "Primary acceptor reduction is indicated by blue shifts only at 685 nm, and the terminal donor's oxidized form is revealed by an ESR signal stimulated by 3-(3,4 dichlorophenyl)-1,1-dimethylurea upon darkening.",
+      "B": "Primary acceptor reduction is evidenced by absorbance changes from ferricyanide oxidation in the dark, and the terminal donor's oxidized form has an ESR signal with 15-20 gauss linewidth and slow decay.",
+      "C": "Primary acceptor reduction is indicated by absorbance changes from plastoquinone reduction and blue shifts at 545 nm and 685 nm, while the terminal donor's oxidized form shows a new ESR signal similar to signal I in linewidth and g-value.",
+      "D": "Primary acceptor reduction is shown by a semiquinone to chlorophyll ratio of 1/50, and the terminal donor's oxidized form causes large absorbance changes and an ESR signal identical to signal II."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_38:k1",
+        "text": "Photosystem II reaction center components have been studied in small system II particles prepared with digitonin. Upon illumination the reduction of the primary acceptor was indicated by absorbance changes due to the reduction of a plastoquinone to the semiquinone anion and by a small blue shifts of absorption bands near 545 nm (C550) and 685 nm. The semiquinone to chlorophyll ratio was between 1/20 and 1/70 in various preparations."
+      },
+      {
+        "k_id": "passage_38:k2",
+        "text": "The terminal electron donor in this reaction did not cause large absorbance changes but its oxidized form was revealed by a hitherto unknown electron spin resonance (ESR) signal, which had some properties of the well-known signal II but a linewidth and g-value much nearer to those of signal I."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_38:q2",
+    "question": "In the context of electron transfer processes in Photosystem II, which scenario accurately links the effects of darkening and chemical treatments on absorbance/ESR changes with the proposed identities of electron donors?",
+    "options": {
+      "A": "Darkening causes the decay of ESR signals from the terminal donor oxidized by 3-(3,4 dichlorophenyl)-1,1-dimethylurea, and illumination with ferricyanide shows no reversible changes, indicating the primary donor is a plastoquinone.",
+      "B": "Darkening leads to irreversible absorbance changes due to ferricyanide oxidation, and illumination without ferricyanide causes ESR signals from the primary donor with properties identical to signal II.",
+      "C": "Darkening results in the stimulation of a back reaction by ferricyanide, and illumination induces absorbance changes only from the secondary donor with a 15-20 gauss linewidth ESR signal.",
+      "D": "Darkening causes absorbance and ESR changes to decay in a back reaction stimulated by 3-(3,4 dichlorophenyl)-1,1-dimethylurea, and illumination with ferricyanide induces reversible changes attributed to a chlorophyll a dimer as the primary donor, plus a slower-decaying ESR signal from a secondary donor."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_38:k3",
+        "text": "Upon darkening absorbance and ESR changes decayed together in a cyclic or back reaction which was stimulated by 3-(3,4 dichlorophenyl)-1,1-dimethylurea. The donor could be oxidized by ferricyanide in the dark."
+      },
+      {
+        "k_id": "passage_38:k4",
+        "text": "Illumination in the presence of ferricyanide induced absorbance and ESR changes, rapidly reversed upon darkening, which may be ascribed to the oxidation of a chlorophyll a dimer, possibly the primary electron donor of photosystem II. In addition an ESR signal with 15 to 20 gauss linewidth and a slower dark decay was observed, which may have been caused by a secondary donor."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_39:q1",
+    "question": "Based on the enzymatic activity in potato tubers, which statement correctly describes the conversion of linoleic acid hydroperoxides and the properties of the enzyme system?",
+    "options": {
+      "A": "Product formation from hydroperoxide isomers is enhanced by sulphydryl reagents, and the major products include only trihydroxy derivatives without epoxy groups.",
+      "B": "Both 9-D- and 13-L-hydroperoxide isomers are converted at similar rates to isomeric products at pH 5-7, and product formation is unaffected by EDTA but reduced by boiling.",
+      "C": "The enzyme system specifically converts 9-hydroperoxide isomers to divinyl ether derivatives, and partial purification separates activities for different products.",
+      "D": "The enzyme system converts only 13-L-hydroperoxide isomers at pH 5-7, producing monohydroxydienoic acid derivatives, and its activity is inhibited by EDTA."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_39:k1",
+        "text": "1. Crude extracts and partially purified enzyme preparations from potato tubers catalyse, at pH 5-7, the conversion of linoleic acid hydroperoxides to a range of oxygenated fatty acid derivatives. 2. 9-D- and 13-L-hydroperoxide isomers are converted at similar rates to equivalent (isomeric) products."
+      },
+      {
+        "k_id": "passage_39:k3",
+        "text": "4. No separation of activities forming the different products was achieved by partial purification of enzyme extracts. 5. Product formation was unaffected by EDTA, CN-, sulphydryl reagents or glutathione but was reduced by boiling the extracts."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_39:q2",
+    "question": "What are the major products identified from the 13-hydroperoxide and 9-hydroperoxide isomers, and how does this relate to the enzyme system's specificity?",
+    "options": {
+      "A": "Both isomers produce identical products: monohydroxydienoic acid and divinyl ether derivatives, and the system is compared to a 13-hydroperoxide-specific formation.",
+      "B": "From 13-hydroperoxide: monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid, and 9,10,13-trihydroxy-octadec-11-enoic acid; from 9-hydroperoxide: similar products, indicating specific activity for 9-hydroperoxide only.",
+      "C": "From 13-hydroperoxide: monohydroxydienoic acid, threo-11-hydroxy-trans12,13-epoxy-octadec-cis9-enoic acid, and 9,12,13-trihydroxy-octadec-trans10-enoic acid; from 9-hydroperoxide: monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid, and 9,10,13-trihydroxy-octadec-11-enoic acid, with no separation of activities by purification.",
+      "D": "From 13-hydroperoxide: only trihydroxy derivatives; from 9-hydroperoxide: only epoxy-hydroxy derivatives, and product formation is inhibited by CN-."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_39:k2",
+        "text": "3. The major products from the 13-hydroperoxide isomer were identified as the corresponding monohydroxydienoic acid derivative, threo-11-hydroxy-trans12,13-epoxy-octadec-cis9-enoic acid and 9,12,13-trihydroxy-octadec-trans10-enoic acid. The corresponding products from the 9-hydroperoxide were the monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid and 9,10,13-trihydroxy-octadec-11-enoic acid."
+      },
+      {
+        "k_id": "passage_39:k3",
+        "text": "4. No separation of activities forming the different products was achieved by partial purification of enzyme extracts. 5. Product formation was unaffected by EDTA, CN-, sulphydryl reagents or glutathione but was reduced by boiling the extracts."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_40:q1",
+    "question": "Based on the properties and behaviors of the two fractions of phosphatidate phosphohydrolase, which combination of characteristics correctly distinguishes FA from FB?",
+    "options": {
+      "A": "Both FA and FB are specific for phosphatidates, but FA has a sigmoid activity curve and FB aggregates in the absence of salts.",
+      "B": "FA requires divalent ions for activity and is inhibited by F-, while FB is dissociated by monovalent cations and has a time-dependent dissociation.",
+      "C": "FA is specific for phosphatidates with a low Km and is inhibited by diacylglycerol, while FB is non-specific with a high Km and insensitive to diacylglycerol.",
+      "D": "FA is non-specific with a high Km and insensitive to diacylglycerol, while FB is specific for phosphatidates with a low Km and is inhibited by diacylglycerol."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_40:k2",
+        "text": "One, denoted FA, was non-specific, had a relatively high Km for phosphatidic acid and was insensitive to inhibition by diacylglycerol. The second fraction, FB, was specific for phosphatidates, had a low Km, and was inhibited, non-competitively, by diacylglycerol."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_40:q2",
+    "question": "Considering the effects of ions and environmental factors on the fractions, which scenario would most likely result in increased activity for FB but not necessarily for FA?",
+    "options": {
+      "A": "Increasing the concentration of divalent ions above 1 mM for both fractions, as this inhibits them and could alter their kinetic properties.",
+      "B": "Lowering the temperature for FB dissociation, as it is time- and temperature-dependent, potentially stabilizing its aggregated form.",
+      "C": "Exposing FA to diacylglycerol, since it is insensitive to inhibition and might show enhanced specificity.",
+      "D": "Adding monovalent cations at ionic strength 0.4-0.6 to FB in the absence of salts, as this dissociates it to smaller particles and doubles its activity."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_40:k3",
+        "text": "FA exhibited a sigmoid substrate-activity curve. The isolated FB aggregated to particles of about 10(6) in the absence of salts and could be dissociated by the addition of monovalent cations at ionic strength 0.4-0.6 to about 2-10(5) daltons and thereby doubled its activity."
+      },
+      {
+        "k_id": "passage_40:k4",
+        "text": "Dissociation was time- and temperature-dependent. F- was inhibitory. Divalent ions were not required for the activity of FA or FB and inhibited at concentrations exceeding 1 mM."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_41:q1",
+    "question": "Based on the study of rabbit liver microsomal 12alpha-hydroxylase, which combination of findings indicates that the enzyme's activity is robust across different experimental conditions and substrates?",
+    "options": {
+      "A": "The enzyme is fortified with NADPH, produces about 25% yield from one substrate, and is not affected by sex or maturity differences.",
+      "B": "The enzyme forms minor other products from the diol, shows no sex difference, and has no difference in product quantity between tritiated and 14C-labeled acids.",
+      "C": "The enzyme promotes hydroxylation to 12alpha-hydroxyl derivatives, resembles rat liver microsomes in requirements, and shows no appreciable difference between mature and immature animals.",
+      "D": "The enzyme shows similar requirements to rat liver microsomes, produces yields of 25% or 65% in 60 minutes, and is inhibited only by p-chloromercuribenzoate among tested inhibitors."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_41:k1",
+        "text": "Rabbit liver microsomal preparations fortified with 0.1 mM NADPH effectively promote hydroxylation of [3beta-3H]- or [24-14C]allochenodeoxycholic acid or [5alpha,6alpha-3H2]5alpha-cholestane-3alpha,7alpha-diol to their respective 12alpha-hydroxyl derivatives in yields of about 25 or 65% in 60 min."
+      },
+      {
+        "k_id": "passage_41:k3",
+        "text": "The requirements for activity of rabbit liver microsomal 12alpha-hydroxylase resemble those of rat liver microsomes."
+      },
+      {
+        "k_id": "passage_41:k6",
+        "text": "No clear sex difference was found in activity of the enzyme, nor was an appreciable difference noted in activity of the enzyme between mature and immature animals."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_41:q2",
+    "question": "What evidence from the passage suggests that the hydroxylation reaction by rabbit liver microsomal 12alpha-hydroxylase is specific and consistent, despite variations in substrates and inhibitors?",
+    "options": {
+      "A": "The reaction yields 25% or 65% in 60 minutes, minor other products are formed from the diol, and only p-chloromercuribenzoate inhibits it with tritiated substrates.",
+      "B": "The enzyme effectively promotes hydroxylation to 12alpha-hydroxyl derivatives, no difference in product from different labeled acids, and only one inhibitor shows marked inhibition.",
+      "C": "Fortification with NADPH is required, yields are about 25% or 65%, and no appreciable difference is noted between mature and immature animals.",
+      "D": "No difference in product quantity between tritiated and 14C-labeled acids, no clear sex difference, and requirements resemble those of rat liver microsomes."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_41:k1",
+        "text": "Rabbit liver microsomal preparations fortified with 0.1 mM NADPH effectively promote hydroxylation of [3beta-3H]- or [24-14C]allochenodeoxycholic acid or [5alpha,6alpha-3H2]5alpha-cholestane-3alpha,7alpha-diol to their respective 12alpha-hydroxyl derivatives in yields of about 25 or 65% in 60 min."
+      },
+      {
+        "k_id": "passage_41:k4",
+        "text": "Of a number of enzyme inhibitors studied only p-chloromercuribenzoate demonstrated a marked ability to inhibit the reaction with either tritiated substrate."
+      },
+      {
+        "k_id": "passage_41:k5",
+        "text": "There was no difference in the quantity of product produced from the tritiated acid or the 14C-labeled acid."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_42:q1",
+    "question": "Based on the study of phenobarbital-induced cytoplasmic aldehyde dehydrogenase in rat liver, which combination of findings best characterizes the enzyme's activity and inhibition profile?",
+    "options": {
+      "A": "The enzyme exhibits similar activity across all cellular fractions, has Km-values in the micromolar range for propionaldehyde, and is strongly inhibited by aromatic aldehydes but not by disulfiram.",
+      "B": "The enzyme has higher activity in reactor animals only with specific aldehydes, is active with aromatic aldehydes but inhibited by them at high concentrations, and is affected by disulfiram and steroid hormones.",
+      "C": "The enzyme is purified 70-fold, has a pI of 7.0, shows no activity with formaldehyde or glycolaldehyde, and is inhibited only by disulfiram without any effect from other compounds.",
+      "D": "The enzyme shows increased activity with high acetaldehyde and propionaldehyde in cytoplasm and mitochondria, is inhibited by disulfiram, and is unaffected by steroid hormones."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_42:k1",
+        "text": "Properties of the phenobarbital induced cytoplasmic aldehyde dehydrogenase (EC 1.2.1.3) have been studied in rat liver. 7-12-Fold higher levels were seen in the cytoplasmic activities after phenobarbital treatment in reactor compared to non-reactor animals with high concentrations of acetaldehyde (18 mM) and propionaldehyde (9 mM). No difference was found with 0.12 mM acetaldehyde, 2 mM glycolaldehyde, 6 mM formaldehyde or 0.5 mM betaine aldehyde."
+      },
+      {
+        "k_id": "passage_42:k2",
+        "text": "The reactor group also had slightly higher activity in the mitochondrial fraction with the high acetaldehyde and propionaldehyde concentrations. In the microsomal fraction, the activities showed no differences at any substrate concentration."
+      },
+      {
+        "k_id": "passage_42:k4",
+        "text": "It was active with several aliphatic and aromatic aldehydes but not with formaldehyde, glycolaldehyde or D-glyceraldehyde. The Km-values for propionaldehyde and acetaldehyde were in the millimolar range. Millimolar concentrations of aromatic aldehydes caused a strong substrate inhibition."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_42:q2",
+    "question": "In comparing the induced aldehyde dehydrogenase to the normal enzyme in rat liver cytoplasm, what distinguishes the induced enzyme in terms of its properties and regulatory effects?",
+    "options": {
+      "A": "The induced enzyme shows no differences in activity across cellular fractions, has Km-values in the nanomolar range, and is inhibited only by aromatic aldehydes without any substrate inhibition.",
+      "B": "The induced enzyme is found only in the microsomal fraction, is active with all tested aldehydes including D-glyceraldehyde, and is unaffected by disulfiram or steroid compounds.",
+      "C": "The induced enzyme has the same molecular properties as the main high-Km enzyme, shows activity with formaldehyde and glycolaldehyde, and is inhibited by disulfiram but not by steroid hormones.",
+      "D": "The induced enzyme is purified 70-fold, has different molecular and enzymic properties, a pI of about 7.0, is inactive with certain aldehydes, and its activity is affected by disulfiram and steroid hormones."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_42:k3",
+        "text": "An induced aldehyde dehydrogenase was purified 70-fold by chromatographic techniques. It had different molecular and enzymic properties than the main high-Km enzyme normally present in rat liver cytoplasm. The pI of the induced enzyme was about 7.0 as measured by isoelectric focusing."
+      },
+      {
+        "k_id": "passage_42:k4",
+        "text": "It was active with several aliphatic and aromatic aldehydes but not with formaldehyde, glycolaldehyde or D-glyceraldehyde. The Km-values for propionaldehyde and acetaldehyde were in the millimolar range. Millimolar concentrations of aromatic aldehydes caused a strong substrate inhibition."
+      },
+      {
+        "k_id": "passage_42:k5",
+        "text": "The enzyme was inhibited by submicromolar concentrations of disulfiram. Estrone, deoxycorticosterone, progesterone and diethylstilbestrol also affected the enzyme activity."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_43:q1",
+    "question": "Based on the properties described for the enzymes from eggplant and corn, which statement correctly identifies the cholinesterase and its distinguishing characteristics?",
+    "options": {
+      "A": "Neither enzyme is a cholinesterase, because they are found in plants and have different substrate optima.",
+      "B": "Both enzymes are cholinesterases, as they hydrolyze esters of thiocholine and are inhibited by anti-cholinesterases.",
+      "C": "Only the enzyme from corn is a cholinesterase, due to its inhibition by AMO-1618 and pH optimum near 8.0.",
+      "D": "Only the enzyme from eggplant is a cholinesterase, based on substrate inhibition at high concentrations, inhibitor magnitude, and specificity."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_43:k1",
+        "text": "Enzymes capable of hydrolyzing esters of thiocholine have been assayed in extracts of Solanum melongena L. (eggplant) and Zea Mays L. (corn)."
+      },
+      {
+        "k_id": "passage_43:k3",
+        "text": "The enzyme from eggplant is maximally active at a substrate concentration of 0.15 mM acetylthiocholine and is inhibited at higher substrate concentrations."
+      },
+      {
+        "k_id": "passage_43:k4",
+        "text": "On the basis of this last property, the magnitude of inhibition by the various inhibitors, and the substrate specificity, we conclude that the enzyme from eggplant, but not that from corn, is a cholinesterase."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_43:q2",
+    "question": "What shared and distinct properties of the enzymes from eggplant and corn are supported by the evidence?",
+    "options": {
+      "A": "Both enzymes hydrolyze esters of thiocholine and have pH optima near 8.0, but only eggplant's enzyme shows substrate inhibition and is identified as a cholinesterase.",
+      "B": "Both enzymes are inhibited by anti-cholinesterases and AMO-1618, but only corn's enzyme has maximal activity at 0.15 mM acetylthiocholine.",
+      "C": "Both enzymes have identical properties in all assays, making them indistinguishable as cholinesterases.",
+      "D": "Both enzymes are cholinesterases with similar substrate specificities, but eggplant's enzyme is more sensitive to inhibitors."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_43:k1",
+        "text": "Enzymes capable of hydrolyzing esters of thiocholine have been assayed in extracts of Solanum melongena L. (eggplant) and Zea Mays L. (corn)."
+      },
+      {
+        "k_id": "passage_43:k2",
+        "text": "The enzymes from both species are inhibited by the anti-cholinesterases neostigmine, physostigmine, and 284c51 and by AMO-1618, a plant growth retardant and they both have pH optima near pH 8.0."
+      },
+      {
+        "k_id": "passage_43:k3",
+        "text": "The enzyme from eggplant is maximally active at a substrate concentration of 0.15 mM acetylthiocholine and is inhibited at higher substrate concentrations."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_44:q1",
+    "question": "Based on the investigation of wheat germ acid phosphatase in hydro-organic mixtures, which combination of conditions leads to the highest enzyme activity and how does immobilization affect kinetic parameters in 50% acetone?",
+    "options": {
+      "A": "Highest activity in dioxane with phosphate buffer; immobilization doubles V and Km in 50% acetone.",
+      "B": "Highest activity in acetone with glucose present; immobilization increases Ki but leaves V and Km unchanged in 50% acetone.",
+      "C": "Highest activity in acetone and acetonitrile with citrate buffer; immobilization halves V and Km in 50% acetone while Ki remains unchanged.",
+      "D": "Highest activity in acetonitrile with any buffer; immobilization has no effect on V, Km, or Ki in 50% acetone."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_44:k3",
+        "text": "The highest enzyme activity was obtained in acetone and acetonitrile mixed with citrate buffer over a wide range of organic solvent concentration."
+      },
+      {
+        "k_id": "passage_44:k4",
+        "text": "In 50% (v/v) acetone both V and Km of the immobilized enzyme were about half of the values in the neat aqueous buffer, but the Ki for inorganic phosphate was unchanged."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_44:q2",
+    "question": "What determines the enzymic activity in 50% solvent mixtures with citrate buffers, and what does the high p-nitrophenol liberation in the presence of glucose imply about transphosphorylation?",
+    "options": {
+      "A": "Activity depends on the pH of the hydro-organic mixture; transphosphorylation is inhibited at low water activity.",
+      "B": "Activity depends on the immobilization method; transphosphorylation is enhanced only in free solution.",
+      "C": "Activity depends on the solvent type only; transphosphorylation is unaffected by water activity.",
+      "D": "Activity depends on the pH of the aqueous buffer component; transphosphorylation is facilitated at low water activity."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_44:k5",
+        "text": "In 50% (v/v) mixtures of various solvents and citrate buffers of different pH, the enzymic activity was found to depend on the pH of the aqueous buffer component rather than the pH of the hydro-organic mixture as measured with the glass-calomel electrode."
+      },
+      {
+        "k_id": "passage_44:k6",
+        "text": "The relatively high rates of p-nitrophenol liberation in the presence of glucose even at high organic solvent concentrations suggest that transphosphorylation is facilitated at low water activity."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_45:q1",
+    "question": "Based on the properties and activities of the carbohydrolase from Bacillus R-4, which combination of conditions and treatments would most effectively demonstrate its enzymatic function and stability?",
+    "options": {
+      "A": "Assaying activity at pH 5.6 and 40°C using glycol chitosan, followed by treatment with L-cysteine after sulfhydryl reagent exposure to check restoration.",
+      "B": "Measuring molecular weight at pH 4.5 with Rhizopus cell wall, then testing isoelectric point at 40°C for 3 hours.",
+      "C": "Purifying the enzyme to homogeneity via ultracentrifugation, then assessing cleavage pattern on chitosan at pH 7.5 and 30°C.",
+      "D": "Testing activity at pH 8.30 and 50°C with chitosan as substrate, then exposing to sulfhydryl reagents to observe stability."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_45:k2",
+        "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan."
+      },
+      {
+        "k_id": "passage_45:k4",
+        "text": "The enzyme was most active at pH 5.6 and at 40 degrees C with either Rhizopus cell wall or glycol chitosan as substrate, and was stable over a range of pH 4.5 to 7.5 at 40 degrees C for 3 h."
+      },
+      {
+        "k_id": "passage_45:k5",
+        "text": "The activity was lost by sulfhydryl reagents and restored by either reduced glutathione of L-cysteine. An abrupt decrease in viscosity of the reaction mixture suggested an endowise cleavage of chitosan by this enzyme."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_45:q2",
+    "question": "What specific characteristics and experimental findings support the identification and functional role of the carbohydrolase as a chitosanase in lysing Rhizopus cell walls?",
+    "options": {
+      "A": "It lyses Rhizopus cell walls, has been identified as a chitosanase, and demonstrates abrupt viscosity reduction in reactions, suggesting a specific cleavage mechanism.",
+      "B": "The enzyme has a molecular weight of 31,000 and an isoelectric point of pH 8.30, and it shows endowise cleavage indicated by viscosity decrease when acting on chitosan.",
+      "C": "The carbohydrolase is purified to homogeneity, active on both chitosan and glycol chitosan, and most effective at pH 5.6 and 40°C, with activity restorable by reduced glutathione or L-cysteine.",
+      "D": "It is produced along with a protease by Bacillus R-4, is stable from pH 4.5 to 7.5 at 40°C for 3 hours, and loses activity upon treatment with sulfhydryl reagents."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_45:k1",
+        "text": "A strain of Bacillus sp (Bacillus R-4) produces a protease and a carbohydrolase both of which have the ability to lyse Rhizopus cell walls."
+      },
+      {
+        "k_id": "passage_45:k2",
+        "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan."
+      },
+      {
+        "k_id": "passage_45:k4",
+        "text": "The enzyme was most active at pH 5.6 and at 40 degrees C with either Rhizopus cell wall or glycol chitosan as substrate, and was stable over a range of pH 4.5 to 7.5 at 40 degrees C for 3 h."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_46:q1",
+    "question": "Based on the specificities and activities of the acidic alpha-mannosidases tested, which combination of enzyme characteristics and substrate preferences is supported by the passage?",
+    "options": {
+      "A": "Alpha-mannosidase B2 is less active than Enzyme A on oligosaccharides with different Km values, and human acidic alpha-mannosidases are equally active on human and bovine substrates.",
+      "B": "Enzyme A and alpha-mannosidase B2 have different Km values, but both are equally active on oligosaccharides, and human acidic alpha-mannosidases are more active on bovine-derived substrates.",
+      "C": "Enzyme A is more active than alpha-mannosidase B2 on oligosaccharides despite having the same Km, and human acidic alpha-mannosidases show no preference for human-derived substrates.",
+      "D": "Enzyme A and alpha-mannosidase B2 have the same apparent Km values, but alpha-mannosidase B2 is more active on oligosaccharides, and human acidic alpha-mannosidases are more active on human-derived substrates."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_46:k3",
+        "text": "Enzyme A in each case was less active on the oligosaccharides than alpha-mannosidase B2, even though the apparent Km value for the substrates was the same with each enzyme."
+      },
+      {
+        "k_id": "passage_46:k4",
+        "text": "The human acidic alpha-mannosidases were also found to be more active on substrates isolated from human rather than bovine mannosidosis urine."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_46:q2",
+    "question": "Considering the hydrolysis behavior and pH optima of the enzymes described, which statement accurately reflects the findings about human alpha-mannosidase C and the general effectiveness of the acidic alpha-mannosidases?",
+    "options": {
+      "A": "Human alpha-mannosidase C does not hydrolyze oligosaccharides at neutral pH but is active at acidic pH, and the acidic alpha-mannosidases release all alpha-linked mannose residues and are most effective on the smallest substrate.",
+      "B": "Human alpha-mannosidase C hydrolyzes oligosaccharides at neutral pH but not at acidic pH, and the acidic alpha-mannosidases are most effective on the largest substrates.",
+      "C": "Human alpha-mannosidase C is active at both neutral and acidic pH on oligosaccharides, and the acidic alpha-mannosidases are least effective on the smallest substrate.",
+      "D": "Human alpha-mannosidase C hydrolyzes oligosaccharides only at neutral pH, and the acidic alpha-mannosidases release only some alpha-linked mannose residues and are equally effective on all substrates."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_46:k2",
+        "text": "The enzymes released all the alpha-linked mannose residues from each oligosaccharide and were most effective on the smallest substrate."
+      },
+      {
+        "k_id": "passage_46:k5",
+        "text": "Human alpha-mannosidase C, which has a neutral pH optimum when assayed with a synthetic substrate, did not hydrolyse any of the oligosaccharides at neutral pH, but was found to be active at an acidic pH."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_47:q1",
+    "question": "Based on the characterization of the Ca(2+)-ATPase in porcine fetal tooth germ, which combination of conditions and properties is correct regarding its activation, substrate specificity, and localization?",
+    "options": {
+      "A": "The enzyme is maximally activated by Ca(2+) at 0.5-1.0 mM CaCl2 with 0.5 mM ATP, has the highest V for ATP among nucleotide triphosphates, and is localized in the smooth endoplasmic reticulum and enamel organ.",
+      "B": "The enzyme is activated by Mg(2+) at optimal Ca(2+) concentration, has an optimal pH around 7.0 for Ca(2+) activation, and is localized in mitochondria and erythrocytes.",
+      "C": "The enzyme is inhibited by known inhibitors of (Na+ + K+)-ATPase, has maximal activity at 5.0 mM CaCl2, and is found only in the ameloblast layer of the enamel organ.",
+      "D": "The enzyme requires Na+ and K+ for activation by Ca(2+), has a Km for ATP of 8.85 x 10(-5) M, and is inhibited by Mg(2+) at all Ca(2+) concentrations."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_47:k1",
+        "text": "The characterization and localization of a Ca(2+)-ATPase (ATP phosphohydrolase, EC 3.6.1.3) in the tooth germ of the porcine fetus are reported. This enzyme, a microsome fraction, is preferentially activated by Ca(2+). In the presence of 0.5 mM ATP, maximal enzyme activity is obtained at 0.5--1.0 mM CaCl2. The maximal rate of ATP hydrolysis is approx. 20 mumol per h per mg of protein as the enzyme preparation is used here."
+      },
+      {
+        "k_id": "passage_47:k2",
+        "text": "At optimal Ca(2+) concentration, the Mg(2+) has an inhibitory effect. The enzyme does not require Na+ or/and K+ for activation by Ca(2+). Other nucleotide triphosphates may serve as the substrate, but V for ATP is the highest. The Km for ATP is 8.85 - 10(-5) M. The optimal pH for Ca(2+) activation of the enzyme lies around 9.2."
+      },
+      {
+        "k_id": "passage_47:k3",
+        "text": "Well known inhibitors of (Na+ + K+)-ATPase, mitochondria ATPase and Ca(2+)-ATPase in the erthrocyte do not inhibit the enzyme. In the subcellular order the enzyme may be assumed to be localized in the smooth endoplasmic reticulum fraction containing cell and Golgi body membrane fragments and in the tissue order in the enamel organ containing an ameloblast layer, stratum intermedium and stellate reticulum."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_47:q2",
+    "question": "Considering the inhibitory effects and resistance to inhibitors of the Ca(2+)-ATPase in porcine fetal tooth germ, which statement accurately describes its behavior in relation to other ATPases and divalent cations?",
+    "options": {
+      "A": "The enzyme is activated by Mg(2+) and inhibited by Ca(2+), and it is sensitive to inhibitors of mitochondria ATPase while requiring Na+ for full activity.",
+      "B": "The enzyme is inhibited by Mg(2+) at optimal Ca(2+) concentration, but not by inhibitors of (Na+ + K+)-ATPase, mitochondria ATPase, or erythrocyte Ca(2+)-ATPase, and it does not require Na+ or K+ for activation.",
+      "C": "The enzyme is not affected by Mg(2+) at any concentration, is inhibited by erythrocyte Ca(2+)-ATPase inhibitors, and requires K+ for activation by Ca(2+).",
+      "D": "The enzyme is inhibited by both Mg(2+) and known ATPase inhibitors, has an optimal pH of 7.4, and is localized exclusively in the Golgi body membrane fragments."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_47:k2",
+        "text": "At optimal Ca(2+) concentration, the Mg(2+) has an inhibitory effect. The enzyme does not require Na+ or/and K+ for activation by Ca(2+). Other nucleotide triphosphates may serve as the substrate, but V for ATP is the highest. The Km for ATP is 8.85 - 10(-5) M. The optimal pH for Ca(2+) activation of the enzyme lies around 9.2."
+      },
+      {
+        "k_id": "passage_47:k3",
+        "text": "Well known inhibitors of (Na+ + K+)-ATPase, mitochondria ATPase and Ca(2+)-ATPase in the erthrocyte do not inhibit the enzyme. In the subcellular order the enzyme may be assumed to be localized in the smooth endoplasmic reticulum fraction containing cell and Golgi body membrane fragments and in the tissue order in the enamel organ containing an ameloblast layer, stratum intermedium and stellate reticulum."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_48:q1",
+    "question": "Based on the binding and enzymatic properties of Sepharose-Myosin, which combination of factors best explains the observed differences in ATPase activity compared to free myosin?",
+    "options": {
+      "A": "Retention of 33% ATPase activity and attachment primarily through light chains lead to reduced sensitivity to salt concentration changes.",
+      "B": "Chemical modification at attachment sites and matrix-imposed limitations cause reduced salt sensitivity and a two-fold higher KM.",
+      "C": "The covalent binding procedure reduces ATPase activity by 67%, and attachment through heavy chains causes higher KM due to chemical modification.",
+      "D": "The stability of the complex over time and similar ATPase profiles under varying conditions result in no significant differences from free myosin."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_48:k1",
+        "text": "Purified skeletal muscle myosin (EC 3.6.1.3) has been covalently bound to Sepharose 4B by the cyanogen bromide procedure. The resulting complex, Sepharose-Myosin, possesses adenosine triphosphatase activity and is relatively stable for long periods of time."
+      },
+      {
+        "k_id": "passage_48:k4",
+        "text": "The Sepharose-Myosin ATPase is not as sensitive as myosin to alterations in salt concentration and the apparent KM is approximately two-fold higher than that of myosin. These differences are probably due to chemical modification in the region of the attachment site(s) to the agarose beads and hydration and diffusion limitations imposed by the polymeric agarose matrix."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_48:q2",
+    "question": "What do the electrophoresis results and binding predictions reveal about the structural and functional integrity of Sepharose-Myosin?",
+    "options": {
+      "A": "The binding procedure causes complete loss of ATPase activity, and electrophoresis reveals attachment only through light chains.",
+      "B": "Electrophoresis shows 85% attachment through heavy chains, supporting predictions based on lysine content, and the retained ATPase activity indicates functional preservation despite binding.",
+      "C": "Predictions based on molecular weights are inaccurate, and the complex shows no ATPase activity due to denaturation during electrophoresis.",
+      "D": "Electrophoresis indicates equal attachment through heavy and light chains, contradicting predictions, but ATPase activity is fully retained."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_48:k1",
+        "text": "Purified skeletal muscle myosin (EC 3.6.1.3) has been covalently bound to Sepharose 4B by the cyanogen bromide procedure. The resulting complex, Sepharose-Myosin, possesses adenosine triphosphatase activity and is relatively stable for long periods of time."
+      },
+      {
+        "k_id": "passage_48:k2",
+        "text": "Under optimal binding conditions, approximately 33% of the specific ATPase activity of the bound myosin is retained. Polyacrylamide gel electrophoresis of polypeptides released from denatured Sepharose-Myosin indicates that 85% of the myosin is attached to the agarose beads through the heavy chains and the remainder through the light chains, in agreement with predictions of binding and release based upon either the lysine contents or molecular weights of themyosin subunits."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_49:q1",
+    "question": "Based on the classification of thiol groups in myosin from fast, slow, and cardiac muscles, and considering the stoichiometry of light chains, which statement accurately describes the relationship between thiol group types and light chain composition across the different myosin types?",
+    "options": {
+      "A": "Thiol-1 and thiol-2 groups are located in light chains and vary in number across myosin types, correlating with the stoichiometric differences in light chains for ATPase control.",
+      "B": "Cardiac myosin has more thiol-1 groups than fast myosin, and this is directly linked to its higher light chain-2 stoichiometry, influencing the rate-limiting step in ATP hydrolysis.",
+      "C": "All three myosin types have identical numbers of thiol-3 groups and identical light chain stoichiometries, reflecting their similar ATPase functions.",
+      "D": "Fast myosin has a variable number of thiol-3 groups and a unique light chain-3, while slow and cardiac myosins share similar thiol group patterns and lack light chain-3, suggesting functional differences in ATPase activities."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_49:k1",
+        "text": "1. Based on incorporation of radioactively labeled N-ethylmaleimide, the readily reactive thiol groups of isolated myosin (EC 3.6.1.3) from fast, slow and cardiac muscles could be classified into 3 types. All 3 myosins contain 2 thiol-1, 2 thiol-2 and a variable number of thiol-3 groups per molecule. Both thiol-1 and thiol-2 groups which are essential for functioning of the K+-stimulated ATPase, are located in the heavy chains in all 3 myosin types."
+      },
+      {
+        "k_id": "passage_49:k3",
+        "text": "3. Using the chemically determined molecular weights for myosin light chains, their stoichiometry was found on the basis of sodium dodecyl sulfate electrophoresis to be 1.2 : 2.1 : 0.8 for light chain-1: light chain-2:light chain-3 per molecule of fast myosin, 2.0 : 1.9 for light chain-1:light chain-2 per molecule of slow myosin and 1.9 : 1.9 for light chain-1:light chain-2 per molecule of cardiac myosin. This qualitative difference in light subunit composition between the fast and the two types of slow myosin is not reflected in the small variations of the characteristics exhibited by the isolated myosins, but rather seems to be connected with their respective myofibrillar ATPase activities."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_49:q2",
+    "question": "Considering the characterization of reaction intermediates and the control of the hydrolytic cycle in myosin, how do the findings about N-ethylmaleimide incorporation and temperature effects relate to the similarities and differences among fast, slow, and cardiac myosins?",
+    "options": {
+      "A": "Variation in N-ethylmaleimide incorporation allows characterization of reaction intermediates, but all three myosin types share the same rate-limiting step at 25°C, which is similarly altered by lowering temperature, indicating conserved hydrolytic mechanisms despite differences in light chain composition.",
+      "B": "N-ethylmaleimide incorporation reveals that only fast myosin has a variable rate-limiting step in ATP hydrolysis, while slow and cardiac myosins maintain constant steps regardless of temperature, due to their identical light chain stoichiometries.",
+      "C": "The incorporation pattern of N-ethylmaleimide shows that thiol group classes differ significantly among myosin types, leading to distinct rate-limiting steps in ATP hydrolysis that are unaffected by temperature changes.",
+      "D": "The hydrolytic cycle is controlled by different steps in each myosin type at 25°C, and lowering temperature uniquely affects cardiac myosin by increasing the number of thiol-3 groups, as shown by light chain analysis."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_49:k2",
+        "text": "2. The variation in the incorporation pattern of N-ethylmaleimide over the 3 thiol group classes under steady-state conditions of Mg(2+) - ATP hydrolysis allowed different conformations of some reaction intermediates to be characterized. In all 3 types of myosin the hydrolytic cycle of Mg(2+) - ATP was found to be controlled by the same step at 25 degrees C. In all three cases, this rate-limiting step is changed in the same way by lowereing temperature."
+      },
+      {
+        "k_id": "passage_49:k3",
+        "text": "3. Using the chemically determined molecular weights for myosin light chains, their stoichiometry was found on the basis of sodium dodecyl sulfate electrophoresis to be 1.2 : 2.1 : 0.8 for light chain-1: light chain-2:light chain-3 per molecule of fast myosin, 2.0 : 1.9 for light chain-1:light chain-2 per molecule of slow myosin and 1.9 : 1.9 for light chain-1:light chain-2 per molecule of cardiac myosin. This qualitative difference in light subunit composition between the fast and the two types of slow myosin is not reflected in the small variations of the characteristics exhibited by the isolated myosins, but rather seems to be connected with their respective myofibrillar ATPase activities."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_50:q1",
+    "question": "Based on the pH dependencies and sodium acetate effects on yeast glutathione reductase, which combination of conditions would most likely lead to both substrate inhibition and enzyme activation?",
+    "options": {
+      "A": "pH 6.0 with low sodium acetate concentration",
+      "B": "pH 5.0 with low sodium acetate concentration",
+      "C": "pH 7.5 with high sodium acetate concentration",
+      "D": "pH 5.5 with high sodium acetate concentration"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_50:k1",
+        "text": "1. The pH dependencies of the apparent Michaelis constant for oxidized glutathione and the apparent turnover number of yeast glutathione reductase (EC 1.6.4.2) have been determined at a fixed concentration of 0.1 mM NADPH in the range pH 4.5--8.0. Between pH 5.5 and 7.6, both of these parameters are relatively constant."
+      },
+      {
+        "k_id": "passage_50:k2",
+        "text": "The principal effect of low pH on the kinetics of the enzyme-catalyzed reaction is the observation of a pH-dependent substrate inhibition by oxidized glutathione at pH less than or equal 7, which is shown to correlate with the binding of oxidized glutathione to the oxidized form of the enzyme."
+      },
+      {
+        "k_id": "passage_50:k4",
+        "text": "The results show that activation of the catalytic activity of the enzyme at low sodium acetate concentration correlates with an effect of sodium acetate on a reduced form of the enzyme. In contrast, inhibition of the catalytic activity of the enzyme at high sodium acetate concentration correlates with an effect of sodium acetate on the oxidized form of the enzyme."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_50:q2",
+    "question": "Considering the kinetic parameters and buffer effects, under which scenario would the enzyme likely exhibit constant apparent Michaelis constant and turnover number while being inhibited by sodium acetate?",
+    "options": {
+      "A": "pH 8.0 with high sodium acetate concentration",
+      "B": "pH 5.0 with low sodium acetate concentration",
+      "C": "pH 7.0 with low sodium acetate concentration",
+      "D": "pH 6.0 with high sodium acetate concentration"
+    },
+    "gold_answer": "D",
+    "evidence": [
+      {
+        "k_id": "passage_50:k1",
+        "text": "1. The pH dependencies of the apparent Michaelis constant for oxidized glutathione and the apparent turnover number of yeast glutathione reductase (EC 1.6.4.2) have been determined at a fixed concentration of 0.1 mM NADPH in the range pH 4.5--8.0. Between pH 5.5 and 7.6, both of these parameters are relatively constant."
+      },
+      {
+        "k_id": "passage_50:k4",
+        "text": "The results show that activation of the catalytic activity of the enzyme at low sodium acetate concentration correlates with an effect of sodium acetate on a reduced form of the enzyme. In contrast, inhibition of the catalytic activity of the enzyme at high sodium acetate concentration correlates with an effect of sodium acetate on the oxidized form of the enzyme."
+      }
+    ]
+  }
+]

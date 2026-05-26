@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_2:q2",
+  "question": "Although the seating was reserved for members of the bar, why was the banker nevertheless tolerated in that area?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Because of Andrews.",
+    "B": "Because the judge personally invited him.",
+    "C": "Because the chair was open to everyone.",
+    "D": "Because the banker bought the chair."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 0.62622,
+      "bid_per_score": 6.426623,
+      "v": 0.62622,
+      "ratio": 6.426623
+    }
+  ],
+  "payments": {
+    "passage_2:k2": 6.0071
+  },
+  "total_payment": 6.0071
+}

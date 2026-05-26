@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_43:q1",
+  "question": "RTECS 的所有权和获取方式经历了怎样的变化？",
+  "gold_answer": "D",
+  "options": {
+    "A": "最初由美国国家职业安全卫生研究所免费提供，2001年转让给硅谷高科技公司，2007年被爱思唯尔MDL收购后变为收费订阅。",
+    "B": "最初由加拿大职业健康安全中心免费提供，2001年转让给NIOSH，2007年被硅谷高科技公司收购后变为收费订阅。",
+    "C": "最初由美国国家职业安全卫生研究所收费订阅，2001年转让给爱思唯尔MDL，2007年被硅谷高科技公司收购后变为免费提供。",
+    "D": "最初由美国国家职业安全卫生研究所免费提供，2001年转让给爱思唯尔MDL，2007年被硅谷高科技公司收购后变为收费订阅。"
+  },
+  "winners": [
+    {
+      "k_id": "passage_43:k5",
+      "text": "RTECS由加拿大职业健康安全中心（Canadian Centre for Occupational Health and Safety）提供，有英语，法语和西班牙语三个语言版本。用户可通过互联网、企业内部局域网或光盘的方式订阅获得，也可以在美国国家信息服务公司（NISC，National Information Services Corporation）及专家出版公司（Expert Publishing, LLC）上找到。",
+      "bid": 7.815,
+      "score": 0.7352,
+      "bid_per_score": 10.629707,
+      "v": 0.7352,
+      "ratio": 10.629707
+    },
+    {
+      "k_id": "passage_43:k4",
+      "text": "2001年12月，RTECS被NIOSH转让给了爱思唯尔MDL（Elsevier MDL），一家私营公司。随后，硅谷高科技公司于2007年收购了爱思唯尔公司的MDL，RTECS也在收购内容中。如今这个数据库只能通过每年的收费订阅来获得。",
+      "bid": 5.6751,
+      "score": 0.734886,
+      "bid_per_score": 7.722488,
+      "v": 0.734886,
+      "ratio": 7.722488
+    },
+    {
+      "k_id": "passage_43:k3",
+      "text": "RTECS根据美国于1970年颁布的职业安全和健康法（PL 91-596）第20条(a)(6)款建立，是一项美国国会授权的活动。它原先的版本，有毒物质列表（Toxic Substances List），于1971年6月28日发布，包括了约5,000种化学物质的毒理学资料。不久，其名称就变为了现在的化学物质毒性数据库（Registry of Toxic Effects of Chemical Substances）。截至2001年1月，该数据库已包含有152,970种化学物质。",
+      "bid": 4.6731,
+      "score": 0.63513,
+      "bid_per_score": 7.357729,
+      "v": 0.63513,
+      "ratio": 7.357729
+    }
+  ],
+  "payments": {
+    "passage_43:k5": 7.815,
+    "passage_43:k4": 5.6751,
+    "passage_43:k3": 4.6731
+  },
+  "total_payment": 18.1632
+}

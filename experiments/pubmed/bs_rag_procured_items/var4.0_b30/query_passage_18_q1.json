@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_18:q1",
+  "question": "Among the histidine residues examined with N2ph-F, which one has the highest second-order velocity constant, and what values identify it?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Hen egg-white lysozyme histidine, with pKa 6.4 and second-order velocity constant 0.188 M-1 min-1.",
+    "B": "Alpha-lytic protease histidine, with pKa 6.5 and second-order velocity constant 0.0235 M-1 min-1.",
+    "C": "S.G. trypsin histidine, with pKa 6.5 and second-order velocity constant 0.0328 M-1 min-1.",
+    "D": "The valyl amino terminus of S.G. trypsin, with pKa 8.1 and second-order velocity constant 0.403 M-1 min-1."
+  },
+  "winners": [
+    {
+      "k_id": "passage_18:k3",
+      "text": "The method has been applied to the solitary histidine residue of lysozyme, alpha-lytic protease, and Streptomyces griseus (S.G.) trypsin, as well as to the amino terminus of the latter protein. The following parameters were obtained for reaction with N2ph-F at 20 degrees C in 0.1 N KCl: the histidine of hen egg-white lysozyme, pKa of 6.4 and second-order velocity constant of 0.188 M-1 min-1; the histidine of alpha-lytic protease, pKa of 6.5 and second-order velocity constant of 0.0235 M-1 min-1; the histidine of S.G. trypsin, pKa of 6.5 and second-order velocity constant of 0.0328 M-1 min-1; the valyl amino terminus of S.G. trypsin, pKa of 8.1 and second-order velocity constant of 0.403 M-1 min-1.",
+      "bid": 5.9135,
+      "v": 0.881106,
+      "ratio": 6.711511
+    },
+    {
+      "k_id": "passage_17:k5",
+      "text": "It is most likely that the second protonation occurs on the imidazole ring of the histidine ligand itself.",
+      "bid": 4.1455,
+      "v": 0.616184,
+      "ratio": 6.727695
+    },
+    {
+      "k_id": "passage_14:k5",
+      "text": "Similar plots of pKi vs. pH for the inhibitors L-Phe, L-Met, L-Leu, octylamine, and octanoic acid had only one bending point at 7.7, 7.6, 7.4, 6.3, and 5.9, respectively. Amino acid inhibitors, octylamine, and octanoic acid have no groups with pKa values between 5 and 9. These data indicate that there are two active center ionizable groups with pKa values of approximately 6.0 and 7.5 which are involved in substrate binding or inhibitory amino acid binding but not in catalysis since Vmax was constant at all pH values tested.",
+      "bid": 6.9366,
+      "v": 0.558561,
+      "ratio": 12.41863
+    },
+    {
+      "k_id": "passage_23:k6",
+      "text": "From the pH dependence of the rate of inactivation of yeast triosephosphate isomerase, the apparent pKa of the active-site carboxyl group is estimated as 3.9 +/- 0.1.",
+      "bid": 3.1,
+      "v": 0.544746,
+      "ratio": 5.690643
+    },
+    {
+      "k_id": "passage_50:k1",
+      "text": "1. The pH dependencies of the apparent Michaelis constant for oxidized glutathione and the apparent turnover number of yeast glutathione reductase (EC 1.6.4.2) have been determined at a fixed concentration of 0.1 mM NADPH in the range pH 4.5--8.0. Between pH 5.5 and 7.6, both of these parameters are relatively constant.",
+      "bid": 2.8312,
+      "v": 0.531428,
+      "ratio": 5.327574
+    },
+    {
+      "k_id": "passage_17:k4",
+      "text": "Addition of a proton to a second group having an apparent pK of 1.2 +/- 0.1 displaces the histidine ligand and unfolds the protein from a globular conformation into a random coil.",
+      "bid": 6.381,
+      "v": 0.520635,
+      "ratio": 12.256137
+    }
+  ],
+  "payments": {
+    "passage_18:k3": 5.9135,
+    "passage_17:k5": 4.1455,
+    "passage_14:k5": 6.9366,
+    "passage_23:k6": 3.1,
+    "passage_50:k1": 2.8312,
+    "passage_17:k4": 6.381
+  },
+  "total_payment": 29.3078
+}

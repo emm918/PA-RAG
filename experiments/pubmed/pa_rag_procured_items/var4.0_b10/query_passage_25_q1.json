@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_25:q1",
+  "question": "Which pH and solvent conditions, and which protective compounds, are associated with protection of bovine erythrocyte superoxide dismutase from hydrogen peroxide inactivation while catalytic activity is retained?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Replacement of H2O with D2O at pH 10.0, along with compounds such as xanthine or azide",
+    "B": "Maintaining pH at 10.0 with H2O and adding alcohols and benzoate",
+    "C": "Increasing H2O2 concentration and adding hydroxyl radical scavengers",
+    "D": "Operating below pH 10.2 and adding compounds with affinity for singlet oxygen"
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 2.1079,
+      "v": 0.695104,
+      "ratio": 3.032475
+    }
+  ],
+  "payments": {
+    "passage_25:k3": 4.965
+  },
+  "total_payment": 4.965
+}

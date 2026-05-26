@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_2:q1",
+  "question": "When Mr. Andrews directs the banker toward one of the oak chairs reserved for members of the bar, what instruction does he give and what exception does he claim applies?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He points to an oak chair, orders the banker to sit there, and says the privilege is allowed because the banker is with him.",
+    "B": "He tells the banker to wait outside until the judge arrives.",
+    "C": "He refuses to let the banker sit in the reserved area.",
+    "D": "He leaves the banker to find a seat on his own."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 1.0979,
+      "score": 0.629186,
+      "bid_per_score": 1.745001,
+      "v": 0.629186,
+      "ratio": 1.745001
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\"",
+      "bid": 2.92,
+      "score": 0.446142,
+      "bid_per_score": 6.545075,
+      "v": 0.446142,
+      "ratio": 6.545075
+    }
+  ],
+  "payments": {
+    "passage_2:k2": 5.0369,
+    "passage_1:k2": 3.5716
+  },
+  "total_payment": 8.6085
+}

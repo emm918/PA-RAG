@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_31:q2",
+  "question": "How does the passage describe the U.S. State Department's response to the timing of Rodman's trip?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It praised the timing.",
+    "B": "It ignored the timing completely.",
+    "C": "It criticized the timing.",
+    "D": "It arranged the trip itself."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k4",
+      "text": "Rodman himself seems to be thriving on finding a strange smidgen of relevance through his visits to North Korea ( and perhaps a Paddy Power paycheck ) . Though often described as quite shy , he has always enjoyed challenging the values of Middle America . North Korea is providing him a new avenue to be in the spotlight .",
+      "bid": 2.1079,
+      "score": 0.546737,
+      "bid_per_score": 3.85539,
+      "v": 0.546737,
+      "ratio": 3.85539
+    },
+    {
+      "k_id": "passage_27:k1",
+      "text": "Federal agents on Tuesday raided a South Florida office of Dr. Salomon Melgen , an eye doctor whose past issues with authorities had already entangled Sen. Robert Menendez .\nWith yellow crime tape strung up outside , men and women lugged box after box of materials from Melgen 's West Palm Beach office into awaiting minivans .",
+      "bid": 1.6253,
+      "score": 0.414006,
+      "bid_per_score": 3.925866,
+      "v": 0.414006,
+      "ratio": 3.925866
+    },
+    {
+      "k_id": "passage_45:k5",
+      "text": "In the U.S. , this is usually expressed in miles per hour .",
+      "bid": 2.5488,
+      "score": 0.402472,
+      "bid_per_score": 6.332835,
+      "v": 0.402472,
+      "ratio": 6.332835
+    }
+  ],
+  "payments": {
+    "passage_31:k4": 3.6328,
+    "passage_27:k1": 2.7509,
+    "passage_45:k5": 2.6743
+  },
+  "total_payment": 9.058
+}

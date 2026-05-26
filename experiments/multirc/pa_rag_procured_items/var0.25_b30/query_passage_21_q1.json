@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_21:q1",
+  "question": "What did the Romans build across the waist of Scotland after driving the Picts north?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Hadrian's Wall",
+    "B": "Antonine's Wall",
+    "C": "Arthur's Seat",
+    "D": "Din Eidyn"
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k3",
+      "text": "Romans and Britons The Romans invaded Scotland in a.d . 78–84 , where they met a fierce group called the Picts , whom they drove north . They consolidated their gains by building Antonine 's Wall across the waist of Scotland between the Firth of Forth and the River Clyde in about a.d .",
+      "bid": 5.0712,
+      "score": 0.758092,
+      "bid_per_score": 6.689444,
+      "v": 0.758092,
+      "ratio": 6.689444
+    },
+    {
+      "k_id": "passage_23:k3",
+      "text": "Under Etruscan domination , Rome had been a monarchy until a revolt in 510 b.c . established a patrician republic , which lasted five centuries .",
+      "bid": 4.8185,
+      "score": 0.46711,
+      "bid_per_score": 10.315508,
+      "v": 0.46711,
+      "ratio": 10.315508
+    },
+    {
+      "k_id": "passage_21:k1",
+      "text": "The city of Edinburgh grew up around the steep , ragged cliff of the Castle Rock and its easily defended summit . Archaeological excavations have revealed evidence of habitation here as long ago as 900 b.c . Very little , however , is known about the Rock and its inhabitants in the centuries between its first occupation and the time of the MacAlpin kings .",
+      "bid": 4.5403,
+      "score": 0.402476,
+      "bid_per_score": 11.280846,
+      "v": 0.402476,
+      "ratio": 11.280846
+    },
+    {
+      "k_id": "passage_23:k1",
+      "text": "The Romans : Legend says Rome was founded by Romulus , sired with twin brother Remus by Mars of a Vestal Virgin and abandoned on the Palatine Hill to be suckled by a she - wolf .",
+      "bid": 5.2284,
+      "score": 0.458044,
+      "bid_per_score": 11.41459,
+      "v": 0.458044,
+      "ratio": 11.41459
+    }
+  ],
+  "payments": {
+    "passage_21:k3": 9.1995,
+    "passage_23:k3": 5.6684,
+    "passage_21:k1": 4.8841,
+    "passage_23:k1": 5.5584
+  },
+  "total_payment": 25.3104
+}

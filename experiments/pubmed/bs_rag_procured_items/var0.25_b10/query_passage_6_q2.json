@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_6:q2",
+  "question": "How do Sch 1000, Sch 1000 plus oxazepam, and oxazepam affect acid concentration and pH during basal and stimulated secretion?",
+  "gold_answer": "A",
+  "options": {
+    "A": "All three test preparations inhibited acid concentration during the basal period, but none significantly affected it during stimulation; pH was increased only by Sch 1000 and Sch 1000 + oxazepam during the basal period.",
+    "B": "Only Sch 1000 and Sch 1000 + oxazepam inhibited acid concentration during the basal period, and they also increased pH during the stimulation period.",
+    "C": "All three test preparations had no effect on acid concentration during the basal period, but Sch 1000 and Sch 1000 + oxazepam increased pH during both periods.",
+    "D": "All three test preparations inhibited acid concentration during both basal and stimulation periods; pH was increased by all preparations during the basal period."
+  },
+  "winners": [
+    {
+      "k_id": "passage_6:k5",
+      "text": "During the basal secretion period, all three test preparations had an inhibiting action on acid concentration, but none of them had a significant effect during the stimulation period. The pH value was savely increased only by Sch 1000 and Sch 1000 + oxazepam, and this even only during the basal period. The results are discussed.",
+      "bid": 5.2154,
+      "v": 0.900261,
+      "ratio": 5.793221
+    },
+    {
+      "k_id": "passage_14:k1",
+      "text": "The presence of at least two ionizable active center groups has been detected by a study of the effect of pH upon catalysis of hydrolysis of L-alanyl-beta-naphthylamide by human liver alanine aminopeptidase and upon the inhibition of hydrolysis by inhibitors and substrate analogs.",
+      "bid": 4.6806,
+      "v": 0.477144,
+      "ratio": 9.809537
+    }
+  ],
+  "payments": {
+    "passage_6:k5": 5.2154,
+    "passage_14:k1": 4.6806
+  },
+  "total_payment": 9.896
+}

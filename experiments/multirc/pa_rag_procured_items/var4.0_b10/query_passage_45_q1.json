@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_45:q1",
+  "question": "To calculate speed, what two quantities does the passage explicitly say you must know about the motion being measured?",
+  "gold_answer": "A",
+  "options": {
+    "A": "How far something travels and how long it takes to travel that far.",
+    "B": "Only the color and shape of the object.",
+    "C": "Only the weight of the object.",
+    "D": "The temperature and air pressure."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.67894,
+      "bid_per_score": 5.435568,
+      "v": 0.67894,
+      "ratio": 5.435568
+    },
+    {
+      "k_id": "passage_45:k5",
+      "text": "In the U.S. , this is usually expressed in miles per hour .",
+      "bid": 2.5488,
+      "score": 0.466223,
+      "bid_per_score": 5.466887,
+      "v": 0.466223,
+      "ratio": 5.466887
+    }
+  ],
+  "payments": {
+    "passage_45:k2": 4.1913,
+    "passage_45:k5": 2.8781
+  },
+  "total_payment": 7.0695
+}

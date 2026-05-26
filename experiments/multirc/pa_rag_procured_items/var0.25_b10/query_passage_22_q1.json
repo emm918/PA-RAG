@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_22:q1",
+  "question": "What did Henry VIII do after Mary Stuart was crowned Queen of Scots as a baby?",
+  "gold_answer": "B",
+  "options": {
+    "A": "He supported her claim to the English crown.",
+    "B": "He proposed marriage between his son Edward and Mary to unite England and Scotland.",
+    "C": "He invited her to rule from London immediately.",
+    "D": "He declared Scotland independent from England."
+  },
+  "winners": [
+    {
+      "k_id": "passage_22:k1",
+      "text": "Mary , Queen of Scots : The baby was Mary Stuart , who at the age of nine months was crowned Queen of Scots at the Chapel Royal , Stirling .\nWhen the news reached London , Henry VIII saw his chance to subdue Scotland again and negotiated a marriage between the infant Mary and his son Edward .\nThe Scots refused , and Henry sent an army rampaging through Scotland on a campaign known as the \" Rough Wooing .\n\" The English king ordered his general to \" burn Edinburgh town so there may remain forever a perpetual memory of the vengeance of God lightened upon the Scots .\n\" But more was at stake than simply Scotland 's independence : there was now a religious schism within Britain .",
+      "bid": 4.7864,
+      "score": 0.820751,
+      "bid_per_score": 5.831698,
+      "v": 0.820751,
+      "ratio": 5.831698
+    }
+  ],
+  "payments": {
+    "passage_22:k1": 7.0489
+  },
+  "total_payment": 7.0489
+}

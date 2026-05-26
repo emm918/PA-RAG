@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_14:q1",
+  "question": "After leaving the army because his liberal views made him suspect to the government, what kind of work did Cavour devote himself to during the following twelve years?",
+  "gold_answer": "B",
+  "options": {
+    "A": "He immediately became prime minister.",
+    "B": "He managed a family estate and devoted himself to agricultural work and improvements.",
+    "C": "He left Italy permanently.",
+    "D": "He returned to military service for life."
+  },
+  "winners": [
+    {
+      "k_id": "passage_14:k1",
+      "text": "Cavour was a younger son of a noble Piedmontese family , and entered the army in 1826 , serving in the engineers . His liberal sentiments made him distrusted by the government of Charles Felix as a dangerous man , and he was doomed to an inactive life in an unimportant post . He soon quitted the army , and embarked in business operations as manager of one of the estates of his family . For twelve years he confined himself to agricultural labors , making himself acquainted with all the details of business and with the science of agriculture , introducing such improvements as the use of guano , and promoting agricultural associations ; but he was not indifferent at the same time to public affairs , being one of the most zealous advocates of constitutional liberty .",
+      "bid": 5.5782,
+      "score": 0.768132,
+      "bid_per_score": 7.262081,
+      "v": 0.768132,
+      "ratio": 7.262081
+    },
+    {
+      "k_id": "passage_15:k4",
+      "text": "It appears that he made some attempt to tie himself down to figures and accounts and business routine ; but as he had not been brought up to this kind of life , he soon tired of it , and decided to go into the world to seek his own fortune .",
+      "bid": 3.7222,
+      "score": 0.44461,
+      "bid_per_score": 8.371935,
+      "v": 0.44461,
+      "ratio": 8.371935
+    },
+    {
+      "k_id": "passage_14:k2",
+      "text": "A residence in England gave him much valuable knowledge as to the working of representative institutions . He established in 1847 a political newspaper , and went into parliament as a member of the Chamber of Deputies . In 1848 he used all his influence to induce the government to make war with Austria ; and when Charles Albert abdicated , and Victor Emmanuel became king , Cavour 's great talents were rewarded . In 1850 he became minister of commerce ; in 1852 , prime minister . After that , his history is the history of Italy itself .",
+      "bid": 6.2626,
+      "score": 0.664194,
+      "bid_per_score": 9.428829,
+      "v": 0.664194,
+      "ratio": 9.428829
+    },
+    {
+      "k_id": "passage_25:k1",
+      "text": "New Horizons : Exhausted after the Civil War , Spain remained on the sidelines during World War II and began to recover economically under the oppressive , law - and - order regime of Franco .",
+      "bid": 4.0612,
+      "score": 0.411196,
+      "bid_per_score": 9.876537,
+      "v": 0.411196,
+      "ratio": 9.876537
+    }
+  ],
+  "payments": {
+    "passage_14:k1": 10.0711,
+    "passage_15:k4": 5.8293,
+    "passage_14:k2": 8.7083,
+    "passage_25:k1": 5.3912
+  },
+  "total_payment": 30.0
+}

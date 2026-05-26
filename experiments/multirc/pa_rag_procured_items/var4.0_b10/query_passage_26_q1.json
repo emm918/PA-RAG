@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_26:q1",
+  "question": "What event causes Chris Rock to start thinking about hair in a new way?",
+  "gold_answer": "D",
+  "options": {
+    "A": "A fashion show",
+    "B": "A chance encounter with Oprah",
+    "C": "A hair-styling competition",
+    "D": "An innocent carpool ride that gave him an idea he could not shake"
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 2.0584,
+      "score": 0.442731,
+      "bid_per_score": 4.649297,
+      "v": 0.442731,
+      "ratio": 4.649297
+    },
+    {
+      "k_id": "passage_26:k2",
+      "text": "Meet Chris Rock , hair expert .",
+      "bid": 4.1534,
+      "score": 0.825284,
+      "bid_per_score": 5.032692,
+      "v": 0.825284,
+      "ratio": 5.032692
+    }
+  ],
+  "payments": {
+    "passage_36:k2": 3.3604,
+    "passage_26:k2": 6.264
+  },
+  "total_payment": 9.6243
+}

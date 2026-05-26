@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_45:q2",
+  "question": "When the passage gives the familiar example of a car, in what unit does it say speed is usually expressed in the United States?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Miles per hour.",
+    "B": "Kilometers per hour.",
+    "C": "Meters per second only.",
+    "D": "Feet per minute."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k5",
+      "text": "In the U.S. , this is usually expressed in miles per hour .",
+      "bid": 4.3872,
+      "score": 0.789969,
+      "bid_per_score": 5.553635,
+      "v": 0.789969,
+      "ratio": 5.553635
+    },
+    {
+      "k_id": "passage_45:k4",
+      "text": "Speed can be calculated using this formula : speed = distance time A familiar example is the speed of a car .",
+      "bid": 4.7725,
+      "score": 0.644565,
+      "bid_per_score": 7.404231,
+      "v": 0.644565,
+      "ratio": 7.404231
+    },
+    {
+      "k_id": "passage_45:k1",
+      "text": "Speed is an important aspect of motion .",
+      "bid": 4.9796,
+      "score": 0.592897,
+      "bid_per_score": 8.398792,
+      "v": 0.592897,
+      "ratio": 8.398792
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 4.6726,
+      "score": 0.571984,
+      "bid_per_score": 8.169118,
+      "v": 0.571984,
+      "ratio": 8.169118
+    }
+  ],
+  "payments": {
+    "passage_45:k5": 4.3872,
+    "passage_45:k4": 4.7725,
+    "passage_45:k1": 4.9796,
+    "passage_45:k2": 4.6726
+  },
+  "total_payment": 18.8119
+}

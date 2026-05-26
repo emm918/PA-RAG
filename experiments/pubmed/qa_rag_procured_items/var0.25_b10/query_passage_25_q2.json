@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_25:q2",
+  "question": "How do protective compounds reduce hydrogen peroxide inactivation of bovine erythrocyte superoxide dismutase, and what bound-oxidant mechanism is proposed for this protection?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A bleaching event from Cu2+ reduction is followed by new absorption and activity loss; protective compounds like azide work by lowering the pKa through D2O replacement to enhance stability.",
+    "B": "H2O2 causes slow inactivation dependent on concentration, with a rate constant of 6.7 M-1 sec-1 at pH 10.0; compounds including formate protect by competing with histidine for the bound oxidant generated in the Fenton step.",
+    "C": "Inactivation begins with rapid reduction of Cu2+ to Cu+ by H2O2, followed by a Fenton reaction generating an oxidant that attacks histidine; compounds like xanthine protect by scavenging hydroxyl radicals.",
+    "D": "The enzyme loses activity due to pH-dependent ionization with pKa ~10.2, and compounds such as alcohols protect by reacting with singlet oxygen to prevent oxidative damage."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

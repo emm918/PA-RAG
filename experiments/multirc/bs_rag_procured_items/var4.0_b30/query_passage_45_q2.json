@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_45:q2",
+  "question": "When the passage gives the familiar example of a car, in what unit does it say speed is usually expressed in the United States?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Miles per hour.",
+    "B": "Kilometers per hour.",
+    "C": "Meters per second only.",
+    "D": "Feet per minute."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k5",
+      "text": "In the U.S. , this is usually expressed in miles per hour .",
+      "bid": 2.5488,
+      "score": 0.789969,
+      "bid_per_score": 3.226442,
+      "v": 0.789969,
+      "ratio": 3.226442
+    },
+    {
+      "k_id": "passage_45:k4",
+      "text": "Speed can be calculated using this formula : speed = distance time A familiar example is the speed of a car .",
+      "bid": 4.09,
+      "score": 0.644565,
+      "bid_per_score": 6.345416,
+      "v": 0.644565,
+      "ratio": 6.345416
+    },
+    {
+      "k_id": "passage_45:k1",
+      "text": "Speed is an important aspect of motion .",
+      "bid": 4.9185,
+      "score": 0.592897,
+      "bid_per_score": 8.295665,
+      "v": 0.592897,
+      "ratio": 8.295665
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.571984,
+      "bid_per_score": 6.451971,
+      "v": 0.571984,
+      "ratio": 6.451971
+    },
+    {
+      "k_id": "passage_45:k3",
+      "text": "To determine speed you must know two things . First , you must know how far something travels . Second , you need to know how long it takes to travel that far .",
+      "bid": 5.8921,
+      "score": 0.465182,
+      "bid_per_score": 12.666326,
+      "v": 0.465182,
+      "ratio": 12.666326
+    },
+    {
+      "k_id": "passage_39:k4",
+      "text": "The moving object may change its speed , its direction , or both . We know that changes in motion require a force . We know that the size of the force determines the change in motion .",
+      "bid": 5.3141,
+      "score": 0.441465,
+      "bid_per_score": 12.03741,
+      "v": 0.441465,
+      "ratio": 12.03741
+    }
+  ],
+  "payments": {
+    "passage_45:k5": 2.5488,
+    "passage_45:k4": 4.09,
+    "passage_45:k1": 4.9185,
+    "passage_45:k2": 3.6904,
+    "passage_45:k3": 5.8921,
+    "passage_39:k4": 5.3141
+  },
+  "total_payment": 26.454
+}

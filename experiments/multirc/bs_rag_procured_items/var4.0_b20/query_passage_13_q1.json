@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_13:q1",
+  "question": "After forcing Tibo into the cave and replacing the saplings, how does Bukawai physically seize him as he drags him deeper along the rocky passage?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He seizes Tibo roughly by the arm.",
+    "B": "He carries Tibo gently on his back.",
+    "C": "He releases Tibo immediately.",
+    "D": "He leads Tibo by the hand."
+  },
+  "winners": [
+    {
+      "k_id": "passage_13:k2",
+      "text": "Bukawai removed the primitive door and pushed Tibo within . The hyenas , snarling , rushed past him and were lost to view in the blackness of the interior . Bukawai replaced the saplings and seizing Tibo roughly by the arm , dragged him along a narrow , rocky passage .",
+      "bid": 5.4472,
+      "score": 0.840717,
+      "bid_per_score": 6.479219,
+      "v": 0.840717,
+      "ratio": 6.479219
+    },
+    {
+      "k_id": "passage_13:k1",
+      "text": "After what seemed an eternity to Tibo , they arrived at the mouth of a cave between two rocky hills . The opening was low and narrow . A few saplings bound together with strips of rawhide closed it against stray beasts .",
+      "bid": 6.7429,
+      "score": 0.681244,
+      "bid_per_score": 9.897867,
+      "v": 0.681244,
+      "ratio": 9.897867
+    },
+    {
+      "k_id": "passage_13:k4",
+      "text": "He jerked poor little Tibo possibly a trifle more ruthlessly than necessary even at the pace Bukawai set ; but the old witch - doctor , an outcast from the society of man , diseased , shunned , hated , feared , was far from possessing an angelic temper . Nature had given him few of the kindlier characteristics of man , and these few Fate had eradicated entirely . Shrewd , cunning , cruel , vindictive , was Bukawai , the witch - doctor.",
+      "bid": 5.1352,
+      "score": 0.631584,
+      "bid_per_score": 8.130601,
+      "v": 0.631584,
+      "ratio": 8.130601
+    }
+  ],
+  "payments": {
+    "passage_13:k2": 5.4472,
+    "passage_13:k1": 6.7429,
+    "passage_13:k4": 5.1352
+  },
+  "total_payment": 17.3252
+}

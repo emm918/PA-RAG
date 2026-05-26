@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_19:q2",
+  "question": "What do hydroxylamine regeneration results and catalytic-function loss show about the role of arginine in lysozyme after modification with 2,4-pentanedione?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Lysine modification is irreversible and critical for activity, while arginine modification has no effect on catalysis.",
+    "B": "Hydroxylamine reverses arginine modification but not lysine modification, showing lysine is essential for catalytic activity.",
+    "C": "Hydroxylamine regenerates modified lysine but not modified arginine, and the loss of activity indicates that at least one arginine residue is essential for lysozyme catalysis.",
+    "D": "Both lysine and arginine modifications are reversed by hydroxylamine, so catalytic loss must result from global unfolding."
+  },
+  "winners": [
+    {
+      "k_id": "passage_19:k5",
+      "text": "Modification of lysozyme with 2,4-pentanedione at pH 9 results in modification of 4 lysine residues and 4.5 arginine residues in 100 hr. Treatment of this modified protein with hydroxylamine regenerated the modified lysine residues but caused no change in the modified arginine residues. One arginine residue seems to be essential for the catalytic activity of the enzyme.",
+      "bid": 4.7653,
+      "v": 0.868792,
+      "ratio": 5.484971
+    },
+    {
+      "k_id": "passage_19:k3",
+      "text": "Selective modification of lysine and arginine side chains in proteins can readily be achieved with 2,4-pentanedione. Modification of lysine is favored by reaction at pH 7 or for short reaction times at pH 9. Selective modification of arginine is achieved by reaction with 2,4-pentanedione for long times at pH 9, followed by treatment of the protein with hydroxylamine.",
+      "bid": 4.4021,
+      "v": 0.651566,
+      "ratio": 6.756156
+    },
+    {
+      "k_id": "passage_19:k4",
+      "text": "The extent of modification of lysine and arginine side chains can readily be measured spectrophotometrically. Modification of lysozyme with 2,4-pentanedione at pH 7 results in modification of 3.8 lysine residues and less than 0.4 arginine residue in 24 hr.",
+      "bid": 5.2435,
+      "v": 0.738629,
+      "ratio": 7.098945
+    }
+  ],
+  "payments": {
+    "passage_19:k5": 7.6919,
+    "passage_19:k3": 5.7687,
+    "passage_19:k4": 6.5395
+  },
+  "total_payment": 20.0
+}

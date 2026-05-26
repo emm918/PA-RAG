@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_25:q2",
+  "question": "How do protective compounds reduce hydrogen peroxide inactivation of bovine erythrocyte superoxide dismutase, and what bound-oxidant mechanism is proposed for this protection?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A bleaching event from Cu2+ reduction is followed by new absorption and activity loss; protective compounds like azide work by lowering the pKa through D2O replacement to enhance stability.",
+    "B": "H2O2 causes slow inactivation dependent on concentration, with a rate constant of 6.7 M-1 sec-1 at pH 10.0; compounds including formate protect by competing with histidine for the bound oxidant generated in the Fenton step.",
+    "C": "Inactivation begins with rapid reduction of Cu2+ to Cu+ by H2O2, followed by a Fenton reaction generating an oxidant that attacks histidine; compounds like xanthine protect by scavenging hydroxyl radicals.",
+    "D": "The enzyme loses activity due to pH-dependent ionization with pKa ~10.2, and compounds such as alcohols protect by reacting with singlet oxygen to prevent oxidative damage."
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k4",
+      "text": "Several compounds, including xanthine, urate, formate, and azide, protected the enzyme against inactivation by H2O2. Alcohols and benzoate, which scavenge hydroxyl radical, did not protect. Compounds with special affinity for singlet oxygen were similarly ineffective.",
+      "bid": 5.1443,
+      "v": 0.753743,
+      "ratio": 6.824953
+    },
+    {
+      "k_id": "passage_25:k1",
+      "text": "Bovine erythrocyte superoxide dismutase was slowly and irreversibly inactivated by hydrogen peroxide. The rate of this inactivation was directly dependent upon the concentrations of both H2O2 and of enzyme, and its second-order rate constant at pH 10.0 and 25 degrees was 6.7 M-1 sec-1.",
+      "bid": 5.4755,
+      "v": 0.744943,
+      "ratio": 7.350191
+    },
+    {
+      "k_id": "passage_25:k5",
+      "text": "The data were interpreted in terms of the reduction of the enzyme-bound Cu2+ to Cu+, by H2O2, followed by a Fenton's type reaction of the Cu+ with additional H2O2. This would generate Cu2+-OH- or its ionized equivalent, Cu2+-O--, which could then oxidatively attack an adjacent histidine and thus inactivate the enzyme. Compounds which protected the enzyme could have done so by reacting with the bound oxidant, in competition with the adjacent histidine.",
+      "bid": 3.941,
+      "v": 0.721907,
+      "ratio": 5.45917
+    },
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 2.1079,
+      "v": 0.58556,
+      "ratio": 3.599776
+    },
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 2.1058,
+      "v": 0.498367,
+      "ratio": 4.225351
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.451257,
+      "ratio": 1.630792
+    }
+  ],
+  "payments": {
+    "passage_25:k4": 5.1443,
+    "passage_25:k1": 5.4755,
+    "passage_25:k5": 3.941,
+    "passage_25:k3": 2.1079,
+    "passage_21:k4": 2.1058,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 19.5103
+}

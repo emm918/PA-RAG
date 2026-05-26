@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_14:q2",
+  "question": "How do the findings from competitive inhibition studies and pH-dependent binding plots for human liver alanine aminopeptidase explain the role of specific inhibitors and substrates in identifying active center groups?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Substrates like L-Ala-beta-naphthylamide have pKa values that match inhibitor pKa values, indicating that inhibitors directly alter substrate ionizable groups without affecting enzyme groups.",
+    "B": "Competitive inhibitors like L-Phe bind the active center, and pH plots show binding decreases at specific pH points, indicating ionizable groups with pKa near 6.0 and 7.5 are involved in binding but not catalysis.",
+    "C": "All inhibitors show two bending points in pKi vs. pH plots, proving that ionizable groups with pKa values near 6.0 and 7.5 are essential for catalysis, as Vmax varies with pH.",
+    "D": "Octanoic acid and octylamine are non-competitive inhibitors, and their single bending points in pH plots suggest they bind to a different site than the active center ionizable groups."
+  },
+  "winners": [
+    {
+      "k_id": "passage_14:k1",
+      "text": "The presence of at least two ionizable active center groups has been detected by a study of the effect of pH upon catalysis of hydrolysis of L-alanyl-beta-naphthylamide by human liver alanine aminopeptidase and upon the inhibition of hydrolysis by inhibitors and substrate analogs.",
+      "bid": 4.6806,
+      "v": 0.775209,
+      "ratio": 6.037802
+    },
+    {
+      "k_id": "passage_14:k4",
+      "text": "Similar plots of pKm vs. pH for L-alanyl-p-nitroanilide (as substrate) and pKi vs. pH for L-Leu-L-Leu-L-Leu and D-Leu-L-Tyr (as inhibitors) gave pairs of pKa values of 5.8 and 7.4, 6.0 and 7.5, and 5.7 and 7.5, respectively. All the above substrates (and D-Leu-L-Tyr) have pKa values near 7.5; therefore, the binding-dependent group with a pKa value near 7.5 is possibly this substrate group.",
+      "bid": 4.5671,
+      "v": 0.746787,
+      "ratio": 6.115648
+    }
+  ],
+  "payments": {
+    "passage_14:k1": 5.0934,
+    "passage_14:k4": 4.9066
+  },
+  "total_payment": 10.0
+}

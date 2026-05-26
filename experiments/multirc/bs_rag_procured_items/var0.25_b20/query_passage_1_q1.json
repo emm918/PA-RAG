@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_1:q1",
+  "question": "Once the courtroom proceedings end and people begin moving toward the door, what final result for Spear does the narration make explicit?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Spear was set free.",
+    "B": "Spear was sentenced again.",
+    "C": "Spear was taken to another courtroom.",
+    "D": "Spear asked for a new trial."
+  },
+  "winners": [
+    {
+      "k_id": "passage_1:k1",
+      "text": "\"The judge leaned back in his chair and beckoned to Mr. Andrews .\nIt was finished .\nSpear was free , and from different parts of the courtroom people were moving toward the door .\nTheir numbers showed that the friends of the young man had been many .\"",
+      "bid": 5.1524,
+      "score": 0.759577,
+      "bid_per_score": 6.783196,
+      "v": 0.759577,
+      "ratio": 6.783196
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "There was an angry scene between the two , and Edgar was told that he must leave the university and go into the counting - room .",
+      "bid": 4.7648,
+      "score": 0.447099,
+      "bid_per_score": 10.657175,
+      "v": 0.447099,
+      "ratio": 10.657175
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\"",
+      "bid": 4.48,
+      "score": 0.436498,
+      "bid_per_score": 10.263531,
+      "v": 0.436498,
+      "ratio": 10.263531
+    },
+    {
+      "k_id": "passage_33:k2",
+      "text": "Executives were released unharmed in both previous situations .",
+      "bid": 5.0896,
+      "score": 0.415166,
+      "bid_per_score": 12.259293,
+      "v": 0.415166,
+      "ratio": 12.259293
+    }
+  ],
+  "payments": {
+    "passage_1:k1": 5.1524,
+    "passage_15:k3": 4.7648,
+    "passage_1:k2": 4.48,
+    "passage_33:k2": 5.0896
+  },
+  "total_payment": 19.4868
+}

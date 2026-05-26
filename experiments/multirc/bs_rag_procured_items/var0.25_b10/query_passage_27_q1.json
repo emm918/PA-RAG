@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_27:q1",
+  "question": "What is stated about the federal raid on Melgen's clinic and the agencies involved?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A local police inspection with no federal agencies involved.",
+    "B": "A federal raid involving the FBI, Health and Human Services, and other agencies at Melgen's clinic.",
+    "C": "A tax audit of Menendez's office only.",
+    "D": "A military operation unrelated to health care."
+  },
+  "winners": [
+    {
+      "k_id": "passage_27:k2",
+      "text": "Both members of the federal Health and Human Services department and the Federal Bureau of Investigation took part in the search , which FBI Special Agent Michael Leverock said was the second at the same Melgen clinic -- the other coming last January .",
+      "bid": 4.2764,
+      "score": 0.723657,
+      "bid_per_score": 5.909491,
+      "v": 0.723657,
+      "ratio": 5.909491
+    },
+    {
+      "k_id": "passage_27:k1",
+      "text": "Federal agents on Tuesday raided a South Florida office of Dr. Salomon Melgen , an eye doctor whose past issues with authorities had already entangled Sen. Robert Menendez .\nWith yellow crime tape strung up outside , men and women lugged box after box of materials from Melgen 's West Palm Beach office into awaiting minivans .",
+      "bid": 4.1563,
+      "score": 0.678591,
+      "bid_per_score": 6.124941,
+      "v": 0.678591,
+      "ratio": 6.124941
+    }
+  ],
+  "payments": {
+    "passage_27:k2": 4.2764,
+    "passage_27:k1": 4.1563
+  },
+  "total_payment": 8.4328
+}

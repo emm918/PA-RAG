@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_12:q1",
+  "question": "When Mr. Steadman returns to the long-distance booth in desperation, what does he learn both about the line and about the expected delay before communication can be restored?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The line was still out of order and communication would take several days to restore.",
+    "B": "The line had been repaired and full details were available immediately.",
+    "C": "Mr. Driggs had already sent him the newspaper.",
+    "D": "The storm had caused no damage."
+  },
+  "winners": [
+    {
+      "k_id": "passage_1:k2",
+      "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\"",
+      "bid": 2.92,
+      "score": 0.443634,
+      "bid_per_score": 6.582079,
+      "v": 0.443634,
+      "ratio": 6.582079
+    },
+    {
+      "k_id": "passage_12:k1",
+      "text": "He read the telegram again .\nIn desperation he went back to the long distance booth , but found the line still out of order , and a wire had come giving the details of the damage done by the storm .\nIt would be several days before communication could be established .",
+      "bid": 5.4643,
+      "score": 0.693055,
+      "bid_per_score": 7.884405,
+      "v": 0.693055,
+      "ratio": 7.884405
+    }
+  ],
+  "payments": {
+    "passage_1:k2": 3.9029,
+    "passage_12:k1": 6.0971
+  },
+  "total_payment": 10.0
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_55:q1",
+    "question": "Based on the electrochemical study of ferricytochrome c, metmyoglobin, and methemoglobin, which combination of findings indicates that the reduction process preserves functional properties while involving adsorption effects?",
+    "options": {
+      "A": "The d.c. polarographic steps show concentration proportionality, and a.c. polarograms indicate structural changes in adsorbed molecules.",
+      "B": "The charge transfer is influenced by strong adsorption, and reduction products have absorption spectra identical to native samples without affecting oxygen affinity or cooperativity.",
+      "C": "Differential pulse polarograms have peaks proportional to concentration, and charge transfer proceeds via adsorbed reduced molecules to diffusible proteins.",
+      "D": "Controlled potential electrolysis yields identical absorption spectra, and a.c. polarograms show concentration dependence indicating structural changes."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_55:k2",
+      "passage_55:k4"
+    ]
+  },
+  {
+    "q_id": "passage_55:q2",
+    "question": "What evidence from the study suggests that adsorption plays a critical role in the electrochemical behavior of the hemoproteins, affecting both measurement outcomes and the mechanism of charge transfer?",
+    "options": {
+      "A": "The height of differential pulse polarographic peaks is proportional to concentration, and reduction products match native samples in absorption spectra.",
+      "B": "Strong adsorption influences charge transfer, a.c. polarograms indicate structural changes in adsorbed molecules, and charge transfer proceeds via adsorbed reduced molecules.",
+      "C": "Controlled potential electrolysis does not affect oxygen affinity or cooperativity, and d.c. polarographic steps are observed for all three proteins.",
+      "D": "The study used multiple techniques including d.c., a.c., and differential pulse polarography, and all hemoproteins showed similar electrochemical responses."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_55:k2",
+      "passage_55:k3",
+      "passage_55:k5"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_50:q1",
+  "question": "What main structural reform is proposed for concentrating responsibility and legal authority in the United States?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The United States should concentrate responsibility and the necessary legal authorities in one entity.",
+    "B": "The United States should divide responsibility across more separate entities with fewer shared authorities.",
+    "C": "The United States should rely mainly on temporary joint teams instead of a single responsible entity.",
+    "D": "The United States should reduce legal authority rather than concentrate it."
+  },
+  "winners": [
+    {
+      "k_id": "passage_50:k4",
+      "text": "The United States should concentrate responsibility and necessary legal authorities in one entity .",
+      "bid": 4.9102,
+      "score": 0.688422,
+      "bid_per_score": 7.132602,
+      "v": 0.688422,
+      "ratio": 7.132602
+    }
+  ],
+  "payments": {
+    "passage_50:k4": 4.9102
+  },
+  "total_payment": 4.9102
+}

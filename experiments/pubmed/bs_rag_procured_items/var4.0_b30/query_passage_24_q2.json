@@ -1,0 +1,72 @@
+{
+  "q_id": "passage_24:q2",
+  "question": "How do pH changes affect anion inhibition and 35Cl NMR line broadening in renal dipeptidase, and what do these effects suggest about anion-binding and titratable sites?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Lowering pH increases anion inhibition and line broadening, suggesting more exposed chloride-binding sites.",
+    "B": "Lowering pH reduces both anion inhibition and 35Cl NMR line broadening, suggesting that anion binding depends on titration of a group with pKa 6.2 that also affects catalytic activity.",
+    "C": "pH has no effect on anion inhibition, and 35Cl NMR changes reflect only substrate turnover.",
+    "D": "Higher pH abolishes catalytic activity and eliminates evidence for any titratable site."
+  },
+  "winners": [
+    {
+      "k_id": "passage_24:k2",
+      "text": "Cyanide ion produced a much more effective inhibition of renal dipeptidase than the other monoanions, and it was shown that two cyanide ions were bound per enzyme molecule. An investigation of the effect of pH upon monoanion inhibition suggested that the anion inhibitors bind to the group with a pK of approximately 7.8. Complete dissociation of this group (approximately pH 8.4) eliminates the inhibitory effect of anions.",
+      "bid": 6.6806,
+      "v": 0.734497,
+      "ratio": 9.095496
+    },
+    {
+      "k_id": "passage_24:k4",
+      "text": "The 35Cl line broadening produced by renal dipeptidase was shown to decrease with increasing pH through the range pH 5.8-10.8. This line-width variation with pH appeared to result from the titration of a site on the metalloprotein with an approximate pK of 7.4. Temperature studies of 35Cl line broadening by the metalloenzyme in the presence of chloride and cyanide inhibitors suggest that the fast exchange process pertains and that the dominant relaxation mechanism is quadrupolar in nature.",
+      "bid": 5.8688,
+      "v": 0.726591,
+      "ratio": 8.077232
+    },
+    {
+      "k_id": "passage_24:k3",
+      "text": "The 35Cl line broadening produced by renal dipeptidase in 0.5 M NaCl solutions was 100 times more effective than that produced by equivalent concentrations of aquozinc(II). The line broadening was dependent upon the concentration of the metalloenzyme and independent of the frequency of the exciting radiation. When zinc ion was removed from the metalloenzyme by dialysis or when chloride was titrated from the metalloenzyme by cyanide, line broadening was decreased. Treatment of renal dipeptidase with saturating concentrations of the competitive inhibitor, guanosine triphosphate, in the presence of 0.5 M NaCl also produced a significant decrease in the 35Cl line width.",
+      "bid": 1.5454,
+      "v": 0.675403,
+      "ratio": 2.288055
+    },
+    {
+      "k_id": "passage_24:k1",
+      "text": "Kinetic analyses of monoanion inhibition and 15Cl nuclear magnetic resonance at 5.88 MHz were employed to study monoanion interactions with the zinc metalloenzyme, renal dipeptidase. The enzyme-catalyzed hydrolysis of glycyldehydrophenylalanine exhibited competitive inhibition when the reaction rate was determined in the presence of the monovalent anions fluoride, chloride, bromide, iodide, azide, nitrate, or thiocyanate or upon the addition of the divalent anion, sulfate. Competitive inhibition was produced by these anions. One anion was bound per enzyme molecule, and except in the case of fluoride all of the anions appeared to bind at the same site.",
+      "bid": 4.3219,
+      "v": 0.663066,
+      "ratio": 6.518101
+    },
+    {
+      "k_id": "passage_14:k1",
+      "text": "The presence of at least two ionizable active center groups has been detected by a study of the effect of pH upon catalysis of hydrolysis of L-alanyl-beta-naphthylamide by human liver alanine aminopeptidase and upon the inhibition of hydrolysis by inhibitors and substrate analogs.",
+      "bid": 3.7222,
+      "v": 0.629813,
+      "ratio": 5.910075
+    },
+    {
+      "k_id": "passage_14:k5",
+      "text": "Similar plots of pKi vs. pH for the inhibitors L-Phe, L-Met, L-Leu, octylamine, and octanoic acid had only one bending point at 7.7, 7.6, 7.4, 6.3, and 5.9, respectively. Amino acid inhibitors, octylamine, and octanoic acid have no groups with pKa values between 5 and 9. These data indicate that there are two active center ionizable groups with pKa values of approximately 6.0 and 7.5 which are involved in substrate binding or inhibitory amino acid binding but not in catalysis since Vmax was constant at all pH values tested.",
+      "bid": 6.9366,
+      "v": 0.619825,
+      "ratio": 11.191148
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.51731,
+      "ratio": 1.422564
+    }
+  ],
+  "payments": {
+    "passage_24:k2": 6.6806,
+    "passage_24:k4": 5.8688,
+    "passage_24:k3": 1.5454,
+    "passage_24:k1": 4.3219,
+    "passage_14:k1": 3.7222,
+    "passage_14:k5": 6.9366,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 29.8115
+}

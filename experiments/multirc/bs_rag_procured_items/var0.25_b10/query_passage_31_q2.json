@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_31:q2",
+  "question": "How does the passage describe the U.S. State Department's response to the timing of Rodman's trip?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It praised the timing.",
+    "B": "It ignored the timing completely.",
+    "C": "It criticized the timing.",
+    "D": "It arranged the trip itself."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k5",
+      "text": "The most passive player in this tragicomedy is Rodman 's home country , the United States . The U.S. State Department has deployed the rhetorical equivalent of an embarrassed teenager whose dad has shown up to dance at his prom . Last winter , the State Department criticized Rodman 's timing as it followed a nuclear test and rocket launch .",
+      "bid": 5.0361,
+      "score": 0.76394,
+      "bid_per_score": 6.592227,
+      "v": 0.76394,
+      "ratio": 6.592227
+    },
+    {
+      "k_id": "passage_31:k3",
+      "text": "On Tuesday , an angry Rodman defended his visit in a CNN interview straight from Pyongyang , at one point saying to \" New Day \" anchor Chris Cuomo , \" I do n't give a rat 's ass what the hell you think ... \" in response to question about Kenneth Bae , an American detained in North Korea .",
+      "bid": 4.7029,
+      "score": 0.573656,
+      "bid_per_score": 8.198157,
+      "v": 0.573656,
+      "ratio": 8.198157
+    }
+  ],
+  "payments": {
+    "passage_31:k5": 5.0361,
+    "passage_31:k3": 4.7029
+  },
+  "total_payment": 9.739
+}

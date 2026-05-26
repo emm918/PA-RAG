@@ -1,0 +1,72 @@
+{
+  "q_id": "passage_22:q2",
+  "question": "How do monovalent and divalent cations differ in their inhibition of dihydrofolate reductase, and what role do anions play in this inhibition?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Divalent cations inhibit more strongly than monovalent cations, and anions are required for inhibition.",
+    "B": "Monovalent cations inhibit at one-tenth the concentration required for divalent cations, and the associated anion has little influence on inhibition.",
+    "C": "Only monovalent cations inhibit the enzyme, and anions determine the full extent of inhibition.",
+    "D": "Neither monovalent nor divalent cations inhibits the enzyme directly; the effect is entirely due to anions."
+  },
+  "winners": [
+    {
+      "k_id": "passage_22:k4",
+      "text": "Monovalent cations (Na+, K+, Rb+, and Cs+) inhibit dihydrofolate reductase; at a given ionic strength the degree of inhibition is a function of the ionic radius of the cation. Divalent cations are more potent inhibitors; the I50 of BaCl2 is 250 muM, as compared to 125 mM for KCl. Anions neither inhibit nor activate the enzyme.",
+      "bid": 4.2437,
+      "v": 0.816184,
+      "ratio": 5.199413
+    },
+    {
+      "k_id": "passage_24:k1",
+      "text": "Kinetic analyses of monoanion inhibition and 15Cl nuclear magnetic resonance at 5.88 MHz were employed to study monoanion interactions with the zinc metalloenzyme, renal dipeptidase. The enzyme-catalyzed hydrolysis of glycyldehydrophenylalanine exhibited competitive inhibition when the reaction rate was determined in the presence of the monovalent anions fluoride, chloride, bromide, iodide, azide, nitrate, or thiocyanate or upon the addition of the divalent anion, sulfate. Competitive inhibition was produced by these anions. One anion was bound per enzyme molecule, and except in the case of fluoride all of the anions appeared to bind at the same site.",
+      "bid": 4.3219,
+      "v": 0.687904,
+      "ratio": 6.282758
+    },
+    {
+      "k_id": "passage_24:k2",
+      "text": "Cyanide ion produced a much more effective inhibition of renal dipeptidase than the other monoanions, and it was shown that two cyanide ions were bound per enzyme molecule. An investigation of the effect of pH upon monoanion inhibition suggested that the anion inhibitors bind to the group with a pK of approximately 7.8. Complete dissociation of this group (approximately pH 8.4) eliminates the inhibitory effect of anions.",
+      "bid": 6.6806,
+      "v": 0.624556,
+      "ratio": 10.696577
+    },
+    {
+      "k_id": "passage_40:k4",
+      "text": "Dissociation was time- and temperature-dependent. F- was inhibitory. Divalent ions were not required for the activity of FA or FB and inhibited at concentrations exceeding 1 mM.",
+      "bid": 5.4388,
+      "v": 0.578381,
+      "ratio": 9.403424
+    },
+    {
+      "k_id": "passage_16:k5",
+      "text": "N-Ethylmaleimide, p-chloromercuribenzoate, and dithiobis(2-nitrobenzoic acid) inhibit the enzyme. Dithiothreitol reverses the inhibition produced by the latter two reagents.",
+      "bid": 4.6174,
+      "v": 0.5573,
+      "ratio": 8.285295
+    },
+    {
+      "k_id": "passage_22:k3",
+      "text": "The unresolved enzyme exhibits two pH optima (pH 4.5 and pH 7.0) with dihydrofolate as a substrate. Highest activities are observed in buffers containing large organic cations. In 100 mM imidazolium chloride (pH 7), the specific activity is 47 mumol of dihydrofolate reduced per min per mg at 30 degrees. Folic acid also serves as a substrate with a single pH optimum of pH 4.5. At this pH the Km for folate is 16 muM, and the Vmax is 1/1000 of the rate observed with dihydrofolate as the substrate.",
+      "bid": 3.189,
+      "v": 0.507314,
+      "ratio": 6.286128
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.447937,
+      "ratio": 1.642881
+    }
+  ],
+  "payments": {
+    "passage_22:k4": 4.2437,
+    "passage_24:k1": 4.3219,
+    "passage_24:k2": 6.6806,
+    "passage_40:k4": 5.4388,
+    "passage_16:k5": 4.6174,
+    "passage_22:k3": 3.189,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 29.2273
+}

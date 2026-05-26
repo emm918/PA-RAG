@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_2:q2",
+  "question": "Although the seating was reserved for members of the bar, why was the banker nevertheless tolerated in that area?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Because of Andrews.",
+    "B": "Because the judge personally invited him.",
+    "C": "Because the chair was open to everyone.",
+    "D": "Because the banker bought the chair."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 0.62622,
+      "bid_per_score": 6.426623,
+      "v": 0.62622,
+      "ratio": 6.426623
+    },
+    {
+      "k_id": "passage_2:k4",
+      "text": "Because of Andrews he was tolerated .",
+      "bid": 5.0639,
+      "score": 0.527899,
+      "bid_per_score": 9.592592,
+      "v": 0.527899,
+      "ratio": 9.592592
+    },
+    {
+      "k_id": "passage_1:k1",
+      "text": "\"The judge leaned back in his chair and beckoned to Mr. Andrews .\nIt was finished .\nSpear was free , and from different parts of the courtroom people were moving toward the door .\nTheir numbers showed that the friends of the young man had been many .\"",
+      "bid": 5.1524,
+      "score": 0.493627,
+      "bid_per_score": 10.437757,
+      "v": 0.493627,
+      "ratio": 10.437757
+    },
+    {
+      "k_id": "passage_4:k1",
+      "text": "The bar was manned by an expensive humanoid robot . It turned toward Sarah 's wave and acknowledged her with a nod , moments later setting a fluted glass of sparkling liquid in front of her .",
+      "bid": 5.3889,
+      "score": 0.492439,
+      "bid_per_score": 10.943275,
+      "v": 0.492439,
+      "ratio": 10.943275
+    }
+  ],
+  "payments": {
+    "passage_2:k2": 4.0245,
+    "passage_2:k4": 5.0639,
+    "passage_1:k1": 5.1524,
+    "passage_4:k1": 5.3889
+  },
+  "total_payment": 19.6297
+}

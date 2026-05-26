@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_39:q1",
+  "question": "How are 9-D- and 13-L-linoleic acid hydroperoxide isomers converted by potato tuber enzyme preparations at pH 5-7, and how do EDTA and boiling affect product formation?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Product formation from hydroperoxide isomers is enhanced by sulphydryl reagents, and the major products include only trihydroxy derivatives without epoxy groups.",
+    "B": "Both 9-D- and 13-L-hydroperoxide isomers are converted at similar rates to isomeric products at pH 5-7, and product formation is unaffected by EDTA but reduced by boiling.",
+    "C": "The enzyme system specifically converts 9-hydroperoxide isomers to divinyl ether derivatives, and partial purification separates activities for different products.",
+    "D": "The enzyme system converts only 13-L-hydroperoxide isomers at pH 5-7, producing monohydroxydienoic acid derivatives, and its activity is inhibited by EDTA."
+  },
+  "winners": [
+    {
+      "k_id": "passage_39:k1",
+      "text": "1. Crude extracts and partially purified enzyme preparations from potato tubers catalyse, at pH 5-7, the conversion of linoleic acid hydroperoxides to a range of oxygenated fatty acid derivatives. 2. 9-D- and 13-L-hydroperoxide isomers are converted at similar rates to equivalent (isomeric) products.",
+      "bid": 4.361,
+      "v": 0.818367,
+      "ratio": 5.328944
+    },
+    {
+      "k_id": "passage_39:k2",
+      "text": "3. The major products from the 13-hydroperoxide isomer were identified as the corresponding monohydroxydienoic acid derivative, threo-11-hydroxy-trans12,13-epoxy-octadec-cis9-enoic acid and 9,12,13-trihydroxy-octadec-trans10-enoic acid. The corresponding products from the 9-hydroperoxide were the monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid and 9,10,13-trihydroxy-octadec-11-enoic acid.",
+      "bid": 5.0863,
+      "v": 0.698184,
+      "ratio": 7.28503
+    }
+  ],
+  "payments": {
+    "passage_39:k1": 4.361,
+    "passage_39:k2": 5.0863
+  },
+  "total_payment": 9.4473
+}

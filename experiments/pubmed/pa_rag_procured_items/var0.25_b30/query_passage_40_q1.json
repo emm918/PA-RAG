@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_40:q1",
+  "question": "How do phosphatidate phosphohydrolase fractions FA and FB differ in substrate specificity, Km for phosphatidic acid, response to diacylglycerol, and substrate-activity behavior?",
+  "gold_answer": "B",
+  "options": {
+    "A": "FA and FB have identical substrate specificity and Km values, but only FA is stimulated by diacylglycerol.",
+    "B": "FA and FB differ in substrate specificity and Km for phosphatidic acid; FB is activated by diacylglycerol and shows cooperative substrate behavior, whereas FA does not.",
+    "C": "Only FA hydrolyzes phosphatidic acid, while FB acts exclusively on neutral lipids.",
+    "D": "FB has lower activity than FA under all conditions and is inhibited by diacylglycerol."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k2",
+      "text": "One, denoted FA, was non-specific, had a relatively high Km for phosphatidic acid and was insensitive to inhibition by diacylglycerol. The second fraction, FB, was specific for phosphatidates, had a low Km, and was inhibited, non-competitively, by diacylglycerol.",
+      "bid": 5.1429,
+      "v": 0.823879,
+      "ratio": 6.242314
+    },
+    {
+      "k_id": "passage_40:k1",
+      "text": "Microsomal phosphatidate phosphohydrolase (phosphatidate phosphatase EC 3.1.3.4) was solubilized and fractionated to yield at least two distinct enzymatically active fractions.",
+      "bid": 4.9407,
+      "v": 0.630763,
+      "ratio": 7.83286
+    }
+  ],
+  "payments": {
+    "passage_40:k2": 16.9914,
+    "passage_40:k1": 13.0086
+  },
+  "total_payment": 30.0
+}

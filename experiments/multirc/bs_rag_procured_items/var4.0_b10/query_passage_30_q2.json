@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_30:q2",
+  "question": "What is explicitly stated about García Márquez's age and his hospital admission in Mexico earlier that week?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He was 87 and had been admitted to a hospital in Mexico earlier that week.",
+    "B": "He was 67 and remained in Colombia.",
+    "C": "His age was not given and he was admitted months earlier.",
+    "D": "He was 97 and immediately discharged before any treatment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_30:k1",
+      "text": "( CNN ) -- Gabriel García Márquez , widely regarded as one of the most important contemporary Latin American authors , was admitted to a hospital in Mexico earlier this week , according to the Ministry of Health . The Nobel Prize recipient , known as \" Gabo , \" had infections in his lungs and his urinary tract .\nHe was suffering from dehydration , the ministry said .",
+      "bid": 3.1,
+      "score": 0.713947,
+      "bid_per_score": 4.341998,
+      "v": 0.713947,
+      "ratio": 4.341998
+    },
+    {
+      "k_id": "passage_30:k2",
+      "text": "García Márquez , 87 , is responding well to antibiotics , but his release date is still to be determined .",
+      "bid": 4.3219,
+      "score": 0.670539,
+      "bid_per_score": 6.445467,
+      "v": 0.670539,
+      "ratio": 6.445467
+    },
+    {
+      "k_id": "passage_30:k4",
+      "text": "García Márquez has spent many years in Mexico and has a huge following there.",
+      "bid": 1.5454,
+      "score": 0.663316,
+      "bid_per_score": 2.329749,
+      "v": 0.663316,
+      "ratio": 2.329749
+    }
+  ],
+  "payments": {
+    "passage_30:k1": 3.1,
+    "passage_30:k2": 4.3219,
+    "passage_30:k4": 1.5454
+  },
+  "total_payment": 8.9672
+}

@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_8:q2",
+  "question": "After Lucy finishes drawing a family picture at the kitchen table, what does her mother do with the picture immediately afterward?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She hangs it on the refrigerator.",
+    "B": "She throws it away.",
+    "C": "She mails it to a friend.",
+    "D": "She puts it in a drawer."
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 2.4486,
+      "score": 0.426636,
+      "bid_per_score": 5.739381,
+      "v": 0.426636,
+      "ratio": 5.739381
+    },
+    {
+      "k_id": "passage_8:k4",
+      "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !",
+      "bid": 4.1872,
+      "score": 0.678529,
+      "bid_per_score": 6.170952,
+      "v": 0.678529,
+      "ratio": 6.170952
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.42308,
+      "bid_per_score": 7.756024,
+      "v": 0.42308,
+      "ratio": 7.756024
+    },
+    {
+      "k_id": "passage_43:k1",
+      "text": "You have seen your own reflection in a mirror . The person looking back at you looks just like you . Where does that reflected person appear to be standing ? Yes , they appear to be on the other side of the mirror . That is really strange to think about , but very cool .",
+      "bid": 3.3572,
+      "score": 0.419465,
+      "bid_per_score": 8.003592,
+      "v": 0.419465,
+      "ratio": 8.003592
+    },
+    {
+      "k_id": "passage_10:k2",
+      "text": "A thick red curtain hung over the door , and a cheery log fire burnt in the stove . A man and woman sat over it ; the man , a tall , repulsive - looking creature , with unkempt hair and matted beard , his age apparently about fifty . The woman looked seventy or more . She too had once been tall , but now old age gave her a withered , witch - like appearance , in spite of her great height . She was dressed in limp , faded garments , with a tattered shawl crossed over her chest , and had a scared , miserable look in her bleared old eyes . She spread a coarse cloth on the wooden table , and when all was ready , lifted a large black saucepan from the stove and turned out a smoking , savoury - looking stew .",
+      "bid": 3.3197,
+      "score": 0.411296,
+      "bid_per_score": 8.071288,
+      "v": 0.411296,
+      "ratio": 8.071288
+    },
+    {
+      "k_id": "passage_8:k2",
+      "text": "One Saturday afternoon , she sits at the kitchen table . She draws a picture of her family .",
+      "bid": 5.8616,
+      "score": 0.692033,
+      "bid_per_score": 8.470179,
+      "v": 0.692033,
+      "ratio": 8.470179
+    }
+  ],
+  "payments": {
+    "passage_20:k3": 4.0097,
+    "passage_8:k4": 6.3772,
+    "passage_5:k1": 3.9763,
+    "passage_43:k1": 3.9423,
+    "passage_10:k2": 3.8656,
+    "passage_8:k2": 6.5041
+  },
+  "total_payment": 28.6752
+}

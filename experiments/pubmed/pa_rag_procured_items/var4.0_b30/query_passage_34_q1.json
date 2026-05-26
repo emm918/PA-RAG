@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_34:q1",
+  "question": "What is the relative abundance of the tetrodotoxin receptor in axonal membranes, and how much membrane structure does the receptor contribute?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It is a major membrane constituent contributing more than 10% of total membrane protein.",
+    "B": "It is a rare component present at about one site per 10^5 daltons of membrane protein, contributing only a very small fraction of membrane structure.",
+    "C": "It is absent from purified axonal membranes and detected only after toxin binding.",
+    "D": "It is present only in glial membranes and not in axonal preparations."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k1",
+      "text": "The purification of axonal membranes of crustaceans was followed by measuring enrichment in [3H]tetrodotoxin binding capacity and in Na+, K+-ATPase activity. A characteristic of these membranes is their high content of lipids and their low content of protein as compared to other types of plasmatic membranes. The axonal membrane contains myosin-like, actin-like, tropomyosin-like, and tubulin-like proteins. It also contains Na+, K+-ATPase and acetylcholinesterase. The molecular weights of these two enzymes after solubilization are 280,000 and 270,000, respectively. The molecular weights of the catalytic subunits are 96,000 for ATPase and 71,000 for acetylcholinesterase.",
+      "bid": 4.8924,
+      "v": 0.645368,
+      "ratio": 7.580848
+    },
+    {
+      "k_id": "passage_34:k3",
+      "text": "Veratridine, which acts selectively on the resting sodium permeability, binds to the phospholipid part of the axonal membrane. [3H]Veratridine binding to membranes parallels the electrophysiological effect. Veratridine and tetrodotoxin have different receptor sites. Although tetrodotoxin can repolarize the excitable membrane of a giant axon depolarized by veratridine, veratridine does not affect the binding of [3H]tetrodotoxin to purified axonal membranes. Similarly, tetrodotoxin does not affect the binding of [3H]veratridine to axonal membranes. Scorpion neurotoxin I, a presynaptic toxin which affects both the Na+ and the K+ channels, does not interfere with the binding of [3H]tetrodotoxin or [3H]veratridine to axonal membranes. Tetrodotoxin, veratridine, and scorpion neurotoxin I, which have in common the perturbation of the normal functioning of the sodium channel, act upon three different types of receptor sites.",
+      "bid": 5.2605,
+      "v": 0.667243,
+      "ratio": 7.884011
+    },
+    {
+      "k_id": "passage_34:k2",
+      "text": "We confirmed the presence of a nicotine binding component in the axonal membrane of the lobster but we have been unable to find [3H]nicotine binding to crab axonal membranes. The binding to axonal membranes og of the sodium channel, has been studied in detail. The dissociation constant for the binding of [3H]tetrodotoxin to the axonal membrane receptor is 2.9 nM at pH 7.4. The concentration of the tetrodotoxin receptor in crustacean membranes is about 10 pmol/mg of membrane protein, 7 times less than the acetylcholinesterase, 30 times less than the Na+, K+-ATPase, and 30 times less than the nicotine binding component in the lobster membrane. A reasonable estimate indicates that approximately only one peptide chain in 1000 constitutes the tetrodotoxin binding part of the sodium channel in the axonal membrane.",
+      "bid": 8.5359,
+      "v": 0.704641,
+      "ratio": 12.113769
+    }
+  ],
+  "payments": {
+    "passage_34:k1": 9.5977,
+    "passage_34:k3": 9.923,
+    "passage_34:k2": 10.4792
+  },
+  "total_payment": 30.0
+}

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_44:q2",
+  "question": "Why do leaves on trees have potential energy?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Because they are moving rapidly through the air.",
+    "B": "Because of their position; they could fall due to the pull of gravity.",
+    "C": "Because wind gives them chemical energy.",
+    "D": "Because police measured their speed."
+  },
+  "winners": [
+    {
+      "k_id": "passage_44:k3",
+      "text": "When the leaves are attached they are not in motion , so how can they have energy ?\nInstead of kinetic energy , they have stored energy .\nThis stored energy is called potential energy .",
+      "bid": 5.1925,
+      "score": 0.749626,
+      "bid_per_score": 6.92675,
+      "v": 0.749626,
+      "ratio": 6.92675
+    },
+    {
+      "k_id": "passage_44:k1",
+      "text": "In many parts of the world , trees lose their leaves in autumn .\nThe leaves turn color .\nThen fall from the trees to the ground .",
+      "bid": 4.5485,
+      "score": 0.454099,
+      "bid_per_score": 10.016627,
+      "v": 0.454099,
+      "ratio": 10.016627
+    }
+  ],
+  "payments": {
+    "passage_44:k3": 5.1925,
+    "passage_44:k1": 4.5485
+  },
+  "total_payment": 9.741
+}

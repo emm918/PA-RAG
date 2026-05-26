@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_13:q2",
+  "question": "How are both the cave entrance and the interior path described when Bukawai takes Tibo inside and the hyenas rush into the darkness?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The cave is brightly lit and easy to cross.",
+    "B": "The entrance is low and narrow, and the cave inside is dark.",
+    "C": "The entrance is blocked by water, and the cave is silent.",
+    "D": "The entrance is hidden by trees, and the cave is full of treasure."
+  },
+  "winners": [
+    {
+      "k_id": "passage_13:k2",
+      "text": "Bukawai removed the primitive door and pushed Tibo within . The hyenas , snarling , rushed past him and were lost to view in the blackness of the interior . Bukawai replaced the saplings and seizing Tibo roughly by the arm , dragged him along a narrow , rocky passage .",
+      "bid": 5.1118,
+      "score": 0.829394,
+      "bid_per_score": 6.163289,
+      "v": 0.829394,
+      "ratio": 6.163289
+    },
+    {
+      "k_id": "passage_13:k1",
+      "text": "After what seemed an eternity to Tibo , they arrived at the mouth of a cave between two rocky hills . The opening was low and narrow . A few saplings bound together with strips of rawhide closed it against stray beasts .",
+      "bid": 5.4357,
+      "score": 0.722668,
+      "bid_per_score": 7.521727,
+      "v": 0.722668,
+      "ratio": 7.521727
+    },
+    {
+      "k_id": "passage_13:k3",
+      "text": "The floor was comparatively smooth , for the dirt which lay thick upon it had been trodden and tramped by many feet until few inequalities remained . The passage was tortuous , and as it was very dark and the walls rough and rocky , Tibo was scratched and bruised from the many bumps he received . Bukawai walked as rapidly through the winding gallery as one would traverse a familiar lane by daylight . He knew every twist and turn as a mother knows the face of her child , and he seemed to be in a hurry .",
+      "bid": 5.3395,
+      "score": 0.661994,
+      "bid_per_score": 8.065718,
+      "v": 0.661994,
+      "ratio": 8.065718
+    },
+    {
+      "k_id": "passage_13:k4",
+      "text": "He jerked poor little Tibo possibly a trifle more ruthlessly than necessary even at the pace Bukawai set ; but the old witch - doctor , an outcast from the society of man , diseased , shunned , hated , feared , was far from possessing an angelic temper . Nature had given him few of the kindlier characteristics of man , and these few Fate had eradicated entirely . Shrewd , cunning , cruel , vindictive , was Bukawai , the witch - doctor.",
+      "bid": 5.0338,
+      "score": 0.586398,
+      "bid_per_score": 8.584249,
+      "v": 0.586398,
+      "ratio": 8.584249
+    }
+  ],
+  "payments": {
+    "passage_13:k2": 8.8849,
+    "passage_13:k1": 7.7416,
+    "passage_13:k3": 7.0916,
+    "passage_13:k4": 6.2818
+  },
+  "total_payment": 30.0
+}

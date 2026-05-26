@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_39:q2",
+  "question": "Which situation is described as requiring a force to start motion and depending on force strength and mass for the amount of motion change?",
+  "gold_answer": "C",
+  "options": {
+    "A": "A moving ball cannot change direction.",
+    "B": "A ball at rest will start moving without any force if it is light enough.",
+    "C": "Pushing a ball at rest to start moving requires a force, and the amount of motion change depends on the force's strength and the ball's mass.",
+    "D": "The force needed to change motion is always the same regardless of mass."
+  },
+  "winners": [
+    {
+      "k_id": "passage_39:k5",
+      "text": "How much an objects motion changes when a force is applied depends on two things . It depends on the strength of the force . It also depends on the objects mass . Think about some simple tasks you may regularly do . You may pick up a baseball . This requires only a very small force .",
+      "bid": 4.9207,
+      "score": 0.786058,
+      "bid_per_score": 6.25995,
+      "v": 0.786058,
+      "ratio": 6.25995
+    },
+    {
+      "k_id": "passage_39:k4",
+      "text": "The moving object may change its speed , its direction , or both . We know that changes in motion require a force . We know that the size of the force determines the change in motion .",
+      "bid": 5.0785,
+      "score": 0.754204,
+      "bid_per_score": 6.73362,
+      "v": 0.754204,
+      "ratio": 6.73362
+    },
+    {
+      "k_id": "passage_39:k1",
+      "text": "What causes a change in motion ? The application of a force . Any time an object changes motion , a force has been applied .",
+      "bid": 4.694,
+      "score": 0.677464,
+      "bid_per_score": 6.928708,
+      "v": 0.677464,
+      "ratio": 6.928708
+    },
+    {
+      "k_id": "passage_39:k2",
+      "text": "In what ways can this happen ? Force can cause an object at rest to start moving . Forces can cause objects to speed up or slow down .",
+      "bid": 4.9296,
+      "score": 0.69221,
+      "bid_per_score": 7.121545,
+      "v": 0.69221,
+      "ratio": 7.121545
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 4.6726,
+      "score": 0.601566,
+      "bid_per_score": 7.767401,
+      "v": 0.601566,
+      "ratio": 7.767401
+    }
+  ],
+  "payments": {
+    "passage_39:k5": 6.218,
+    "passage_39:k4": 5.9661,
+    "passage_39:k1": 5.359,
+    "passage_39:k2": 5.4757,
+    "passage_45:k2": 4.7586
+  },
+  "total_payment": 27.7775
+}

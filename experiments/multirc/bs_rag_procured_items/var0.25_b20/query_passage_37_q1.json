@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_37:q1",
+  "question": "What specific role does gravity play with respect to the Moon, according to the explanatory passage?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It pushes the Moon away from space.",
+    "B": "It keeps the Moon from flying off into space.",
+    "C": "It makes the Moon invisible.",
+    "D": "It affects the Moon only when touching it."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.1429,
+      "score": 0.622401,
+      "bid_per_score": 8.263017,
+      "v": 0.622401,
+      "ratio": 8.263017
+    },
+    {
+      "k_id": "passage_37:k4",
+      "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are .",
+      "bid": 4.5052,
+      "score": 0.616601,
+      "bid_per_score": 7.306563,
+      "v": 0.616601,
+      "ratio": 7.306563
+    },
+    {
+      "k_id": "passage_47:k3",
+      "text": "Universal gravitation also means that while Earth exerts a pull on you , you exert a pull on Earth . In fact , there is gravity between you and every mass around you .",
+      "bid": 5.653,
+      "score": 0.592575,
+      "bid_per_score": 9.539723,
+      "v": 0.592575,
+      "ratio": 9.539723
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 4.6726,
+      "score": 0.411029,
+      "bid_per_score": 11.368059,
+      "v": 0.411029,
+      "ratio": 11.368059
+    }
+  ],
+  "payments": {
+    "passage_47:k2": 5.1429,
+    "passage_37:k4": 4.5052,
+    "passage_47:k3": 5.653,
+    "passage_45:k2": 4.6726
+  },
+  "total_payment": 19.9738
+}

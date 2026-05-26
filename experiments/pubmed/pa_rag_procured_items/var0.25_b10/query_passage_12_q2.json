@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_12:q2",
+  "question": "Which effect of pelleting on digestibility is reported for barley-based diets?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Pelleting increases fibre digestibility while decreasing barley digestibility.",
+    "B": "Pelleting has no effect on either fibre or barley digestibility.",
+    "C": "Pelleting decreases both fibre and barley digestibility significantly.",
+    "D": "Pelleting reduces acid-detergent fibre digestibility but shows a slight increase in barley digestibility."
+  },
+  "winners": [
+    {
+      "k_id": "passage_12:k4",
+      "text": "The digestibility of acid-detergent fibre was reduced more by pelleted barley than by whole barley but there was a tendency for a small increase in digestibility of the barley due to processing.",
+      "bid": 5.1446,
+      "v": 0.847746,
+      "ratio": 6.068519
+    }
+  ],
+  "payments": {
+    "passage_12:k4": 10.0
+  },
+  "total_payment": 10.0
+}

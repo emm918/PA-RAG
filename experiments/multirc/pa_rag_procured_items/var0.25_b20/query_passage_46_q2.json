@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_46:q2",
+  "question": "What can happen when water is polluted and renewable resources are overused?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Polluting water can make it unusable, and overused renewable resources may not be able to recover.",
+    "B": "Polluting water has no effect on its use, and overused renewables always recover immediately.",
+    "C": "Only timber is affected by pollution.",
+    "D": "Fish populations are unaffected by pollution and overfishing."
+  },
+  "winners": [
+    {
+      "k_id": "passage_46:k4",
+      "text": "Water is one example .\nIf we pollute a water source it may not be usable for drinking , bathing , or any other type of use .\nWe can also overuse resources that should be renewable .\nIn this case , the resources may not be able to recover .\nFor example , fish are renewable resources .\nThat s because they can reproduce and make more fish .\nBut water pollution and overfishing can cause them to die out if their population becomes too low .\nFigure 2.16 shows another example .",
+      "bid": 5.08,
+      "score": 0.810809,
+      "bid_per_score": 6.265341,
+      "v": 0.810809,
+      "ratio": 6.265341
+    },
+    {
+      "k_id": "passage_46:k3",
+      "text": "Just because a resource is renewable , it nt mean we should use it carelessly .\nIf we are n't careful , we can pollute resources .\nThen they may no longer be fit for use .",
+      "bid": 5.7895,
+      "score": 0.752756,
+      "bid_per_score": 7.69113,
+      "v": 0.752756,
+      "ratio": 7.69113
+    },
+    {
+      "k_id": "passage_46:k1",
+      "text": "Renewable resources can be renewed as they are used .\nAn example is timber , which comes from trees .\nNew trees can be planted to replace those that are cut down .",
+      "bid": 4.361,
+      "score": 0.536968,
+      "bid_per_score": 8.121583,
+      "v": 0.536968,
+      "ratio": 8.121583
+    }
+  ],
+  "payments": {
+    "passage_46:k4": 7.72,
+    "passage_46:k3": 7.1673,
+    "passage_46:k1": 5.1127
+  },
+  "total_payment": 20.0
+}

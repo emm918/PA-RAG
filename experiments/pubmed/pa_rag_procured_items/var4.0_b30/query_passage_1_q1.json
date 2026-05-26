@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_1:q1",
+  "question": "Under what conditions does bisabolol inhibit pepsin activity, and what is the quantitative effect of this inhibition?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Bisabolol reduces pepsin activity by 50% at a 1/0.5 ratio only if it contacts the substrate after pH alteration.",
+    "B": "Bisabolol reduces pepsin activity by 50% at a 1/0.5 ratio through direct contact without pH alteration.",
+    "C": "Bisabolol completely inhibits pepsin activity regardless of conditions.",
+    "D": "Bisabolol has no effect on pepsin activity."
+  },
+  "winners": [
+    {
+      "k_id": "passage_1:k2",
+      "text": "The proteolytic activity of pepsin is reduced by 50 percent through addition of bisabolol in the ratio of 1/0.5.",
+      "bid": 2.92,
+      "v": 0.859249,
+      "ratio": 3.398353
+    },
+    {
+      "k_id": "passage_20:k1",
+      "text": "Above pH 8.5, pepsinogen is converted into a form which cannot be activated to pepsin on exposure to low pH.",
+      "bid": 5.025,
+      "v": 0.607438,
+      "ratio": 8.27243
+    },
+    {
+      "k_id": "passage_1:k1",
+      "text": "(--)-alpha-Bisabolol has a primary antipeptic action depending on dosage, which is not caused by an alteration of the pH-value.",
+      "bid": 5.6094,
+      "v": 0.635432,
+      "ratio": 8.827755
+    },
+    {
+      "k_id": "passage_1:k3",
+      "text": "The antipeptic action of bisabolol only occurs in case of direct contact. In case of a previous contact with the substrate, the inhibiting effect is lost.",
+      "bid": 6.5009,
+      "v": 0.723463,
+      "ratio": 8.985817
+    }
+  ],
+  "payments": {
+    "passage_1:k2": 9.1229,
+    "passage_20:k1": 6.4493,
+    "passage_1:k1": 6.7466,
+    "passage_1:k3": 7.6812
+  },
+  "total_payment": 30.0
+}

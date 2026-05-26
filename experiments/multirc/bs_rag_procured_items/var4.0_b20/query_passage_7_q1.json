@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_7:q1",
+  "question": "After traveling to Aunt Julie's pond and seeing Jack Rabbit on the way, what activity do Joey and Jimmy spend several hours doing there?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They swam for several hours.",
+    "B": "They fished until evening.",
+    "C": "They built a boat.",
+    "D": "They stayed on shore and ate lunch."
+  },
+  "winners": [
+    {
+      "k_id": "passage_7:k3",
+      "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them .",
+      "bid": 6.0646,
+      "score": 0.794532,
+      "bid_per_score": 7.632946,
+      "v": 0.794532,
+      "ratio": 7.632946
+    },
+    {
+      "k_id": "passage_7:k2",
+      "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast .",
+      "bid": 4.2957,
+      "score": 0.76864,
+      "bid_per_score": 5.588742,
+      "v": 0.76864,
+      "ratio": 5.588742
+    },
+    {
+      "k_id": "passage_7:k1",
+      "text": "Once upon a time , there was a squirrel named Joey .\nJoey loved to go outside and play with his cousin Jimmy .\nJoey and Jimmy played silly games together , and were always laughing .",
+      "bid": 4.1433,
+      "score": 0.674361,
+      "bid_per_score": 6.144103,
+      "v": 0.674361,
+      "ratio": 6.144103
+    },
+    {
+      "k_id": "passage_8:k4",
+      "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !",
+      "bid": 4.1872,
+      "score": 0.485772,
+      "bid_per_score": 8.619615,
+      "v": 0.485772,
+      "ratio": 8.619615
+    }
+  ],
+  "payments": {
+    "passage_7:k3": 6.0646,
+    "passage_7:k2": 4.2957,
+    "passage_7:k1": 4.1433,
+    "passage_8:k4": 4.1872
+  },
+  "total_payment": 18.6909
+}

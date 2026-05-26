@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_34:q2",
+  "question": "What do binding studies show about the receptor sites and membrane actions of tetrodotoxin, veratridine, and scorpion neurotoxin I?",
+  "gold_answer": "B",
+  "options": {
+    "A": "All three agents bind to the same receptor site and block sodium permeability identically.",
+    "B": "Tetrodotoxin, veratridine, and scorpion neurotoxin I act at distinct but interacting membrane sites involved in sodium conductance.",
+    "C": "Only tetrodotoxin binds specifically, while veratridine and scorpion toxin act nonspecifically on membrane lipids.",
+    "D": "Veratridine and scorpion toxin bind the tetrodotoxin receptor directly and competitively displace tetrodotoxin."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k3",
+      "text": "Veratridine, which acts selectively on the resting sodium permeability, binds to the phospholipid part of the axonal membrane. [3H]Veratridine binding to membranes parallels the electrophysiological effect. Veratridine and tetrodotoxin have different receptor sites. Although tetrodotoxin can repolarize the excitable membrane of a giant axon depolarized by veratridine, veratridine does not affect the binding of [3H]tetrodotoxin to purified axonal membranes. Similarly, tetrodotoxin does not affect the binding of [3H]veratridine to axonal membranes. Scorpion neurotoxin I, a presynaptic toxin which affects both the Na+ and the K+ channels, does not interfere with the binding of [3H]tetrodotoxin or [3H]veratridine to axonal membranes. Tetrodotoxin, veratridine, and scorpion neurotoxin I, which have in common the perturbation of the normal functioning of the sodium channel, act upon three different types of receptor sites.",
+      "bid": 5.0651,
+      "v": 0.859499,
+      "ratio": 5.893127
+    }
+  ],
+  "payments": {
+    "passage_34:k3": 7.4102
+  },
+  "total_payment": 7.4102
+}

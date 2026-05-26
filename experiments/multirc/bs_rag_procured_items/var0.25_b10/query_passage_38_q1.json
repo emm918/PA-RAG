@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_38:q1",
+  "question": "Based on the evidence provided, what kind of information do fossils reveal about ancient climates and environmental conditions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They can indicate whether past climates were warm or cold.",
+    "B": "They only show the exact colors of extinct organisms.",
+    "C": "They provide no information about environments.",
+    "D": "They prove that all ancient climates were the same."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k4",
+      "text": "Fossils can tell us about where the organism lived . Was it land or marine ? Fossils can even tell us if the water was shallow or deep . Fossils can even provide clues to ancient climates .",
+      "bid": 4.9731,
+      "score": 0.811035,
+      "bid_per_score": 6.131808,
+      "v": 0.811035,
+      "ratio": 6.131808
+    },
+    {
+      "k_id": "passage_38:k4",
+      "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past .",
+      "bid": 4.7923,
+      "score": 0.802585,
+      "bid_per_score": 5.971107,
+      "v": 0.802585,
+      "ratio": 5.971107
+    }
+  ],
+  "payments": {
+    "passage_40:k4": 4.9731,
+    "passage_38:k4": 4.7923
+  },
+  "total_payment": 9.7654
+}

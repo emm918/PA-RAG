@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_38:q1",
+  "question": "Based on the evidence provided, what kind of information do fossils reveal about ancient climates and environmental conditions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They can indicate whether past climates were warm or cold.",
+    "B": "They only show the exact colors of extinct organisms.",
+    "C": "They provide no information about environments.",
+    "D": "They prove that all ancient climates were the same."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k2",
+      "text": "Still , scientists learn a lot from fossils . Fossils are our best clues about the history of life on Earth .",
+      "bid": 1.6506,
+      "score": 0.679679,
+      "bid_per_score": 2.428548,
+      "v": 0.679679,
+      "ratio": 2.428548
+    },
+    {
+      "k_id": "passage_38:k3",
+      "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time .",
+      "bid": 3.3741,
+      "score": 0.753316,
+      "bid_per_score": 4.47902,
+      "v": 0.753316,
+      "ratio": 4.47902
+    }
+  ],
+  "payments": {
+    "passage_40:k2": 3.5308,
+    "passage_38:k3": 3.9133
+  },
+  "total_payment": 7.4442
+}

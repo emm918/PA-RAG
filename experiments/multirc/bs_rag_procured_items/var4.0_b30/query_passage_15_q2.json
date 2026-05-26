@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_15:q2",
+  "question": "After going to Boston, what publication step did Poe take there, and what claim does the passage say appeared in the preface regarding when the poems had been written?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He published a volume of poetry, and the preface said the poems were written before he was fourteen.",
+    "B": "He published a novel, and the preface said it was written in New York.",
+    "C": "He stopped writing, and the preface denied his authorship.",
+    "D": "He published a newspaper, and the preface praised his fame."
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k5",
+      "text": "He went to Boston , where he published a volume of poetry . In the preface to this volume , Poe says that the poems were written before he was fourteen . Though this may not be strictly true , there is little doubt that some of them were .",
+      "bid": 4.4497,
+      "score": 0.839928,
+      "bid_per_score": 5.297732,
+      "v": 0.839928,
+      "ratio": 5.297732
+    },
+    {
+      "k_id": "passage_15:k1",
+      "text": "At the age of eighteen there came a change in Poe 's life . Until then he had been a petted child in a wealthy family .",
+      "bid": 2.0857,
+      "score": 0.536986,
+      "bid_per_score": 3.884063,
+      "v": 0.536986,
+      "ratio": 3.884063
+    }
+  ],
+  "payments": {
+    "passage_15:k5": 4.4497,
+    "passage_15:k1": 2.0857
+  },
+  "total_payment": 6.5354
+}

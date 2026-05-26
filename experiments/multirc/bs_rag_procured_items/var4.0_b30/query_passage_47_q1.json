@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_47:q1",
+  "question": "What does universal gravitation mean in the passage?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Only planets are affected by gravity.",
+    "B": "Only objects on Earth are affected by gravity.",
+    "C": "All objects are affected by gravity in the same way.",
+    "D": "Gravity is not a universal law."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.5717,
+      "score": 0.728767,
+      "bid_per_score": 7.645313,
+      "v": 0.728767,
+      "ratio": 7.645313
+    },
+    {
+      "k_id": "passage_47:k3",
+      "text": "Universal gravitation also means that while Earth exerts a pull on you , you exert a pull on Earth . In fact , there is gravity between you and every mass around you .",
+      "bid": 7.612,
+      "score": 0.713866,
+      "bid_per_score": 10.663068,
+      "v": 0.713866,
+      "ratio": 10.663068
+    },
+    {
+      "k_id": "passage_47:k1",
+      "text": "Newton was the first one to suggest that gravity is universal . That s why his law of gravity is called the law of universal gravitation .",
+      "bid": 4.7627,
+      "score": 0.667413,
+      "bid_per_score": 7.136098,
+      "v": 0.667413,
+      "ratio": 7.136098
+    },
+    {
+      "k_id": "passage_47:k4",
+      "text": "Even tiny molecules of gas are attracted to one another by the force of gravity . Newtons law had a huge impact on how people thought about the universe . It explains the motion of objects not only on Earth but in outer space as well .",
+      "bid": 5.4388,
+      "score": 0.616433,
+      "bid_per_score": 8.822967,
+      "v": 0.616433,
+      "ratio": 8.822967
+    },
+    {
+      "k_id": "passage_37:k4",
+      "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are .",
+      "bid": 3.0209,
+      "score": 0.593177,
+      "bid_per_score": 5.092783,
+      "v": 0.593177,
+      "ratio": 5.092783
+    },
+    {
+      "k_id": "passage_45:k5",
+      "text": "In the U.S. , this is usually expressed in miles per hour .",
+      "bid": 2.5488,
+      "score": 0.41433,
+      "bid_per_score": 6.151595,
+      "v": 0.41433,
+      "ratio": 6.151595
+    }
+  ],
+  "payments": {
+    "passage_47:k2": 5.5717,
+    "passage_47:k3": 7.612,
+    "passage_47:k1": 4.7627,
+    "passage_47:k4": 5.4388,
+    "passage_37:k4": 3.0209,
+    "passage_45:k5": 2.5488
+  },
+  "total_payment": 28.9549
+}

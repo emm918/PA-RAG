@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_17:q2",
+  "question": "What is stated about Mrs. Bolton's religion and her attitude toward convent seclusion?",
+  "gold_answer": "B",
+  "options": {
+    "A": "She was devoted to papistical observances and favored sending her daughter to a convent.",
+    "B": "She followed Low Church doctrines and was not likely to recommend convent seclusion for her daughter.",
+    "C": "She had no religious beliefs and wanted her daughter to live freely in the world.",
+    "D": "She opposed all religion because of the lawyer's advice."
+  },
+  "winners": [
+    {
+      "k_id": "passage_17:k2",
+      "text": "Mrs. Bolton was certainly not addicted to papistical observances , nor was she at all likely to recommend the seclusion of her daughter in a convent . All her religious doctrines were those of the Low Church . But she had a tendency to arrive at similar results by other means . She was so afraid of the world , the flesh , and the devil , that she would fain shut up her child so as to keep her from the reach of all evil .",
+      "bid": 5.3255,
+      "score": 0.867945,
+      "bid_per_score": 6.135764,
+      "v": 0.867945,
+      "ratio": 6.135764
+    }
+  ],
+  "payments": {
+    "passage_17:k2": 8.0684
+  },
+  "total_payment": 8.0684
+}

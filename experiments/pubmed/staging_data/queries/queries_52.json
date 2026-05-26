@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_52:q1",
+    "question": "Based on the properties and regulatory mechanisms of the two rabbit erythrocyte casein kinases, which combination of conditions would most effectively inhibit their activity while maintaining specificity to their natural substrates?",
+    "options": {
+      "A": "High casein concentration with NaCl present, at pH 9.0, using GTP as the phosphoryl donor",
+      "B": "Low casein concentration with Mg(2+) absent, at pH 9.0, using ATP as the phosphoryl donor",
+      "C": "High casein concentration with 2,3-diphosphoglycerate present, at pH 9.0, using GTP as the phosphoryl donor",
+      "D": "Low casein concentration with NaF present, at pH 9.0, using ATP as the phosphoryl donor"
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_52:k3",
+      "passage_52:k4"
+    ]
+  },
+  {
+    "q_id": "passage_52:q2",
+    "question": "Considering the kinetic and substrate specificity data, which statement accurately describes the comparative behavior of kinase I and kinase II under conditions that affect their phosphorylation efficiency?",
+    "options": {
+      "A": "Kinase I has a higher molecular weight than kinase II and is more inhibited by ATP when using GTP as a donor",
+      "B": "Both kinases show similar inhibition by high casein concentrations, but kinase II is more sensitive to relief by NaCl due to its larger size",
+      "C": "Kinase II has a lower purification fold than kinase I and is less effective at phosphorylating casein compared to phosvitin",
+      "D": "Both kinases have identical Km values for ATP and GTP, but differ in their response to inhibitors like UTP and CTP"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_52:k1",
+      "passage_52:k3"
+    ]
+  }
+]

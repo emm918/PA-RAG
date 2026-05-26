@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_19:q2",
+  "question": "What do hydroxylamine regeneration results and catalytic-function loss show about the role of arginine in lysozyme after modification with 2,4-pentanedione?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Lysine modification is irreversible and critical for activity, while arginine modification has no effect on catalysis.",
+    "B": "Hydroxylamine reverses arginine modification but not lysine modification, showing lysine is essential for catalytic activity.",
+    "C": "Hydroxylamine regenerates modified lysine but not modified arginine, and the loss of activity indicates that at least one arginine residue is essential for lysozyme catalysis.",
+    "D": "Both lysine and arginine modifications are reversed by hydroxylamine, so catalytic loss must result from global unfolding."
+  },
+  "winners": [
+    {
+      "k_id": "passage_19:k5",
+      "text": "Modification of lysozyme with 2,4-pentanedione at pH 9 results in modification of 4 lysine residues and 4.5 arginine residues in 100 hr. Treatment of this modified protein with hydroxylamine regenerated the modified lysine residues but caused no change in the modified arginine residues. One arginine residue seems to be essential for the catalytic activity of the enzyme.",
+      "bid": 4.7653,
+      "v": 0.868792,
+      "ratio": 5.484971
+    }
+  ],
+  "payments": {
+    "passage_19:k5": 5.8697
+  },
+  "total_payment": 5.8697
+}

@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_15:q2",
+  "question": "How do ADP and GTP affect the formation of (E-NAD(P)H-gl) and (E-NAD(P)H-kg)?",
+  "gold_answer": "A",
+  "options": {
+    "A": "ADP enhances (E-NAD(P)H-gl) and inhibits (E-NAD(P)H-kg), while GTP inhibits (E-NAD(P)H-gl) and can enhance (E-NAD(P)H-kg) under certain conditions.",
+    "B": "ADP inhibits both complexes, while GTP enhances both.",
+    "C": "ADP and GTP have no effect on either complex.",
+    "D": "ADP enhances both complexes, while GTP inhibits both."
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k4",
+      "text": "The rate of formation of (E-NAD(P)H-kg) was inhibited by ADP, while it increased at high glutamate concentration when small amounts of GTP were added. The results show that the higher activity found with NAD+ compared to NADP+ under steady-state assay conditions do not necessarily involve binding of NAD+ to the ADP activating site of the enzyme.",
+      "bid": 6.1724,
+      "v": 0.781776,
+      "ratio": 7.895413
+    },
+    {
+      "k_id": "passage_15:k1",
+      "text": "The reaction of glutamate dehydrogenase and glutamate (gl) with NAD+ and NADP+ has been studied with stopped-flow techniques. The enzyme was in all experiments present in excess of the coenzyme. The results indicate that the ternary complex (E-NAD(P)H-kg) is present as an intermediate in the formation of the stable complex (E-NAD(P)H-gl). The identification of the complexes is based on their absorption spectra.",
+      "bid": 1.6343,
+      "v": 0.690156,
+      "ratio": 2.367958
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.442459,
+      "ratio": 1.663219
+    }
+  ],
+  "payments": {
+    "passage_15:k4": 6.1724,
+    "passage_15:k1": 1.6343,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 8.5426
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_86:q1",
+    "question": "Based on the effects of soil volatiles and nutrient substrates on fungal conidial germination, which combination of soil pH and nutrient condition would most likely result in the highest germination rate for Aspergillus flavus, and why?",
+    "options": {
+      "A": "Soil pH 5.1 with high glucose and amino acids, because volatiles from low pH soils stimulate germination and nutrients nullify any residual inhibition.",
+      "B": "Soil pH 7.0 with no added nutrients, because volatiles from high pH soils inhibit germination, and without nutrients, this inhibition is maximized.",
+      "C": "Soil pH 8.6 with high glucose and amino acids, because volatiles from high pH soils inhibit germination, but nutrients can reverse this effect.",
+      "D": "Soil pH 6.1 with no added nutrients, because volatiles from this pH stimulate germination without needing nutrient supplementation."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_86:k3"
+    ]
+  },
+  {
+    "q_id": "passage_86:q2",
+    "question": "Considering the interactions between soil volatiles, CO2 removal, and nutrient effects, which statement best explains the differential responses of Fusarium solani and Verticillium albo-atrum to soil volatiles?",
+    "options": {
+      "A": "Fusarium solani germination is inhibited by volatiles from multiple soil pH levels, reversible by glucose and NH4Cl, while Verticillium albo-atrum is stimulated by all soil volatiles and unaffected by CO2 removal, indicating distinct volatile sensitivities.",
+      "B": "Both fungi show similar inhibition patterns from soil volatiles, but only Fusarium solani's inhibition is reversed by nutrients, making it more resilient.",
+      "C": "Verticillium albo-atrum germination is inhibited by high pH soils like Aspergillus flavus, but nutrients have no effect, unlike in Fusarium solani.",
+      "D": "Fusarium solani and Verticillium albo-atrum both require CO2 removal to show germination effects, but only Fusarium solani responds to KOH-soluble compounds."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_86:k2",
+      "passage_86:k4",
+      "passage_86:k5"
+    ]
+  }
+]

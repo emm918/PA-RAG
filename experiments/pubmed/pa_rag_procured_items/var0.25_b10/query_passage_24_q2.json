@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_24:q2",
+  "question": "How do pH changes affect anion inhibition and 35Cl NMR line broadening in renal dipeptidase, and what do these effects suggest about anion-binding and titratable sites?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Lowering pH increases anion inhibition and line broadening, suggesting more exposed chloride-binding sites.",
+    "B": "Lowering pH reduces both anion inhibition and 35Cl NMR line broadening, suggesting that anion binding depends on titration of a group with pKa 6.2 that also affects catalytic activity.",
+    "C": "pH has no effect on anion inhibition, and 35Cl NMR changes reflect only substrate turnover.",
+    "D": "Higher pH abolishes catalytic activity and eliminates evidence for any titratable site."
+  },
+  "winners": [
+    {
+      "k_id": "passage_24:k3",
+      "text": "The 35Cl line broadening produced by renal dipeptidase in 0.5 M NaCl solutions was 100 times more effective than that produced by equivalent concentrations of aquozinc(II). The line broadening was dependent upon the concentration of the metalloenzyme and independent of the frequency of the exciting radiation. When zinc ion was removed from the metalloenzyme by dialysis or when chloride was titrated from the metalloenzyme by cyanide, line broadening was decreased. Treatment of renal dipeptidase with saturating concentrations of the competitive inhibitor, guanosine triphosphate, in the presence of 0.5 M NaCl also produced a significant decrease in the 35Cl line width.",
+      "bid": 4.1363,
+      "v": 0.675403,
+      "ratio": 6.124255
+    }
+  ],
+  "payments": {
+    "passage_24:k3": 4.8497
+  },
+  "total_payment": 4.8497
+}

@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_38:q2",
+  "question": "What can fossils tell us about whether ancient organisms lived on land or in marine environments?",
+  "gold_answer": "C",
+  "options": {
+    "A": "They cannot tell us anything about where organisms lived.",
+    "B": "They only show that life existed in the past.",
+    "C": "They can indicate whether organisms lived on land or in the sea and whether the water was shallow or deep.",
+    "D": "They only describe the size of ancient organisms."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 0.7359,
+      "score": 0.453885,
+      "bid_per_score": 1.62135,
+      "v": 0.453885,
+      "ratio": 1.62135
+    },
+    {
+      "k_id": "passage_40:k2",
+      "text": "Still , scientists learn a lot from fossils . Fossils are our best clues about the history of life on Earth .",
+      "bid": 1.6506,
+      "score": 0.596888,
+      "bid_per_score": 2.765399,
+      "v": 0.596888,
+      "ratio": 2.765399
+    },
+    {
+      "k_id": "passage_40:k1",
+      "text": "There have been many organisms that have lived in Earths past . Only a tiny number of them became fossils .",
+      "bid": 2.9287,
+      "score": 0.583259,
+      "bid_per_score": 5.021251,
+      "v": 0.583259,
+      "ratio": 5.021251
+    }
+  ],
+  "payments": {
+    "passage_38:k1": 2.325,
+    "passage_40:k2": 3.0575,
+    "passage_40:k1": 2.9876
+  },
+  "total_payment": 8.3701
+}

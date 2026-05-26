@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_28:q2",
+  "question": "What nickname is used to identify Mata in connection with this case?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The Miami Enforcer",
+    "B": "The Milk Man",
+    "C": "The Watchful Officer",
+    "D": "The Banana Boss"
+  },
+  "winners": [
+    {
+      "k_id": "passage_28:k1",
+      "text": "Ralph Mata was an internal affairs lieutenant for the Miami - Dade Police Department , working in the division that investigates allegations of wrongdoing by cops .",
+      "bid": 5.1999,
+      "score": 0.577298,
+      "bid_per_score": 9.007284,
+      "v": 0.577298,
+      "ratio": 9.007284
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 4.3489,
+      "score": 0.418476,
+      "bid_per_score": 10.392248,
+      "v": 0.418476,
+      "ratio": 10.392248
+    }
+  ],
+  "payments": {
+    "passage_28:k1": 5.1999,
+    "passage_2:k3": 4.3489
+  },
+  "total_payment": 9.5488
+}

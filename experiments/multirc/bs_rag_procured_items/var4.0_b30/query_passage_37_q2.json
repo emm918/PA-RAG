@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_37:q2",
+  "question": "How does the passage characterize both the reach of gravity and the way its force changes as the distance between objects increases?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Gravity acts only when objects touch, and its force stays the same at all distances.",
+    "B": "Gravity can act over very large distances, but the force becomes weaker as objects get farther apart.",
+    "C": "Gravity acts only inside the atmosphere and becomes stronger with distance.",
+    "D": "Gravity cannot affect planets or moons."
+  },
+  "winners": [
+    {
+      "k_id": "passage_37:k4",
+      "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are .",
+      "bid": 3.0209,
+      "score": 0.716866,
+      "bid_per_score": 4.214072,
+      "v": 0.716866,
+      "ratio": 4.214072
+    },
+    {
+      "k_id": "passage_47:k3",
+      "text": "Universal gravitation also means that while Earth exerts a pull on you , you exert a pull on Earth . In fact , there is gravity between you and every mass around you .",
+      "bid": 7.612,
+      "score": 0.647827,
+      "bid_per_score": 11.750057,
+      "v": 0.647827,
+      "ratio": 11.750057
+    },
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.5717,
+      "score": 0.62254,
+      "bid_per_score": 8.949866,
+      "v": 0.62254,
+      "ratio": 8.949866
+    },
+    {
+      "k_id": "passage_39:k5",
+      "text": "How much an objects motion changes when a force is applied depends on two things . It depends on the strength of the force . It also depends on the objects mass . Think about some simple tasks you may regularly do . You may pick up a baseball . This requires only a very small force .",
+      "bid": 4.6827,
+      "score": 0.621017,
+      "bid_per_score": 7.540424,
+      "v": 0.621017,
+      "ratio": 7.540424
+    },
+    {
+      "k_id": "passage_37:k1",
+      "text": "Gravity is a force , but not like other forces you may know . Gravity is a bit special .",
+      "bid": 8.9935,
+      "score": 0.612223,
+      "bid_per_score": 14.689852,
+      "v": 0.612223,
+      "ratio": 14.689852
+    }
+  ],
+  "payments": {
+    "passage_37:k4": 3.0209,
+    "passage_47:k3": 7.612,
+    "passage_47:k2": 5.5717,
+    "passage_39:k5": 4.6827,
+    "passage_37:k1": 8.9935
+  },
+  "total_payment": 29.8808
+}

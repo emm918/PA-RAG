@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_49:q2",
+  "question": "What do N-ethylmaleimide incorporation patterns and temperature effects show about reaction intermediates and control of the Mg2+-ATP hydrolytic cycle in fast, slow, and cardiac myosins?",
+  "gold_answer": "B",
+  "options": {
+    "A": "N-ethylmaleimide incorporation is identical in all myosins, showing that the Mg2+-ATP cycle is controlled by the same intermediate regardless of temperature.",
+    "B": "Differences in N-ethylmaleimide incorporation and temperature dependence indicate distinct reaction intermediates and different control points in the Mg2+-ATP hydrolytic cycle among the myosins.",
+    "C": "Temperature has no effect on N-ethylmaleimide incorporation, so intermediates cannot be distinguished.",
+    "D": "Only cardiac myosin shows N-ethylmaleimide incorporation, implying that fast and slow myosins do not hydrolyze Mg2+-ATP."
+  },
+  "winners": [
+    {
+      "k_id": "passage_49:k2",
+      "text": "2. The variation in the incorporation pattern of N-ethylmaleimide over the 3 thiol group classes under steady-state conditions of Mg(2+) - ATP hydrolysis allowed different conformations of some reaction intermediates to be characterized. In all 3 types of myosin the hydrolytic cycle of Mg(2+) - ATP was found to be controlled by the same step at 25 degrees C. In all three cases, this rate-limiting step is changed in the same way by lowereing temperature.",
+      "bid": 5.485,
+      "v": 0.8561,
+      "ratio": 6.406952
+    },
+    {
+      "k_id": "passage_49:k1",
+      "text": "1. Based on incorporation of radioactively labeled N-ethylmaleimide, the readily reactive thiol groups of isolated myosin (EC 3.6.1.3) from fast, slow and cardiac muscles could be classified into 3 types. All 3 myosins contain 2 thiol-1, 2 thiol-2 and a variable number of thiol-3 groups per molecule. Both thiol-1 and thiol-2 groups which are essential for functioning of the K+-stimulated ATPase, are located in the heavy chains in all 3 myosin types.",
+      "bid": 4.5523,
+      "v": 0.646007,
+      "ratio": 7.046803
+    }
+  ],
+  "payments": {
+    "passage_49:k2": 11.3987,
+    "passage_49:k1": 8.6013
+  },
+  "total_payment": 20.0
+}

@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_47:q2",
+  "question": "How does the porcine fetal tooth-germ Ca2+-ATPase respond to Mg2+, Na+, K+, common ATPase inhibitors, and other divalent cations?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It is unaffected by Mg2+, Na+, and K+, but strongly activated by all divalent cations and inhibitors.",
+    "B": "Its activity depends on characteristic responses to Mg2+, Na+, and K+, is modified by common ATPase inhibitors, and differs with other divalent cations.",
+    "C": "Only Na+ activates the enzyme, while Mg2+ and K+ abolish activity completely; inhibitors have no effect.",
+    "D": "It responds only to Ca2+ and ATP, with no measurable effects from any other ions or inhibitors."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k1",
+      "text": "The characterization and localization of a Ca(2+)-ATPase (ATP phosphohydrolase, EC 3.6.1.3) in the tooth germ of the porcine fetus are reported. This enzyme, a microsome fraction, is preferentially activated by Ca(2+). In the presence of 0.5 mM ATP, maximal enzyme activity is obtained at 0.5--1.0 mM CaCl2. The maximal rate of ATP hydrolysis is approx. 20 mumol per h per mg of protein as the enzyme preparation is used here.",
+      "bid": 4.0317,
+      "v": 0.763496,
+      "ratio": 5.28053
+    },
+    {
+      "k_id": "passage_47:k2",
+      "text": "At optimal Ca(2+) concentration, the Mg(2+) has an inhibitory effect. The enzyme does not require Na+ or/and K+ for activation by Ca(2+). Other nucleotide triphosphates may serve as the substrate, but V for ATP is the highest. The Km for ATP is 8.85 - 10(-5) M. The optimal pH for Ca(2+) activation of the enzyme lies around 9.2.",
+      "bid": 4.3447,
+      "v": 0.664716,
+      "ratio": 6.536108
+    }
+  ],
+  "payments": {
+    "passage_47:k1": 5.2615,
+    "passage_47:k2": 4.5808
+  },
+  "total_payment": 9.8423
+}

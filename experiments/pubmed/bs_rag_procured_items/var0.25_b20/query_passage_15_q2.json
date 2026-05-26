@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_15:q2",
+  "question": "How do ADP and GTP affect the formation of (E-NAD(P)H-gl) and (E-NAD(P)H-kg)?",
+  "gold_answer": "A",
+  "options": {
+    "A": "ADP enhances (E-NAD(P)H-gl) and inhibits (E-NAD(P)H-kg), while GTP inhibits (E-NAD(P)H-gl) and can enhance (E-NAD(P)H-kg) under certain conditions.",
+    "B": "ADP inhibits both complexes, while GTP enhances both.",
+    "C": "ADP and GTP have no effect on either complex.",
+    "D": "ADP enhances both complexes, while GTP inhibits both."
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k4",
+      "text": "The rate of formation of (E-NAD(P)H-kg) was inhibited by ADP, while it increased at high glutamate concentration when small amounts of GTP were added. The results show that the higher activity found with NAD+ compared to NADP+ under steady-state assay conditions do not necessarily involve binding of NAD+ to the ADP activating site of the enzyme.",
+      "bid": 5.2931,
+      "v": 0.781776,
+      "ratio": 6.770623
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "The reaction rates with NAD+ were approximately 50% greater than those with NADP+. Furthermore, high glutamate concentration inhibited the formation of (E-NADH-kg) while no substrate inhibition was found with NADP+ as coenzyme. ADP enhanced while GTP reduced the rate of (E-NAD(P)H-gl) formation.",
+      "bid": 5.0814,
+      "v": 0.739615,
+      "ratio": 6.870298
+    },
+    {
+      "k_id": "passage_15:k1",
+      "text": "The reaction of glutamate dehydrogenase and glutamate (gl) with NAD+ and NADP+ has been studied with stopped-flow techniques. The enzyme was in all experiments present in excess of the coenzyme. The results indicate that the ternary complex (E-NAD(P)H-kg) is present as an intermediate in the formation of the stable complex (E-NAD(P)H-gl). The identification of the complexes is based on their absorption spectra.",
+      "bid": 4.1586,
+      "v": 0.690156,
+      "ratio": 6.025544
+    },
+    {
+      "k_id": "passage_15:k2",
+      "text": "The binding of the coenzyme to (E-gl) is the rate-limiting step in the formation of (E-NAD(P)H-kg) while the dissociation of alpha-ketoglutarate (kg) from this complex is the rate-limiting step in the formation of (E-NAD(P)H-gl). The Km for glutamate was 20-25 mM in the first reaction and 3 mM in the formation of the stable complex. The Km values were independent of the coenzyme.",
+      "bid": 4.8326,
+      "v": 0.624523,
+      "ratio": 7.738002
+    }
+  ],
+  "payments": {
+    "passage_15:k4": 5.2931,
+    "passage_15:k3": 5.0814,
+    "passage_15:k1": 4.1586,
+    "passage_15:k2": 4.8326
+  },
+  "total_payment": 19.3656
+}

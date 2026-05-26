@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_58:q1",
+    "question": "Based on the spectral and structural changes described for holo-superoxide dismutase from bovine erythrocytes, which combination of observations correctly characterizes the transition from neutral to low pH (around pH 2-3)?",
+    "options": {
+      "A": "The optical spectrum shows a new band at 330 nm and loss of the 450 nm shoulder, while the EPR spectrum indicates an increase in A parallel from 130 to 150 G and a decrease in gm from 2.09 to 2.08, with the holoprotein maintaining a compact dimeric structure at pH 3.",
+      "B": "The circular dichroism at 600 nm is enhanced, and a positive band appears at 310 nm, while the EPR spectrum shows g parallel decreasing to 2.25 and linewidth broadening, with the apoprotein becoming more ordered at pH 3.",
+      "C": "The absorbance at 680 nm increases significantly, and the 450 nm shoulder becomes more pronounced, while the EPR spectrum remains unchanged, and both holo- and apoproteins adopt random coil forms at low pH.",
+      "D": "The optical spectrum shows no change in the 330 nm region, and the circular dichroism gains a strong negative band at 380 nm, while the EPR spectrum indicates A parallel decreasing to 120 G, with the holoprotein unfolding completely at pH 3."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_58:k2",
+      "passage_58:k3",
+      "passage_58:k5"
+    ]
+  },
+  {
+    "q_id": "passage_58:q2",
+    "question": "What do the PMR studies reveal about the structural differences between the holo- and apoproteins of superoxide dismutase when subjected to pH changes from neutral to pH 3?",
+    "options": {
+      "A": "Both holo- and apoproteins transition to random coil forms at pH 3, but only the holoprotein regains a compact structure upon returning to neutral pH, as indicated by spectral changes in the EPR and optical spectra.",
+      "B": "The apoprotein exists almost entirely in a random coil form at pH 3 and assumes a compact well-ordered structure at neutral pH, while the holoprotein maintains a compact, apparently dimeric structure even at pH 3, showing that metals stabilize the protein against pH-induced unfolding.",
+      "C": "The holoprotein unfolds into a random coil at pH 3, similar to the apoprotein, but both proteins show identical spectral alterations in the optical and EPR spectra during this transition.",
+      "D": "The apoprotein remains compact and dimeric at all pH levels, whereas the holoprotein becomes random coiled at pH 3, with PMR spectra indicating no influence of metals on the three-dimensional structure."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_58:k4",
+      "passage_58:k5"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_24:q2",
+  "question": "What happened after the insurrection of the comuneros was quashed?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Charles I abandoned Spain permanently.",
+    "B": "The king tried to pay more attention to his Spanish constituency.",
+    "C": "The rebels were rewarded with new powers in Madrid.",
+    "D": "Spain immediately entered its Golden Age for the first time."
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k1",
+      "text": "New Horizons : Exhausted after the Civil War , Spain remained on the sidelines during World War II and began to recover economically under the oppressive , law - and - order regime of Franco .",
+      "bid": 4.0612,
+      "score": 0.443609,
+      "bid_per_score": 9.1549,
+      "v": 0.443609,
+      "ratio": 9.1549
+    },
+    {
+      "k_id": "passage_23:k3",
+      "text": "Under Etruscan domination , Rome had been a monarchy until a revolt in 510 b.c . established a patrician republic , which lasted five centuries .",
+      "bid": 4.2739,
+      "score": 0.417032,
+      "bid_per_score": 10.248352,
+      "v": 0.417032,
+      "ratio": 10.248352
+    }
+  ],
+  "payments": {
+    "passage_25:k1": 5.1544,
+    "passage_23:k3": 4.8456
+  },
+  "total_payment": 10.0
+}

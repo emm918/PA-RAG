@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_76:q1",
+    "question": "Based on the acute experiments on rats, which substance, when administered at a specific dose, led to a decrease in NAD + NADP content by 19.4% and a reduction in total nicotinamide coferment level, and how does this compare to the effect of caffeine on these indices?",
+    "options": {
+      "A": "Theophylline at 50 mg/kg caused a 19.4% decrease in NAD + NADP and reduced total nicotinamide coferment, while caffeine showed only a tendency to decrease NAD + NADP and total pyridine nucleotide level.",
+      "B": "Caffeine at 50 mg/kg caused a 19.4% decrease in NAD + NADP and reduced total nicotinamide coferment, while theophylline showed only a tendency to decrease NAD + NADP and total pyridine nucleotide level.",
+      "C": "Theobromine at 50 mg/kg caused a 19.4% decrease in NAD + NADP and reduced total nicotinamide coferment, while caffeine had no significant effect on these indices.",
+      "D": "Adrenaline at 25 mkg/kg caused a 19.4% decrease in NAD + NADP and reduced total nicotinamide coferment, while theophylline showed only a tendency to decrease NAD + NADP and total pyridine nucleotide level."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_76:k1",
+      "passage_76:k2"
+    ]
+  },
+  {
+    "q_id": "passage_76:q2",
+    "question": "In the comparison of catecholamines and methylxanthines, which substance had no significant effect on the studied indices, and how did the effects of adrenaline at different doses on pyridine nucleotides differ?",
+    "options": {
+      "A": "Theobromine had no significant effect, and adrenaline at 25 mkg/kg increased both oxidized and reduced forms, while at 1000 mkg/kg it reduced oxidized forms and total nicotinamide coferment level.",
+      "B": "Isadrine had no significant effect, and adrenaline at 25 mkg/kg increased both oxidized and reduced forms, while at 1000 mkg/kg it increased oxidized forms and total nicotinamide coferment level.",
+      "C": "Caffeine had no significant effect, and adrenaline at 25 mkg/kg decreased both oxidized and reduced forms, while at 1000 mkg/kg it increased oxidized forms and total nicotinamide coferment level.",
+      "D": "Theophylline had no significant effect, and adrenaline at 25 mkg/kg increased both oxidized and reduced forms, while at 1000 mkg/kg it had no effect on oxidized forms and total nicotinamide coferment level."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_76:k3",
+      "passage_76:k4",
+      "passage_76:k5"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_21:q2",
+  "question": "What connection is stated among Din Eidyn, the Gododdin, and modern Edinburgh?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Din Eidyn was the Gododdin capital, likely on Castle Rock, and its name survives in the Edin- of Edinburgh.",
+    "B": "Din Eidyn was a Roman fort whose name disappeared completely.",
+    "C": "Din Eidyn was founded by Malcolm II and renamed Edinburgh later.",
+    "D": "Din Eidyn was unrelated to Edinburgh."
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k4",
+      "text": "Roman legions encountered the strongholds of the Castle Rock and Arthur 's Seat , held by a tribe of ancient Britons known as the Votadini . Little is recorded about this group , but they were probably the ancestors of the Gododdin , whose feats are told in a seventh - century Old Welsh manuscript . The capital of the Gododdin was Din Eidyn ( the \\\" Fort of Eidyn , \\\" almost certainly the Castle Rock ) , whose name lives on in the Edin- of Edinburgh .",
+      "bid": 5.3452,
+      "score": 0.65396,
+      "bid_per_score": 8.17366,
+      "v": 0.65396,
+      "ratio": 8.17366
+    },
+    {
+      "k_id": "passage_21:k1",
+      "text": "The city of Edinburgh grew up around the steep , ragged cliff of the Castle Rock and its easily defended summit . Archaeological excavations have revealed evidence of habitation here as long ago as 900 b.c . Very little , however , is known about the Rock and its inhabitants in the centuries between its first occupation and the time of the MacAlpin kings .",
+      "bid": 4.5403,
+      "score": 0.428746,
+      "bid_per_score": 10.589658,
+      "v": 0.428746,
+      "ratio": 10.589658
+    }
+  ],
+  "payments": {
+    "passage_21:k4": 12.0801,
+    "passage_21:k1": 7.9199
+  },
+  "total_payment": 20.0
+}

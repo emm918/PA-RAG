@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_5:q2",
+  "question": "When Dad turns sandwich-making into a counting game for the beach trip, how many sandwiches does he say the family needs in total?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Two sandwiches.",
+    "B": "Three sandwiches.",
+    "C": "Four sandwiches.",
+    "D": "Five sandwiches."
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.511261,
+      "bid_per_score": 6.418281,
+      "v": 0.511261,
+      "ratio": 6.418281
+    }
+  ],
+  "payments": {
+    "passage_5:k1": 5.1407
+  },
+  "total_payment": 5.1407
+}

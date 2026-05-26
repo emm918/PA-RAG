@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_27:q1",
+  "question": "What ligand size and antibody structural feature are required to produce maximal CPL-detected conformational changes in the Fc portion of a type III pneumococcal antibody?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A monosaccharide ligand and any intact immunoglobulin chain are sufficient.",
+    "B": "An oligosaccharide with at least six sugar residues is required, and the antibody must retain an intact hinge region linking Fab and Fc.",
+    "C": "Only haptens can produce the change, provided the Fc portion is isolated from Fab.",
+    "D": "Any ligand larger than a disaccharide is sufficient, regardless of antibody structure."
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 2.953,
+      "v": 0.689534,
+      "ratio": 4.282612
+    }
+  ],
+  "payments": {
+    "passage_26:k5": 4.8395
+  },
+  "total_payment": 4.8395
+}

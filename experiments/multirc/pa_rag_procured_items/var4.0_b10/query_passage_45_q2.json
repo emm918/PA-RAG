@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_45:q2",
+  "question": "When the passage gives the familiar example of a car, in what unit does it say speed is usually expressed in the United States?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Miles per hour.",
+    "B": "Kilometers per hour.",
+    "C": "Meters per second only.",
+    "D": "Feet per minute."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k5",
+      "text": "In the U.S. , this is usually expressed in miles per hour .",
+      "bid": 2.5488,
+      "score": 0.789969,
+      "bid_per_score": 3.226442,
+      "v": 0.789969,
+      "ratio": 3.226442
+    },
+    {
+      "k_id": "passage_45:k4",
+      "text": "Speed can be calculated using this formula : speed = distance time A familiar example is the speed of a car .",
+      "bid": 4.09,
+      "score": 0.644565,
+      "bid_per_score": 6.345416,
+      "v": 0.644565,
+      "ratio": 6.345416
+    }
+  ],
+  "payments": {
+    "passage_45:k5": 5.0969,
+    "passage_45:k4": 4.1587
+  },
+  "total_payment": 9.2556
+}

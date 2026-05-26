@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_44:q2",
+  "question": "Why do leaves on trees have potential energy?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Because they are moving rapidly through the air.",
+    "B": "Because of their position; they could fall due to the pull of gravity.",
+    "C": "Because wind gives them chemical energy.",
+    "D": "Because police measured their speed."
+  },
+  "winners": [
+    {
+      "k_id": "passage_46:k1",
+      "text": "Renewable resources can be renewed as they are used .\nAn example is timber , which comes from trees .\nNew trees can be planted to replace those that are cut down .",
+      "bid": 2.4441,
+      "score": 0.438501,
+      "bid_per_score": 5.57382,
+      "v": 0.438501,
+      "ratio": 5.57382
+    },
+    {
+      "k_id": "passage_44:k1",
+      "text": "In many parts of the world , trees lose their leaves in autumn .\nThe leaves turn color .\nThen fall from the trees to the ground .",
+      "bid": 3.1941,
+      "score": 0.454099,
+      "bid_per_score": 7.034037,
+      "v": 0.454099,
+      "ratio": 7.034037
+    }
+  ],
+  "payments": {
+    "passage_46:k1": 3.0857,
+    "passage_44:k1": 3.1955
+  },
+  "total_payment": 6.2812
+}

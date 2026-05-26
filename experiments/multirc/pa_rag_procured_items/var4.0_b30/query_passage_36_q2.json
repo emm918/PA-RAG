@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_36:q2",
+  "question": "When firefighters reached the scene of the Toronto stage collapse, what did they discover beneath the damaged structure?",
+  "gold_answer": "A",
+  "options": {
+    "A": "One man trapped under the structure.",
+    "B": "No one was trapped.",
+    "C": "A fire spreading across the stage.",
+    "D": "Only damaged equipment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k3",
+      "text": "Several people were on the stage at the time , preparing for the show , when scaffolding - like material towering about 50 feet above collapsed .",
+      "bid": 2.9688,
+      "score": 0.610473,
+      "bid_per_score": 4.863187,
+      "v": 0.610473,
+      "ratio": 4.863187
+    },
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 2.0584,
+      "score": 0.415081,
+      "bid_per_score": 4.958996,
+      "v": 0.415081,
+      "ratio": 4.958996
+    },
+    {
+      "k_id": "passage_36:k1",
+      "text": "Crew members ran for their lives when overhanging metalwork crashed onto a stage in a Toronto park Saturday afternoon , pinning and killing one man , authorities said .",
+      "bid": 4.5556,
+      "score": 0.595947,
+      "bid_per_score": 7.644225,
+      "v": 0.595947,
+      "ratio": 7.644225
+    },
+    {
+      "k_id": "passage_36:k4",
+      "text": "Firefighters arrived to find one man \\\" trapped under the structure , \\\" said Toronto fire Platoon Chief Tony Bellavance .",
+      "bid": 5.627,
+      "score": 0.725898,
+      "bid_per_score": 7.751817,
+      "v": 0.725898,
+      "ratio": 7.751817
+    }
+  ],
+  "payments": {
+    "passage_36:k3": 7.8019,
+    "passage_36:k2": 5.3048,
+    "passage_36:k1": 7.6163,
+    "passage_36:k4": 9.277
+  },
+  "total_payment": 30.0
+}

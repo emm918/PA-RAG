@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_45:q1",
+  "question": "To calculate speed, what two quantities does the passage explicitly say you must know about the motion being measured?",
+  "gold_answer": "A",
+  "options": {
+    "A": "How far something travels and how long it takes to travel that far.",
+    "B": "Only the color and shape of the object.",
+    "C": "Only the weight of the object.",
+    "D": "The temperature and air pressure."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.67894,
+      "bid_per_score": 5.435568,
+      "v": 0.67894,
+      "ratio": 5.435568
+    },
+    {
+      "k_id": "passage_45:k5",
+      "text": "In the U.S. , this is usually expressed in miles per hour .",
+      "bid": 2.5488,
+      "score": 0.466223,
+      "bid_per_score": 5.466887,
+      "v": 0.466223,
+      "ratio": 5.466887
+    },
+    {
+      "k_id": "passage_45:k4",
+      "text": "Speed can be calculated using this formula : speed = distance time A familiar example is the speed of a car .",
+      "bid": 4.09,
+      "score": 0.662534,
+      "bid_per_score": 6.173314,
+      "v": 0.662534,
+      "ratio": 6.173314
+    },
+    {
+      "k_id": "passage_45:k1",
+      "text": "Speed is an important aspect of motion .",
+      "bid": 4.9185,
+      "score": 0.7388,
+      "bid_per_score": 6.657388,
+      "v": 0.7388,
+      "ratio": 6.657388
+    }
+  ],
+  "payments": {
+    "passage_45:k2": 4.7253,
+    "passage_45:k5": 3.2449,
+    "passage_45:k4": 4.6112,
+    "passage_45:k1": 5.142
+  },
+  "total_payment": 17.7233
+}

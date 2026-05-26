@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_3:q1",
+  "question": "After the initial whoosh of air escaping during the shuttle malfunction, what visual phenomenon occurred without the sound that would normally accompany it?",
+  "gold_answer": "B",
+  "options": {
+    "A": "There was thunder after the lightning.",
+    "B": "There was lightning but no thunder.",
+    "C": "There were screams everywhere.",
+    "D": "Nothing at all could be seen."
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 2.0584,
+      "score": 0.46266,
+      "bid_per_score": 4.449027,
+      "v": 0.46266,
+      "ratio": 4.449027
+    },
+    {
+      "k_id": "passage_35:k2",
+      "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers .",
+      "bid": 3.1468,
+      "score": 0.504272,
+      "bid_per_score": 6.240381,
+      "v": 0.504272,
+      "ratio": 6.240381
+    },
+    {
+      "k_id": "passage_3:k2",
+      "text": "So when my shuttle malfunctioned and the airlocks did n't keep the air in , I heard nothing .\nAfter the first whoosh of the air being sucked away , there was lightning , but no thunder .\nEyes bulging in panic , but no screams .\nQuiet and peaceful , right ?",
+      "bid": 4.9664,
+      "score": 0.793671,
+      "bid_per_score": 6.257506,
+      "v": 0.793671,
+      "ratio": 6.257506
+    },
+    {
+      "k_id": "passage_36:k3",
+      "text": "Several people were on the stage at the time , preparing for the show , when scaffolding - like material towering about 50 feet above collapsed .",
+      "bid": 2.9688,
+      "score": 0.471645,
+      "bid_per_score": 6.294657,
+      "v": 0.471645,
+      "ratio": 6.294657
+    },
+    {
+      "k_id": "passage_35:k1",
+      "text": "( CNN ) -- Air New Zealand 's latest in - flight safety video , released Tuesday , is already another viral hit but is encountering some turbulence over its use of several bikini - clad Sports Illustrated models .",
+      "bid": 3.7205,
+      "score": 0.441007,
+      "bid_per_score": 8.436371,
+      "v": 0.441007,
+      "ratio": 8.436371
+    },
+    {
+      "k_id": "passage_3:k1",
+      "text": "Hotel California Fact : Sound is a vibration .\nSound travels as a mechanical wave through a medium , and in space , there is no medium .",
+      "bid": 4.3675,
+      "score": 0.455744,
+      "bid_per_score": 9.58327,
+      "v": 0.455744,
+      "ratio": 9.58327
+    }
+  ],
+  "payments": {
+    "passage_36:k2": 4.4359,
+    "passage_35:k2": 4.8348,
+    "passage_3:k2": 7.6095,
+    "passage_36:k3": 4.522,
+    "passage_35:k1": 4.2283,
+    "passage_3:k1": 4.3696
+  },
+  "total_payment": 30.0
+}

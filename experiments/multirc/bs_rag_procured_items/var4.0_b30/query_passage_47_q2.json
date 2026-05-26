@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_47:q2",
+  "question": "According to the passage, how does gravity act between Earth, you, and other masses?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Only Earth exerts gravity; you exert none in return.",
+    "B": "Earth exerts a pull on you, you exert a pull on Earth, and gravity exists between you and every mass around you.",
+    "C": "Gravity exists only between planets, not nearby objects.",
+    "D": "Gravity works only when objects are touching."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k3",
+      "text": "Universal gravitation also means that while Earth exerts a pull on you , you exert a pull on Earth . In fact , there is gravity between you and every mass around you .",
+      "bid": 7.612,
+      "score": 0.821233,
+      "bid_per_score": 9.268991,
+      "v": 0.821233,
+      "ratio": 9.268991
+    },
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.5717,
+      "score": 0.648442,
+      "bid_per_score": 8.592369,
+      "v": 0.648442,
+      "ratio": 8.592369
+    },
+    {
+      "k_id": "passage_37:k4",
+      "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are .",
+      "bid": 3.0209,
+      "score": 0.634655,
+      "bid_per_score": 4.75995,
+      "v": 0.634655,
+      "ratio": 4.75995
+    },
+    {
+      "k_id": "passage_47:k4",
+      "text": "Even tiny molecules of gas are attracted to one another by the force of gravity . Newtons law had a huge impact on how people thought about the universe . It explains the motion of objects not only on Earth but in outer space as well .",
+      "bid": 5.4388,
+      "score": 0.604409,
+      "bid_per_score": 8.998488,
+      "v": 0.604409,
+      "ratio": 8.998488
+    },
+    {
+      "k_id": "passage_37:k3",
+      "text": "Now , imagine you drop a ball . It falls to the ground . Can you see the force pulling it down ?",
+      "bid": 5.8288,
+      "score": 0.547941,
+      "bid_per_score": 10.637667,
+      "v": 0.547941,
+      "ratio": 10.637667
+    }
+  ],
+  "payments": {
+    "passage_47:k3": 7.612,
+    "passage_47:k2": 5.5717,
+    "passage_37:k4": 3.0209,
+    "passage_47:k4": 5.4388,
+    "passage_37:k3": 5.8288
+  },
+  "total_payment": 27.4722
+}

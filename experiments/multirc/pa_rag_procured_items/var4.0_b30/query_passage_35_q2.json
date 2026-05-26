@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_35:q2",
+  "question": "According to the description of earlier Air New Zealand safety videos, which types of recognizable figures or themes had previously been featured before the 'Safety in Paradise' version?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Hobbits, Bear Grylls, and the All Blacks rugby team.",
+    "B": "Only technical flight diagrams.",
+    "C": "No specific themes or people are mentioned.",
+    "D": "Only politicians and news anchors."
+  },
+  "winners": [
+    {
+      "k_id": "passage_35:k4",
+      "text": "The \" Safety in Paradise \" video , which rolls out on Air New Zealand flights at the end of February , is beautifully shot and certainly cheerful and fun . It was filmed in the Cook Islands -- home to several stunning beaches -- and coincides with the 50th anniversary of Sports Illustrated 's Swimsuit franchise .",
+      "bid": 2.2466,
+      "score": 0.727254,
+      "bid_per_score": 3.089194,
+      "v": 0.727254,
+      "ratio": 3.089194
+    },
+    {
+      "k_id": "passage_35:k2",
+      "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers .",
+      "bid": 3.1468,
+      "score": 0.671823,
+      "bid_per_score": 4.68404,
+      "v": 0.671823,
+      "ratio": 4.68404
+    },
+    {
+      "k_id": "passage_35:k1",
+      "text": "( CNN ) -- Air New Zealand 's latest in - flight safety video , released Tuesday , is already another viral hit but is encountering some turbulence over its use of several bikini - clad Sports Illustrated models .",
+      "bid": 3.7205,
+      "score": 0.71739,
+      "bid_per_score": 5.186158,
+      "v": 0.71739,
+      "ratio": 5.186158
+    },
+    {
+      "k_id": "passage_35:k3",
+      "text": "The most recent effort though is being criticized by some as neither ground - breaking nor as creative , after the airline teamed up with Sports Illustrated magazine to produce what it 's calling \" The world 's most beautiful safety video . \"",
+      "bid": 4.2204,
+      "score": 0.564581,
+      "bid_per_score": 7.475243,
+      "v": 0.564581,
+      "ratio": 7.475243
+    }
+  ],
+  "payments": {
+    "passage_35:k4": 7.9178,
+    "passage_35:k2": 7.3143,
+    "passage_35:k1": 7.8104,
+    "passage_35:k3": 6.1467
+  },
+  "total_payment": 29.1892
+}

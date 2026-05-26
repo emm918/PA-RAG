@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_15:q2",
+  "question": "哪些过渡金属常形成稳定的四重键，K[ReCl]·2H2O 中 Re-Re 键长是多少，以及 K[MoCl] 与 K[ReCl] 是否为等电子体？",
+  "gold_answer": "B",
+  "options": {
+    "A": "铼、钨、钼和铬都能形成四重键，K[ReCl]·2HO中Re-Re键长为2.24Å，但K[MoCl]与K[ReCl]不是等电子体。",
+    "B": "铼、钨、钼和铬都能形成四重键，K[ReCl]·2HO中Re-Re键长为2.24Å，K[MoCl]与K[ReCl]是等电子体。",
+    "C": "只有铼和钨能形成四重键，K[ReCl]·2HO中Re-Re键长为2.24Å，K[MoCl]与K[ReCl]不是等电子体。",
+    "D": "铼、钨、钼和铬都能形成四重键，K[ReCl]·2HO中Re-Re键长未知，K[MoCl]与K[ReCl]是等电子体。"
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k5",
+      "text": "在分子轨道理论中，四重键以σπδ来描述，包括一个σ键、两个π键和一个δ键。K[MoCl]与上述的K[ReCl]是等电子体。含钨四重键的例子则包括W(hpp)。",
+      "bid": 4.9043,
+      "score": 0.782925,
+      "bid_per_score": 6.264137,
+      "v": 0.782925,
+      "ratio": 6.264137
+    },
+    {
+      "k_id": "passage_15:k2",
+      "text": "过渡金属（包括铼、钨、钼和铬）常可以形成稳定的四重键，而且四重键中涉及的配体也大多是π碱，而非π酸配体。",
+      "bid": 4.8256,
+      "score": 0.765969,
+      "bid_per_score": 6.300042,
+      "v": 0.765969,
+      "ratio": 6.300042
+    },
+    {
+      "k_id": "passage_15:k4",
+      "text": "1964年，Frank Albert Cotton以K[ReCl]·2HO的例子，首次提出了四重键的概念。K[ReCl]·2HO中Re-Re键长只有2.24Å。",
+      "bid": 5.429,
+      "score": 0.676044,
+      "bid_per_score": 8.030526,
+      "v": 0.676044,
+      "ratio": 8.030526
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "多数关于四重键的研究都是出自Cotton和他的同事之手。1844年，Eugène-Melchior Péligot第一个合成了含有四重键的化合物——<chem>Cr2(OAc)4(H2O)2</chem>「乙酸铬(II)」但接下来的一个世纪内却没有人意识到其中成键的独特性。",
+      "bid": 4.7688,
+      "score": 0.563129,
+      "bid_per_score": 8.468435,
+      "v": 0.563129,
+      "ratio": 8.468435
+    }
+  ],
+  "payments": {
+    "passage_15:k5": 4.9043,
+    "passage_15:k2": 4.8256,
+    "passage_15:k4": 5.429,
+    "passage_15:k3": 4.7688
+  },
+  "total_payment": 19.9278
+}

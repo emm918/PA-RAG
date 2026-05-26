@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_18:q2",
+  "question": "What did Sally promise to do when camp was over?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She promised to keep in touch with her new friend.",
+    "B": "She promised to return to camp immediately.",
+    "C": "She promised never to go to the beach again.",
+    "D": "She promised to stop talking to Tina."
+  },
+  "winners": [
+    {
+      "k_id": "passage_18:k2",
+      "text": "Even after she fell in the water , Sally still enjoyed canoeing . She was sad when the camp was over , but promised to keep in touch with her new friend . Sally went to the beach with her family in the summer as well . She loves the beach . Sally collected shells and mailed some to her friend , Tina , so she could make some arts and crafts with them . Sally liked fishing with her brothers , cooking on the grill with her dad , and swimming in the ocean with her mother . The summer was fun , but Sally was very excited to go back to school . She missed her friends and teachers . She was excited to tell them about her summer vacation .",
+      "bid": 5.3556,
+      "score": 0.628192,
+      "bid_per_score": 8.525435,
+      "v": 0.628192,
+      "ratio": 8.525435
+    },
+    {
+      "k_id": "passage_18:k1",
+      "text": "Sally had a very exciting summer vacation . She went to summer camp for the first time . She made friends with a girl named Tina . They shared a bunk bed in their cabin . Sally 's favorite activity was walking in the woods because she enjoyed nature . Tina liked arts and crafts . Together , they made some art using leaves they found in the woods .",
+      "bid": 5.2931,
+      "score": 0.616122,
+      "bid_per_score": 8.591013,
+      "v": 0.616122,
+      "ratio": 8.591013
+    },
+    {
+      "k_id": "passage_3:k3",
+      "text": "Such a relief to never again hear my crewmate Jesse natter about his girl back on Earth and that all - expenses - paid vacation - for - two she won last time he was on leave .\nI swore , if I ever had to see a photo of him in a skimpy bathing suit again , giving the camera a cheesy thumbs - up from a lounge chair on one of those white sandy beaches , I 'd kiss a monkey .\nMetaphorically , of course .",
+      "bid": 4.5735,
+      "score": 0.450751,
+      "bid_per_score": 10.146346,
+      "v": 0.450751,
+      "ratio": 10.146346
+    },
+    {
+      "k_id": "passage_5:k4",
+      "text": "It was Sunday , the day that Sam 's mom and dad had promised to take Sam to the beach .\nSam 's grandma had given a pail and shovel to Sam to use in the sand .\nAt breakfast Sam was so excited he was wiggling in his seat !\nMom told Sam that they would leave when the big hand on the clock was pointing to the 10 , and the little had was pointing to the 12 .\nMom asked Sam if he would like to help make sandwiches for the trip , and Sam said that he wanted to help .\nDad said , \" let 's make a game of it , we need to make a sandwich for each of us .\nThere are three of us , so we need three sandwiches .\nLet 's count as we make the sandwiches ! \"\nSam counted as mom made the sandwiches , one for dad , one for mom and one for Sam .\nThen mom started to make another sandwich !\n\" Mom ! \"\nsaid Sam , \" we have three sandwiches and that makes one sandwich for each of us . \"\nSam 's mom laughed , \" You 're right Sam ! \"\nSam 's mom said she was being silly .",
+      "bid": 5.4392,
+      "score": 0.434347,
+      "bid_per_score": 12.522768,
+      "v": 0.434347,
+      "ratio": 12.522768
+    },
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 4.3622,
+      "score": 0.422729,
+      "bid_per_score": 10.319036,
+      "v": 0.422729,
+      "ratio": 10.319036
+    },
+    {
+      "k_id": "passage_20:k2",
+      "text": "Her first friend could not go to the party because she was sick . Her second friend was going out of town . Her third friend was not so sure if her parents would let her . The fourth friend said maybe . The fifth friend could go to the party for sure .",
+      "bid": 4.9043,
+      "score": 0.41421,
+      "bid_per_score": 11.840246,
+      "v": 0.41421,
+      "ratio": 11.840246
+    }
+  ],
+  "payments": {
+    "passage_18:k2": 5.3556,
+    "passage_18:k1": 5.2931,
+    "passage_3:k3": 4.5735,
+    "passage_5:k4": 5.4392,
+    "passage_20:k3": 4.3622,
+    "passage_20:k2": 4.9043
+  },
+  "total_payment": 29.9279
+}

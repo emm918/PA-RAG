@@ -1,0 +1,40 @@
+[
+  {
+    "q_id": "passage_38:q1",
+    "question": "Based on the evidence provided, what kind of information do fossils reveal about ancient climates and environmental conditions?",
+    "options": {
+      "A": "They can indicate whether past climates were warm or cold.",
+      "B": "They only show the exact colors of extinct organisms.",
+      "C": "They provide no information about environments.",
+      "D": "They prove that all ancient climates were the same."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_38:k3",
+        "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time ."
+      },
+      {
+        "k_id": "passage_38:k4",
+        "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_38:q2",
+    "question": "What can fossils tell us about whether ancient organisms lived on land or in marine environments?",
+    "options": {
+      "A": "They cannot tell us anything about where organisms lived.",
+      "B": "They only show that life existed in the past.",
+      "C": "They can indicate whether organisms lived on land or in the sea and whether the water was shallow or deep.",
+      "D": "They only describe the size of ancient organisms."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_38:k4",
+        "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past ."
+      }
+    ]
+  }
+]

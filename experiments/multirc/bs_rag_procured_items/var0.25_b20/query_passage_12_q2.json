@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_12:q2",
+  "question": "When Mr. Steadman reluctantly goes to the printing office in search of the paper, how does Mr. Driggs react both to the request itself and to their earlier disagreement?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Mr. Driggs refuses to provide the paper.",
+    "B": "Mr. Driggs is pleased to provide the paper and appears to bear Mr. Steadman no ill will for his earlier plain talk.",
+    "C": "Headquarters sends the requested details before the paper is found.",
+    "D": "Mr. Steadman angrily tears the wrapper off the paper."
+  },
+  "winners": [
+    {
+      "k_id": "passage_12:k3",
+      "text": "Mr. Driggs was delighted to give him the paper -- he had it some place , though he very seldom opened any of his exchanges .\nHe evidently bore Mr. Steadman no ill - will for his plain talk two weeks ago .\nWith some difficulty he found it , with its wrapper still intact .\nIt was a loose wrapper , which slipped off and on easily .\nMr. Steadman remarked carelessly that there was an editorial in it to which his attention had been drawn , on hearing which Mr. Driggs turned his head and winked at an imaginary accomplice .",
+      "bid": 5.1093,
+      "score": 0.777507,
+      "bid_per_score": 6.571445,
+      "v": 0.777507,
+      "ratio": 6.571445
+    },
+    {
+      "k_id": "passage_12:k2",
+      "text": "There was no help coming from headquarters , and from the wording of the telegram there seemed to be a reason for their not giving clear details . He must get a copy of the paper . Reluctantly he went to the printing office and made known his errand .",
+      "bid": 5.0583,
+      "score": 0.578048,
+      "bid_per_score": 8.750725,
+      "v": 0.578048,
+      "ratio": 8.750725
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "There was an angry scene between the two , and Edgar was told that he must leave the university and go into the counting - room .",
+      "bid": 4.7648,
+      "score": 0.507796,
+      "bid_per_score": 9.383323,
+      "v": 0.507796,
+      "ratio": 9.383323
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\"",
+      "bid": 4.48,
+      "score": 0.477275,
+      "bid_per_score": 9.386636,
+      "v": 0.477275,
+      "ratio": 9.386636
+    }
+  ],
+  "payments": {
+    "passage_12:k3": 5.1093,
+    "passage_12:k2": 5.0583,
+    "passage_15:k3": 4.7648,
+    "passage_1:k2": 4.48
+  },
+  "total_payment": 19.4125
+}

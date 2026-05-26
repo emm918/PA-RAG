@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_42:q2",
+  "question": "How are convection and convection currents described?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Convection is thermal energy transfer in a fluid as particles move from warmer to cooler areas in loops called convection currents.",
+    "B": "Convection is heat transfer only in solids by direct contact.",
+    "C": "Convection is energy transfer by light through empty space only.",
+    "D": "Convection happens only when particles stop moving."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k4",
+      "text": "Convection is the transfer of thermal energy . This occurs as particles move within a fluid . The fluid may be a liquid or a gas . The particles within the fluid transfer energy by moving from warmer to cooler areas . They move in loops . These loops are called convection currents .",
+      "bid": 4.6374,
+      "score": 0.69945,
+      "bid_per_score": 6.630051,
+      "v": 0.69945,
+      "ratio": 6.630051
+    },
+    {
+      "k_id": "passage_42:k1",
+      "text": "Conduction is the transfer of thermal energy . It occurs between objects or substances that are touching .",
+      "bid": 4.7504,
+      "score": 0.545063,
+      "bid_per_score": 8.71523,
+      "v": 0.545063,
+      "ratio": 8.71523
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 4.6726,
+      "score": 0.485247,
+      "bid_per_score": 9.629332,
+      "v": 0.485247,
+      "ratio": 9.629332
+    },
+    {
+      "k_id": "passage_42:k2",
+      "text": "Thermal conductors are materials that are good conductors of heat .",
+      "bid": 4.4075,
+      "score": 0.47266,
+      "bid_per_score": 9.324945,
+      "v": 0.47266,
+      "ratio": 9.324945
+    },
+    {
+      "k_id": "passage_42:k5",
+      "text": "Radiation is the transfer of thermal energy by waves . These waves can travel through empty space . When the waves reach objects , the heat is transferred to the objects . Radiation is how the Sun warms the Earths surface .",
+      "bid": 6.0642,
+      "score": 0.461944,
+      "bid_per_score": 13.127647,
+      "v": 0.461944,
+      "ratio": 13.127647
+    },
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.1429,
+      "score": 0.429723,
+      "bid_per_score": 11.967986,
+      "v": 0.429723,
+      "ratio": 11.967986
+    }
+  ],
+  "payments": {
+    "passage_42:k4": 4.6374,
+    "passage_42:k1": 4.7504,
+    "passage_45:k2": 4.6726,
+    "passage_42:k2": 4.4075,
+    "passage_42:k5": 6.0642,
+    "passage_47:k2": 5.1429
+  },
+  "total_payment": 29.675
+}

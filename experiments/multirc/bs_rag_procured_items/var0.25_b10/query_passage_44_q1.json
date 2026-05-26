@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_44:q1",
+  "question": "How is the energy of leaves described when they are attached to a tree and when they are falling?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Attached leaves have no energy, but falling leaves have potential energy only.",
+    "B": "Attached leaves have stored energy called potential energy, and falling leaves have kinetic energy.",
+    "C": "Attached leaves have kinetic energy, and falling leaves have no energy.",
+    "D": "Both attached and falling leaves are said to have no energy."
+  },
+  "winners": [
+    {
+      "k_id": "passage_44:k2",
+      "text": "As the leaves are falling , they have kinetic energy .\nWhile they are still attached to the trees they also have energy .",
+      "bid": 5.4658,
+      "score": 0.828017,
+      "bid_per_score": 6.601059,
+      "v": 0.828017,
+      "ratio": 6.601059
+    }
+  ],
+  "payments": {
+    "passage_44:k2": 5.4658
+  },
+  "total_payment": 5.4658
+}

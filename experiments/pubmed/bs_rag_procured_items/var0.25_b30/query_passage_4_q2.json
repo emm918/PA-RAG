@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_4:q2",
+  "question": "What effect does compound 5531 have on dexamethasonephosphate-induced tyrosine aminotransferase in tissue culture at concentrations above 5 mug/ml?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It would enhance the induction of tyrosine-aminotransferase by dexamethasonephosphate due to the higher dose.",
+    "B": "It would have no effect on any enzyme induction, as its influence is limited to in vivo conditions.",
+    "C": "It would inhibit the induction of tyrosine-aminotransferase by dexamethasonephosphate, while other induction types remain unaffected as described.",
+    "D": "It would increase the basic activity of the enzymes in normal animals, contradicting the findings."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k4",
+      "text": "3. The induction of tyrosine-aminotransferase by dexamethasonephosphate in tissue culture is inhibited if the dose of compound 5531 is higher than 5 mug/ml.",
+      "bid": 4.975,
+      "v": 0.851928,
+      "ratio": 5.839742
+    },
+    {
+      "k_id": "passage_4:k1",
+      "text": "The virostatic compound N,N-diethyl-4-[2-(2-oxo-3-tetradecyl-1-imidazolidinyl)-ethyl]-1-piperazinecarboxamide-hydrochloride (5531) was analyzed as to its effect on the induction of tryptophan-pyrrolase and tyrosineaminotransferase in rat liver.",
+      "bid": 5.1844,
+      "v": 0.654067,
+      "ratio": 7.926369
+    },
+    {
+      "k_id": "passage_4:k3",
+      "text": "2. The induction of the enzymes by cortisone increased in the presence of the compound whereas the substrate induction remained unchanged.",
+      "bid": 5.4392,
+      "v": 0.551662,
+      "ratio": 9.859713
+    },
+    {
+      "k_id": "passage_42:k5",
+      "text": "The enzyme was inhibited by submicromolar concentrations of disulfiram. Estrone, deoxycorticosterone, progesterone and diethylstilbestrol also affected the enzyme activity.",
+      "bid": 4.8084,
+      "v": 0.545775,
+      "ratio": 8.810231
+    },
+    {
+      "k_id": "passage_4:k2",
+      "text": "1. The basic activity of the enzymes was not influenced by the substance either in normal or in adrenalectomized animals.",
+      "bid": 4.5206,
+      "v": 0.524513,
+      "ratio": 8.618585
+    },
+    {
+      "k_id": "passage_16:k5",
+      "text": "N-Ethylmaleimide, p-chloromercuribenzoate, and dithiobis(2-nitrobenzoic acid) inhibit the enzyme. Dithiothreitol reverses the inhibition produced by the latter two reagents.",
+      "bid": 4.9043,
+      "v": 0.468592,
+      "ratio": 10.46613
+    }
+  ],
+  "payments": {
+    "passage_4:k4": 4.975,
+    "passage_4:k1": 5.1844,
+    "passage_4:k3": 5.4392,
+    "passage_42:k5": 4.8084,
+    "passage_4:k2": 4.5206,
+    "passage_16:k5": 4.9043
+  },
+  "total_payment": 29.8319
+}

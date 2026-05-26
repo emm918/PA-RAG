@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_29:q2",
+  "question": "Who is identified as Kandhamal's top administrative official?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Krishan Kumar.",
+    "B": "Praveen Kumar.",
+    "C": "Madhukar Gupta.",
+    "D": "The Hindu man killed at Raikia."
+  },
+  "winners": [
+    {
+      "k_id": "passage_29:k3",
+      "text": "Krishan Kumar , Kandhamal 's top administrative official , told CNN the Hindu man was hacked to death at Raikia .",
+      "bid": 4.5332,
+      "score": 0.533979,
+      "bid_per_score": 8.489459,
+      "v": 0.533979,
+      "ratio": 8.489459
+    }
+  ],
+  "payments": {
+    "passage_29:k3": 5.5673
+  },
+  "total_payment": 5.5673
+}

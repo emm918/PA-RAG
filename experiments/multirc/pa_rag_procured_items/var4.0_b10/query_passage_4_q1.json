@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_4:q1",
+  "question": "Just before Sarah pulls the narrator away from the bar to make more introductions, what does she do with the narrator's glass?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She transfers the glass to the narrator's free hand.",
+    "B": "She drops the glass on the floor.",
+    "C": "She gives the glass to Alexis.",
+    "D": "She places the glass back on the bar."
+  },
+  "winners": [
+    {
+      "k_id": "passage_10:k3",
+      "text": "There were a few words of explanation from the man who had come home , and then , in gruff but not unkindly tones , he bade Babette be seated , and told his mother to get some supper speedily . The youngest son produced a bottle containing the thin acid wine of the country , and another of spirits . As he set them on the table , Babette noticed that across one of his hands , which were much smaller and whiter than those of his brothers , there ran a dull red scar that looked as if he had had a bad cut there . Then they all sat down , excepting the old mother , who busied herself in waiting on them .",
+      "bid": 3.351,
+      "score": 0.417909,
+      "bid_per_score": 8.018588,
+      "v": 0.417909,
+      "ratio": 8.018588
+    }
+  ],
+  "payments": {
+    "passage_10:k3": 3.9859
+  },
+  "total_payment": 3.9859
+}

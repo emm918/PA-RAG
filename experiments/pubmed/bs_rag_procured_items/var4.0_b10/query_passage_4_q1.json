@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_4:q1",
+  "question": "How does compound 5531 affect basal enzyme activity, cortisone induction, substrate induction, and dexamethasonephosphate-induced tyrosine aminotransferase activity?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It has no effect on basic enzyme activity, increases cortisone induction, leaves substrate induction unchanged, and inhibits dexamethasonephosphate induction at doses above 5 mug/ml.",
+    "B": "It enhances cortisone induction and substrate induction equally, while inhibiting dexamethasonephosphate induction at high doses.",
+    "C": "It reduces basic enzyme activity in adrenalectomized animals, decreases cortisone induction, and has no effect on dexamethasonephosphate induction.",
+    "D": "It inhibits all forms of enzyme induction, including cortisone and substrate induction, regardless of dose."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k3",
+      "text": "2. The induction of the enzymes by cortisone increased in the presence of the compound whereas the substrate induction remained unchanged.",
+      "bid": 6.7569,
+      "v": 0.728355,
+      "ratio": 9.276928
+    },
+    {
+      "k_id": "passage_4:k2",
+      "text": "1. The basic activity of the enzymes was not influenced by the substance either in normal or in adrenalectomized animals.",
+      "bid": 3.0822,
+      "v": 0.653969,
+      "ratio": 4.71312
+    }
+  ],
+  "payments": {
+    "passage_4:k3": 6.7569,
+    "passage_4:k2": 3.0822
+  },
+  "total_payment": 9.8391
+}

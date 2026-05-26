@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_32:q1",
+  "question": "How do oxyhemoglobin, CO-hemoglobin, and methemoglobin from Lumbricus terrestris differ in their pH-induced dissociation pathways and dissociation rates?",
+  "gold_answer": "B",
+  "options": {
+    "A": "All three derivatives dissociate directly into monomers at identical rates as pH decreases.",
+    "B": "Oxyhemoglobin and CO-hemoglobin dissociate through a hexameric intermediate, whereas methemoglobin follows a different pathway and dissociates more slowly.",
+    "C": "Only methemoglobin forms a hexameric intermediate, while oxy- and CO-hemoglobin dissociate directly to dodecamers.",
+    "D": "CO-hemoglobin is resistant to pH-induced dissociation, unlike oxyhemoglobin and methemoglobin."
+  },
+  "winners": [
+    {
+      "k_id": "passage_32:k1",
+      "text": "The kinetics of the pH-induced dissociation of the 3 X 10(6) mol wt hemoglobin from Lumbricus terrestris (the earthworm) have been studied in a light-scattering stopped-flow apparatus. The ligand dependent dissociation data were fit well by a simple sequential model. The data for CO and oxyhemoglobin are consistent with Hb12 leads to 2Hb6 leads to 12Hb. Methemoglobin at pH 7 appears to be hexameric and the dissociation is consistent with the model: Hb6 leads to 6Hb.",
+      "bid": 4.694,
+      "v": 0.817755,
+      "ratio": 5.740047
+    },
+    {
+      "k_id": "passage_32:k4",
+      "text": "When CO replaces O2 as the ligand, the dissociation rate increases by a factor of four. The met is about 20 times faster than the initial oxyhemoglobin dissociation rate, but perhaps more relevant for comparing dissociation of the hexamer, the met rate was respectively 100 times and 500 times faster than that for the assumed hexameric forms of CO- and oxy-hemoglobin.",
+      "bid": 5.0785,
+      "v": 0.746018,
+      "ratio": 6.807512
+    },
+    {
+      "k_id": "passage_32:k5",
+      "text": "The activation energies for the dodecamer to hexamer dissociation and for the dissociation of the hexamer to smaller forms were about 30 kcal/mol for oxy-, CO-, and methemoglobin.",
+      "bid": 4.9207,
+      "v": 0.699004,
+      "ratio": 7.039559
+    }
+  ],
+  "payments": {
+    "passage_32:k1": 6.3505,
+    "passage_32:k4": 5.7934,
+    "passage_32:k5": 5.4283
+  },
+  "total_payment": 17.5721
+}

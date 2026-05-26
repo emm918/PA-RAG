@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_28:q1",
+  "question": "What did Ralph Mata do with a drug trafficking organization regarding a murder plot and obtaining guns?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He helped the organization discuss a murder plot and obtain guns.",
+    "B": "He warned police in time and prevented any weapons purchase.",
+    "C": "He refused to speak with the organization at all.",
+    "D": "He only sold them legal hunting equipment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_28:k1",
+      "text": "Ralph Mata was an internal affairs lieutenant for the Miami - Dade Police Department , working in the division that investigates allegations of wrongdoing by cops .",
+      "bid": 5.1999,
+      "score": 0.717129,
+      "bid_per_score": 7.250974,
+      "v": 0.717129,
+      "ratio": 7.250974
+    }
+  ],
+  "payments": {
+    "passage_28:k1": 5.8358
+  },
+  "total_payment": 5.8358
+}

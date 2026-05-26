@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_30:q1",
+  "question": "How is García Márquez described as responding to antibiotics?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He is responding well to antibiotics.",
+    "B": "He is not responding to treatment.",
+    "C": "He has already finished treatment.",
+    "D": "He refused antibiotics."
+  },
+  "winners": [
+    {
+      "k_id": "passage_30:k2",
+      "text": "García Márquez , 87 , is responding well to antibiotics , but his release date is still to be determined .",
+      "bid": 4.3219,
+      "score": 0.69199,
+      "bid_per_score": 6.245655,
+      "v": 0.69199,
+      "ratio": 6.245655
+    },
+    {
+      "k_id": "passage_30:k1",
+      "text": "( CNN ) -- Gabriel García Márquez , widely regarded as one of the most important contemporary Latin American authors , was admitted to a hospital in Mexico earlier this week , according to the Ministry of Health . The Nobel Prize recipient , known as \" Gabo , \" had infections in his lungs and his urinary tract .\nHe was suffering from dehydration , the ministry said .",
+      "bid": 3.1,
+      "score": 0.587096,
+      "bid_per_score": 5.280152,
+      "v": 0.587096,
+      "ratio": 5.280152
+    },
+    {
+      "k_id": "passage_30:k4",
+      "text": "García Márquez has spent many years in Mexico and has a huge following there.",
+      "bid": 1.5454,
+      "score": 0.576388,
+      "bid_per_score": 2.681109,
+      "v": 0.576388,
+      "ratio": 2.681109
+    }
+  ],
+  "payments": {
+    "passage_30:k2": 4.3219,
+    "passage_30:k1": 3.1,
+    "passage_30:k4": 1.5454
+  },
+  "total_payment": 8.9672
+}

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_17:q1",
+  "question": "What does Mrs. Bolton want to do to protect her daughter from evil?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Send her daughter to travel widely through the world.",
+    "B": "Shut her daughter away from the reach of evil.",
+    "C": "Encourage her daughter to join a convent for papistical observances.",
+    "D": "Have her daughter work for the old banker."
+  },
+  "winners": [
+    {
+      "k_id": "passage_17:k2",
+      "text": "Mrs. Bolton was certainly not addicted to papistical observances , nor was she at all likely to recommend the seclusion of her daughter in a convent . All her religious doctrines were those of the Low Church . But she had a tendency to arrive at similar results by other means . She was so afraid of the world , the flesh , and the devil , that she would fain shut up her child so as to keep her from the reach of all evil .",
+      "bid": 5.3255,
+      "score": 0.770199,
+      "bid_per_score": 6.914453,
+      "v": 0.770199,
+      "ratio": 6.914453
+    }
+  ],
+  "payments": {
+    "passage_17:k2": 7.788
+  },
+  "total_payment": 7.788
+}

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_42:q2",
+  "question": "How are convection and convection currents described?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Convection is thermal energy transfer in a fluid as particles move from warmer to cooler areas in loops called convection currents.",
+    "B": "Convection is heat transfer only in solids by direct contact.",
+    "C": "Convection is energy transfer by light through empty space only.",
+    "D": "Convection happens only when particles stop moving."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k4",
+      "text": "Convection is the transfer of thermal energy . This occurs as particles move within a fluid . The fluid may be a liquid or a gas . The particles within the fluid transfer energy by moving from warmer to cooler areas . They move in loops . These loops are called convection currents .",
+      "bid": 4.6374,
+      "score": 0.69945,
+      "bid_per_score": 6.630051,
+      "v": 0.69945,
+      "ratio": 6.630051
+    }
+  ],
+  "payments": {
+    "passage_42:k4": 6.0959
+  },
+  "total_payment": 6.0959
+}

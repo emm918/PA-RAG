@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_19:q1",
+  "question": "What does Cowboy do when he is feeling mean?",
+  "gold_answer": "C",
+  "options": {
+    "A": "He carries a blanket in his mouth.",
+    "B": "He bites bright red tomatoes.",
+    "C": "He hides and jumps out to bite and scratch the little kids' feet.",
+    "D": "He sleeps quietly all day."
+  },
+  "winners": [
+    {
+      "k_id": "passage_19:k3",
+      "text": "When Cowboy was hungry he liked to bite bright red tomatoes and suck out all the juice and seeds . And when Cowboy was feeling mean he liked to hide . Cowboy would hide , curled up tight in a ball under a blanket or behind a corner and wait for one of the little kids to pass by . When they did pass by Cowboy would jump at their feet and try to bite and scratch them . He did not know that what he was doing was not very nice . Cowboy was only a cat . A great big cat that did not know any better .",
+      "bid": 4.7688,
+      "score": 0.741432,
+      "bid_per_score": 6.431907,
+      "v": 0.741432,
+      "ratio": 6.431907
+    },
+    {
+      "k_id": "passage_19:k2",
+      "text": "And Cowboy was not a very nice cat . Cowboy liked to bite and chew and scratch a great many things . When Cowboy was happy , which was not very often , Cowboy liked to bite in to a blanket or soft toy and carry it around in his mouth .",
+      "bid": 4.8256,
+      "score": 0.698366,
+      "bid_per_score": 6.909895,
+      "v": 0.698366,
+      "ratio": 6.909895
+    },
+    {
+      "k_id": "passage_19:k1",
+      "text": "Three little kids lived in a great big house with a great big cat and many places for a great big cat to hide . Their great big cat was named Cowboy .",
+      "bid": 5.3967,
+      "score": 0.540523,
+      "bid_per_score": 9.984165,
+      "v": 0.540523,
+      "ratio": 9.984165
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 4.3489,
+      "score": 0.414996,
+      "bid_per_score": 10.47939,
+      "v": 0.414996,
+      "ratio": 10.47939
+    }
+  ],
+  "payments": {
+    "passage_19:k3": 9.1333,
+    "passage_19:k2": 8.6028,
+    "passage_19:k1": 6.6584,
+    "passage_2:k3": 5.1121
+  },
+  "total_payment": 29.5067
+}

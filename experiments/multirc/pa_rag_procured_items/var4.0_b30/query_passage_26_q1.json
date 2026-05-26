@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_26:q1",
+  "question": "What event causes Chris Rock to start thinking about hair in a new way?",
+  "gold_answer": "D",
+  "options": {
+    "A": "A fashion show",
+    "B": "A chance encounter with Oprah",
+    "C": "A hair-styling competition",
+    "D": "An innocent carpool ride that gave him an idea he could not shake"
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 2.0584,
+      "score": 0.442731,
+      "bid_per_score": 4.649297,
+      "v": 0.442731,
+      "ratio": 4.649297
+    },
+    {
+      "k_id": "passage_26:k2",
+      "text": "Meet Chris Rock , hair expert .",
+      "bid": 4.1534,
+      "score": 0.825284,
+      "bid_per_score": 5.032692,
+      "v": 0.825284,
+      "ratio": 5.032692
+    },
+    {
+      "k_id": "passage_5:k3",
+      "text": "Today was the day !",
+      "bid": 3.0822,
+      "score": 0.406088,
+      "bid_per_score": 7.590061,
+      "v": 0.406088,
+      "ratio": 7.590061
+    },
+    {
+      "k_id": "passage_26:k1",
+      "text": "( OPRAH.com ) -- Chris Rock is an Emmy - winning comedian , devoted husband and loving father --but it 's time to get to know a new side of this funnyman .",
+      "bid": 4.803,
+      "score": 0.630639,
+      "bid_per_score": 7.616125,
+      "v": 0.630639,
+      "ratio": 7.616125
+    },
+    {
+      "k_id": "passage_3:k3",
+      "text": "Such a relief to never again hear my crewmate Jesse natter about his girl back on Earth and that all - expenses - paid vacation - for - two she won last time he was on leave .\nI swore , if I ever had to see a photo of him in a skimpy bathing suit again , giving the camera a cheesy thumbs - up from a lounge chair on one of those white sandy beaches , I 'd kiss a monkey .\nMetaphorically , of course .",
+      "bid": 3.2939,
+      "score": 0.421256,
+      "bid_per_score": 7.81927,
+      "v": 0.421256,
+      "ratio": 7.81927
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.415794,
+      "bid_per_score": 7.891918,
+      "v": 0.415794,
+      "ratio": 7.891918
+    }
+  ],
+  "payments": {
+    "passage_36:k2": 3.9935,
+    "passage_26:k2": 7.4443,
+    "passage_5:k3": 3.663,
+    "passage_26:k1": 5.6885,
+    "passage_3:k3": 3.7998,
+    "passage_5:k1": 3.7506
+  },
+  "total_payment": 28.3397
+}

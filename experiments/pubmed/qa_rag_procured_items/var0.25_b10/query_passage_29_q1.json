@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_29:q1",
+  "question": "What structural condition allows porcine pancreatic phospholipase A2 to interact with micellar interfaces at neutral or acidic pH, and what additional requirement appears at alkaline pH?",
+  "gold_answer": "C",
+  "options": {
+    "A": "At all pH levels, the N-terminal sequence and substrate analogues are sufficient for interaction without additional factors.",
+    "B": "At neutral pH, Ca2+ ions are essential for stabilization; at alkaline pH, the salt bridge becomes irrelevant and hydrophobic interactions dominate.",
+    "C": "At neutral pH, a salt bridge stabilizes the IRS and allows penetration without metal ions; at alkaline pH, Ca2+ or Ba2+ ions are required.",
+    "D": "At acidic pH, hydrophobic interactions alone enable penetration; at alkaline pH, polar interactions and Ca2+ ions are necessary."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_13:q2",
+  "question": "How are both the cave entrance and the interior path described when Bukawai takes Tibo inside and the hyenas rush into the darkness?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The cave is brightly lit and easy to cross.",
+    "B": "The entrance is low and narrow, and the cave inside is dark.",
+    "C": "The entrance is blocked by water, and the cave is silent.",
+    "D": "The entrance is hidden by trees, and the cave is full of treasure."
+  },
+  "winners": [
+    {
+      "k_id": "passage_13:k2",
+      "text": "Bukawai removed the primitive door and pushed Tibo within . The hyenas , snarling , rushed past him and were lost to view in the blackness of the interior . Bukawai replaced the saplings and seizing Tibo roughly by the arm , dragged him along a narrow , rocky passage .",
+      "bid": 5.1118,
+      "score": 0.829394,
+      "bid_per_score": 6.163289,
+      "v": 0.829394,
+      "ratio": 6.163289
+    },
+    {
+      "k_id": "passage_19:k3",
+      "text": "When Cowboy was hungry he liked to bite bright red tomatoes and suck out all the juice and seeds . And when Cowboy was feeling mean he liked to hide . Cowboy would hide , curled up tight in a ball under a blanket or behind a corner and wait for one of the little kids to pass by . When they did pass by Cowboy would jump at their feet and try to bite and scratch them . He did not know that what he was doing was not very nice . Cowboy was only a cat . A great big cat that did not know any better .",
+      "bid": 4.7688,
+      "score": 0.416567,
+      "bid_per_score": 11.447906,
+      "v": 0.416567,
+      "ratio": 11.447906
+    }
+  ],
+  "payments": {
+    "passage_13:k2": 5.1118,
+    "passage_19:k3": 4.7688
+  },
+  "total_payment": 9.8806
+}

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_32:q1",
+  "question": "How many Oscar nominations does the passage say Mike Leigh received?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Five.",
+    "B": "Three.",
+    "C": "One.",
+    "D": "None."
+  },
+  "winners": [
+    {
+      "k_id": "passage_32:k1",
+      "text": "LONDON , England ( CNN ) -- British filmmaker , screenwriter and playwright , Mike Leigh has been in the movie business for over 35 years .",
+      "bid": 3.941,
+      "score": 0.619629,
+      "bid_per_score": 6.360285,
+      "v": 0.619629,
+      "ratio": 6.360285
+    }
+  ],
+  "payments": {
+    "passage_32:k1": 5.6724
+  },
+  "total_payment": 5.6724
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_41:q1",
+    "question": "Based on the study of rabbit liver microsomal 12alpha-hydroxylase, which combination of findings indicates that the enzyme's activity is robust across different experimental conditions and substrates?",
+    "options": {
+      "A": "The enzyme shows similar requirements to rat liver microsomes, produces yields of 25% or 65% in 60 minutes, and is inhibited only by p-chloromercuribenzoate among tested inhibitors.",
+      "B": "The enzyme forms minor other products from the diol, shows no sex difference, and has no difference in product quantity between tritiated and 14C-labeled acids.",
+      "C": "The enzyme promotes hydroxylation to 12alpha-hydroxyl derivatives, resembles rat liver microsomes in requirements, and shows no appreciable difference between mature and immature animals.",
+      "D": "The enzyme is fortified with NADPH, produces about 25% yield from one substrate, and is not affected by sex or maturity differences."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_41:k1",
+      "passage_41:k3",
+      "passage_41:k6"
+    ]
+  },
+  {
+    "q_id": "passage_41:q2",
+    "question": "What evidence from the passage suggests that the hydroxylation reaction by rabbit liver microsomal 12alpha-hydroxylase is specific and consistent, despite variations in substrates and inhibitors?",
+    "options": {
+      "A": "The reaction yields 25% or 65% in 60 minutes, minor other products are formed from the diol, and only p-chloromercuribenzoate inhibits it with tritiated substrates.",
+      "B": "No difference in product quantity between tritiated and 14C-labeled acids, no clear sex difference, and requirements resemble those of rat liver microsomes.",
+      "C": "The enzyme effectively promotes hydroxylation to 12alpha-hydroxyl derivatives, no difference in product from different labeled acids, and only one inhibitor shows marked inhibition.",
+      "D": "Fortification with NADPH is required, yields are about 25% or 65%, and no appreciable difference is noted between mature and immature animals."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_41:k1",
+      "passage_41:k4",
+      "passage_41:k5"
+    ]
+  }
+]

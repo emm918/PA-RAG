@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_32:q1",
+  "question": "How many Oscar nominations does the passage say Mike Leigh received?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Five.",
+    "B": "Three.",
+    "C": "One.",
+    "D": "None."
+  },
+  "winners": [
+    {
+      "k_id": "passage_32:k1",
+      "text": "LONDON , England ( CNN ) -- British filmmaker , screenwriter and playwright , Mike Leigh has been in the movie business for over 35 years .",
+      "bid": 4.7353,
+      "score": 0.619629,
+      "bid_per_score": 7.642083,
+      "v": 0.619629,
+      "ratio": 7.642083
+    },
+    {
+      "k_id": "passage_32:k5",
+      "text": "Mike Leigh : I am a filmmaker who is both a writer and director and I have this way of making films where the writing and the actors and the shooting is all combined together .",
+      "bid": 4.8803,
+      "score": 0.493889,
+      "bid_per_score": 9.88141,
+      "v": 0.493889,
+      "ratio": 9.88141
+    },
+    {
+      "k_id": "passage_32:k3",
+      "text": "In that time , he has been nominated for five Oscars , as well as winning the Best Director award at Cannes Film Festival for \" Naked \" in 1993 , the Palme d'Or there for \" Secrets & Lies \" in 1996 and the Leono d'Oro at Venice Film Festival in 2004 for \" Vera Drake . \"",
+      "bid": 5.0109,
+      "score": 0.504505,
+      "bid_per_score": 9.932356,
+      "v": 0.504505,
+      "ratio": 9.932356
+    }
+  ],
+  "payments": {
+    "passage_32:k1": 11.4886,
+    "passage_32:k5": 9.1573,
+    "passage_32:k3": 9.3541
+  },
+  "total_payment": 30.0
+}

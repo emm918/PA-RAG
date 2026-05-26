@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_20:q1",
+  "question": "How many friends showed up on the day of Susan's party?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Five friends.",
+    "B": "Four friends.",
+    "C": "Three friends.",
+    "D": "No friends."
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 2.4486,
+      "score": 0.810439,
+      "bid_per_score": 3.021357,
+      "v": 0.810439,
+      "ratio": 3.021357
+    },
+    {
+      "k_id": "passage_20:k1",
+      "text": "Susan wanted to have a birthday party . She called all of her friends . She has five friends . Her mom said that Susan can invite them all to the party .",
+      "bid": 6.716,
+      "score": 0.76675,
+      "bid_per_score": 8.758981,
+      "v": 0.76675,
+      "ratio": 8.758981
+    }
+  ],
+  "payments": {
+    "passage_20:k3": 2.4486,
+    "passage_20:k1": 6.716
+  },
+  "total_payment": 9.1646
+}

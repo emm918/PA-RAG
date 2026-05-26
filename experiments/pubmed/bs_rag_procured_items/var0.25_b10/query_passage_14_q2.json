@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_14:q2",
+  "question": "How do the findings from competitive inhibition studies and pH-dependent binding plots for human liver alanine aminopeptidase explain the role of specific inhibitors and substrates in identifying active center groups?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Substrates like L-Ala-beta-naphthylamide have pKa values that match inhibitor pKa values, indicating that inhibitors directly alter substrate ionizable groups without affecting enzyme groups.",
+    "B": "Competitive inhibitors like L-Phe bind the active center, and pH plots show binding decreases at specific pH points, indicating ionizable groups with pKa near 6.0 and 7.5 are involved in binding but not catalysis.",
+    "C": "All inhibitors show two bending points in pKi vs. pH plots, proving that ionizable groups with pKa values near 6.0 and 7.5 are essential for catalysis, as Vmax varies with pH.",
+    "D": "Octanoic acid and octylamine are non-competitive inhibitors, and their single bending points in pH plots suggest they bind to a different site than the active center ionizable groups."
+  },
+  "winners": [
+    {
+      "k_id": "passage_14:k5",
+      "text": "Similar plots of pKi vs. pH for the inhibitors L-Phe, L-Met, L-Leu, octylamine, and octanoic acid had only one bending point at 7.7, 7.6, 7.4, 6.3, and 5.9, respectively. Amino acid inhibitors, octylamine, and octanoic acid have no groups with pKa values between 5 and 9. These data indicate that there are two active center ionizable groups with pKa values of approximately 6.0 and 7.5 which are involved in substrate binding or inhibitory amino acid binding but not in catalysis since Vmax was constant at all pH values tested.",
+      "bid": 5.4841,
+      "v": 0.807833,
+      "ratio": 6.788705
+    },
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 4.277,
+      "v": 0.53608,
+      "ratio": 7.978237
+    }
+  ],
+  "payments": {
+    "passage_14:k5": 5.4841,
+    "passage_25:k3": 4.277
+  },
+  "total_payment": 9.7611
+}

@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_9:q2",
+  "question": "When the narrator hesitates before entering the cellars again, how does he describe those rooms, and what reasoning finally persuades him not to avoid the task?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The cellars are ordinary and bright, so he decides to wait until daylight.",
+    "B": "The cellars are the hugest and weirdest rooms in the house, but he decides not to shirk the task because they seem unlikely to contain danger.",
+    "C": "The cellars are safe and familiar, and he had already searched them after the attack.",
+    "D": "The cellars terrify him so much that he immediately abandons the inspection."
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k4",
+      "text": "It appears that he made some attempt to tie himself down to figures and accounts and business routine ; but as he had not been brought up to this kind of life , he soon tired of it , and decided to go into the world to seek his own fortune .",
+      "bid": 3.7222,
+      "score": 0.422347,
+      "bid_per_score": 8.813243,
+      "v": 0.422347,
+      "ratio": 8.813243
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "There was an angry scene between the two , and Edgar was told that he must leave the university and go into the counting - room .",
+      "bid": 4.0593,
+      "score": 0.409588,
+      "bid_per_score": 9.910578,
+      "v": 0.409588,
+      "ratio": 9.910578
+    },
+    {
+      "k_id": "passage_9:k4",
+      "text": "For , perhaps , the half of a minute , I hesitated . I would have been very willing to forego the task -- as , indeed , I am inclined to think any man well might -- for of all the great , awe - inspiring rooms in this house , the cellars are the hugest and weirdest . Great , gloomy caverns of places , unlit by any ray of daylight . Yet , I would not shirk the work . I felt that to do so would smack of sheer cowardice . Besides , as I reassured myself , the cellars were really the most unlikely places in which to come across anything dangerous ; considering that they can be entered , only through a heavy oaken door , the key of which , I carry always on my person .",
+      "bid": 7.2579,
+      "score": 0.680141,
+      "bid_per_score": 10.671232,
+      "v": 0.680141,
+      "ratio": 10.671232
+    },
+    {
+      "k_id": "passage_17:k1",
+      "text": "If there were any words capable of conveying horror to the mind of the old banker , they were convents , priests , and papacy,--of which the lawyer was well aware when speaking thus of his sister .",
+      "bid": 4.3302,
+      "score": 0.402332,
+      "bid_per_score": 10.762836,
+      "v": 0.402332,
+      "ratio": 10.762836
+    },
+    {
+      "k_id": "passage_9:k3",
+      "text": "Everything appeared to be in order , and I was on the point of extinguishing my candle , when the thought suggested itself to me to have another glance ' round the cellars . I had not , if I remember rightly , been into them since my hasty search on the evening of the attack .",
+      "bid": 6.232,
+      "score": 0.558297,
+      "bid_per_score": 11.162437,
+      "v": 0.558297,
+      "ratio": 11.162437
+    }
+  ],
+  "payments": {
+    "passage_15:k4": 5.0451,
+    "passage_15:k3": 4.8927,
+    "passage_9:k4": 8.1246,
+    "passage_17:k1": 4.806,
+    "passage_9:k3": 6.6691
+  },
+  "total_payment": 29.5375
+}

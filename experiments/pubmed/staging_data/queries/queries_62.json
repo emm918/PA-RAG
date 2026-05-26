@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_62:q1",
+    "question": "Based on the investigation of hybrid dimers of alkaline phosphatase, what does the comparison of activities between the succinyl-nitrotyrosyl and succinyl-aminotyrosyl hybrids and other derivatives imply about subunit function?",
+    "options": {
+      "A": "The subunits function independently without any influence from each other.",
+      "B": "The subunits operate in a reciprocating mechanism where each subunit's activity is strongly dependent on its partner.",
+      "C": "The subunits are completely inactive when modified, regardless of the hybrid type.",
+      "D": "The subunits function independently, but only if the hybrid is prepared with specific chemical modifications."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_62:k4"
+    ]
+  },
+  {
+    "q_id": "passage_62:q2",
+    "question": "How was the succinyl-aminotyrosyl hybrid derived from the initial preparation of hybrid species, and what key step involved chemical reduction?",
+    "options": {
+      "A": "It was directly prepared by modifying the native enzyme with sodium dithionite and then separating it via chromatography.",
+      "B": "It was created by first forming a succinyl-nitrotyrosyl hybrid through dissociation and reconstitution, then reducing nitrotyrosyl residues with sodium dithionite after separation.",
+      "C": "It was synthesized by mixing succinic anhydride and tetranitromethane variants without any separation step.",
+      "D": "It was produced by modifying tyrosine residues with DEAE-Sephadex chromatography before any chemical treatment."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_62:k2",
+      "passage_62:k3"
+    ]
+  }
+]

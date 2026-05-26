@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_37:q2",
+  "question": "How does the passage characterize both the reach of gravity and the way its force changes as the distance between objects increases?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Gravity acts only when objects touch, and its force stays the same at all distances.",
+    "B": "Gravity can act over very large distances, but the force becomes weaker as objects get farther apart.",
+    "C": "Gravity acts only inside the atmosphere and becomes stronger with distance.",
+    "D": "Gravity cannot affect planets or moons."
+  },
+  "winners": [
+    {
+      "k_id": "passage_37:k4",
+      "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are .",
+      "bid": 3.0209,
+      "score": 0.716866,
+      "bid_per_score": 4.214072,
+      "v": 0.716866,
+      "ratio": 4.214072
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.549171,
+      "bid_per_score": 6.719991,
+      "v": 0.549171,
+      "ratio": 6.719991
+    },
+    {
+      "k_id": "passage_39:k5",
+      "text": "How much an objects motion changes when a force is applied depends on two things . It depends on the strength of the force . It also depends on the objects mass . Think about some simple tasks you may regularly do . You may pick up a baseball . This requires only a very small force .",
+      "bid": 4.6827,
+      "score": 0.621017,
+      "bid_per_score": 7.540424,
+      "v": 0.621017,
+      "ratio": 7.540424
+    },
+    {
+      "k_id": "passage_39:k1",
+      "text": "What causes a change in motion ? The application of a force . Any time an object changes motion , a force has been applied .",
+      "bid": 3.7758,
+      "score": 0.481185,
+      "bid_per_score": 7.846882,
+      "v": 0.481185,
+      "ratio": 7.846882
+    },
+    {
+      "k_id": "passage_39:k2",
+      "text": "In what ways can this happen ? Force can cause an object at rest to start moving . Forces can cause objects to speed up or slow down .",
+      "bid": 4.7184,
+      "score": 0.53818,
+      "bid_per_score": 8.767353,
+      "v": 0.53818,
+      "ratio": 8.767353
+    }
+  ],
+  "payments": {
+    "passage_37:k4": 6.3179,
+    "passage_45:k2": 4.84,
+    "passage_39:k5": 5.4731,
+    "passage_39:k1": 4.2408,
+    "passage_39:k2": 4.7431
+  },
+  "total_payment": 25.6149
+}

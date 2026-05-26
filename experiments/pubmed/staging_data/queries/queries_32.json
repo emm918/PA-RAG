@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_32:q1",
+    "question": "Based on the kinetic models and supporting evidence for hemoglobin dissociation, which statement correctly integrates the sequential dissociation pathways, the role of hexameric intermediates, and the comparative dissociation rates across different ligands?",
+    "options": {
+      "A": "The dissociation of oxyhemoglobin follows Hb12 to 2Hb6 to 12Hb, with hexameric intermediates supported by electron microscopy, and methemoglobin dissociates faster than oxyhemoglobin by a factor of 20 for the initial step but 500 times faster for hexamer dissociation.",
+      "B": "CO-hemoglobin dissociation is modeled as Hb6 to 6Hb, with hexameric stability at pH 7 confirmed by temperature data, and its dissociation rate is four times slower than oxyhemoglobin when comparing ligand effects.",
+      "C": "Methemoglobin at pH 7 dissociates via Hb12 to 2Hb6 to 12Hb, with activation energies of 30 kcal/mol for all steps, and electron microscopy shows dodecameric forms as intermediates.",
+      "D": "The dissociation of all hemoglobin types involves only dodecamer to monomer steps without intermediates, supported by light-scattering data, and methemoglobin has the slowest dissociation rate due to higher activation energies."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_32:k1",
+      "passage_32:k3",
+      "passage_32:k4"
+    ]
+  },
+  {
+    "q_id": "passage_32:q2",
+    "question": "Considering the evidence for hexameric intermediates in hemoglobin dissociation and the kinetic parameters, which conclusion best combines the support from theoretical curves, experimental observations, and activation energy data?",
+    "options": {
+      "A": "Hexameric intermediates are assigned based on sensitivity of kinetic curves to molecular weights, supported by electron microscopy and stability at pH 7, with activation energies of about 30 kcal/mol consistent across ligands for dissociation steps involving hexamers.",
+      "B": "The hexameric intermediate is only inferred from methemoglobin data at pH 7, with activation energies varying significantly between oxy- and CO-hemoglobin, and electron microscopy confirms dodecameric forms as the primary intermediates.",
+      "C": "Theoretical kinetic curves are insensitive to intermediate molecular weights, so hexamer assignment relies solely on temperature-dependent rate constants, with activation energies higher for methemoglobin than for other ligands.",
+      "D": "Activation energies for dissociation are about 30 kcal/mol only for methemoglobin, with hexameric forms observed in electron microscopy but not supported by model fitting across temperatures, leading to inconsistent dissociation rates."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_32:k2",
+      "passage_32:k3",
+      "passage_32:k5"
+    ]
+  }
+]

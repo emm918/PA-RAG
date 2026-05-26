@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_43:q2",
+  "question": "What is stated about a mirror reflection and the hand that waves in the reflection?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The reflected person appears on the other side of the mirror, and when you wave your right hand the reflection appears to wave its left hand because the image is reversed.",
+    "B": "The reflected person stands on your side of the mirror and waves the same right hand.",
+    "C": "The reflection does not reverse images and cannot appear to wave back.",
+    "D": "The reflection appears behind you rather than in the mirror."
+  },
+  "winners": [
+    {
+      "k_id": "passage_43:k2",
+      "text": "Have you ever waved at your reflection in a mirror ? The reflected image will wave back at you . Here is something to try next time you stand in front of a mirror . Wave to your reflection with your right hand . What hand do you think the reflection will wave back with ? The same hand ? A different hand ? You will notice something interesting . The reflection waves back with the hand on the same side as you , but it is their left hand . The image in a reflection is reversed . This is just like the image of the sign above . Light rays strike flat shiny surfaces and are reflected . The reflections are reversed .",
+      "bid": 5.4192,
+      "score": 0.799382,
+      "bid_per_score": 6.779294,
+      "v": 0.799382,
+      "ratio": 6.779294
+    },
+    {
+      "k_id": "passage_43:k1",
+      "text": "You have seen your own reflection in a mirror . The person looking back at you looks just like you . Where does that reflected person appear to be standing ? Yes , they appear to be on the other side of the mirror . That is really strange to think about , but very cool .",
+      "bid": 4.5893,
+      "score": 0.64857,
+      "bid_per_score": 7.076037,
+      "v": 0.64857,
+      "ratio": 7.076037
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 4.3489,
+      "score": 0.439006,
+      "bid_per_score": 9.906267,
+      "v": 0.439006,
+      "ratio": 9.906267
+    }
+  ],
+  "payments": {
+    "passage_43:k2": 8.1304,
+    "passage_43:k1": 6.5965,
+    "passage_2:k3": 4.4651
+  },
+  "total_payment": 19.192
+}

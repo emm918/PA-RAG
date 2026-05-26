@@ -1,0 +1,40 @@
+[
+  {
+    "q_id": "passage_35:q1",
+    "question": "Where was Air New Zealand's 'Safety in Paradise' video filmed?",
+    "options": {
+      "A": "The Cook Islands.",
+      "B": "New York.",
+      "C": "London.",
+      "D": "Sydney."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_35:k4",
+        "text": "The \" Safety in Paradise \" video , which rolls out on Air New Zealand flights at the end of February , is beautifully shot and certainly cheerful and fun . It was filmed in the Cook Islands -- home to several stunning beaches -- and coincides with the 50th anniversary of Sports Illustrated 's Swimsuit franchise ."
+      },
+      {
+        "k_id": "passage_35:k5",
+        "text": "Earlier videos have been witty , clever and quirky but the paradise video combines a far less subtle use of eye - catching material -- using four of the planet 's most beautiful , and scantily clad women , to deliver information to passengers . The models include Ariel Meredith , Chrissy Teigen , Hannah Davis and Jessica Gomes . Christie Brinkley makes a cameo ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_35:q2",
+    "question": "According to the description of earlier Air New Zealand safety videos, which types of recognizable figures or themes had previously been featured before the 'Safety in Paradise' version?",
+    "options": {
+      "A": "Hobbits, Bear Grylls, and the All Blacks rugby team.",
+      "B": "Only technical flight diagrams.",
+      "C": "No specific themes or people are mentioned.",
+      "D": "Only politicians and news anchors."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_35:k2",
+        "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers ."
+      }
+    ]
+  }
+]

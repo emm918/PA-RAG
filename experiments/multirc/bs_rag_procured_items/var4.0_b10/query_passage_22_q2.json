@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_22:q2",
+  "question": "What is stated about Mary's claim to the English crown and Elizabeth's attitude toward her?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Mary had no claim and Elizabeth fully trusted her.",
+    "B": "Mary had a claim through her Tudor blood, and Elizabeth saw her as a threat.",
+    "C": "Mary had already taken the English crown by force.",
+    "D": "Elizabeth wanted Mary to succeed her immediately."
+  },
+  "winners": [
+    {
+      "k_id": "passage_22:k3",
+      "text": "In 1561 the 18-year - old Mary returned to a Scotland in the grip of the Reformation , as Protestant leaders had taken control of the Scottish parliament and abolished the authority of the pope .\nHer Protestant cousin , Elizabeth Tudor , was on the English throne , but Elizabeth — the \" Virgin Queen \" — had no heir .\nMary was next in line for the English crown , and Elizabeth was suspicious of her intentions .\nThe six years of Mary 's reign were turbulent ones .\nShe clashed early on with Edinburgh 's famous Protestant reformer , John Knox , who held sway in St. Giles but later adopted an uneasy policy of religious tolerance .",
+      "bid": 6.2512,
+      "score": 0.691836,
+      "bid_per_score": 9.035635,
+      "v": 0.691836,
+      "ratio": 9.035635
+    }
+  ],
+  "payments": {
+    "passage_22:k3": 6.2512
+  },
+  "total_payment": 6.2512
+}

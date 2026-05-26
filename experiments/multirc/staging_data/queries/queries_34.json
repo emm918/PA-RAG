@@ -1,0 +1,44 @@
+[
+  {
+    "q_id": "passage_34:q1",
+    "question": "According to the museum announcement made the day after Gurlitt's death, whom had he designated as his unrestricted and unfettered sole heir?",
+    "options": {
+      "A": "The German government.",
+      "B": "The Museum of Fine Arts Bern.",
+      "C": "A private art dealer.",
+      "D": "His family."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_34:k2",
+        "text": "One day after Gurlitt 's death at the age of 81 , the Museum of Fine Arts Bern announced that Gurlitt had named it \" his unrestricted and unfettered sole heir . \""
+      },
+      {
+        "k_id": "passage_34:k4",
+        "text": "Gurlitt grabbed the attention of the art world when German prosecutors seized more than 1,200 paintings from his Munich apartment in 2012 , including works by Picasso and Matisse ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_34:q2",
+    "question": "What major action by German prosecutors in 2012 first brought Gurlitt intense attention from the art world, according to the passage?",
+    "options": {
+      "A": "German prosecutors seized more than 1,200 paintings.",
+      "B": "He donated all of his paintings to the museum.",
+      "C": "He sold the collection privately.",
+      "D": "The paintings were destroyed in a fire."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_34:k2",
+        "text": "One day after Gurlitt 's death at the age of 81 , the Museum of Fine Arts Bern announced that Gurlitt had named it \" his unrestricted and unfettered sole heir . \""
+      },
+      {
+        "k_id": "passage_34:k4",
+        "text": "Gurlitt grabbed the attention of the art world when German prosecutors seized more than 1,200 paintings from his Munich apartment in 2012 , including works by Picasso and Matisse ."
+      }
+    ]
+  }
+]

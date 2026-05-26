@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_19:q2",
+  "question": "How does Cowboy behave when he is happy, hungry, and feeling mean?",
+  "gold_answer": "B",
+  "options": {
+    "A": "When happy he sleeps, when hungry he hides, and when mean he eats tomatoes.",
+    "B": "When happy he carries a blanket or soft toy, when hungry he bites tomatoes and sucks out the juice and seeds, and when mean he hides and attacks passing kids' feet.",
+    "C": "When happy he bites children, when hungry he plays with toys, and when mean he drinks milk.",
+    "D": "Cowboy behaves the same way in every mood."
+  },
+  "winners": [
+    {
+      "k_id": "passage_19:k3",
+      "text": "When Cowboy was hungry he liked to bite bright red tomatoes and suck out all the juice and seeds . And when Cowboy was feeling mean he liked to hide . Cowboy would hide , curled up tight in a ball under a blanket or behind a corner and wait for one of the little kids to pass by . When they did pass by Cowboy would jump at their feet and try to bite and scratch them . He did not know that what he was doing was not very nice . Cowboy was only a cat . A great big cat that did not know any better .",
+      "bid": 4.7688,
+      "score": 0.777608,
+      "bid_per_score": 6.132682,
+      "v": 0.777608,
+      "ratio": 6.132682
+    },
+    {
+      "k_id": "passage_19:k2",
+      "text": "And Cowboy was not a very nice cat . Cowboy liked to bite and chew and scratch a great many things . When Cowboy was happy , which was not very often , Cowboy liked to bite in to a blanket or soft toy and carry it around in his mouth .",
+      "bid": 4.8256,
+      "score": 0.743214,
+      "bid_per_score": 6.492934,
+      "v": 0.743214,
+      "ratio": 6.492934
+    },
+    {
+      "k_id": "passage_19:k1",
+      "text": "Three little kids lived in a great big house with a great big cat and many places for a great big cat to hide . Their great big cat was named Cowboy .",
+      "bid": 5.3967,
+      "score": 0.58946,
+      "bid_per_score": 9.155277,
+      "v": 0.58946,
+      "ratio": 9.155277
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 4.3489,
+      "score": 0.405087,
+      "bid_per_score": 10.735749,
+      "v": 0.405087,
+      "ratio": 10.735749
+    }
+  ],
+  "payments": {
+    "passage_19:k3": 9.1331,
+    "passage_19:k2": 8.7291,
+    "passage_19:k1": 6.9233,
+    "passage_2:k3": 4.7578
+  },
+  "total_payment": 29.5433
+}

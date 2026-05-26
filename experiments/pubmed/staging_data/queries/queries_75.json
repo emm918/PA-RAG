@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_75:q1",
+    "question": "Based on the experiments described, what was the primary effect of carbidine on the conditioned defence reflexes during stimulation of the mesencephalic reticular formation, and how was this effect further validated?",
+    "options": {
+      "A": "Carbidine enhanced the conditioned defence reflexes, as shown by increased biocurrents in rabbits during stimulation.",
+      "B": "Carbidine prevented the depression of the conditioned defence reflexes, and this depressive influence was confirmed by biocurrent changes in rabbits under stimulation.",
+      "C": "Carbidine had no effect on the conditioned defence reflexes, but it altered biocurrents in rats during chronic experiments.",
+      "D": "Carbidine caused depression of the conditioned defence reflexes, which was inconsistent with biocurrent recordings in rabbits."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_75:k2",
+      "passage_75:k3"
+    ]
+  },
+  {
+    "q_id": "passage_75:q2",
+    "question": "What experimental methods and subjects were used to investigate carbidine's influence on the mesencephalic reticular formation, and what key finding emerged from these studies?",
+    "options": {
+      "A": "Acute experiments on rabbits alone showed that carbidine stimulated the reticular formation, leading to enhanced defence reflexes.",
+      "B": "Chronic experiments on rats and rabbits studied carbidine's effect on conditioned defence reflexes, finding it prevented their depression during stimulation.",
+      "C": "Experiments on rats only recorded biocurrent changes, revealing carbidine had no impact on the reticular formation.",
+      "D": "Studies using only rabbits demonstrated that carbidine caused depression of defence reflexes without affecting biocurrents."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_75:k1",
+      "passage_75:k2"
+    ]
+  }
+]

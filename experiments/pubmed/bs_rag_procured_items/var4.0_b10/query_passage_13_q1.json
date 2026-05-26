@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_13:q1",
+  "question": "What structural characteristics prevent the molecule from forming a normal Watson–Crick double helix under neutral conditions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It forms a highly stable self-structure that excludes standard base pairing interactions.",
+    "B": "It lacks nucleotides required for base pairing.",
+    "C": "It rapidly degrades in neutral conditions.",
+    "D": "It forms only RNA structures instead of DNA."
+  },
+  "winners": [
+    {
+      "k_id": "passage_13:k3",
+      "text": "Poly (8NH2G) does not interact with poly(C) in neutral solution because of the high stability of the hemiprotonated G-G self-structure. Titration to the alkaline plateau, however, permits ready formation of a two-stranded Watson-Crick helix. In contrast to the monomer 8NH2GMP, poly(8NH2G) does not form a triple helix with poly(C) under any conditions.",
+      "bid": 4.3607,
+      "v": 0.594829,
+      "ratio": 7.330945
+    },
+    {
+      "k_id": "passage_13:k4",
+      "text": "The properties of the ordered structures are interpreted in terms of a strong tendency of the 8-amino group to form a third interbase hydrogen bond, when this possibility is not prevented by high pH.",
+      "bid": 4.0593,
+      "v": 0.528307,
+      "ratio": 7.683521
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.441904,
+      "ratio": 1.665311
+    }
+  ],
+  "payments": {
+    "passage_13:k3": 4.3607,
+    "passage_13:k4": 4.0593,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 9.1558
+}

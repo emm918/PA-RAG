@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_4:q1",
+    "question": "Based on the analysis of compound 5531's effects on enzyme induction in rat liver, which scenario correctly combines its influence on different induction mechanisms?",
+    "options": {
+      "A": "It enhances cortisone induction and substrate induction equally, while inhibiting dexamethasonephosphate induction at high doses.",
+      "B": "It has no effect on basic enzyme activity, increases cortisone induction, leaves substrate induction unchanged, and inhibits dexamethasonephosphate induction at doses above 5 mug/ml.",
+      "C": "It reduces basic enzyme activity in adrenalectomized animals, decreases cortisone induction, and has no effect on dexamethasonephosphate induction.",
+      "D": "It inhibits all forms of enzyme induction, including cortisone and substrate induction, regardless of dose."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_4:k2",
+      "passage_4:k3",
+      "passage_4:k4"
+    ]
+  },
+  {
+    "q_id": "passage_4:q2",
+    "question": "Considering the differential effects of compound 5531 on enzyme induction pathways, what is a plausible outcome if it is administered at a dose of 10 mug/ml in a tissue culture experiment?",
+    "options": {
+      "A": "It would enhance the induction of tyrosine-aminotransferase by dexamethasonephosphate due to the higher dose.",
+      "B": "It would have no effect on any enzyme induction, as its influence is limited to in vivo conditions.",
+      "C": "It would inhibit the induction of tyrosine-aminotransferase by dexamethasonephosphate, while other induction types remain unaffected as described.",
+      "D": "It would increase the basic activity of the enzymes in normal animals, contradicting the findings."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_4:k4"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_9:q2",
+  "question": "When the narrator hesitates before entering the cellars again, how does he describe those rooms, and what reasoning finally persuades him not to avoid the task?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The cellars are ordinary and bright, so he decides to wait until daylight.",
+    "B": "The cellars are the hugest and weirdest rooms in the house, but he decides not to shirk the task because they seem unlikely to contain danger.",
+    "C": "The cellars are safe and familiar, and he had already searched them after the attack.",
+    "D": "The cellars terrify him so much that he immediately abandons the inspection."
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k4",
+      "text": "It appears that he made some attempt to tie himself down to figures and accounts and business routine ; but as he had not been brought up to this kind of life , he soon tired of it , and decided to go into the world to seek his own fortune .",
+      "bid": 3.7222,
+      "score": 0.422347,
+      "bid_per_score": 8.813243,
+      "v": 0.422347,
+      "ratio": 8.813243
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "There was an angry scene between the two , and Edgar was told that he must leave the university and go into the counting - room .",
+      "bid": 4.0593,
+      "score": 0.409588,
+      "bid_per_score": 9.910578,
+      "v": 0.409588,
+      "ratio": 9.910578
+    }
+  ],
+  "payments": {
+    "passage_15:k4": 4.507,
+    "passage_15:k3": 4.3708
+  },
+  "total_payment": 8.8778
+}

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_45:q1",
+  "question": "To calculate speed, what two quantities does the passage explicitly say you must know about the motion being measured?",
+  "gold_answer": "A",
+  "options": {
+    "A": "How far something travels and how long it takes to travel that far.",
+    "B": "Only the color and shape of the object.",
+    "C": "Only the weight of the object.",
+    "D": "The temperature and air pressure."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k3",
+      "text": "To determine speed you must know two things . First , you must know how far something travels . Second , you need to know how long it takes to travel that far .",
+      "bid": 5.223,
+      "score": 0.846586,
+      "bid_per_score": 6.169529,
+      "v": 0.846586,
+      "ratio": 6.169529
+    }
+  ],
+  "payments": {
+    "passage_45:k3": 5.7061
+  },
+  "total_payment": 5.7061
+}

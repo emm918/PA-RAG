@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_44:q2",
+  "question": "What determines the enzymic activity in 50% solvent mixtures with citrate buffers, and what does the high p-nitrophenol liberation in the presence of glucose imply about transphosphorylation?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Activity depends on the pH of the hydro-organic mixture; transphosphorylation is inhibited at low water activity.",
+    "B": "Activity depends on the immobilization method; transphosphorylation is enhanced only in free solution.",
+    "C": "Activity depends on the solvent type only; transphosphorylation is unaffected by water activity.",
+    "D": "Activity depends on the pH of the aqueous buffer component; transphosphorylation is facilitated at low water activity."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

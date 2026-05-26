@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_43:q2",
+  "question": "What shared and distinct properties of the enzymes from eggplant and corn are supported by the evidence?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Both enzymes hydrolyze esters of thiocholine and have pH optima near 8.0, but only eggplant's enzyme shows substrate inhibition and is identified as a cholinesterase.",
+    "B": "Both enzymes are inhibited by anti-cholinesterases and AMO-1618, but only corn's enzyme has maximal activity at 0.15 mM acetylthiocholine.",
+    "C": "Both enzymes have identical properties in all assays, making them indistinguishable as cholinesterases.",
+    "D": "Both enzymes are cholinesterases with similar substrate specificities, but eggplant's enzyme is more sensitive to inhibitors."
+  },
+  "winners": [
+    {
+      "k_id": "passage_43:k4",
+      "text": "On the basis of this last property, the magnitude of inhibition by the various inhibitors, and the substrate specificity, we conclude that the enzyme from eggplant, but not that from corn, is a cholinesterase.",
+      "bid": 5.3217,
+      "v": 0.890843,
+      "ratio": 5.973741
+    },
+    {
+      "k_id": "passage_43:k3",
+      "text": "The enzyme from eggplant is maximally active at a substrate concentration of 0.15 mM acetylthiocholine and is inhibited at higher substrate concentrations.",
+      "bid": 4.5526,
+      "v": 0.761623,
+      "ratio": 5.977544
+    }
+  ],
+  "payments": {
+    "passage_43:k4": 5.3217,
+    "passage_43:k3": 4.5526
+  },
+  "total_payment": 9.8743
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_81:q1",
+    "question": "Based on the study of amino acids on frog lumbar motoneurons, which amino acid exhibits the strongest inhibitory potency, and how does its susceptibility to strychnine compare to that of glycine?",
+    "options": {
+      "A": "Taurine has the strongest inhibitory potency and is less sensitively blocked by strychnine than glycine.",
+      "B": "GABA has the strongest inhibitory potency and is more sensitively blocked by strychnine than glycine.",
+      "C": "Taurine has the strongest inhibitory potency and is more sensitively blocked by strychnine than glycine.",
+      "D": "Beta-alanine has the strongest inhibitory potency and is equally blocked by strychnine as glycine."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_81:k2",
+      "passage_81:k4"
+    ]
+  },
+  {
+    "q_id": "passage_81:q2",
+    "question": "In the investigation of convulsants on inhibitory systems in frog spinal cord, which convulsant selectively diminishes the postsynaptic actions of GABA, and what does this imply about the inhibitory systems?",
+    "options": {
+      "A": "Strychnine selectively diminishes GABA's actions, indicating that GABA and taurine share the same inhibitory system.",
+      "B": "Picrotoxin selectively diminishes GABA's actions, indicating that distinct inhibitory systems are influenced by strychnine and picrotoxin.",
+      "C": "Strychnine selectively diminishes taurine's actions, indicating that all amino acids act through a single inhibitory system.",
+      "D": "Picrotoxin selectively diminishes taurine's actions, indicating that strychnine and picrotoxin affect the same inhibitory system."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_81:k3"
+    ]
+  }
+]

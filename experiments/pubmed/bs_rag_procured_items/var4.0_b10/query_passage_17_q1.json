@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_17:q1",
+  "question": "What structural change occurs in ferricytochrome c at the pK 2.1 transition, and which residue is most likely protonated to cause methionine ligand displacement without major unfolding?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Both pK 2.1 and pK 1.2 transitions involve displacement of histidine and unfolding of the protein, with chloride preventing these transitions.",
+    "B": "The pK 2.1 transition displaces histidine and unfolds the protein, while the pK 1.2 transition only affects methionine without structural changes.",
+    "C": "The pK 2.1 transition displaces methionine without unfolding, the pK 1.2 transition displaces histidine and unfolds the protein, and chloride increases the resolution between the two transitions.",
+    "D": "Both transitions involve only protonation changes with no effect on ligands or protein structure, and chloride has no influence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_17:k3",
+      "text": "Analysis of methylated ferricytochrome c suggests that protonation of a carboxylate ion, most likely a heme propionate residue, is responsible for displacement of the methionine ligand.",
+      "bid": 5.2849,
+      "v": 0.755468,
+      "ratio": 6.995471
+    },
+    {
+      "k_id": "passage_17:k1",
+      "text": "Increasing concentrations of chloride were found to increase the resolution between two visible absorbance spectral transitions associated with acidification of ferricytochrome c.",
+      "bid": 3.1611,
+      "v": 0.599526,
+      "ratio": 5.272661
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.473409,
+      "ratio": 1.554485
+    }
+  ],
+  "payments": {
+    "passage_17:k3": 5.2849,
+    "passage_17:k1": 3.1611,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 9.1819
+}

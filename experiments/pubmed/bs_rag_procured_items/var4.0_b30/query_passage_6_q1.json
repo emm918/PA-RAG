@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_6:q1",
+  "question": "How do Sch 1000, Sch 1000 plus oxazepam, and oxazepam differ in their effects on secretion volume and basal acid output?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone reduced secretion volume and basal acid equally to Sch 1000.",
+    "B": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and had no effect on basal acid at any time.",
+    "C": "Sch 1000 and Sch 1000 + oxazepam were equal in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid only during the first 30 minutes.",
+    "D": "Sch 1000 and Sch 1000 + oxazepam differed in effect on secretion volume, and both were equipotent in reducing basal acid, while oxazepam alone had no effect on secretion volume and reduced basal acid throughout the basal period."
+  },
+  "winners": [
+    {
+      "k_id": "passage_6:k3",
+      "text": "The results show that Sch 1000 and Sch 1000 + oxazepam were equal in effect on basal and stimulated secretion volume. As compared with placebo, it was not possible to establish an effect on secretion volume for oxazepam alone.",
+      "bid": 5.7309,
+      "v": 0.913795,
+      "ratio": 6.271521
+    },
+    {
+      "k_id": "passage_6:k4",
+      "text": "Sch 1000 and Sch 1000 + oxazepam were found to be equipotent in reducing the amount of basal acid, while oxazepam reduced this quantity only during the first 30 min of basal secretion. None of the three active preparations was capable of inhibiting the stimulated acid, although both Sch 1000 preparations produced a clear trend towards lowered mean values.",
+      "bid": 5.8255,
+      "v": 0.896023,
+      "ratio": 6.501471
+    },
+    {
+      "k_id": "passage_6:k5",
+      "text": "During the basal secretion period, all three test preparations had an inhibiting action on acid concentration, but none of them had a significant effect during the stimulation period. The pH value was savely increased only by Sch 1000 and Sch 1000 + oxazepam, and this even only during the basal period. The results are discussed.",
+      "bid": 5.8616,
+      "v": 0.768243,
+      "ratio": 7.629932
+    },
+    {
+      "k_id": "passage_6:k1",
+      "text": "A double-blind study with intra-individual comparisons was carried out to investigate the effects of 15 mg of (8r)-3alpha-hydroxy-8-isopropyl-1alphaH-tropanium bromide(+/-)-tropate (Sch 1000), 15 mg Sch 1000 + 10 mg oxazepam, 10 mg oxazepam and placebo with oral administration in randomized sequence on gastric juice volume, amount of acid, concentration and pH values in 12 healthy volunteers. The secretion parameters were measured during a 1-h basal period and a 2-h stimulation period. The gastric juice was obtained in 15 min portions via stomach tube. Stimulation was effected by 1 mug/kg/h pentagastrin via drip infusion.",
+      "bid": 4.2957,
+      "v": 0.652293,
+      "ratio": 6.585593
+    },
+    {
+      "k_id": "passage_5:k4",
+      "text": "We have also found extrapyramidal effects, as catalepsy, common to many tranquillizers of the kind of the standards used by us. As for vegetative phenomena, the compounds show hypotensive dose related action ranging from moderate to strong, probably due to an a-receptor inhibition.",
+      "bid": 4.6909,
+      "v": 0.504161,
+      "ratio": 9.304457
+    },
+    {
+      "k_id": "passage_4:k2",
+      "text": "1. The basic activity of the enzymes was not influenced by the substance either in normal or in adrenalectomized animals.",
+      "bid": 3.0822,
+      "v": 0.402121,
+      "ratio": 7.664953
+    }
+  ],
+  "payments": {
+    "passage_6:k3": 5.7309,
+    "passage_6:k4": 5.8255,
+    "passage_6:k5": 5.8616,
+    "passage_6:k1": 4.2957,
+    "passage_5:k4": 4.6909,
+    "passage_4:k2": 3.0822
+  },
+  "total_payment": 29.4869
+}

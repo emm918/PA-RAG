@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_46:q1",
+  "question": "Which examples are given in the passage to illustrate renewable resources, and what does it specifically say about how one of them can be replaced after use?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Timber and sunlight are given as renewable resources, and new trees can be planted to replace cut timber.",
+    "B": "Coal and oil are given as renewable resources, and they regrow naturally in one year.",
+    "C": "Only water is listed as renewable, and replacement is impossible.",
+    "D": "Sunlight is nonrenewable, but timber is not discussed."
+  },
+  "winners": [
+    {
+      "k_id": "passage_46:k1",
+      "text": "Renewable resources can be renewed as they are used .\nAn example is timber , which comes from trees .\nNew trees can be planted to replace those that are cut down .",
+      "bid": 2.4441,
+      "score": 0.760757,
+      "bid_per_score": 3.212752,
+      "v": 0.760757,
+      "ratio": 3.212752
+    },
+    {
+      "k_id": "passage_38:k3",
+      "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time .",
+      "bid": 3.3741,
+      "score": 0.450961,
+      "bid_per_score": 7.482058,
+      "v": 0.450961,
+      "ratio": 7.482058
+    },
+    {
+      "k_id": "passage_46:k4",
+      "text": "Water is one example .\nIf we pollute a water source it may not be usable for drinking , bathing , or any other type of use .\nWe can also overuse resources that should be renewable .\nIn this case , the resources may not be able to recover .\nFor example , fish are renewable resources .\nThat s because they can reproduce and make more fish .\nBut water pollution and overfishing can cause them to die out if their population becomes too low .\nFigure 2.16 shows another example .",
+      "bid": 5.32,
+      "score": 0.631619,
+      "bid_per_score": 8.422769,
+      "v": 0.631619,
+      "ratio": 8.422769
+    },
+    {
+      "k_id": "passage_46:k2",
+      "text": "Sunlight is a renewable resource .\nIt seems we will never run out of that !",
+      "bid": 5.3452,
+      "score": 0.623317,
+      "bid_per_score": 8.575376,
+      "v": 0.623317,
+      "ratio": 8.575376
+    },
+    {
+      "k_id": "passage_40:k3",
+      "text": "Fossils provide evidence about life on Earth . They tell us that life on Earth has changed over time . Fossils in younger rocks look like animals and plants that are living today . Fossils in older rocks are less like living organisms .",
+      "bid": 4.0274,
+      "score": 0.417677,
+      "bid_per_score": 9.64235,
+      "v": 0.417677,
+      "ratio": 9.64235
+    }
+  ],
+  "payments": {
+    "passage_46:k1": 7.9127,
+    "passage_38:k3": 4.6905,
+    "passage_46:k4": 6.5695,
+    "passage_46:k2": 6.4831,
+    "passage_40:k3": 4.3443
+  },
+  "total_payment": 30.0
+}

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_3:q2",
+  "question": "According to the passage, if someone manages to get into a space suit before all the air is gone, roughly how much survival time does that suit buy?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Less than twenty-four hours.",
+    "B": "Exactly twenty-four days.",
+    "C": "Only a few seconds.",
+    "D": "An unlimited amount of time."
+  },
+  "winners": [
+    {
+      "k_id": "passage_3:k4",
+      "text": "Fact : If , before all the air is sucked out of the ship , a person is so lucky to have stuffed him or herself into a space suit , that person has less than twenty - four hours to live .\nThis is more than the person would have sans space suit .\nMe , I found a space suit , but it was statistically unlikely that I , and whomever else has followed suit ( pun intended ) , would manage to repair our ship before the less - than - twenty - four hours are up ; yes , studies have been done .\nSo , twenty - four hours .\nGive or take .\nAbout the time I was composing my last words in my head , trying not to think too much about what suffocating felt like , that 's when I heard a bell .",
+      "bid": 6.7588,
+      "score": 0.789803,
+      "bid_per_score": 8.557573,
+      "v": 0.789803,
+      "ratio": 8.557573
+    },
+    {
+      "k_id": "passage_3:k2",
+      "text": "So when my shuttle malfunctioned and the airlocks did n't keep the air in , I heard nothing .\nAfter the first whoosh of the air being sucked away , there was lightning , but no thunder .\nEyes bulging in panic , but no screams .\nQuiet and peaceful , right ?",
+      "bid": 4.9664,
+      "score": 0.486675,
+      "bid_per_score": 10.204761,
+      "v": 0.486675,
+      "ratio": 10.204761
+    }
+  ],
+  "payments": {
+    "passage_3:k4": 12.3747,
+    "passage_3:k2": 7.6253
+  },
+  "total_payment": 20.0
+}

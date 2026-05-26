@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_39:q1",
+  "question": "What causes a change in motion, and what determines how much an object's motion changes?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A change in motion happens without force, and only color determines the amount of change.",
+    "B": "A change in motion is caused by a force, and the amount of change depends on the force's strength and the object's mass.",
+    "C": "Only mass causes a change in motion, and force is irrelevant.",
+    "D": "Motion can change only when an object is already moving very fast."
+  },
+  "winners": [
+    {
+      "k_id": "passage_39:k1",
+      "text": "What causes a change in motion ? The application of a force . Any time an object changes motion , a force has been applied .",
+      "bid": 4.694,
+      "score": 0.773369,
+      "bid_per_score": 6.069486,
+      "v": 0.773369,
+      "ratio": 6.069486
+    },
+    {
+      "k_id": "passage_39:k4",
+      "text": "The moving object may change its speed , its direction , or both . We know that changes in motion require a force . We know that the size of the force determines the change in motion .",
+      "bid": 5.0785,
+      "score": 0.748541,
+      "bid_per_score": 6.784565,
+      "v": 0.748541,
+      "ratio": 6.784565
+    },
+    {
+      "k_id": "passage_39:k3",
+      "text": "Forces can cause a moving object to stop . Forces can also cause a change in direction . In short , forces cause changes in motion .",
+      "bid": 5.533,
+      "score": 0.715905,
+      "bid_per_score": 7.728667,
+      "v": 0.715905,
+      "ratio": 7.728667
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 4.6726,
+      "score": 0.549385,
+      "bid_per_score": 8.505158,
+      "v": 0.549385,
+      "ratio": 8.505158
+    }
+  ],
+  "payments": {
+    "passage_39:k1": 4.694,
+    "passage_39:k4": 5.0785,
+    "passage_39:k3": 5.533,
+    "passage_45:k2": 4.6726
+  },
+  "total_payment": 19.9781
+}

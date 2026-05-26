@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_37:q1",
+  "question": "What specific role does gravity play with respect to the Moon, according to the explanatory passage?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It pushes the Moon away from space.",
+    "B": "It keeps the Moon from flying off into space.",
+    "C": "It makes the Moon invisible.",
+    "D": "It affects the Moon only when touching it."
+  },
+  "winners": [
+    {
+      "k_id": "passage_37:k4",
+      "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are .",
+      "bid": 3.0209,
+      "score": 0.616601,
+      "bid_per_score": 4.899321,
+      "v": 0.616601,
+      "ratio": 4.899321
+    },
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.5717,
+      "score": 0.622401,
+      "bid_per_score": 8.951863,
+      "v": 0.622401,
+      "ratio": 8.951863
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.411029,
+      "bid_per_score": 8.978494,
+      "v": 0.411029,
+      "ratio": 8.978494
+    },
+    {
+      "k_id": "passage_47:k1",
+      "text": "Newton was the first one to suggest that gravity is universal . That s why his law of gravity is called the law of universal gravitation .",
+      "bid": 4.7627,
+      "score": 0.498251,
+      "bid_per_score": 9.55888,
+      "v": 0.498251,
+      "ratio": 9.55888
+    },
+    {
+      "k_id": "passage_47:k4",
+      "text": "Even tiny molecules of gas are attracted to one another by the force of gravity . Newtons law had a huge impact on how people thought about the universe . It explains the motion of objects not only on Earth but in outer space as well .",
+      "bid": 5.4388,
+      "score": 0.544982,
+      "bid_per_score": 9.979718,
+      "v": 0.544982,
+      "ratio": 9.979718
+    }
+  ],
+  "payments": {
+    "passage_37:k4": 6.8396,
+    "passage_47:k2": 6.904,
+    "passage_45:k2": 4.5593,
+    "passage_47:k1": 5.5268,
+    "passage_47:k4": 6.0452
+  },
+  "total_payment": 29.8749
+}

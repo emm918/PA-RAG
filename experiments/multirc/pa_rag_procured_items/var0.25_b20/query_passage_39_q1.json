@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_39:q1",
+  "question": "What causes a change in motion, and what determines how much an object's motion changes?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A change in motion happens without force, and only color determines the amount of change.",
+    "B": "A change in motion is caused by a force, and the amount of change depends on the force's strength and the object's mass.",
+    "C": "Only mass causes a change in motion, and force is irrelevant.",
+    "D": "Motion can change only when an object is already moving very fast."
+  },
+  "winners": [
+    {
+      "k_id": "passage_39:k1",
+      "text": "What causes a change in motion ? The application of a force . Any time an object changes motion , a force has been applied .",
+      "bid": 4.694,
+      "score": 0.773369,
+      "bid_per_score": 6.069486,
+      "v": 0.773369,
+      "ratio": 6.069486
+    },
+    {
+      "k_id": "passage_39:k4",
+      "text": "The moving object may change its speed , its direction , or both . We know that changes in motion require a force . We know that the size of the force determines the change in motion .",
+      "bid": 5.0785,
+      "score": 0.748541,
+      "bid_per_score": 6.784565,
+      "v": 0.748541,
+      "ratio": 6.784565
+    },
+    {
+      "k_id": "passage_39:k5",
+      "text": "How much an objects motion changes when a force is applied depends on two things . It depends on the strength of the force . It also depends on the objects mass . Think about some simple tasks you may regularly do . You may pick up a baseball . This requires only a very small force .",
+      "bid": 4.9207,
+      "score": 0.671568,
+      "bid_per_score": 7.327151,
+      "v": 0.671568,
+      "ratio": 7.327151
+    }
+  ],
+  "payments": {
+    "passage_39:k1": 5.9771,
+    "passage_39:k4": 5.7852,
+    "passage_39:k5": 5.1903
+  },
+  "total_payment": 16.9527
+}

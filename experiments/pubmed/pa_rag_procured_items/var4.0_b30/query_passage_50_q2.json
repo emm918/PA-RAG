@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_50:q2",
+  "question": "At which pH and sodium acetate concentration does yeast glutathione reductase keep relatively constant apparent Michaelis constant and turnover number while sodium acetate inhibits catalytic activity through its effect on the oxidized enzyme form?",
+  "gold_answer": "D",
+  "options": {
+    "A": "pH 8.0 with high sodium acetate concentration",
+    "B": "pH 5.0 with low sodium acetate concentration",
+    "C": "pH 7.0 with low sodium acetate concentration",
+    "D": "pH 6.0 with high sodium acetate concentration"
+  },
+  "winners": [
+    {
+      "k_id": "passage_50:k1",
+      "text": "1. The pH dependencies of the apparent Michaelis constant for oxidized glutathione and the apparent turnover number of yeast glutathione reductase (EC 1.6.4.2) have been determined at a fixed concentration of 0.1 mM NADPH in the range pH 4.5--8.0. Between pH 5.5 and 7.6, both of these parameters are relatively constant.",
+      "bid": 2.8312,
+      "v": 0.806419,
+      "ratio": 3.510858
+    },
+    {
+      "k_id": "passage_50:k3",
+      "text": "2. The catalytic activity of yeast glutathione reductase at pH 5.5 is affected by the sodium acetate buffer concentration. The stability of the oxidized and reduced forms of the enzyme at pH 5.5 and 25 degrees C in the absence of bovine serum albumin was studied as a function of sodium acetate concentration.",
+      "bid": 5.4565,
+      "v": 0.840365,
+      "ratio": 6.492963
+    },
+    {
+      "k_id": "passage_50:k2",
+      "text": "The principal effect of low pH on the kinetics of the enzyme-catalyzed reaction is the observation of a pH-dependent substrate inhibition by oxidized glutathione at pH less than or equal 7, which is shown to correlate with the binding of oxidized glutathione to the oxidized form of the enzyme.",
+      "bid": 5.181,
+      "v": 0.660723,
+      "ratio": 7.841385
+    }
+  ],
+  "payments": {
+    "passage_50:k1": 10.4843,
+    "passage_50:k3": 10.9256,
+    "passage_50:k2": 8.5901
+  },
+  "total_payment": 30.0
+}

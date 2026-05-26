@@ -1,0 +1,35 @@
+[
+  {
+    "q_id": "passage_45:q1",
+    "question": "Based on the properties and activities of the carbohydrolase from Bacillus R-4, which combination of conditions and treatments would most effectively demonstrate its enzymatic function and stability?",
+    "options": {
+      "A": "Testing activity at pH 8.30 and 50°C with chitosan as substrate, then exposing to sulfhydryl reagents to observe stability.",
+      "B": "Assaying activity at pH 5.6 and 40°C using glycol chitosan, followed by treatment with L-cysteine after sulfhydryl reagent exposure to check restoration.",
+      "C": "Measuring molecular weight at pH 4.5 with Rhizopus cell wall, then testing isoelectric point at 40°C for 3 hours.",
+      "D": "Purifying the enzyme to homogeneity via ultracentrifugation, then assessing cleavage pattern on chitosan at pH 7.5 and 30°C."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_45:k2",
+      "passage_45:k4",
+      "passage_45:k5"
+    ]
+  },
+  {
+    "q_id": "passage_45:q2",
+    "question": "What specific characteristics and experimental findings support the identification and functional role of the carbohydrolase as a chitosanase in lysing Rhizopus cell walls?",
+    "options": {
+      "A": "The enzyme has a molecular weight of 31,000 and an isoelectric point of pH 8.30, and it shows endowise cleavage indicated by viscosity decrease when acting on chitosan.",
+      "B": "It is produced along with a protease by Bacillus R-4, is stable from pH 4.5 to 7.5 at 40°C for 3 hours, and loses activity upon treatment with sulfhydryl reagents.",
+      "C": "The carbohydrolase is purified to homogeneity, active on both chitosan and glycol chitosan, and most effective at pH 5.6 and 40°C, with activity restorable by reduced glutathione or L-cysteine.",
+      "D": "It lyses Rhizopus cell walls, has been identified as a chitosanase, and demonstrates abrupt viscosity reduction in reactions, suggesting a specific cleavage mechanism."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_45:k1",
+      "passage_45:k2",
+      "passage_45:k4",
+      "passage_45:k5"
+    ]
+  }
+]

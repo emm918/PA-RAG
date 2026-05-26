@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_17:q1",
+  "question": "What structural change occurs in ferricytochrome c at the pK 2.1 transition, and which residue is most likely protonated to cause methionine ligand displacement without major unfolding?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Both pK 2.1 and pK 1.2 transitions involve displacement of histidine and unfolding of the protein, with chloride preventing these transitions.",
+    "B": "The pK 2.1 transition displaces histidine and unfolds the protein, while the pK 1.2 transition only affects methionine without structural changes.",
+    "C": "The pK 2.1 transition displaces methionine without unfolding, the pK 1.2 transition displaces histidine and unfolds the protein, and chloride increases the resolution between the two transitions.",
+    "D": "Both transitions involve only protonation changes with no effect on ligands or protein structure, and chloride has no influence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_17:k3",
+      "text": "Analysis of methylated ferricytochrome c suggests that protonation of a carboxylate ion, most likely a heme propionate residue, is responsible for displacement of the methionine ligand.",
+      "bid": 5.2849,
+      "v": 0.755468,
+      "ratio": 6.995471
+    },
+    {
+      "k_id": "passage_17:k6",
+      "text": "Chloride is proposed to perturb these transitions by ligation in the fifth coordination position of the heme ion. Such ligation stabilizes a globular conformation of ferricytochrome c at pH 0.0 and 25 degrees.",
+      "bid": 5.3171,
+      "v": 0.660172,
+      "ratio": 8.054083
+    },
+    {
+      "k_id": "passage_17:k2",
+      "text": "Analysis of a variety of spectral and viscosity measurements indicates that protonation of a single group having an apparent pK of 2.1 +/- 0.2 and an intrinsic pK of about 5.3 displaces the methionine ligand without significantly perturbing the native globular conformation.",
+      "bid": 5.9943,
+      "v": 0.677066,
+      "ratio": 8.853376
+    }
+  ],
+  "payments": {
+    "passage_17:k3": 7.1942,
+    "passage_17:k6": 6.2867,
+    "passage_17:k2": 6.4476
+  },
+  "total_payment": 19.9285
+}

@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_22:q2",
+  "question": "What is stated about Mary's claim to the English crown and Elizabeth's attitude toward her?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Mary had no claim and Elizabeth fully trusted her.",
+    "B": "Mary had a claim through her Tudor blood, and Elizabeth saw her as a threat.",
+    "C": "Mary had already taken the English crown by force.",
+    "D": "Elizabeth wanted Mary to succeed her immediately."
+  },
+  "winners": [
+    {
+      "k_id": "passage_22:k3",
+      "text": "In 1561 the 18-year - old Mary returned to a Scotland in the grip of the Reformation , as Protestant leaders had taken control of the Scottish parliament and abolished the authority of the pope .\nHer Protestant cousin , Elizabeth Tudor , was on the English throne , but Elizabeth — the \" Virgin Queen \" — had no heir .\nMary was next in line for the English crown , and Elizabeth was suspicious of her intentions .\nThe six years of Mary 's reign were turbulent ones .\nShe clashed early on with Edinburgh 's famous Protestant reformer , John Knox , who held sway in St. Giles but later adopted an uneasy policy of religious tolerance .",
+      "bid": 5.3128,
+      "score": 0.691836,
+      "bid_per_score": 7.679265,
+      "v": 0.691836,
+      "ratio": 7.679265
+    },
+    {
+      "k_id": "passage_22:k4",
+      "text": "In 1565 she married her young cousin Henry , Lord Darnley , much to the chagrin of Elizabeth ( Darnley was a grandson of Margaret Tudor and thus also had a claim to the English throne ) .\nOn 19 June 1566 , in the royal apartments in Edinburgh Castle , Mary gave birth to a son , Prince James .\nWithin a year , however , Darnley was murdered , and Mary immediately immersed herself in controversy by marrying the Earl of Bothwell , the chief suspect .",
+      "bid": 4.8453,
+      "score": 0.596649,
+      "bid_per_score": 8.120894,
+      "v": 0.596649,
+      "ratio": 8.120894
+    },
+    {
+      "k_id": "passage_22:k1",
+      "text": "Mary , Queen of Scots : The baby was Mary Stuart , who at the age of nine months was crowned Queen of Scots at the Chapel Royal , Stirling .\nWhen the news reached London , Henry VIII saw his chance to subdue Scotland again and negotiated a marriage between the infant Mary and his son Edward .\nThe Scots refused , and Henry sent an army rampaging through Scotland on a campaign known as the \" Rough Wooing .\n\" The English king ordered his general to \" burn Edinburgh town so there may remain forever a perpetual memory of the vengeance of God lightened upon the Scots .\n\" But more was at stake than simply Scotland 's independence : there was now a religious schism within Britain .",
+      "bid": 4.7864,
+      "score": 0.569509,
+      "bid_per_score": 8.404381,
+      "v": 0.569509,
+      "ratio": 8.404381
+    }
+  ],
+  "payments": {
+    "passage_22:k3": 5.3128,
+    "passage_22:k4": 4.8453,
+    "passage_22:k1": 4.7864
+  },
+  "total_payment": 14.9445
+}

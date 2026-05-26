@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_12:q1",
+  "question": "When Mr. Steadman returns to the long-distance booth in desperation, what does he learn both about the line and about the expected delay before communication can be restored?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The line was still out of order and communication would take several days to restore.",
+    "B": "The line had been repaired and full details were available immediately.",
+    "C": "Mr. Driggs had already sent him the newspaper.",
+    "D": "The storm had caused no damage."
+  },
+  "winners": [
+    {
+      "k_id": "passage_12:k1",
+      "text": "He read the telegram again .\nIn desperation he went back to the long distance booth , but found the line still out of order , and a wire had come giving the details of the damage done by the storm .\nIt would be several days before communication could be established .",
+      "bid": 5.1161,
+      "score": 0.693055,
+      "bid_per_score": 7.381931,
+      "v": 0.693055,
+      "ratio": 7.381931
+    },
+    {
+      "k_id": "passage_12:k3",
+      "text": "Mr. Driggs was delighted to give him the paper -- he had it some place , though he very seldom opened any of his exchanges .\nHe evidently bore Mr. Steadman no ill - will for his plain talk two weeks ago .\nWith some difficulty he found it , with its wrapper still intact .\nIt was a loose wrapper , which slipped off and on easily .\nMr. Steadman remarked carelessly that there was an editorial in it to which his attention had been drawn , on hearing which Mr. Driggs turned his head and winked at an imaginary accomplice .",
+      "bid": 5.1093,
+      "score": 0.576033,
+      "bid_per_score": 8.869877,
+      "v": 0.576033,
+      "ratio": 8.869877
+    },
+    {
+      "k_id": "passage_12:k2",
+      "text": "There was no help coming from headquarters , and from the wording of the telegram there seemed to be a reason for their not giving clear details . He must get a copy of the paper . Reluctantly he went to the printing office and made known his errand .",
+      "bid": 5.0583,
+      "score": 0.520047,
+      "bid_per_score": 9.726702,
+      "v": 0.520047,
+      "ratio": 9.726702
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\"",
+      "bid": 4.48,
+      "score": 0.443634,
+      "bid_per_score": 10.09844,
+      "v": 0.443634,
+      "ratio": 10.09844
+    },
+    {
+      "k_id": "passage_3:k2",
+      "text": "So when my shuttle malfunctioned and the airlocks did n't keep the air in , I heard nothing .\nAfter the first whoosh of the air being sucked away , there was lightning , but no thunder .\nEyes bulging in panic , but no screams .\nQuiet and peaceful , right ?",
+      "bid": 4.9916,
+      "score": 0.401226,
+      "bid_per_score": 12.440872,
+      "v": 0.401226,
+      "ratio": 12.440872
+    }
+  ],
+  "payments": {
+    "passage_12:k1": 5.1161,
+    "passage_12:k3": 5.1093,
+    "passage_12:k2": 5.0583,
+    "passage_1:k2": 4.48,
+    "passage_3:k2": 4.9916
+  },
+  "total_payment": 24.7554
+}

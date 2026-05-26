@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_60:q1",
+    "question": "Based on the properties and subunit analysis of Haemopis grandis erythrocruorin, which combination of characteristics is correct?",
+    "options": {
+      "A": "It has an S20,w of 57 S at pH 6.0, a minimum molecular weight of 24000 per heme, and dissociates into three subunits without reduction.",
+      "B": "It exhibits a sigmoid oxygenation curve with n=2.1 at pH 7.4, a minimum molecular weight derived from iron content, and consists of at least five polypeptide chains.",
+      "C": "Its isoelectric point is at pH 7.4, it dissociates into four subunits with molecular weights around 27000-13500, and all polypeptide chains are heme-associated.",
+      "D": "It shows a two-tiered hexagonal shape, has a P50 of 11.2 mm at pH 6.0, and subunit I is provided only by subunit 4 after reduction."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_60:k1",
+      "passage_60:k2",
+      "passage_60:k5"
+    ]
+  },
+  {
+    "q_id": "passage_60:q2",
+    "question": "What is the relationship between the subunits observed in sodium dodecyl sulfate electrophoresis with and without reduction by mercaptoethanol for Haemopis erythrocruorin?",
+    "options": {
+      "A": "Without reduction, four subunits (1-4) are seen; with reduction, three subunits (I-III) are observed, where subunit I comes from subunits 1 and 4, subunit II from subunit 1, and subunit III from subunits 2 and 3.",
+      "B": "Without reduction, three subunits (I-III) are seen; with reduction, four subunits (1-4) are observed, where subunit 1 corresponds to subunit I, and subunit 4 corresponds to subunit III.",
+      "C": "Both conditions show the same four subunits, but reduction changes their molecular weights to 13000, 16500, and 28000.",
+      "D": "Reduction eliminates subunit 4, resulting in only two subunits with molecular weights of 21000 and 13500."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_60:k3",
+      "passage_60:k4"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_2:q1",
+  "question": "How do BA 1 and ifosfamide (IF) compare in recovery rate, lethality, dosage level, and response to hyperglycemia in DS carcinosarcoma-bearing Wistar rats?",
+  "gold_answer": "A",
+  "options": {
+    "A": "BA 1 at about 12% LD50 yields 40% recovery with negligible lethality and reaches 80% recovery in one hyperglycemia test, whereas IF at 47% LD50 yields 25% recovery with 18% lethality and shows no further improvement under hyperglycemia.",
+    "B": "BA 1 at about 12% LD50 yields 25% recovery with 18% lethality and rises to 40% under hyperglycemia, whereas IF at 47% LD50 yields 40% recovery with negligible lethality and is unchanged by hyperglycemia.",
+    "C": "BA 1 at 47% LD50 yields 40% recovery with 18% lethality, whereas IF at 12% LD50 yields 25% recovery and improves markedly under hyperglycemia.",
+    "D": "BA 1 and IF show similar recovery, lethality, dosage efficiency, and response to hyperglycemia."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k2",
+      "text": "Experiments in 214 DS carcinosarcoma bearing Wistar rats have shown that BA 1, at a dosage of only about 12 percent LD50 (150 mg kg) and negligible lethality (1.7 percent), results in a recovery rate of 40 percent without hyperglycemia and, in one test, of 80 percent with hyperglycemia.",
+      "bid": 1.0979,
+      "v": 0.835752,
+      "ratio": 1.313702
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "Under otherwise unchanged conditions the reference substance ifosfamide (IF) -- a further development of cyclophosphamide -- applied without hyperglycemia in its most efficient dosage of 47 percent LD50 (150 mg kg) brought about a recovery rate of 25 percent at a lethality of 18 percent. (Contrary to BA 1, 250-min hyperglycemia caused no further improvement of the recovery rate.)",
+      "bid": 2.3956,
+      "v": 0.784721,
+      "ratio": 3.052856
+    },
+    {
+      "k_id": "passage_2:k5",
+      "text": "In combination with the cited plaque test for BA 1, blood pictures then allow conclusions on the immunity status. Since IF can be taken as one of the most efficient cancerostatics--there is no other chemotherapeutic known up to now that has a more significant effect on the DS carcinosarcoma in rats -- these findings are of special importance.",
+      "bid": 4.3675,
+      "v": 0.690897,
+      "ratio": 6.321519
+    }
+  ],
+  "payments": {
+    "passage_2:k2": 6.7565,
+    "passage_2:k3": 6.3439,
+    "passage_2:k5": 5.5854
+  },
+  "total_payment": 18.6859
+}

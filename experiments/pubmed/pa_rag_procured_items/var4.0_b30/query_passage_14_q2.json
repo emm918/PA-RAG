@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_14:q2",
+  "question": "How do the findings from competitive inhibition studies and pH-dependent binding plots for human liver alanine aminopeptidase explain the role of specific inhibitors and substrates in identifying active center groups?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Substrates like L-Ala-beta-naphthylamide have pKa values that match inhibitor pKa values, indicating that inhibitors directly alter substrate ionizable groups without affecting enzyme groups.",
+    "B": "Competitive inhibitors like L-Phe bind the active center, and pH plots show binding decreases at specific pH points, indicating ionizable groups with pKa near 6.0 and 7.5 are involved in binding but not catalysis.",
+    "C": "All inhibitors show two bending points in pKi vs. pH plots, proving that ionizable groups with pKa values near 6.0 and 7.5 are essential for catalysis, as Vmax varies with pH.",
+    "D": "Octanoic acid and octylamine are non-competitive inhibitors, and their single bending points in pH plots suggest they bind to a different site than the active center ionizable groups."
+  },
+  "winners": [
+    {
+      "k_id": "passage_14:k4",
+      "text": "Similar plots of pKm vs. pH for L-alanyl-p-nitroanilide (as substrate) and pKi vs. pH for L-Leu-L-Leu-L-Leu and D-Leu-L-Tyr (as inhibitors) gave pairs of pKa values of 5.8 and 7.4, 6.0 and 7.5, and 5.7 and 7.5, respectively. All the above substrates (and D-Leu-L-Tyr) have pKa values near 7.5; therefore, the binding-dependent group with a pKa value near 7.5 is possibly this substrate group.",
+      "bid": 3.2683,
+      "v": 0.746787,
+      "ratio": 4.376536
+    },
+    {
+      "k_id": "passage_14:k1",
+      "text": "The presence of at least two ionizable active center groups has been detected by a study of the effect of pH upon catalysis of hydrolysis of L-alanyl-beta-naphthylamide by human liver alanine aminopeptidase and upon the inhibition of hydrolysis by inhibitors and substrate analogs.",
+      "bid": 3.7222,
+      "v": 0.775209,
+      "ratio": 4.801598
+    },
+    {
+      "k_id": "passage_14:k2",
+      "text": "Octanoic acid, octylamine, and peptide inhibitors have been found to be competitive inhibitors and are therefore thought to bind the active center. L-Phe was previously shown to bind the active center since it was found to be a competitive inhibitor of the hydrolysis of tripeptide substrates (Garner, C. W., and Behal, F. J. (1975), Biochemistry 14, 3208).",
+      "bid": 4.4497,
+      "v": 0.693083,
+      "ratio": 6.420175
+    },
+    {
+      "k_id": "passage_14:k5",
+      "text": "Similar plots of pKi vs. pH for the inhibitors L-Phe, L-Met, L-Leu, octylamine, and octanoic acid had only one bending point at 7.7, 7.6, 7.4, 6.3, and 5.9, respectively. Amino acid inhibitors, octylamine, and octanoic acid have no groups with pKa values between 5 and 9. These data indicate that there are two active center ionizable groups with pKa values of approximately 6.0 and 7.5 which are involved in substrate binding or inhibitory amino acid binding but not in catalysis since Vmax was constant at all pH values tested.",
+      "bid": 6.9366,
+      "v": 0.807833,
+      "ratio": 8.586624
+    }
+  ],
+  "payments": {
+    "passage_14:k4": 7.4113,
+    "passage_14:k1": 7.6933,
+    "passage_14:k2": 6.8783,
+    "passage_14:k5": 8.0171
+  },
+  "total_payment": 30.0
+}

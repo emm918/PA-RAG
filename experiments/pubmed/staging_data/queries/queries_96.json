@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_96:q1",
+    "question": "Based on the localization and properties of CB10-252-azoreductase and DAB-azoreductase, which statement correctly contrasts their cellular distribution and enzyme characteristics?",
+    "options": {
+      "A": "CB10-252-azoreductase is found mainly in the microsomal fraction of liver and spleen, while DAB-azoreductase is localized in the supernatant fraction and is inhibited by carbon monoxide.",
+      "B": "CB10-252-azoreductase is localized in the supernatant fraction of liver and other organs like spleen, while DAB-azoreductase is microsomal and liver-specific, with CB10-252 not being xanthine oxidase or dihydrofolate reductase.",
+      "C": "Both CB10-252-azoreductase and DAB-azoreductase are present in high concentrations in liver supernatant, but only CB10-252-azoreductase is affected by ferrous ions and FAD enhancement.",
+      "D": "DAB-azoreductase is found in spleen and liver supernatant, while CB10-252-azoreductase is microsomal and its activity is reduced by phenobarbitone pretreatment."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_96:k1",
+      "passage_96:k2",
+      "passage_96:k4"
+    ]
+  },
+  {
+    "q_id": "passage_96:q2",
+    "question": "Considering the effects of various substances on CB10-252-azoreductase activity, which combination accurately describes its inhibition, enhancement, and reduction mechanisms?",
+    "options": {
+      "A": "CB10-252-azoreductase activity is enhanced by carbon monoxide and phenobarbitone, reduced by ferrous ions and FAD, and not affected by menadione or cyanide.",
+      "B": "CB10-252-azoreductase activity is not affected by carbon monoxide or phenobarbitone, enhanced by ferrous ions and FAD, and reduced by menadione, cyanide, and propylgallate, with diaphorase reducing it using NADPH and NADH systems.",
+      "C": "CB10-252-azoreductase activity is reduced by carbon monoxide and 3-methylcholanthrene, enhanced by menadione and cyanide, and diaphorase only uses NADPH for reduction.",
+      "D": "CB10-252-azoreductase activity is inhibited by ferrous ions and FAD, enhanced by menadione and propylgallate, and diaphorase reduces it solely with NADH-generating systems."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_96:k4",
+      "passage_96:k5",
+      "passage_96:k6"
+    ]
+  }
+]

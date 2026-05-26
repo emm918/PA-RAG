@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_4:q1",
+  "question": "How does compound 5531 affect basal enzyme activity, cortisone induction, substrate induction, and dexamethasonephosphate-induced tyrosine aminotransferase activity?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It has no effect on basic enzyme activity, increases cortisone induction, leaves substrate induction unchanged, and inhibits dexamethasonephosphate induction at doses above 5 mug/ml.",
+    "B": "It enhances cortisone induction and substrate induction equally, while inhibiting dexamethasonephosphate induction at high doses.",
+    "C": "It reduces basic enzyme activity in adrenalectomized animals, decreases cortisone induction, and has no effect on dexamethasonephosphate induction.",
+    "D": "It inhibits all forms of enzyme induction, including cortisone and substrate induction, regardless of dose."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k3",
+      "text": "2. The induction of the enzymes by cortisone increased in the presence of the compound whereas the substrate induction remained unchanged.",
+      "bid": 6.7569,
+      "v": 0.728355,
+      "ratio": 9.276928
+    },
+    {
+      "k_id": "passage_4:k4",
+      "text": "3. The induction of tyrosine-aminotransferase by dexamethasonephosphate in tissue culture is inhibited if the dose of compound 5531 is higher than 5 mug/ml.",
+      "bid": 4.9001,
+      "v": 0.722013,
+      "ratio": 6.78679
+    },
+    {
+      "k_id": "passage_42:k5",
+      "text": "The enzyme was inhibited by submicromolar concentrations of disulfiram. Estrone, deoxycorticosterone, progesterone and diethylstilbestrol also affected the enzyme activity.",
+      "bid": 4.2336,
+      "v": 0.665552,
+      "ratio": 6.361071
+    },
+    {
+      "k_id": "passage_4:k2",
+      "text": "1. The basic activity of the enzymes was not influenced by the substance either in normal or in adrenalectomized animals.",
+      "bid": 3.0822,
+      "v": 0.653969,
+      "ratio": 4.71312
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.40071,
+      "ratio": 1.836508
+    }
+  ],
+  "payments": {
+    "passage_4:k3": 6.7569,
+    "passage_4:k4": 4.9001,
+    "passage_42:k5": 4.2336,
+    "passage_4:k2": 3.0822,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 19.7088
+}

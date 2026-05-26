@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_28:q1",
+  "question": "What did Ralph Mata do with a drug trafficking organization regarding a murder plot and obtaining guns?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He helped the organization discuss a murder plot and obtain guns.",
+    "B": "He warned police in time and prevented any weapons purchase.",
+    "C": "He refused to speak with the organization at all.",
+    "D": "He only sold them legal hunting equipment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_28:k2",
+      "text": "Outside the office , authorities allege that the 45-year - old longtime officer worked with a drug trafficking organization to help plan a murder plot and get guns .",
+      "bid": 3.189,
+      "score": 0.520666,
+      "bid_per_score": 6.124923,
+      "v": 0.520666,
+      "ratio": 6.124923
+    },
+    {
+      "k_id": "passage_28:k3",
+      "text": "A criminal complaint unsealed in U.S. District Court in New Jersey Tuesday accuses Mata , also known as \\\" The Milk Man , \\\\\" of using his role as a police officer to help the drug trafficking organization in exchange for money and gifts , including a Rolex watch.",
+      "bid": 4.2437,
+      "score": 0.591185,
+      "bid_per_score": 7.178257,
+      "v": 0.591185,
+      "ratio": 7.178257
+    },
+    {
+      "k_id": "passage_28:k1",
+      "text": "Ralph Mata was an internal affairs lieutenant for the Miami - Dade Police Department , working in the division that investigates allegations of wrongdoing by cops .",
+      "bid": 5.7995,
+      "score": 0.717129,
+      "bid_per_score": 8.08717,
+      "v": 0.717129,
+      "ratio": 8.08717
+    }
+  ],
+  "payments": {
+    "passage_28:k2": 5.6935,
+    "passage_28:k3": 6.4646,
+    "passage_28:k1": 7.8418
+  },
+  "total_payment": 20.0
+}

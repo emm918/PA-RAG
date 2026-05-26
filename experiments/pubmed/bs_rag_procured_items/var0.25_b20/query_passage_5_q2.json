@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_5:q2",
+  "question": "Which autonomic and central pharmacological effects show that the RMI compounds are similar to chlorpromazine but more potent?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Extrapyramidal effects like catalepsy, and similar metabolism of brain catecholamines as CPZ with less dopamine effect",
+    "B": "Inhibition of motility and central-depressant activity, with no activity on electroshock",
+    "C": "Strong reduction of amphetamine lethality and antiapomorphine activity, with hypotensive dose-related action",
+    "D": "Adrenolytic, antiserotonin, and antihistaminic effects, plus hypothermia and analgesia, confirming similar but more potent properties than CPZ"
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k5",
+      "text": "Adrenolytic activity against lethal doses of adrenaline, antiserotonin and antihistaminic effects, as well as other actions (hypothermia, analgesia, etc.) confirm that RMI 61 140, RMI 61 144 and RMI 61 280 are endowed with pharmacologic properties similar and more potent than those of CPZ. Studies on the metabolism of brain catecholamines show that they are similar to CPZ, although with less effect on dopamine level.",
+      "bid": 4.7858,
+      "v": 0.785952,
+      "ratio": 6.089221
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "RMI 61 140, RMI 61 144 and RMI 61 280 are newly synthetized N-[8-R-dibenzo(b,f)oxepin-10-yl]-N'-methyl-piperazine-maleates which show interesting psychopharmacologic effects. This work contains the results of a study performed with these three compounds, in order to demonstrate their neuropsycholeptic activity in comparison with chloropromazine (CPZ) and chlordiazepoxide (CPD).",
+      "bid": 4.9076,
+      "v": 0.73187,
+      "ratio": 6.70552
+    },
+    {
+      "k_id": "passage_5:k3",
+      "text": "As to the antipsychotic outline, our compounds show strong reduction of lethality due to amphetamine in grouped mice and a strong antiapomorphine activity. They show also an antiaggressive effect and an inhibitory activity on avoidance behaviour much stronger than CPZ.",
+      "bid": 5.6113,
+      "v": 0.626939,
+      "ratio": 8.950267
+    },
+    {
+      "k_id": "passage_5:k2",
+      "text": "The inhibition of motility observed in mice shows that the compounds reduce the normal spontaneous motility as well as the muscle tone. The central-depressant activity is evidenced by increased barbiturate-induced sleep and a remarkable eyelid ptosis can also be observed. Our compounds do not show any activity on electroshock just as do CPZ and CPD.",
+      "bid": 4.6595,
+      "v": 0.606334,
+      "ratio": 7.684771
+    }
+  ],
+  "payments": {
+    "passage_5:k5": 4.7858,
+    "passage_5:k1": 4.9076,
+    "passage_5:k3": 5.6113,
+    "passage_5:k2": 4.6595
+  },
+  "total_payment": 19.9642
+}

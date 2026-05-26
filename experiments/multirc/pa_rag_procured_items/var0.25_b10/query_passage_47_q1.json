@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_47:q1",
+  "question": "What does universal gravitation mean in the passage?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Only planets are affected by gravity.",
+    "B": "Only objects on Earth are affected by gravity.",
+    "C": "All objects are affected by gravity in the same way.",
+    "D": "Gravity is not a universal law."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.1429,
+      "score": 0.728767,
+      "bid_per_score": 7.057005,
+      "v": 0.728767,
+      "ratio": 7.057005
+    }
+  ],
+  "payments": {
+    "passage_47:k2": 5.3949
+  },
+  "total_payment": 5.3949
+}

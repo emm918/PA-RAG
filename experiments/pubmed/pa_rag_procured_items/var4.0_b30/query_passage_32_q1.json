@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_32:q1",
+  "question": "How do oxyhemoglobin, CO-hemoglobin, and methemoglobin from Lumbricus terrestris differ in their pH-induced dissociation pathways and dissociation rates?",
+  "gold_answer": "B",
+  "options": {
+    "A": "All three derivatives dissociate directly into monomers at identical rates as pH decreases.",
+    "B": "Oxyhemoglobin and CO-hemoglobin dissociate through a hexameric intermediate, whereas methemoglobin follows a different pathway and dissociates more slowly.",
+    "C": "Only methemoglobin forms a hexameric intermediate, while oxy- and CO-hemoglobin dissociate directly to dodecamers.",
+    "D": "CO-hemoglobin is resistant to pH-induced dissociation, unlike oxyhemoglobin and methemoglobin."
+  },
+  "winners": [
+    {
+      "k_id": "passage_32:k1",
+      "text": "The kinetics of the pH-induced dissociation of the 3 X 10(6) mol wt hemoglobin from Lumbricus terrestris (the earthworm) have been studied in a light-scattering stopped-flow apparatus. The ligand dependent dissociation data were fit well by a simple sequential model. The data for CO and oxyhemoglobin are consistent with Hb12 leads to 2Hb6 leads to 12Hb. Methemoglobin at pH 7 appears to be hexameric and the dissociation is consistent with the model: Hb6 leads to 6Hb.",
+      "bid": 3.7758,
+      "v": 0.817755,
+      "ratio": 4.617283
+    },
+    {
+      "k_id": "passage_32:k5",
+      "text": "The activation energies for the dodecamer to hexamer dissociation and for the dissociation of the hexamer to smaller forms were about 30 kcal/mol for oxy-, CO-, and methemoglobin.",
+      "bid": 4.6827,
+      "v": 0.699004,
+      "ratio": 6.699143
+    },
+    {
+      "k_id": "passage_32:k4",
+      "text": "When CO replaces O2 as the ligand, the dissociation rate increases by a factor of four. The met is about 20 times faster than the initial oxyhemoglobin dissociation rate, but perhaps more relevant for comparing dissociation of the hexamer, the met rate was respectively 100 times and 500 times faster than that for the assumed hexameric forms of CO- and oxy-hemoglobin.",
+      "bid": 5.3141,
+      "v": 0.746018,
+      "ratio": 7.123285
+    },
+    {
+      "k_id": "passage_32:k3",
+      "text": "This assignment is further supported by the following: (1) the same model will fit the data for oxy- and CO-hemoglobin at all three temperatures (a 24-29-fold variation in rate constants), (2) evidence from electron microscopy shows hexameric forms, and (3) methemoglobin is apparently stable as a hexamer at pH 7.",
+      "bid": 7.132,
+      "v": 0.712489,
+      "ratio": 10.009922
+    }
+  ],
+  "payments": {
+    "passage_32:k1": 8.2455,
+    "passage_32:k5": 7.0482,
+    "passage_32:k4": 7.5222,
+    "passage_32:k3": 7.1841
+  },
+  "total_payment": 30.0
+}

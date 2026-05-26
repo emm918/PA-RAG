@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_71:q1",
+    "question": "Based on the fluorescence and CD spectral changes observed in the DMH-HSA system, what is the combined effect of pH on tyrosine residues and protein structure that explains the quenching behavior?",
+    "options": {
+      "A": "Quenching occurs only at pH 4-8 due to tyrosine residues being in the binding region, and disappears at pH >8 due to ionization or at pH <4 due to the N-F transition.",
+      "B": "Quenching occurs at all pH levels due to constant structural changes in HSA, with no specific role for tyrosine residues.",
+      "C": "Quenching is strongest at pH 8 and 10 because tyrosine residues are ionized, and weakens at lower pH due to the N-F transition.",
+      "D": "Quenching is absent between pH 4-8 because tyrosine residues are not in the binding region, and appears only at extreme pH values."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_71:k3",
+      "passage_71:k4",
+      "passage_71:k5"
+    ]
+  },
+  {
+    "q_id": "passage_71:q2",
+    "question": "What experimental observations and assumptions link the pH-dependent structural changes of HSA to the fluorescence quenching of DMH?",
+    "options": {
+      "A": "Changes in fluorescence and CD spectra at pH 8 and 10 indicate ionization of tyrosine residues, which are assumed to quench DMH fluorescence at pH 4-8, with quenching ceasing upon ionization or the N-F transition.",
+      "B": "Fluorescence and CD spectra remain unchanged across pH, suggesting no link between HSA structure and DMH quenching, with quenching attributed to external factors.",
+      "C": "The variation in pH directly causes DMH fluorescence without affecting HSA, and quenching is observed only at pH below 4 due to the N-F transition.",
+      "D": "Tyrosine residues are always ionized, leading to constant quenching, and spectral changes at pH 8 and 10 are unrelated to HSA structural alterations."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_71:k2",
+      "passage_71:k3",
+      "passage_71:k4"
+    ]
+  }
+]

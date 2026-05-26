@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_36:q2",
+  "question": "How do superoxide and hydroperoxyl radicals react with ferricytochrome c and ferrocytochrome c, and how do these reactions depend on pH?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Superoxide oxidizes ferricytochrome c and hydroperoxyl radical reduces ferrocytochrome c, with no pH dependence.",
+    "B": "Superoxide reduces ferricytochrome c, whereas hydroperoxyl radical oxidizes ferrocytochrome c; the balance between these reactions depends on pH because of the O2-/HO2 equilibrium.",
+    "C": "Both radicals only reduce cytochrome c, and the reaction is faster at alkaline pH because HO2 predominates.",
+    "D": "Neither radical reacts directly with cytochrome c; all effects are mediated by hydrogen peroxide."
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k4",
+      "text": "4. No reduction of ferricytochrome c by HO2 radicals could be demonstrated at pH 1.2-6.2 but at pH 5.3, HO2 radicals oxidize ferrocytochrome c with a rate constant of about 5-10(5)-5-10(6) M-1 - S-1.",
+      "bid": 6.677,
+      "v": 0.81844,
+      "ratio": 8.158175
+    },
+    {
+      "k_id": "passage_17:k1",
+      "text": "Increasing concentrations of chloride were found to increase the resolution between two visible absorbance spectral transitions associated with acidification of ferricytochrome c.",
+      "bid": 3.1611,
+      "v": 0.547868,
+      "ratio": 5.769809
+    }
+  ],
+  "payments": {
+    "passage_36:k4": 6.677,
+    "passage_17:k1": 3.1611
+  },
+  "total_payment": 9.8381
+}

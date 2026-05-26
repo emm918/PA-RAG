@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_1:q1",
+    "question": "Based on the passage, what conditions and mechanisms are required for bisabolol to effectively inhibit pepsin activity, and what specific quantitative effect does it have?",
+    "options": {
+      "A": "Bisabolol reduces pepsin activity by 50% at a 1/0.5 ratio only if it alters the pH-value and contacts the substrate beforehand.",
+      "B": "Bisabolol reduces pepsin activity by 50% at a 1/0.5 ratio through direct contact, without pH alteration, but loses effect if substrate contact occurs first.",
+      "C": "Bisabolol reduces pepsin activity by 100% at a 1/0.5 ratio through any contact method, regardless of pH changes or substrate timing.",
+      "D": "Bisabolol reduces pepsin activity by 50% at a 1/0.5 ratio only if it contacts the substrate after pH alteration, maintaining effect indefinitely."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_1:k1",
+      "passage_1:k2",
+      "passage_1:k3"
+    ]
+  },
+  {
+    "q_id": "passage_1:q2",
+    "question": "What are the key characteristics of bisabolol's antipeptic action as described in the passage, including its dependency and limitations?",
+    "options": {
+      "A": "The action is dosage-dependent, caused by pH alteration, effective with direct contact, and permanent regardless of substrate interaction.",
+      "B": "The action is dosage-dependent, not caused by pH alteration, effective only with direct contact, and lost if substrate contact occurs first.",
+      "C": "The action is independent of dosage, caused by pH alteration, effective with any contact method, and enhanced by prior substrate contact.",
+      "D": "The action is dosage-dependent, caused by pH alteration, effective only with indirect contact, and temporary even without substrate interaction."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_1:k1",
+      "passage_1:k3"
+    ]
+  }
+]

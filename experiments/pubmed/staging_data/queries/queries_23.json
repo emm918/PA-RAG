@@ -1,0 +1,36 @@
+[
+  {
+    "q_id": "passage_23:q1",
+    "question": "Based on the passage, what is the primary reason why 3-chloroacetol sulfate is considered a better reagent than earlier phosphate esters for determining the pKa of the essential carboxyl group in triosephosphate isomerase, and what key property does it share with inorganic sulfate in terms of pH sensitivity?",
+    "options": {
+      "A": "It is a strong monoprotic acid and its binding is insensitive to pH changes in the neutral range, unlike phosphate esters whose ionization complicates pKa determination.",
+      "B": "It has a changing state of ionization that simplifies pKa estimation, and it binds similarly to 2-phosphoglycolate in the neutral pH range.",
+      "C": "It inactivates the enzyme by esterifying a different carboxyl group than phosphate esters, and its pH sensitivity matches that of inorganic sulfate.",
+      "D": "It is synthesized as a transition state analogue, and its pKa determination is unaffected by the ionization of ligands like 2-phosphoglycolohydroxamate."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_23:k3",
+      "passage_23:k4",
+      "passage_23:k5",
+      "passage_23:k2"
+    ]
+  },
+  {
+    "q_id": "passage_23:q2",
+    "question": "What conclusion can be drawn about the influence of pH on Ki for transition state analogues and the pKa of the active-site carboxyl group in triosephosphate isomerase, based on the evidence from ligand ionization and inactivation studies?",
+    "options": {
+      "A": "The pH effects on Ki for analogues are due to ligand ionization alone, and the pKa of the carboxyl group is approximately 3.9, determined using chloroacetol sulfate.",
+      "B": "An ionizing residue at the active site must be involved in pH effects on Ki, and the pKa is higher than 3.9 due to complications from phosphate esters.",
+      "C": "Inorganic sulfate shows pH sensitivity similar to transition state analogues, and the pKa is estimated from the binding of 2-phosphoglycolate.",
+      "D": "The pKa of the carboxyl group cannot be accurately determined because all reagents, including chloroacetol sulfate, have changing ionization states."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_23:k1",
+      "passage_23:k3",
+      "passage_23:k5",
+      "passage_23:k6"
+    ]
+  }
+]

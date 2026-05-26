@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_49:q2",
+  "question": "How does the passage describe the seasons at the equator?",
+  "gold_answer": "B",
+  "options": {
+    "A": "They alternate between extreme winter and summer.",
+    "B": "They never change, and average daily temperatures remain the same.",
+    "C": "They are opposite to the Northern Hemisphere.",
+    "D": "They are longer than in both hemispheres."
+  },
+  "winners": [
+    {
+      "k_id": "passage_49:k4",
+      "text": "At the equator , the seasons never change .\nAs a result , the average daily temperatures remain the same .\nThere is no summer and winter as we know them .",
+      "bid": 4.3878,
+      "score": 0.730998,
+      "bid_per_score": 6.002434,
+      "v": 0.730998,
+      "ratio": 6.002434
+    }
+  ],
+  "payments": {
+    "passage_49:k4": 6.0383
+  },
+  "total_payment": 6.0383
+}

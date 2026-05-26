@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_5:q1",
+  "question": "On the morning of the promised beach trip, what exact clock-hand positions does Sam's mother say will indicate it is time for the family to leave?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They would leave when the big hand on the clock was pointing to the 10, and the little hand was pointing to the 12.",
+    "B": "They would leave when Sam finished counting the sandwiches.",
+    "C": "They would leave after finishing the sandwiches.",
+    "D": "They would leave in the afternoon."
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.52754,
+      "bid_per_score": 6.220216,
+      "v": 0.52754,
+      "ratio": 6.220216
+    },
+    {
+      "k_id": "passage_5:k3",
+      "text": "Today was the day !",
+      "bid": 3.0822,
+      "score": 0.424801,
+      "bid_per_score": 7.255721,
+      "v": 0.424801,
+      "ratio": 7.255721
+    }
+  ],
+  "payments": {
+    "passage_5:k1": 4.2988,
+    "passage_5:k3": 3.4616
+  },
+  "total_payment": 7.7603
+}

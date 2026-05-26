@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_27:q2",
+  "question": "What did Tuesday's raid suggest about Melgen's legal troubles?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They were far from over.",
+    "B": "They had completely ended.",
+    "C": "They were unrelated to any investigation.",
+    "D": "They had already resulted in a conviction."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 3.934,
+      "score": 1.0,
+      "bid_per_score": 3.933977,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 1.0,
+      "bid_per_score": 4.024482,
+      "v": 1.0,
+      "ratio": 4.024482
+    }
+  ],
+  "payments": {
+    "passage_38:k1": 4.1363,
+    "passage_2:k2": 4.1363
+  },
+  "total_payment": 8.2726
+}

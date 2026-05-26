@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_19:q1",
+  "question": "What does Cowboy do when he is feeling mean?",
+  "gold_answer": "C",
+  "options": {
+    "A": "He carries a blanket in his mouth.",
+    "B": "He bites bright red tomatoes.",
+    "C": "He hides and jumps out to bite and scratch the little kids' feet.",
+    "D": "He sleeps quietly all day."
+  },
+  "winners": [
+    {
+      "k_id": "passage_19:k3",
+      "text": "When Cowboy was hungry he liked to bite bright red tomatoes and suck out all the juice and seeds . And when Cowboy was feeling mean he liked to hide . Cowboy would hide , curled up tight in a ball under a blanket or behind a corner and wait for one of the little kids to pass by . When they did pass by Cowboy would jump at their feet and try to bite and scratch them . He did not know that what he was doing was not very nice . Cowboy was only a cat . A great big cat that did not know any better .",
+      "bid": 4.0753,
+      "score": 0.741432,
+      "bid_per_score": 5.496517,
+      "v": 0.741432,
+      "ratio": 5.496517
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 2.3956,
+      "score": 0.414996,
+      "bid_per_score": 5.772678,
+      "v": 0.414996,
+      "ratio": 5.772678
+    }
+  ],
+  "payments": {
+    "passage_19:k3": 4.5679,
+    "passage_2:k3": 2.5567
+  },
+  "total_payment": 7.1246
+}

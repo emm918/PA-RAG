@@ -1,0 +1,44 @@
+[
+  {
+    "q_id": "passage_21:q1",
+    "question": "What did the Romans build across the waist of Scotland after driving the Picts north?",
+    "options": {
+      "A": "Hadrian's Wall",
+      "B": "Antonine's Wall",
+      "C": "Arthur's Seat",
+      "D": "Din Eidyn"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_21:k3",
+        "text": "Romans and Britons The Romans invaded Scotland in a.d . 78–84 , where they met a fierce group called the Picts , whom they drove north . They consolidated their gains by building Antonine 's Wall across the waist of Scotland between the Firth of Forth and the River Clyde in about a.d ."
+      },
+      {
+        "k_id": "passage_21:k4",
+        "text": "Roman legions encountered the strongholds of the Castle Rock and Arthur 's Seat , held by a tribe of ancient Britons known as the Votadini . Little is recorded about this group , but they were probably the ancestors of the Gododdin , whose feats are told in a seventh - century Old Welsh manuscript . The capital of the Gododdin was Din Eidyn ( the \\\" Fort of Eidyn , \\\" almost certainly the Castle Rock ) , whose name lives on in the Edin- of Edinburgh ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_21:q2",
+    "question": "What connection is stated among Din Eidyn, the Gododdin, and modern Edinburgh?",
+    "options": {
+      "A": "Din Eidyn was the Gododdin capital, likely on Castle Rock, and its name survives in the Edin- of Edinburgh.",
+      "B": "Din Eidyn was a Roman fort whose name disappeared completely.",
+      "C": "Din Eidyn was founded by Malcolm II and renamed Edinburgh later.",
+      "D": "Din Eidyn was unrelated to Edinburgh."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_21:k3",
+        "text": "Romans and Britons The Romans invaded Scotland in a.d . 78–84 , where they met a fierce group called the Picts , whom they drove north . They consolidated their gains by building Antonine 's Wall across the waist of Scotland between the Firth of Forth and the River Clyde in about a.d ."
+      },
+      {
+        "k_id": "passage_21:k4",
+        "text": "Roman legions encountered the strongholds of the Castle Rock and Arthur 's Seat , held by a tribe of ancient Britons known as the Votadini . Little is recorded about this group , but they were probably the ancestors of the Gododdin , whose feats are told in a seventh - century Old Welsh manuscript . The capital of the Gododdin was Din Eidyn ( the \\\" Fort of Eidyn , \\\" almost certainly the Castle Rock ) , whose name lives on in the Edin- of Edinburgh ."
+      }
+    ]
+  }
+]

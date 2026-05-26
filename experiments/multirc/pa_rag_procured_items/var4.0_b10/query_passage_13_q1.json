@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_13:q1",
+  "question": "After forcing Tibo into the cave and replacing the saplings, how does Bukawai physically seize him as he drags him deeper along the rocky passage?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He seizes Tibo roughly by the arm.",
+    "B": "He carries Tibo gently on his back.",
+    "C": "He releases Tibo immediately.",
+    "D": "He leads Tibo by the hand."
+  },
+  "winners": [
+    {
+      "k_id": "passage_13:k2",
+      "text": "Bukawai removed the primitive door and pushed Tibo within . The hyenas , snarling , rushed past him and were lost to view in the blackness of the interior . Bukawai replaced the saplings and seizing Tibo roughly by the arm , dragged him along a narrow , rocky passage .",
+      "bid": 5.4472,
+      "score": 0.840717,
+      "bid_per_score": 6.479219,
+      "v": 0.840717,
+      "ratio": 6.479219
+    }
+  ],
+  "payments": {
+    "passage_13:k2": 6.8355
+  },
+  "total_payment": 6.8355
+}

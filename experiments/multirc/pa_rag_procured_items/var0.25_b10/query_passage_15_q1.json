@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_15:q1",
+  "question": "What decisive break in Poe's early life follows the dispute with Mr. Allan over his college debts?",
+  "gold_answer": "B",
+  "options": {
+    "A": "He reconciled with Mr. Allan and remained at the university.",
+    "B": "After an angry scene with his foster father over college debts, he was told to leave the university and go into the counting-room.",
+    "C": "He inherited money and began teaching at the university.",
+    "D": "He married and abandoned writing."
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k1",
+      "text": "At the age of eighteen there came a change in Poe 's life . Until then he had been a petted child in a wealthy family .",
+      "bid": 4.2714,
+      "score": 0.667582,
+      "bid_per_score": 6.39835,
+      "v": 0.667582,
+      "ratio": 6.39835
+    }
+  ],
+  "payments": {
+    "passage_15:k1": 5.5285
+  },
+  "total_payment": 5.5285
+}

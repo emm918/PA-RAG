@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_47:q1",
+  "question": "What properties characterize the Ca2+-ATPase from porcine fetal tooth germ, including ion dependence, substrate preference, Km for ATP, pH optimum, inhibitor response, and subcellular localization?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It is independent of Ca2+, prefers GTP, has no defined Km for ATP, and is localized exclusively in nuclei.",
+    "B": "It is a Ca2+-dependent ATPase with defined substrate preference and Km for ATP, has a characteristic pH optimum, responds to ATPase inhibitors, and is associated with specific subcellular fractions.",
+    "C": "It is activated only by Na+ and K+, is insensitive to inhibitors, and is uniformly distributed throughout the cell.",
+    "D": "It is a nonspecific phosphatase rather than an ATPase and lacks any ion dependence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k1",
+      "text": "The characterization and localization of a Ca(2+)-ATPase (ATP phosphohydrolase, EC 3.6.1.3) in the tooth germ of the porcine fetus are reported. This enzyme, a microsome fraction, is preferentially activated by Ca(2+). In the presence of 0.5 mM ATP, maximal enzyme activity is obtained at 0.5--1.0 mM CaCl2. The maximal rate of ATP hydrolysis is approx. 20 mumol per h per mg of protein as the enzyme preparation is used here.",
+      "bid": 4.7579,
+      "v": 0.765206,
+      "ratio": 6.217821
+    },
+    {
+      "k_id": "passage_47:k2",
+      "text": "At optimal Ca(2+) concentration, the Mg(2+) has an inhibitory effect. The enzyme does not require Na+ or/and K+ for activation by Ca(2+). Other nucleotide triphosphates may serve as the substrate, but V for ATP is the highest. The Km for ATP is 8.85 - 10(-5) M. The optimal pH for Ca(2+) activation of the enzyme lies around 9.2.",
+      "bid": 4.8362,
+      "v": 0.606437,
+      "ratio": 7.974715
+    },
+    {
+      "k_id": "passage_47:k3",
+      "text": "Well known inhibitors of (Na+ + K+)-ATPase, mitochondria ATPase and Ca(2+)-ATPase in the erthrocyte do not inhibit the enzyme. In the subcellular order the enzyme may be assumed to be localized in the smooth endoplasmic reticulum fraction containing cell and Golgi body membrane fragments and in the tissue order in the enamel organ containing an ameloblast layer, stratum intermedium and stellate reticulum.",
+      "bid": 5.5014,
+      "v": 0.604588,
+      "ratio": 9.099385
+    }
+  ],
+  "payments": {
+    "passage_47:k1": 7.7441,
+    "passage_47:k2": 6.1373,
+    "passage_47:k3": 6.1186
+  },
+  "total_payment": 20.0
+}

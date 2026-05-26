@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_31:q2",
+  "question": "How does the passage describe the U.S. State Department's response to the timing of Rodman's trip?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It praised the timing.",
+    "B": "It ignored the timing completely.",
+    "C": "It criticized the timing.",
+    "D": "It arranged the trip itself."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k5",
+      "text": "The most passive player in this tragicomedy is Rodman 's home country , the United States . The U.S. State Department has deployed the rhetorical equivalent of an embarrassed teenager whose dad has shown up to dance at his prom . Last winter , the State Department criticized Rodman 's timing as it followed a nuclear test and rocket launch .",
+      "bid": 5.0361,
+      "score": 0.76394,
+      "bid_per_score": 6.592227,
+      "v": 0.76394,
+      "ratio": 6.592227
+    }
+  ],
+  "payments": {
+    "passage_31:k5": 5.9761
+  },
+  "total_payment": 5.9761
+}

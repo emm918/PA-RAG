@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_9:q1",
+  "question": "Just as the narrator is about to extinguish his candle and conclude the inspection, what makes him decide to take one more look around the cellars?",
+  "gold_answer": "C",
+  "options": {
+    "A": "He hears a strange noise from the cellar.",
+    "B": "He suddenly remembers forgetting to lock the cellar door.",
+    "C": "A thought occurs to him to take another look at the cellars before finishing.",
+    "D": "Someone tells him to inspect the cellars again."
+  },
+  "winners": [
+    {
+      "k_id": "passage_9:k1",
+      "text": "The day was just breaking , as I left the tower ; though it was still too dark in the house to be able to see without a light , and I took one of the study candles with me on my ' round . By the time I had finished the ground floor , the daylight was creeping in , wanly , through the barred windows .",
+      "bid": 3.9755,
+      "score": 0.500074,
+      "bid_per_score": 7.949854,
+      "v": 0.500074,
+      "ratio": 7.949854
+    }
+  ],
+  "payments": {
+    "passage_9:k1": 4.537
+  },
+  "total_payment": 4.537
+}

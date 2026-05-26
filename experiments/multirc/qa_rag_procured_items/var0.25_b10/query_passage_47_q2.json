@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_47:q2",
+  "question": "According to the passage, how does gravity act between Earth, you, and other masses?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Only Earth exerts gravity; you exert none in return.",
+    "B": "Earth exerts a pull on you, you exert a pull on Earth, and gravity exists between you and every mass around you.",
+    "C": "Gravity exists only between planets, not nearby objects.",
+    "D": "Gravity works only when objects are touching."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 3.934,
+      "score": 1.0,
+      "bid_per_score": 3.933977,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 1.0,
+      "bid_per_score": 4.024482,
+      "v": 1.0,
+      "ratio": 4.024482
+    }
+  ],
+  "payments": {
+    "passage_38:k1": 4.1363,
+    "passage_2:k2": 4.1363
+  },
+  "total_payment": 8.2726
+}

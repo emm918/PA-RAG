@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_1:q2",
+  "question": "In the judge's public remarks to Mr. Thorndike, what principle does he explicitly state about whether justice can be influenced by wealth or by political and social standing?",
+  "gold_answer": "C",
+  "options": {
+    "A": "The law can be swayed by wealth and influence.",
+    "B": "The law should favor people of high standing.",
+    "C": "The law cannot be swayed by wealth or political or social influence.",
+    "D": "The law is mainly vindictive."
+  },
+  "winners": [
+    {
+      "k_id": "passage_1:k3",
+      "text": "\" His honor , \" he said impressively , \" wishes to speak to you . \" The judge leaned over his desk and shook Mr. Thorndike by the hand .\nThen he made a speech .\nThe speech was about public - spirited citizens who , to the neglect of their own interests , came to assist the ends of justice , and fellow - creatures in misfortune .\nHe purposely spoke in a loud voice , and every one stopped to listen .\n\" The law , Mr. Thorndike , is not vindictive , \" he said .\n\" It wishes only to be just .\nNor can it be swayed by wealth or political or social influences .\nBut when there is good in a man , I , personally , want to know it , and when gentlemen like yourself , of your standing in this city , come here to speak a good word for a man , we would stultify the purpose of justice if we did not listen .\nI thank you for coming , and I wish more of our citizens were as unselfish and public - spirited . \" It was all quite absurd and most embarrassing , but inwardly Mr. Thorndike glowed with pleasure .\nIt was a long time since any one had had the audacity to tell him he had done well .\"",
+      "bid": 6.5009,
+      "score": 0.80005,
+      "bid_per_score": 8.125624,
+      "v": 0.80005,
+      "ratio": 8.125624
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\"",
+      "bid": 2.92,
+      "score": 0.54365,
+      "bid_per_score": 5.371158,
+      "v": 0.54365,
+      "ratio": 5.371158
+    }
+  ],
+  "payments": {
+    "passage_1:k3": 6.5009,
+    "passage_1:k2": 2.92
+  },
+  "total_payment": 9.4209
+}

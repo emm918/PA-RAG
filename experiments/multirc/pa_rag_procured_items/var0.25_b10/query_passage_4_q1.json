@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_4:q1",
+  "question": "Just before Sarah pulls the narrator away from the bar to make more introductions, what does she do with the narrator's glass?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She transfers the glass to the narrator's free hand.",
+    "B": "She drops the glass on the floor.",
+    "C": "She gives the glass to Alexis.",
+    "D": "She places the glass back on the bar."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k1",
+      "text": "The bar was manned by an expensive humanoid robot . It turned toward Sarah 's wave and acknowledged her with a nod , moments later setting a fluted glass of sparkling liquid in front of her .",
+      "bid": 5.3889,
+      "score": 0.687335,
+      "bid_per_score": 7.840281,
+      "v": 0.687335,
+      "ratio": 7.840281
+    }
+  ],
+  "payments": {
+    "passage_4:k1": 5.6703
+  },
+  "total_payment": 5.6703
+}

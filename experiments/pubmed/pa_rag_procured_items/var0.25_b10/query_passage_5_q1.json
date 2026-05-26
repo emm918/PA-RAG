@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_5:q1",
+  "question": "Which pharmacological effects indicate that the RMI compounds have neuropsycholeptic activity and stronger antiaggressive and avoidance-inhibitory actions than chlorpromazine?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Reduced spontaneous motility and muscle tone, plus stronger antiaggressive and avoidance inhibition effects than CPZ",
+    "B": "Adrenolytic and antiserotonin effects, plus less impact on dopamine metabolism compared to CPZ",
+    "C": "Increased barbiturate-induced sleep and eyelid ptosis, plus similar effects on electroshock as CPZ and CPD",
+    "D": "Hypotensive action due to a-receptor inhibition, plus extrapyramidal effects like catalepsy"
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k1",
+      "text": "RMI 61 140, RMI 61 144 and RMI 61 280 are newly synthetized N-[8-R-dibenzo(b,f)oxepin-10-yl]-N'-methyl-piperazine-maleates which show interesting psychopharmacologic effects. This work contains the results of a study performed with these three compounds, in order to demonstrate their neuropsycholeptic activity in comparison with chloropromazine (CPZ) and chlordiazepoxide (CPD).",
+      "bid": 4.9076,
+      "v": 0.751176,
+      "ratio": 6.533177
+    },
+    {
+      "k_id": "passage_5:k5",
+      "text": "Adrenolytic activity against lethal doses of adrenaline, antiserotonin and antihistaminic effects, as well as other actions (hypothermia, analgesia, etc.) confirm that RMI 61 140, RMI 61 144 and RMI 61 280 are endowed with pharmacologic properties similar and more potent than those of CPZ. Studies on the metabolism of brain catecholamines show that they are similar to CPZ, although with less effect on dopamine level.",
+      "bid": 4.7858,
+      "v": 0.720933,
+      "ratio": 6.63839
+    }
+  ],
+  "payments": {
+    "passage_5:k1": 5.1027,
+    "passage_5:k5": 4.8973
+  },
+  "total_payment": 10.0
+}

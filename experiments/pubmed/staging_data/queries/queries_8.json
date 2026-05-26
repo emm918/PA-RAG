@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_8:q1",
+    "question": "Based on the characterization of ester hydrolases in guinea-pig epidermis, which statement correctly combines the number, types, and properties of these enzymes?",
+    "options": {
+      "A": "Four distinct ester hydrolases, including carboxylic esterase and acid phosphatase, have properties consistent with lysosomal enzymes.",
+      "B": "Five distinct ester hydrolases, such as carboxylic esterase and pyrophosphatase, are characterized as non-lysosomal enzymes in guinea-pig epidermis.",
+      "C": "Five distinct ester hydrolases, including carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B, have properties consistent with lysosomal enzymes.",
+      "D": "Three distinct ester hydrolases, including arylsulphatase A and B, are characterized in guinea-pig epidermis with properties inconsistent with lysosomal enzymes."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_8:k1",
+      "passage_8:k2",
+      "passage_8:k3"
+    ]
+  },
+  {
+    "q_id": "passage_8:q2",
+    "question": "Considering the types and properties of the characterized ester hydrolases in guinea-pig epidermis, which combination of facts is accurately supported by the passage?",
+    "options": {
+      "A": "The enzymes include carboxylic esterase and acid phosphatase, and their properties are inconsistent with lysosomal enzymes.",
+      "B": "The enzymes are all classified as EC 3-1, but only arylsulphatase A and B have lysosomal properties.",
+      "C": "The enzymes are five in number, include pyrophosphatase, and have properties consistent with lysosomal enzymes.",
+      "D": "The enzymes are distinct and include acid phosphatase, but their properties are not mentioned in relation to lysosomal enzymes."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_8:k1",
+      "passage_8:k2",
+      "passage_8:k3"
+    ]
+  }
+]

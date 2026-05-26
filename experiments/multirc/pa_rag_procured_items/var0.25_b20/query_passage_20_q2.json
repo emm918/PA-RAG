@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_20:q2",
+  "question": "Which friend could go to Susan's party for sure?",
+  "gold_answer": "D",
+  "options": {
+    "A": "The first friend.",
+    "B": "The third friend.",
+    "C": "The fourth friend.",
+    "D": "The fifth friend."
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k3",
+      "text": "Susan was a little sad . On the day of the party , all five friends showed up .",
+      "bid": 4.3622,
+      "score": 0.683966,
+      "bid_per_score": 6.377737,
+      "v": 0.683966,
+      "ratio": 6.377737
+    },
+    {
+      "k_id": "passage_20:k2",
+      "text": "Her first friend could not go to the party because she was sick . Her second friend was going out of town . Her third friend was not so sure if her parents would let her . The fourth friend said maybe . The fifth friend could go to the party for sure .",
+      "bid": 4.9043,
+      "score": 0.720925,
+      "bid_per_score": 6.802856,
+      "v": 0.720925,
+      "ratio": 6.802856
+    },
+    {
+      "k_id": "passage_20:k4",
+      "text": "Each friend had a present for Susan . Susan was happy and sent each friend a thank you card the next week .",
+      "bid": 4.4334,
+      "score": 0.614281,
+      "bid_per_score": 7.217151,
+      "v": 0.614281,
+      "ratio": 7.217151
+    }
+  ],
+  "payments": {
+    "passage_20:k3": 5.2543,
+    "passage_20:k2": 5.5382,
+    "passage_20:k4": 4.7189
+  },
+  "total_payment": 15.5114
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_22:q1",
+    "question": "Based on the purification and characterization of dihydrofolate reductase from Escherichia coli RT 500, which combination of factors best explains the enzyme's structural and functional properties as described?",
+    "options": {
+      "A": "The enzyme was purified using methotrexate affinity chromatography, has molecular weight values around 17,000-18,300, and shows two pH optima with dihydrofolate but one with folic acid.",
+      "B": "The enzyme was purified using gel filtration, has a single molecular weight of 17,470, and is inhibited by anions but activated by monovalent cations.",
+      "C": "The enzyme was purified using sodium dodecyl sulfate electrophoresis, forms aggregates with high specific activity, and has a single pH optimum of 7.0 for all substrates.",
+      "D": "The enzyme was purified from a trimethoprim-sensitive strain, has molecular weight values over 20,000, and shows highest activity with divalent cations as inhibitors."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_22:k1",
+      "passage_22:k2",
+      "passage_22:k3"
+    ]
+  },
+  {
+    "q_id": "passage_22:q2",
+    "question": "Considering the inhibitory effects on dihydrofolate reductase, which statement accurately compares the inhibition by different cations based on the passage?",
+    "options": {
+      "A": "Monovalent cations inhibit the enzyme with inhibition degree depending on ionic radius at a given ionic strength, while divalent cations are more potent inhibitors, as shown by lower I50 values for BaCl2 compared to KCl.",
+      "B": "Monovalent cations activate the enzyme with effects varying by ionic radius, while divalent cations have no inhibitory effect, as anions are the primary inhibitors.",
+      "C": "Both monovalent and divalent cations inhibit the enzyme equally, with I50 values of 250 mM for KCl and 125 muM for BaCl2, and anions also contribute to inhibition.",
+      "D": "Monovalent cations do not affect the enzyme, while divalent cations inhibit it with I50 values higher than for monovalent cations, and anions activate the enzyme at pH 4.5."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_22:k4"
+    ]
+  }
+]

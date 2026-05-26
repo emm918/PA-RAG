@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_19:q1",
+  "question": "Under what pH and reaction-time conditions does 2,4-pentanedione selectively modify lysine residues or arginine residues in proteins, and what role does hydroxylamine play?",
+  "gold_answer": "D",
+  "options": {
+    "A": "Arginine residues are preferentially modified at pH 7, while lysine residues are only modified at high pH with hydroxylamine.",
+    "B": "Both lysine and arginine residues are equally modified at all pH values and reaction times.",
+    "C": "Lysine modification is minimal at pH 7, while arginine modification dominates under all conditions.",
+    "D": "Lysine modification is favored at pH 7 or during short reaction times at pH 9, whereas selective arginine modification requires long reaction times at pH 9 followed by hydroxylamine treatment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_19:k3",
+      "text": "Selective modification of lysine and arginine side chains in proteins can readily be achieved with 2,4-pentanedione. Modification of lysine is favored by reaction at pH 7 or for short reaction times at pH 9. Selective modification of arginine is achieved by reaction with 2,4-pentanedione for long times at pH 9, followed by treatment of the protein with hydroxylamine.",
+      "bid": 2.6083,
+      "v": 0.871786,
+      "ratio": 2.991929
+    },
+    {
+      "k_id": "passage_19:k5",
+      "text": "Modification of lysozyme with 2,4-pentanedione at pH 9 results in modification of 4 lysine residues and 4.5 arginine residues in 100 hr. Treatment of this modified protein with hydroxylamine regenerated the modified lysine residues but caused no change in the modified arginine residues. One arginine residue seems to be essential for the catalytic activity of the enzyme.",
+      "bid": 4.0612,
+      "v": 0.788803,
+      "ratio": 5.148551
+    },
+    {
+      "k_id": "passage_14:k4",
+      "text": "Similar plots of pKm vs. pH for L-alanyl-p-nitroanilide (as substrate) and pKi vs. pH for L-Leu-L-Leu-L-Leu and D-Leu-L-Tyr (as inhibitors) gave pairs of pKa values of 5.8 and 7.4, 6.0 and 7.5, and 5.7 and 7.5, respectively. All the above substrates (and D-Leu-L-Tyr) have pKa values near 7.5; therefore, the binding-dependent group with a pKa value near 7.5 is possibly this substrate group.",
+      "bid": 3.2683,
+      "v": 0.536793,
+      "ratio": 6.088638
+    }
+  ],
+  "payments": {
+    "passage_19:k3": 2.6083,
+    "passage_19:k5": 4.0612,
+    "passage_14:k4": 3.2683
+  },
+  "total_payment": 9.9379
+}

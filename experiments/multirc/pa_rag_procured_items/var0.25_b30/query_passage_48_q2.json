@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_48:q2",
+  "question": "What kind of change does the passage say melting the LEGO pieces together would cause?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A physical change.",
+    "B": "A chemical change.",
+    "C": "No change at all.",
+    "D": "A reversible sorting change."
+  },
+  "winners": [
+    {
+      "k_id": "passage_48:k2",
+      "text": "Fortunately , it was a physical change and she just made a simple mixture .\nYou are able to separate them back into order .\nIts a good thing she did not toss them into the fireplace .\nThat would have caused a chemical change as they all melted together .\nIf your LEGOs were melted , you would be out of luck for building that next big project .",
+      "bid": 5.5531,
+      "score": 0.755294,
+      "bid_per_score": 7.35229,
+      "v": 0.755294,
+      "ratio": 7.35229
+    },
+    {
+      "k_id": "passage_48:k1",
+      "text": "Oh no !\nYour younger sister just mixed up all of your LEGO parts .\nNow you have to put them all back into the original categories .\nHow will you do this ?\nYou sort them by size and shape until they are each back into their specific place in the tray .\nWhat do you think you could have called the mess your younger sister created ?\nThat s right , it is a mixture .",
+      "bid": 4.7945,
+      "score": 0.58954,
+      "bid_per_score": 8.132678,
+      "v": 0.58954,
+      "ratio": 8.132678
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 4.6726,
+      "score": 0.453456,
+      "bid_per_score": 10.304441,
+      "v": 0.453456,
+      "ratio": 10.304441
+    },
+    {
+      "k_id": "passage_42:k1",
+      "text": "Conduction is the transfer of thermal energy . It occurs between objects or substances that are touching .",
+      "bid": 4.7504,
+      "score": 0.457146,
+      "bid_per_score": 10.391332,
+      "v": 0.457146,
+      "ratio": 10.391332
+    },
+    {
+      "k_id": "passage_38:k3",
+      "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time .",
+      "bid": 4.5935,
+      "score": 0.434679,
+      "bid_per_score": 10.567625,
+      "v": 0.434679,
+      "ratio": 10.567625
+    }
+  ],
+  "payments": {
+    "passage_48:k2": 8.423,
+    "passage_48:k1": 6.5745,
+    "passage_45:k2": 5.0569,
+    "passage_42:k1": 5.0981,
+    "passage_38:k3": 4.8475
+  },
+  "total_payment": 30.0
+}

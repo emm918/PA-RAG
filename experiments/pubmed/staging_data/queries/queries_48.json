@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_48:q1",
+    "question": "Based on the binding and enzymatic properties of Sepharose-Myosin, which combination of factors best explains the observed differences in ATPase activity compared to free myosin?",
+    "options": {
+      "A": "The covalent binding procedure reduces ATPase activity by 67%, and attachment through heavy chains causes higher KM due to chemical modification.",
+      "B": "Retention of 33% ATPase activity and attachment primarily through light chains lead to reduced sensitivity to salt concentration changes.",
+      "C": "The stability of the complex over time and similar ATPase profiles under varying conditions result in no significant differences from free myosin.",
+      "D": "Chemical modification at attachment sites and matrix-imposed limitations cause reduced salt sensitivity and a two-fold higher KM."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      "passage_48:k1",
+      "passage_48:k4"
+    ]
+  },
+  {
+    "q_id": "passage_48:q2",
+    "question": "What do the electrophoresis results and binding predictions reveal about the structural and functional integrity of Sepharose-Myosin?",
+    "options": {
+      "A": "Electrophoresis shows 85% attachment through heavy chains, supporting predictions based on lysine content, and the retained ATPase activity indicates functional preservation despite binding.",
+      "B": "Electrophoresis indicates equal attachment through heavy and light chains, contradicting predictions, but ATPase activity is fully retained.",
+      "C": "The binding procedure causes complete loss of ATPase activity, and electrophoresis reveals attachment only through light chains.",
+      "D": "Predictions based on molecular weights are inaccurate, and the complex shows no ATPase activity due to denaturation during electrophoresis."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_48:k1",
+      "passage_48:k2"
+    ]
+  }
+]

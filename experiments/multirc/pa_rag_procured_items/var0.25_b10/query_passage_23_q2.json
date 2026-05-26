@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_23:q2",
+  "question": "How is Rome's traditional founding date described?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It is traditionally given as 753 BC.",
+    "B": "It is said to be 476 AD.",
+    "C": "It is unknown and never estimated.",
+    "D": "It is tied to the fall of the Roman Empire."
+  },
+  "winners": [
+    {
+      "k_id": "passage_23:k3",
+      "text": "Under Etruscan domination , Rome had been a monarchy until a revolt in 510 b.c . established a patrician republic , which lasted five centuries .",
+      "bid": 4.8185,
+      "score": 0.584216,
+      "bid_per_score": 8.247754,
+      "v": 0.584216,
+      "ratio": 8.247754
+    },
+    {
+      "k_id": "passage_23:k2",
+      "text": "Historians agree with the mythmakers that the site and traditional founding date of 753 b.c . are just about right .",
+      "bid": 4.669,
+      "score": 0.56561,
+      "bid_per_score": 8.254864,
+      "v": 0.56561,
+      "ratio": 8.254864
+    }
+  ],
+  "payments": {
+    "passage_23:k3": 5.0809,
+    "passage_23:k2": 4.9191
+  },
+  "total_payment": 10.0
+}

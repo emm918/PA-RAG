@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_25:q1",
+    "question": "Based on the mechanism of inactivation of bovine erythrocyte superoxide dismutase by hydrogen peroxide, which combination of factors and compounds would most effectively protect the enzyme while maintaining its catalytic activity under specific pH conditions?",
+    "options": {
+      "A": "Using D2O instead of H2O at pH 10.0, along with xanthine and azide, to raise the pKa and react with bound oxidants.",
+      "B": "Operating at a pH below 10.2 to avoid essential ionization, and adding alcohols and benzoate to scavenge hydroxyl radicals.",
+      "C": "Maintaining pH at 10.0 with H2O, and including formate and urate to compete with histidine for oxidation, while avoiding compounds with affinity for singlet oxygen.",
+      "D": "Increasing H2O2 concentration to accelerate inactivation, and using compounds like xanthine and formate without altering the solvent or pH."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_25:k3",
+      "passage_25:k4",
+      "passage_25:k5"
+    ]
+  },
+  {
+    "q_id": "passage_25:q2",
+    "question": "What sequence of events and conditions leads to the irreversible inactivation of superoxide dismutase, and how do protective compounds interfere with this process?",
+    "options": {
+      "A": "Inactivation begins with rapid reduction of Cu2+ to Cu+ by H2O2, followed by a Fenton reaction generating an oxidant that attacks histidine; compounds like xanthine protect by scavenging hydroxyl radicals.",
+      "B": "The enzyme loses activity due to pH-dependent ionization with pKa ~10.2, and compounds such as alcohols protect by reacting with singlet oxygen to prevent oxidative damage.",
+      "C": "A bleaching event from Cu2+ reduction is followed by new absorption and activity loss; protective compounds like azide work by lowering the pKa through D2O replacement to enhance stability.",
+      "D": "H2O2 causes slow inactivation dependent on concentration, with a rate constant of 6.7 M-1 sec-1 at pH 10.0; compounds including formate protect by competing with histidine for the bound oxidant generated in the Fenton step."
+    },
+    "gold_answer": "D",
+    "evidence": [
+      "passage_25:k1",
+      "passage_25:k2",
+      "passage_25:k5"
+    ]
+  }
+]

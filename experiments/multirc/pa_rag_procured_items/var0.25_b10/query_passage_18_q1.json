@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_18:q1",
+  "question": "Where did Sally go during her summer vacation?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Summer camp.",
+    "B": "A shopping mall.",
+    "C": "A full-time job.",
+    "D": "A different country by herself."
+  },
+  "winners": [
+    {
+      "k_id": "passage_18:k2",
+      "text": "Even after she fell in the water , Sally still enjoyed canoeing . She was sad when the camp was over , but promised to keep in touch with her new friend . Sally went to the beach with her family in the summer as well . She loves the beach . Sally collected shells and mailed some to her friend , Tina , so she could make some arts and crafts with them . Sally liked fishing with her brothers , cooking on the grill with her dad , and swimming in the ocean with her mother . The summer was fun , but Sally was very excited to go back to school . She missed her friends and teachers . She was excited to tell them about her summer vacation .",
+      "bid": 5.3556,
+      "score": 0.71933,
+      "bid_per_score": 7.445276,
+      "v": 0.71933,
+      "ratio": 7.445276
+    }
+  ],
+  "payments": {
+    "passage_18:k2": 5.562
+  },
+  "total_payment": 5.562
+}

@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_25:q1",
+  "question": "When did the rest of Europe begin sun-seeking pilgrimages to Spain according to the passage?",
+  "gold_answer": "B",
+  "options": {
+    "A": "In the 1920s",
+    "B": "In the late 1950s",
+    "C": "In 1975",
+    "D": "By the late 1990s"
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k2",
+      "text": "There had been a foretaste of elite foreign tourism in the 1920s , but it was the late 1950s when the rest of Europe began sun - seeking pilgrimages to Spain .",
+      "bid": 5.0062,
+      "score": 0.798949,
+      "bid_per_score": 6.266038,
+      "v": 0.798949,
+      "ratio": 6.266038
+    },
+    {
+      "k_id": "passage_24:k1",
+      "text": "Spain 's Golden Age : Under Ferdinand and Isabella , Spain underwent a dramatic transformation .\nIn 1492 the royal pair presided over the final conquest over the Moors and discovery of the New World , including the great wealth that feat brought to Spain .\nSpain flourished during a Golden Age , a century of Spanish economic and political supremacy in international affairs , accompanied by marvels of art and literature .\nFerdinand and Isabella were consummate Spaniards , committed to the expansion of the crown .",
+      "bid": 4.4021,
+      "score": 0.530924,
+      "bid_per_score": 8.291359,
+      "v": 0.530924,
+      "ratio": 8.291359
+    },
+    {
+      "k_id": "passage_25:k1",
+      "text": "New Horizons : Exhausted after the Civil War , Spain remained on the sidelines during World War II and began to recover economically under the oppressive , law - and - order regime of Franco .",
+      "bid": 4.7653,
+      "score": 0.50991,
+      "bid_per_score": 9.345366,
+      "v": 0.50991,
+      "ratio": 9.345366
+    }
+  ],
+  "payments": {
+    "passage_25:k2": 8.6853,
+    "passage_24:k1": 5.7716,
+    "passage_25:k1": 5.5432
+  },
+  "total_payment": 20.0
+}

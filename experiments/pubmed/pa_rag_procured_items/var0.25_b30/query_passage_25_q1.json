@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_25:q1",
+  "question": "Which pH and solvent conditions, and which protective compounds, are associated with protection of bovine erythrocyte superoxide dismutase from hydrogen peroxide inactivation while catalytic activity is retained?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Replacement of H2O with D2O at pH 10.0, along with compounds such as xanthine or azide",
+    "B": "Maintaining pH at 10.0 with H2O and adding alcohols and benzoate",
+    "C": "Increasing H2O2 concentration and adding hydroxyl radical scavengers",
+    "D": "Operating below pH 10.2 and adding compounds with affinity for singlet oxygen"
+  },
+  "winners": [
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 4.277,
+      "v": 0.695104,
+      "ratio": 6.152998
+    },
+    {
+      "k_id": "passage_25:k1",
+      "text": "Bovine erythrocyte superoxide dismutase was slowly and irreversibly inactivated by hydrogen peroxide. The rate of this inactivation was directly dependent upon the concentrations of both H2O2 and of enzyme, and its second-order rate constant at pH 10.0 and 25 degrees was 6.7 M-1 sec-1.",
+      "bid": 5.1189,
+      "v": 0.766575,
+      "ratio": 6.677583
+    },
+    {
+      "k_id": "passage_25:k4",
+      "text": "Several compounds, including xanthine, urate, formate, and azide, protected the enzyme against inactivation by H2O2. Alcohols and benzoate, which scavenge hydroxyl radical, did not protect. Compounds with special affinity for singlet oxygen were similarly ineffective.",
+      "bid": 5.0361,
+      "v": 0.692738,
+      "ratio": 7.269795
+    }
+  ],
+  "payments": {
+    "passage_25:k3": 9.6792,
+    "passage_25:k1": 10.6745,
+    "passage_25:k4": 9.6463
+  },
+  "total_payment": 30.0
+}

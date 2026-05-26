@@ -1,0 +1,30 @@
+[
+  {
+    "q_id": "passage_34:q1",
+    "question": "Based on the comparative concentrations and molecular properties described in the passage, which statement correctly integrates information about the tetrodotoxin receptor, acetylcholinesterase, Na+, K+-ATPase, and nicotine binding component in crustacean axonal membranes?",
+    "options": {
+      "A": "The tetrodotoxin receptor has a concentration 7 times higher than acetylcholinesterase and 30 times higher than Na+, K+-ATPase, with its binding part constituting about one peptide chain in 1000 of the sodium channel.",
+      "B": "The tetrodotoxin receptor concentration is 10 pmol/mg, which is 7 times less than acetylcholinesterase and 30 times less than both Na+, K+-ATPase and the nicotine binding component in lobster, and it makes up approximately one peptide chain in 1000 of the sodium channel.",
+      "C": "Acetylcholinesterase has a molecular weight of 270,000 and a catalytic subunit of 71,000, while the tetrodotoxin receptor has a dissociation constant of 2.9 nM, and both are less concentrated than the nicotine binding component in crab membranes.",
+      "D": "Na+, K+-ATPase has a molecular weight of 280,000 and a catalytic subunit of 96,000, and its concentration is 30 times higher than the tetrodotoxin receptor, but the nicotine binding component is only found in crab axonal membranes at similar levels."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_34:k2"
+    ]
+  },
+  {
+    "q_id": "passage_34:q2",
+    "question": "Considering the interactions and receptor sites of tetrodotoxin, veratridine, and scorpion neurotoxin I as described, which conclusion about their effects on sodium channel functioning and binding is supported by the passage?",
+    "options": {
+      "A": "Tetrodotoxin and veratridine share the same receptor site on the axonal membrane, and scorpion neurotoxin I interferes with the binding of both, leading to repolarization effects.",
+      "B": "Veratridine binds to the phospholipid part and affects resting sodium permeability, while tetrodotoxin has a different receptor site and can repolarize membranes depolarized by veratridine, but neither affects the other's binding, and scorpion neurotoxin I does not interfere with either binding.",
+      "C": "Scorpion neurotoxin I binds to the same site as tetrodotoxin and veratridine, causing perturbation of sodium and potassium channels, and it enhances the binding of [3H]tetrodotoxin to membranes.",
+      "D": "Tetrodotoxin and veratridine act on identical receptor sites but have opposite effects on membrane polarization, and scorpion neurotoxin I selectively binds to the nicotine binding component without affecting sodium channels."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_34:k3"
+    ]
+  }
+]

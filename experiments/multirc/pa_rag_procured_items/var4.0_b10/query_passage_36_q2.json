@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_36:q2",
+  "question": "When firefighters reached the scene of the Toronto stage collapse, what did they discover beneath the damaged structure?",
+  "gold_answer": "A",
+  "options": {
+    "A": "One man trapped under the structure.",
+    "B": "No one was trapped.",
+    "C": "A fire spreading across the stage.",
+    "D": "Only damaged equipment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k3",
+      "text": "Several people were on the stage at the time , preparing for the show , when scaffolding - like material towering about 50 feet above collapsed .",
+      "bid": 2.9688,
+      "score": 0.610473,
+      "bid_per_score": 4.863187,
+      "v": 0.610473,
+      "ratio": 4.863187
+    },
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 2.0584,
+      "score": 0.415081,
+      "bid_per_score": 4.958996,
+      "v": 0.415081,
+      "ratio": 4.958996
+    }
+  ],
+  "payments": {
+    "passage_36:k3": 4.6666,
+    "passage_36:k2": 3.173
+  },
+  "total_payment": 7.8396
+}

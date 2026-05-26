@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_4:q1",
+  "question": "Just before Sarah pulls the narrator away from the bar to make more introductions, what does she do with the narrator's glass?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She transfers the glass to the narrator's free hand.",
+    "B": "She drops the glass on the floor.",
+    "C": "She gives the glass to Alexis.",
+    "D": "She places the glass back on the bar."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k1",
+      "text": "The bar was manned by an expensive humanoid robot . It turned toward Sarah 's wave and acknowledged her with a nod , moments later setting a fluted glass of sparkling liquid in front of her .",
+      "bid": 6.5556,
+      "score": 0.687335,
+      "bid_per_score": 9.53769,
+      "v": 0.687335,
+      "ratio": 9.53769
+    },
+    {
+      "k_id": "passage_4:k3",
+      "text": "Sarah transferred the glass to my free hand and pulled me away from the bar for more introductions , with Alexis trailing after us . I spent the evening listening , mostly . Listening and stuffing my face with all the bits of fine food provided . No one minded ; Sarah 's inner circle was content to fill our circle of couches with plenty of chatter .",
+      "bid": 7.2545,
+      "score": 0.674401,
+      "bid_per_score": 10.756931,
+      "v": 0.674401,
+      "ratio": 10.756931
+    },
+    {
+      "k_id": "passage_1:k1",
+      "text": "\"The judge leaned back in his chair and beckoned to Mr. Andrews .\nIt was finished .\nSpear was free , and from different parts of the courtroom people were moving toward the door .\nTheir numbers showed that the friends of the young man had been many .\"",
+      "bid": 5.6094,
+      "score": 0.434518,
+      "bid_per_score": 12.90957,
+      "v": 0.434518,
+      "ratio": 12.90957
+    },
+    {
+      "k_id": "passage_10:k3",
+      "text": "There were a few words of explanation from the man who had come home , and then , in gruff but not unkindly tones , he bade Babette be seated , and told his mother to get some supper speedily . The youngest son produced a bottle containing the thin acid wine of the country , and another of spirits . As he set them on the table , Babette noticed that across one of his hands , which were much smaller and whiter than those of his brothers , there ran a dull red scar that looked as if he had had a bad cut there . Then they all sat down , excepting the old mother , who busied herself in waiting on them .",
+      "bid": 3.351,
+      "score": 0.417909,
+      "bid_per_score": 8.018588,
+      "v": 0.417909,
+      "ratio": 8.018588
+    },
+    {
+      "k_id": "passage_18:k2",
+      "text": "Even after she fell in the water , Sally still enjoyed canoeing . She was sad when the camp was over , but promised to keep in touch with her new friend . Sally went to the beach with her family in the summer as well . She loves the beach . Sally collected shells and mailed some to her friend , Tina , so she could make some arts and crafts with them . Sally liked fishing with her brothers , cooking on the grill with her dad , and swimming in the ocean with her mother . The summer was fun , but Sally was very excited to go back to school . She missed her friends and teachers . She was excited to tell them about her summer vacation .",
+      "bid": 6.4225,
+      "score": 0.411453,
+      "bid_per_score": 15.609213,
+      "v": 0.411453,
+      "ratio": 15.609213
+    }
+  ],
+  "payments": {
+    "passage_4:k1": 6.5556,
+    "passage_4:k3": 7.2545,
+    "passage_1:k1": 5.6094,
+    "passage_10:k3": 3.351,
+    "passage_18:k2": 6.4225
+  },
+  "total_payment": 29.193
+}

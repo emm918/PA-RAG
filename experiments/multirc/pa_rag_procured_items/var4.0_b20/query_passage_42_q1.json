@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_42:q1",
+  "question": "Which heat-transfer process involves particle movement within a fluid and forms convection currents?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Thermal insulators are poor conductors of heat.",
+    "B": "Convection transfers energy within a fluid via particles moving from warmer to cooler areas and involves convection currents.",
+    "C": "Radiation transfers energy by waves through empty space.",
+    "D": "Conduction transfers energy through touching objects."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k4",
+      "text": "Convection is the transfer of thermal energy . This occurs as particles move within a fluid . The fluid may be a liquid or a gas . The particles within the fluid transfer energy by moving from warmer to cooler areas . They move in loops . These loops are called convection currents .",
+      "bid": 3.5495,
+      "score": 0.78821,
+      "bid_per_score": 4.503302,
+      "v": 0.78821,
+      "ratio": 4.503302
+    },
+    {
+      "k_id": "passage_42:k2",
+      "text": "Thermal conductors are materials that are good conductors of heat .",
+      "bid": 2.6301,
+      "score": 0.538643,
+      "bid_per_score": 4.882852,
+      "v": 0.538643,
+      "ratio": 4.882852
+    },
+    {
+      "k_id": "passage_42:k3",
+      "text": "Thermal insulators are materials that are poor conductors of heat .",
+      "bid": 3.0698,
+      "score": 0.500361,
+      "bid_per_score": 6.135108,
+      "v": 0.500361,
+      "ratio": 6.135108
+    },
+    {
+      "k_id": "passage_42:k1",
+      "text": "Conduction is the transfer of thermal energy . It occurs between objects or substances that are touching .",
+      "bid": 4.0014,
+      "score": 0.617338,
+      "bid_per_score": 6.481716,
+      "v": 0.617338,
+      "ratio": 6.481716
+    }
+  ],
+  "payments": {
+    "passage_42:k4": 5.6169,
+    "passage_42:k2": 3.8384,
+    "passage_42:k3": 3.5656,
+    "passage_42:k1": 4.3992
+  },
+  "total_payment": 17.4202
+}

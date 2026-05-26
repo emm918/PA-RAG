@@ -1,0 +1,48 @@
+[
+  {
+    "q_id": "passage_31:q1",
+    "question": "How many trips had Dennis Rodman made to North Korea in less than 12 months?",
+    "options": {
+      "A": "One trip.",
+      "B": "Two trips.",
+      "C": "Four trips.",
+      "D": "No trips."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_31:k2",
+        "text": "It 's his fourth trip in less than 12 months ."
+      },
+      {
+        "k_id": "passage_31:k3",
+        "text": "On Tuesday , an angry Rodman defended his visit in a CNN interview straight from Pyongyang , at one point saying to \" New Day \" anchor Chris Cuomo , \" I do n't give a rat 's ass what the hell you think ... \" in response to question about Kenneth Bae , an American detained in North Korea ."
+      },
+      {
+        "k_id": "passage_31:k4",
+        "text": "Rodman himself seems to be thriving on finding a strange smidgen of relevance through his visits to North Korea ( and perhaps a Paddy Power paycheck ) . Though often described as quite shy , he has always enjoyed challenging the values of Middle America . North Korea is providing him a new avenue to be in the spotlight ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_31:q2",
+    "question": "How does the passage describe the U.S. State Department's response to the timing of Rodman's trip?",
+    "options": {
+      "A": "It praised the timing.",
+      "B": "It ignored the timing completely.",
+      "C": "It criticized the timing.",
+      "D": "It arranged the trip itself."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_31:k4",
+        "text": "Rodman himself seems to be thriving on finding a strange smidgen of relevance through his visits to North Korea ( and perhaps a Paddy Power paycheck ) . Though often described as quite shy , he has always enjoyed challenging the values of Middle America . North Korea is providing him a new avenue to be in the spotlight ."
+      },
+      {
+        "k_id": "passage_31:k5",
+        "text": "The most passive player in this tragicomedy is Rodman 's home country , the United States . The U.S. State Department has deployed the rhetorical equivalent of an embarrassed teenager whose dad has shown up to dance at his prom . Last winter , the State Department criticized Rodman 's timing as it followed a nuclear test and rocket launch ."
+      }
+    ]
+  }
+]

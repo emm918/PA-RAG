@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_42:q1",
+  "question": "Which heat-transfer process involves particle movement within a fluid and forms convection currents?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Thermal insulators are poor conductors of heat.",
+    "B": "Convection transfers energy within a fluid via particles moving from warmer to cooler areas and involves convection currents.",
+    "C": "Radiation transfers energy by waves through empty space.",
+    "D": "Conduction transfers energy through touching objects."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k4",
+      "text": "Convection is the transfer of thermal energy . This occurs as particles move within a fluid . The fluid may be a liquid or a gas . The particles within the fluid transfer energy by moving from warmer to cooler areas . They move in loops . These loops are called convection currents .",
+      "bid": 4.6374,
+      "score": 0.78821,
+      "bid_per_score": 5.88344,
+      "v": 0.78821,
+      "ratio": 5.88344
+    },
+    {
+      "k_id": "passage_42:k1",
+      "text": "Conduction is the transfer of thermal energy . It occurs between objects or substances that are touching .",
+      "bid": 4.7504,
+      "score": 0.617338,
+      "bid_per_score": 7.694897,
+      "v": 0.617338,
+      "ratio": 7.694897
+    },
+    {
+      "k_id": "passage_42:k2",
+      "text": "Thermal conductors are materials that are good conductors of heat .",
+      "bid": 4.4075,
+      "score": 0.538643,
+      "bid_per_score": 8.182659,
+      "v": 0.538643,
+      "ratio": 8.182659
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 4.6726,
+      "score": 0.517871,
+      "bid_per_score": 9.022719,
+      "v": 0.517871,
+      "ratio": 9.022719
+    },
+    {
+      "k_id": "passage_42:k3",
+      "text": "Thermal insulators are materials that are poor conductors of heat .",
+      "bid": 4.5174,
+      "score": 0.500361,
+      "bid_per_score": 9.028374,
+      "v": 0.500361,
+      "ratio": 9.028374
+    }
+  ],
+  "payments": {
+    "passage_42:k4": 7.9821,
+    "passage_42:k1": 6.2517,
+    "passage_42:k2": 5.4548,
+    "passage_45:k2": 5.2444,
+    "passage_42:k3": 5.0671
+  },
+  "total_payment": 30.0
+}

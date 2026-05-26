@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_4:q2",
+  "question": "After being introduced to Sarah's inner circle, what memory strategy does the narrator use in hopes of recognizing the people again later in the crowd?",
+  "gold_answer": "C",
+  "options": {
+    "A": "The narrator leaves immediately and makes no effort to remember anyone.",
+    "B": "The narrator memorizes their names by writing them down.",
+    "C": "The narrator categorizes the group by their appearances after Sarah pulls him away for introductions.",
+    "D": "Alexis introduces everyone again later one by one."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k3",
+      "text": "Sarah transferred the glass to my free hand and pulled me away from the bar for more introductions , with Alexis trailing after us . I spent the evening listening , mostly . Listening and stuffing my face with all the bits of fine food provided . No one minded ; Sarah 's inner circle was content to fill our circle of couches with plenty of chatter .",
+      "bid": 7.2545,
+      "score": 0.559045,
+      "bid_per_score": 12.97655,
+      "v": 0.559045,
+      "ratio": 12.97655
+    },
+    {
+      "k_id": "passage_4:k1",
+      "text": "The bar was manned by an expensive humanoid robot . It turned toward Sarah 's wave and acknowledged her with a nod , moments later setting a fluted glass of sparkling liquid in front of her .",
+      "bid": 6.5556,
+      "score": 0.460941,
+      "bid_per_score": 14.222177,
+      "v": 0.460941,
+      "ratio": 14.222177
+    },
+    {
+      "k_id": "passage_4:k4",
+      "text": "Ray , a plump man who was grey where he was n't bald . Zheng , short and dark and lean , with a very intense gaze . He made me a little uncomfortable . Kishori , petite , her hair strung out in a series of braids that reached nearly to her waist . I categorized them based on their appearances , hoping I 'd be able to pick them out of the crowd again later .",
+      "bid": 5.935,
+      "score": 0.427325,
+      "bid_per_score": 13.888761,
+      "v": 0.427325,
+      "ratio": 13.888761
+    }
+  ],
+  "payments": {
+    "passage_4:k3": 7.2545,
+    "passage_4:k1": 6.5556,
+    "passage_4:k4": 5.935
+  },
+  "total_payment": 19.7451
+}

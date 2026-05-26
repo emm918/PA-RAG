@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_9:q1",
+  "question": "Just as the narrator is about to extinguish his candle and conclude the inspection, what makes him decide to take one more look around the cellars?",
+  "gold_answer": "C",
+  "options": {
+    "A": "He hears a strange noise from the cellar.",
+    "B": "He suddenly remembers forgetting to lock the cellar door.",
+    "C": "A thought occurs to him to take another look at the cellars before finishing.",
+    "D": "Someone tells him to inspect the cellars again."
+  },
+  "winners": [
+    {
+      "k_id": "passage_9:k3",
+      "text": "Everything appeared to be in order , and I was on the point of extinguishing my candle , when the thought suggested itself to me to have another glance ' round the cellars . I had not , if I remember rightly , been into them since my hasty search on the evening of the attack .",
+      "bid": 6.232,
+      "score": 0.686889,
+      "bid_per_score": 9.072728,
+      "v": 0.686889,
+      "ratio": 9.072728
+    },
+    {
+      "k_id": "passage_9:k4",
+      "text": "For , perhaps , the half of a minute , I hesitated . I would have been very willing to forego the task -- as , indeed , I am inclined to think any man well might -- for of all the great , awe - inspiring rooms in this house , the cellars are the hugest and weirdest . Great , gloomy caverns of places , unlit by any ray of daylight . Yet , I would not shirk the work . I felt that to do so would smack of sheer cowardice . Besides , as I reassured myself , the cellars were really the most unlikely places in which to come across anything dangerous ; considering that they can be entered , only through a heavy oaken door , the key of which , I carry always on my person .",
+      "bid": 7.2579,
+      "score": 0.517399,
+      "bid_per_score": 14.027739,
+      "v": 0.517399,
+      "ratio": 14.027739
+    },
+    {
+      "k_id": "passage_9:k1",
+      "text": "The day was just breaking , as I left the tower ; though it was still too dark in the house to be able to see without a light , and I took one of the study candles with me on my ' round . By the time I had finished the ground floor , the daylight was creeping in , wanly , through the barred windows .",
+      "bid": 3.9755,
+      "score": 0.500074,
+      "bid_per_score": 7.949854,
+      "v": 0.500074,
+      "ratio": 7.949854
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "There was an angry scene between the two , and Edgar was told that he must leave the university and go into the counting - room .",
+      "bid": 4.0593,
+      "score": 0.426812,
+      "bid_per_score": 9.51063,
+      "v": 0.426812,
+      "ratio": 9.51063
+    }
+  ],
+  "payments": {
+    "passage_9:k3": 6.232,
+    "passage_9:k4": 7.2579,
+    "passage_9:k1": 3.9755,
+    "passage_15:k3": 4.0593
+  },
+  "total_payment": 21.5247
+}

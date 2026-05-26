@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_40:q1",
+  "question": "What do fossils indicate about how life on Earth has changed over time?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Life on Earth has remained exactly the same.",
+    "B": "Fossils show that life on Earth has changed over time.",
+    "C": "Fossils only describe modern organisms.",
+    "D": "Fossils prove all organisms lived at the same time."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k3",
+      "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time .",
+      "bid": 4.5935,
+      "score": 0.827646,
+      "bid_per_score": 5.550115,
+      "v": 0.827646,
+      "ratio": 5.550115
+    },
+    {
+      "k_id": "passage_40:k3",
+      "text": "Fossils provide evidence about life on Earth . They tell us that life on Earth has changed over time . Fossils in younger rocks look like animals and plants that are living today . Fossils in older rocks are less like living organisms .",
+      "bid": 4.7568,
+      "score": 0.779029,
+      "bid_per_score": 6.106125,
+      "v": 0.779029,
+      "ratio": 6.106125
+    },
+    {
+      "k_id": "passage_40:k2",
+      "text": "Still , scientists learn a lot from fossils . Fossils are our best clues about the history of life on Earth .",
+      "bid": 4.1627,
+      "score": 0.666771,
+      "bid_per_score": 6.243016,
+      "v": 0.666771,
+      "ratio": 6.243016
+    },
+    {
+      "k_id": "passage_38:k4",
+      "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past .",
+      "bid": 4.7923,
+      "score": 0.673427,
+      "bid_per_score": 7.116321,
+      "v": 0.673427,
+      "ratio": 7.116321
+    },
+    {
+      "k_id": "passage_40:k4",
+      "text": "Fossils can tell us about where the organism lived . Was it land or marine ? Fossils can even tell us if the water was shallow or deep . Fossils can even provide clues to ancient climates .",
+      "bid": 4.9731,
+      "score": 0.693361,
+      "bid_per_score": 7.17247,
+      "v": 0.693361,
+      "ratio": 7.17247
+    }
+  ],
+  "payments": {
+    "passage_38:k3": 6.7453,
+    "passage_40:k3": 6.349,
+    "passage_40:k2": 5.4341,
+    "passage_38:k4": 5.4884,
+    "passage_40:k4": 5.6508
+  },
+  "total_payment": 29.6676
+}

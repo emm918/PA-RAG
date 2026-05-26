@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_31:q1",
+  "question": "How many trips had Dennis Rodman made to North Korea in less than 12 months?",
+  "gold_answer": "C",
+  "options": {
+    "A": "One trip.",
+    "B": "Two trips.",
+    "C": "Four trips.",
+    "D": "No trips."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k1",
+      "text": "This week , we 've been treated to the increasingly familiar sight of former NBA star and provocateur Dennis Rodman attending events in Pyongyang , North Korea .",
+      "bid": 5.8688,
+      "score": 0.732937,
+      "bid_per_score": 8.007301,
+      "v": 0.732937,
+      "ratio": 8.007301
+    },
+    {
+      "k_id": "passage_31:k4",
+      "text": "Rodman himself seems to be thriving on finding a strange smidgen of relevance through his visits to North Korea ( and perhaps a Paddy Power paycheck ) . Though often described as quite shy , he has always enjoyed challenging the values of Middle America . North Korea is providing him a new avenue to be in the spotlight .",
+      "bid": 2.1079,
+      "score": 0.626288,
+      "bid_per_score": 3.365679,
+      "v": 0.626288,
+      "ratio": 3.365679
+    },
+    {
+      "k_id": "passage_31:k3",
+      "text": "On Tuesday , an angry Rodman defended his visit in a CNN interview straight from Pyongyang , at one point saying to \" New Day \" anchor Chris Cuomo , \" I do n't give a rat 's ass what the hell you think ... \" in response to question about Kenneth Bae , an American detained in North Korea .",
+      "bid": 3.8117,
+      "score": 0.603817,
+      "bid_per_score": 6.312672,
+      "v": 0.603817,
+      "ratio": 6.312672
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "It 's his fourth trip in less than 12 months .",
+      "bid": 5.4755,
+      "score": 0.549115,
+      "bid_per_score": 9.971445,
+      "v": 0.549115,
+      "ratio": 9.971445
+    },
+    {
+      "k_id": "passage_31:k5",
+      "text": "The most passive player in this tragicomedy is Rodman 's home country , the United States . The U.S. State Department has deployed the rhetorical equivalent of an embarrassed teenager whose dad has shown up to dance at his prom . Last winter , the State Department criticized Rodman 's timing as it followed a nuclear test and rocket launch .",
+      "bid": 5.1443,
+      "score": 0.521709,
+      "bid_per_score": 9.860407,
+      "v": 0.521709,
+      "ratio": 9.860407
+    }
+  ],
+  "payments": {
+    "passage_31:k1": 5.8688,
+    "passage_31:k4": 2.1079,
+    "passage_31:k3": 3.8117,
+    "passage_31:k2": 5.4755,
+    "passage_31:k5": 5.1443
+  },
+  "total_payment": 22.4082
+}

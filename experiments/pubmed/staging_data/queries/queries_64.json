@@ -1,0 +1,34 @@
+[
+  {
+    "q_id": "passage_64:q1",
+    "question": "Based on the investigation of purified Hb Tak, what combination of properties characterizes its oxygen affinity and cooperativity, and how does this compare to the behavior in a mixture with Hb A?",
+    "options": {
+      "A": "High oxygen affinity with cooperativity, and in mixture, the curve matches Hb A at both top and bottom.",
+      "B": "Low oxygen affinity with cooperativity, and in mixture, the curve deviates from Hb A only at the top.",
+      "C": "Very low oxygen affinity without cooperativity, and in mixture, the curve is similar to Hb A at the top but deviates at the bottom.",
+      "D": "Moderate oxygen affinity with non-cooperativity, and in mixture, the curve is identical to Hb A throughout."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_64:k1",
+      "passage_64:k2",
+      "passage_64:k3",
+      "passage_64:k4"
+    ]
+  },
+  {
+    "q_id": "passage_64:q2",
+    "question": "What does the investigation reveal about the influence of 2,3 diphosphoglycerate on Hb Tak and the interaction between Hb A and Tak in a haemolysate?",
+    "options": {
+      "A": "2,3 diphosphoglycerate increases P50, and Hb A and Tak show strong interaction during oxygenation.",
+      "B": "2,3 diphosphoglycerate has no effect on P50, and Hb A and Tak show minimal or no interaction during oxygenation.",
+      "C": "2,3 diphosphoglycerate decreases P50, and Hb A and Tak interact significantly at the top of the curve.",
+      "D": "2,3 diphosphoglycerate affects cooperativity, and Hb A and Tak have identical curves in mixture."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_64:k2",
+      "passage_64:k4"
+    ]
+  }
+]

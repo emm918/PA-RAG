@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_50:q2",
+  "question": "At which pH and sodium acetate concentration does yeast glutathione reductase keep relatively constant apparent Michaelis constant and turnover number while sodium acetate inhibits catalytic activity through its effect on the oxidized enzyme form?",
+  "gold_answer": "D",
+  "options": {
+    "A": "pH 8.0 with high sodium acetate concentration",
+    "B": "pH 5.0 with low sodium acetate concentration",
+    "C": "pH 7.0 with low sodium acetate concentration",
+    "D": "pH 6.0 with high sodium acetate concentration"
+  },
+  "winners": [
+    {
+      "k_id": "passage_50:k3",
+      "text": "2. The catalytic activity of yeast glutathione reductase at pH 5.5 is affected by the sodium acetate buffer concentration. The stability of the oxidized and reduced forms of the enzyme at pH 5.5 and 25 degrees C in the absence of bovine serum albumin was studied as a function of sodium acetate concentration.",
+      "bid": 5.4565,
+      "v": 0.840365,
+      "ratio": 6.492963
+    },
+    {
+      "k_id": "passage_50:k1",
+      "text": "1. The pH dependencies of the apparent Michaelis constant for oxidized glutathione and the apparent turnover number of yeast glutathione reductase (EC 1.6.4.2) have been determined at a fixed concentration of 0.1 mM NADPH in the range pH 4.5--8.0. Between pH 5.5 and 7.6, both of these parameters are relatively constant.",
+      "bid": 2.8312,
+      "v": 0.806419,
+      "ratio": 3.510858
+    },
+    {
+      "k_id": "passage_50:k4",
+      "text": "The results show that activation of the catalytic activity of the enzyme at low sodium acetate concentration correlates with an effect of sodium acetate on a reduced form of the enzyme. In contrast, inhibition of the catalytic activity of the enzyme at high sodium acetate concentration correlates with an effect of sodium acetate on the oxidized form of the enzyme.",
+      "bid": 10.0349,
+      "v": 0.740761,
+      "ratio": 13.546808
+    },
+    {
+      "k_id": "passage_50:k2",
+      "text": "The principal effect of low pH on the kinetics of the enzyme-catalyzed reaction is the observation of a pH-dependent substrate inhibition by oxidized glutathione at pH less than or equal 7, which is shown to correlate with the binding of oxidized glutathione to the oxidized form of the enzyme.",
+      "bid": 5.181,
+      "v": 0.660723,
+      "ratio": 7.841385
+    },
+    {
+      "k_id": "passage_23:k6",
+      "text": "From the pH dependence of the rate of inactivation of yeast triosephosphate isomerase, the apparent pKa of the active-site carboxyl group is estimated as 3.9 +/- 0.1.",
+      "bid": 3.1,
+      "v": 0.567031,
+      "ratio": 5.466993
+    },
+    {
+      "k_id": "passage_31:k1",
+      "text": "The spontaneous inactivation of yeast glyceraldehyde-3-phosphate dehydrogenase was found to fit a simple two-state model at pH 8.5 and 25 degrees. The first step is a relatively rapid dissociation of the tetramer to dimers with the equilibrium largely in favor of the tetramer. In the absence of NAD+ the dimer inactivates irreversibly.",
+      "bid": 3.0209,
+      "v": 0.563878,
+      "ratio": 5.357409
+    }
+  ],
+  "payments": {
+    "passage_50:k3": 5.4565,
+    "passage_50:k1": 2.8312,
+    "passage_50:k4": 10.0349,
+    "passage_50:k2": 5.181,
+    "passage_23:k6": 3.1,
+    "passage_31:k1": 3.0209
+  },
+  "total_payment": 29.6245
+}

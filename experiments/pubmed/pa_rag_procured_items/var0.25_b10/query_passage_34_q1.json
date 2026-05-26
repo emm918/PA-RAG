@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_34:q1",
+  "question": "What is the relative abundance of the tetrodotoxin receptor in axonal membranes, and how much membrane structure does the receptor contribute?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It is a major membrane constituent contributing more than 10% of total membrane protein.",
+    "B": "It is a rare component present at about one site per 10^5 daltons of membrane protein, contributing only a very small fraction of membrane structure.",
+    "C": "It is absent from purified axonal membranes and detected only after toxin binding.",
+    "D": "It is present only in glial membranes and not in axonal preparations."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k3",
+      "text": "Veratridine, which acts selectively on the resting sodium permeability, binds to the phospholipid part of the axonal membrane. [3H]Veratridine binding to membranes parallels the electrophysiological effect. Veratridine and tetrodotoxin have different receptor sites. Although tetrodotoxin can repolarize the excitable membrane of a giant axon depolarized by veratridine, veratridine does not affect the binding of [3H]tetrodotoxin to purified axonal membranes. Similarly, tetrodotoxin does not affect the binding of [3H]veratridine to axonal membranes. Scorpion neurotoxin I, a presynaptic toxin which affects both the Na+ and the K+ channels, does not interfere with the binding of [3H]tetrodotoxin or [3H]veratridine to axonal membranes. Tetrodotoxin, veratridine, and scorpion neurotoxin I, which have in common the perturbation of the normal functioning of the sodium channel, act upon three different types of receptor sites.",
+      "bid": 5.0651,
+      "v": 0.667243,
+      "ratio": 7.591146
+    }
+  ],
+  "payments": {
+    "passage_34:k3": 5.1417
+  },
+  "total_payment": 5.1417
+}

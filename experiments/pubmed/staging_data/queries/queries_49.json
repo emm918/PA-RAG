@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_49:q1",
+    "question": "Based on the classification of thiol groups in myosin from fast, slow, and cardiac muscles, and considering the stoichiometry of light chains, which statement accurately describes the relationship between thiol group types and light chain composition across the different myosin types?",
+    "options": {
+      "A": "All three myosin types have identical numbers of thiol-3 groups and identical light chain stoichiometries, reflecting their similar ATPase functions.",
+      "B": "Fast myosin has a variable number of thiol-3 groups and a unique light chain-3, while slow and cardiac myosins share similar thiol group patterns and lack light chain-3, suggesting functional differences in ATPase activities.",
+      "C": "Thiol-1 and thiol-2 groups are located in light chains and vary in number across myosin types, correlating with the stoichiometric differences in light chains for ATPase control.",
+      "D": "Cardiac myosin has more thiol-1 groups than fast myosin, and this is directly linked to its higher light chain-2 stoichiometry, influencing the rate-limiting step in ATP hydrolysis."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_49:k1",
+      "passage_49:k3"
+    ]
+  },
+  {
+    "q_id": "passage_49:q2",
+    "question": "Considering the characterization of reaction intermediates and the control of the hydrolytic cycle in myosin, how do the findings about N-ethylmaleimide incorporation and temperature effects relate to the similarities and differences among fast, slow, and cardiac myosins?",
+    "options": {
+      "A": "The incorporation pattern of N-ethylmaleimide shows that thiol group classes differ significantly among myosin types, leading to distinct rate-limiting steps in ATP hydrolysis that are unaffected by temperature changes.",
+      "B": "Variation in N-ethylmaleimide incorporation allows characterization of reaction intermediates, but all three myosin types share the same rate-limiting step at 25°C, which is similarly altered by lowering temperature, indicating conserved hydrolytic mechanisms despite differences in light chain composition.",
+      "C": "N-ethylmaleimide incorporation reveals that only fast myosin has a variable rate-limiting step in ATP hydrolysis, while slow and cardiac myosins maintain constant steps regardless of temperature, due to their identical light chain stoichiometries.",
+      "D": "The hydrolytic cycle is controlled by different steps in each myosin type at 25°C, and lowering temperature uniquely affects cardiac myosin by increasing the number of thiol-3 groups, as shown by light chain analysis."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_49:k2",
+      "passage_49:k3"
+    ]
+  }
+]

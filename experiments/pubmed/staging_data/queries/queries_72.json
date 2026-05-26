@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_72:q1",
+    "question": "Based on the study of fibrinogen fluorescence parameters across temperatures and pH levels, which scenario correctly describes the relationship between temperature ranges and the nature of structural changes in fibrinogen?",
+    "options": {
+      "A": "Temperature increases from 20 to 40°C cause denaturation changes in fibrinogen for all pH levels tested.",
+      "B": "In neutral solutions, conformational reconstruction occurs between 40-50°C without denaturation, while temperatures above 50-55°C lead to denaturation changes.",
+      "C": "Structural changes of denaturation nature occur in the 40-50°C range for all pH levels, with no changes at higher temperatures.",
+      "D": "Temperature increases from 20 to 80°C consistently cause undenatured conformational changes regardless of pH."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_72:k2",
+      "passage_72:k3",
+      "passage_72:k4"
+    ]
+  },
+  {
+    "q_id": "passage_72:q2",
+    "question": "Considering the findings on fibrinogen's structural behavior under varying conditions, which combination of temperature and pH would most likely result in no conformational changes to fibrinogen macromolecules?",
+    "options": {
+      "A": "Temperature of 45°C and pH of 4.5",
+      "B": "Temperature of 30°C and pH of 9.3",
+      "C": "Temperature of 55°C and pH of 7.0",
+      "D": "Temperature of 60°C and pH of 5.0"
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_72:k2"
+    ]
+  }
+]

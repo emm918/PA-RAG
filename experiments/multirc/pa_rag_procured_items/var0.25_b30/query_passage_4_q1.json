@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_4:q1",
+  "question": "Just before Sarah pulls the narrator away from the bar to make more introductions, what does she do with the narrator's glass?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She transfers the glass to the narrator's free hand.",
+    "B": "She drops the glass on the floor.",
+    "C": "She gives the glass to Alexis.",
+    "D": "She places the glass back on the bar."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k1",
+      "text": "The bar was manned by an expensive humanoid robot . It turned toward Sarah 's wave and acknowledged her with a nod , moments later setting a fluted glass of sparkling liquid in front of her .",
+      "bid": 5.3889,
+      "score": 0.687335,
+      "bid_per_score": 7.840281,
+      "v": 0.687335,
+      "ratio": 7.840281
+    },
+    {
+      "k_id": "passage_4:k3",
+      "text": "Sarah transferred the glass to my free hand and pulled me away from the bar for more introductions , with Alexis trailing after us . I spent the evening listening , mostly . Listening and stuffing my face with all the bits of fine food provided . No one minded ; Sarah 's inner circle was content to fill our circle of couches with plenty of chatter .",
+      "bid": 5.5636,
+      "score": 0.674401,
+      "bid_per_score": 8.249726,
+      "v": 0.674401,
+      "ratio": 8.249726
+    },
+    {
+      "k_id": "passage_10:k3",
+      "text": "There were a few words of explanation from the man who had come home , and then , in gruff but not unkindly tones , he bade Babette be seated , and told his mother to get some supper speedily . The youngest son produced a bottle containing the thin acid wine of the country , and another of spirits . As he set them on the table , Babette noticed that across one of his hands , which were much smaller and whiter than those of his brothers , there ran a dull red scar that looked as if he had had a bad cut there . Then they all sat down , excepting the old mother , who busied herself in waiting on them .",
+      "bid": 4.5878,
+      "score": 0.417909,
+      "bid_per_score": 10.977897,
+      "v": 0.417909,
+      "ratio": 10.977897
+    },
+    {
+      "k_id": "passage_26:k2",
+      "text": "Meet Chris Rock , hair expert .",
+      "bid": 4.7884,
+      "score": 0.409172,
+      "bid_per_score": 11.702536,
+      "v": 0.409172,
+      "ratio": 11.702536
+    }
+  ],
+  "payments": {
+    "passage_4:k1": 8.1502,
+    "passage_4:k3": 7.9968,
+    "passage_10:k3": 4.9554,
+    "passage_26:k2": 4.8518
+  },
+  "total_payment": 25.9542
+}

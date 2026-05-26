@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_5:q1",
+  "question": "On the morning of the promised beach trip, what exact clock-hand positions does Sam's mother say will indicate it is time for the family to leave?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They would leave when the big hand on the clock was pointing to the 10, and the little hand was pointing to the 12.",
+    "B": "They would leave when Sam finished counting the sandwiches.",
+    "C": "They would leave after finishing the sandwiches.",
+    "D": "They would leave in the afternoon."
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.52754,
+      "bid_per_score": 6.220216,
+      "v": 0.52754,
+      "ratio": 6.220216
+    },
+    {
+      "k_id": "passage_5:k3",
+      "text": "Today was the day !",
+      "bid": 3.0822,
+      "score": 0.424801,
+      "bid_per_score": 7.255721,
+      "v": 0.424801,
+      "ratio": 7.255721
+    },
+    {
+      "k_id": "passage_3:k3",
+      "text": "Such a relief to never again hear my crewmate Jesse natter about his girl back on Earth and that all - expenses - paid vacation - for - two she won last time he was on leave .\nI swore , if I ever had to see a photo of him in a skimpy bathing suit again , giving the camera a cheesy thumbs - up from a lounge chair on one of those white sandy beaches , I 'd kiss a monkey .\nMetaphorically , of course .",
+      "bid": 3.2939,
+      "score": 0.404225,
+      "bid_per_score": 8.148702,
+      "v": 0.404225,
+      "ratio": 8.148702
+    },
+    {
+      "k_id": "passage_5:k4",
+      "text": "It was Sunday , the day that Sam 's mom and dad had promised to take Sam to the beach .\nSam 's grandma had given a pail and shovel to Sam to use in the sand .\nAt breakfast Sam was so excited he was wiggling in his seat !\nMom told Sam that they would leave when the big hand on the clock was pointing to the 10 , and the little had was pointing to the 12 .\nMom asked Sam if he would like to help make sandwiches for the trip , and Sam said that he wanted to help .\nDad said , \" let 's make a game of it , we need to make a sandwich for each of us .\nThere are three of us , so we need three sandwiches .\nLet 's count as we make the sandwiches ! \"\nSam counted as mom made the sandwiches , one for dad , one for mom and one for Sam .\nThen mom started to make another sandwich !\n\" Mom ! \"\nsaid Sam , \" we have three sandwiches and that makes one sandwich for each of us . \"\nSam 's mom laughed , \" You 're right Sam ! \"\nSam 's mom said she was being silly .",
+      "bid": 6.7569,
+      "score": 0.728711,
+      "bid_per_score": 9.272401,
+      "v": 0.728711,
+      "ratio": 9.272401
+    }
+  ],
+  "payments": {
+    "passage_5:k1": 5.0597,
+    "passage_5:k3": 4.0743,
+    "passage_3:k3": 3.8769,
+    "passage_5:k4": 6.9891
+  },
+  "total_payment": 20.0
+}

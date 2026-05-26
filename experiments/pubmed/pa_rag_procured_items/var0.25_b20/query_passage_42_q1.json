@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_42:q1",
+  "question": "What substrate range, subcellular distribution, and induction pattern characterize the phenobarbital-induced cytoplasmic aldehyde dehydrogenase?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It has a narrow substrate range, remains mitochondrial after treatment, and is repressed by phenobarbital.",
+    "B": "It oxidizes a broad range of aldehydes, appears predominantly in the cytoplasmic fraction after phenobarbital treatment, and is strongly induced by the drug.",
+    "C": "It acts only on aromatic aldehydes and is induced equally in microsomes and mitochondria.",
+    "D": "It is constitutively abundant in cytoplasm and unaffected by phenobarbital."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k1",
+      "text": "Properties of the phenobarbital induced cytoplasmic aldehyde dehydrogenase (EC 1.2.1.3) have been studied in rat liver. 7-12-Fold higher levels were seen in the cytoplasmic activities after phenobarbital treatment in reactor compared to non-reactor animals with high concentrations of acetaldehyde (18 mM) and propionaldehyde (9 mM). No difference was found with 0.12 mM acetaldehyde, 2 mM glycolaldehyde, 6 mM formaldehyde or 0.5 mM betaine aldehyde.",
+      "bid": 4.3159,
+      "v": 0.810428,
+      "ratio": 5.32548
+    }
+  ],
+  "payments": {
+    "passage_42:k1": 20.0
+  },
+  "total_payment": 20.0
+}

@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_26:q1",
+  "question": "What do circular dichroism and fluorescence data show about conformational changes in anti-type III pneumococcal antibodies after binding hexasaccharide versus hapten ligands?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Neither ligand changes antibody conformation detectably by circular dichroism or fluorescence.",
+    "B": "Only haptens produce major conformational changes, while hexasaccharide binding leaves the antibody unchanged.",
+    "C": "Hexasaccharide binding produces marked conformational changes detectable by circular dichroism and fluorescence, whereas hapten binding causes much smaller or negligible changes.",
+    "D": "Both ligands produce identical conformational changes in Fab and Fc regions."
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 2.953,
+      "v": 0.731068,
+      "ratio": 4.039305
+    },
+    {
+      "k_id": "passage_26:k1",
+      "text": "The near-ultraviolet circular dichroism (CD) of three homogeneous anti-type III pneumococcal antibodies in the absence and the presence of the specific hexasaccharide ligand was studied. In addition recombinations and hybridizations of H and L chains derived from two of these antibodies were carried out and the CD spectra of bound and free reconstituted IgG molecules were measured.",
+      "bid": 5.4654,
+      "v": 0.727636,
+      "ratio": 7.511109
+    },
+    {
+      "k_id": "passage_27:k1",
+      "text": "The circular polarization of luminescence (CPL) emitted by tryptophan residues was used as a sensitive probe for measuring ligand-induced structural changes in a homogeneous type III pneumococcal antibody. A series of oligosaccharide ligands of increasing size derived from type III polysaccharide by partial acid hydrolysis was assayed. Ligand-induced changes in the circular polarization of fluorescence of the antibody were observed for all antigens tested, including tetra-, hexa-, and octasaccharides and a 16-residue oligomer, the largest changes being recorded upon interaction with the intact soluble type III pneumococcal (SIII) polysaccharide.",
+      "bid": 5.3586,
+      "v": 0.724593,
+      "ratio": 7.395254
+    },
+    {
+      "k_id": "passage_26:k3",
+      "text": "Upon addition of the hexasaccharide ligand, a significant decrease in amplitude of the CD spectra (18-21%) occurred in all three native antibodies and their Fab fragments as well as in the homologous recombinant molecules. No CD spectral changes could be detected upon interaction of the hapten ligand with the heterologous recombinants.",
+      "bid": 8.2036,
+      "v": 0.686686,
+      "ratio": 11.94659
+    },
+    {
+      "k_id": "passage_27:k2",
+      "text": "When Fab' or F(ab')2 fragments were used instead of the antibody IgG for binding of SIII polysaccharide, the extent of conformational changes was decreased. This suggests interactions between Fab and Fc portions in the IgG molecule and subsequent conformational changes in Fc part upon antigen binding.",
+      "bid": 5.44,
+      "v": 0.667169,
+      "ratio": 8.153843
+    },
+    {
+      "k_id": "passage_21:k5",
+      "text": "Automatic Edman degradation has been used to determine 34 of the amino-terminal 37 amino acid residues. Considerable homology exists between this region and the corresponding regions of the reductase from S. faecium and from Escherichia coli. This strengthens the idea that this region contributes to the structure of the binding site for dihydrofolate.",
+      "bid": 2.3546,
+      "v": 0.48631,
+      "ratio": 4.841765
+    }
+  ],
+  "payments": {
+    "passage_26:k5": 2.953,
+    "passage_26:k1": 5.4654,
+    "passage_27:k1": 5.3586,
+    "passage_26:k3": 8.2036,
+    "passage_27:k2": 5.44,
+    "passage_21:k5": 2.3546
+  },
+  "total_payment": 29.7751
+}

@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_15:q1",
+  "question": "四重键相关研究中，首次合成含四重键化合物的人、首次提出四重键概念的人，以及分子轨道理论中的描述分别是什么？",
+  "gold_answer": "D",
+  "options": {
+    "A": "四重键由Frank Albert Cotton在1844年首次合成，Eugène-Melchior Péligot在1964年提出概念，分子轨道理论描述为σπδ。",
+    "B": "四重键由Frank Albert Cotton在1964年首次合成，Eugène-Melchior Péligot在1844年提出概念，分子轨道理论描述为σπδ。",
+    "C": "四重键由Eugène-Melchior Péligot在1844年首次合成，Frank Albert Cotton在1964年提出概念，分子轨道理论描述为σππδ。",
+    "D": "四重键由Eugène-Melchior Péligot在1844年首次合成，Frank Albert Cotton在1964年提出概念，分子轨道理论描述为σπδ。"
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k3",
+      "text": "多数关于四重键的研究都是出自Cotton和他的同事之手。1844年，Eugène-Melchior Péligot第一个合成了含有四重键的化合物——<chem>Cr2(OAc)4(H2O)2</chem>「乙酸铬(II)」但接下来的一个世纪内却没有人意识到其中成键的独特性。",
+      "bid": 4.0753,
+      "score": 0.805642,
+      "bid_per_score": 5.058444,
+      "v": 0.805642,
+      "ratio": 5.058444
+    },
+    {
+      "k_id": "passage_15:k5",
+      "text": "在分子轨道理论中，四重键以σπδ来描述，包括一个σ键、两个π键和一个δ键。K[MoCl]与上述的K[ReCl]是等电子体。含钨四重键的例子则包括W(hpp)。",
+      "bid": 4.6174,
+      "score": 0.743082,
+      "bid_per_score": 6.213836,
+      "v": 0.743082,
+      "ratio": 6.213836
+    }
+  ],
+  "payments": {
+    "passage_15:k3": 4.0753,
+    "passage_15:k5": 4.6174
+  },
+  "total_payment": 8.6927
+}

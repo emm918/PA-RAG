@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_26:q2",
+  "question": "What do the spectroscopic findings indicate about ligand-induced effects on antibody structure?",
+  "gold_answer": "B",
+  "options": {
+    "A": "No CD or fluorescence changes occur upon ligand binding.",
+    "B": "Ligands cause a decrease in CD amplitude in native antibodies and Fab fragments but not in heterologous recombinants, and fluorescence quenching with a blue shift indicates conformational changes in the Fab region.",
+    "C": "Ligands induce CD changes only in heterologous recombinants without fluorescence effects.",
+    "D": "Ligands increase CD amplitude and cause red shifts in fluorescence emission."
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 2.953,
+      "v": 0.793555,
+      "ratio": 3.721236
+    }
+  ],
+  "payments": {
+    "passage_26:k5": 5.6313
+  },
+  "total_payment": 5.6313
+}

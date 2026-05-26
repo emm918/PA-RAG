@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_19:q2",
+  "question": "What do hydroxylamine regeneration results and catalytic-function loss show about the role of arginine in lysozyme after modification with 2,4-pentanedione?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Lysine modification is irreversible and critical for activity, while arginine modification has no effect on catalysis.",
+    "B": "Hydroxylamine reverses arginine modification but not lysine modification, showing lysine is essential for catalytic activity.",
+    "C": "Hydroxylamine regenerates modified lysine but not modified arginine, and the loss of activity indicates that at least one arginine residue is essential for lysozyme catalysis.",
+    "D": "Both lysine and arginine modifications are reversed by hydroxylamine, so catalytic loss must result from global unfolding."
+  },
+  "winners": [
+    {
+      "k_id": "passage_19:k5",
+      "text": "Modification of lysozyme with 2,4-pentanedione at pH 9 results in modification of 4 lysine residues and 4.5 arginine residues in 100 hr. Treatment of this modified protein with hydroxylamine regenerated the modified lysine residues but caused no change in the modified arginine residues. One arginine residue seems to be essential for the catalytic activity of the enzyme.",
+      "bid": 4.0612,
+      "v": 0.868792,
+      "ratio": 4.67453
+    },
+    {
+      "k_id": "passage_19:k3",
+      "text": "Selective modification of lysine and arginine side chains in proteins can readily be achieved with 2,4-pentanedione. Modification of lysine is favored by reaction at pH 7 or for short reaction times at pH 9. Selective modification of arginine is achieved by reaction with 2,4-pentanedione for long times at pH 9, followed by treatment of the protein with hydroxylamine.",
+      "bid": 2.6083,
+      "v": 0.651566,
+      "ratio": 4.003158
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.546019,
+      "ratio": 1.347767
+    },
+    {
+      "k_id": "passage_25:k3",
+      "text": "Inactivation of the enzyme was pH-dependent and indicated an essential ionization whose pKa was approximately 10.2. Replacement of H2O by D2O raised this pKa but did not diminish the catalytic activity of superoxide dismutase, measured at pH 10.0.",
+      "bid": 2.1079,
+      "v": 0.494316,
+      "ratio": 4.264242
+    }
+  ],
+  "payments": {
+    "passage_19:k5": 4.0612,
+    "passage_19:k3": 2.6083,
+    "passage_31:k2": 0.7359,
+    "passage_25:k3": 2.1079
+  },
+  "total_payment": 9.5133
+}

@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_38:q1",
+  "question": "Based on the evidence provided, what kind of information do fossils reveal about ancient climates and environmental conditions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They can indicate whether past climates were warm or cold.",
+    "B": "They only show the exact colors of extinct organisms.",
+    "C": "They provide no information about environments.",
+    "D": "They prove that all ancient climates were the same."
+  },
+  "winners": [
+    {
+      "k_id": "passage_40:k4",
+      "text": "Fossils can tell us about where the organism lived . Was it land or marine ? Fossils can even tell us if the water was shallow or deep . Fossils can even provide clues to ancient climates .",
+      "bid": 4.9731,
+      "score": 0.811035,
+      "bid_per_score": 6.131808,
+      "v": 0.811035,
+      "ratio": 6.131808
+    },
+    {
+      "k_id": "passage_38:k4",
+      "text": "Fossils in younger rock Fossils can also tell us about how plants and animals lived in the past . Was it land or marine ? Was the water shallow or deep ? Fossils can even provide clues to ancient climates . They can tell us if it was warm or cold . Maybe it was cold or hot ? Some places that are now cold were once warm . Some places that are now hot and dry were once wet and cool . Fossils provide a window into the past .",
+      "bid": 4.7923,
+      "score": 0.802585,
+      "bid_per_score": 5.971107,
+      "v": 0.802585,
+      "ratio": 5.971107
+    },
+    {
+      "k_id": "passage_38:k3",
+      "text": "Fossils provide evidence . They give us clues to past life on Earth . They tell us that life on Earth has changed over time .",
+      "bid": 4.5935,
+      "score": 0.753316,
+      "bid_per_score": 6.097744,
+      "v": 0.753316,
+      "ratio": 6.097744
+    },
+    {
+      "k_id": "passage_40:k3",
+      "text": "Fossils provide evidence about life on Earth . They tell us that life on Earth has changed over time . Fossils in younger rocks look like animals and plants that are living today . Fossils in older rocks are less like living organisms .",
+      "bid": 4.7568,
+      "score": 0.70002,
+      "bid_per_score": 6.795295,
+      "v": 0.70002,
+      "ratio": 6.795295
+    },
+    {
+      "k_id": "passage_40:k2",
+      "text": "Still , scientists learn a lot from fossils . Fossils are our best clues about the history of life on Earth .",
+      "bid": 4.1627,
+      "score": 0.679679,
+      "bid_per_score": 6.124446,
+      "v": 0.679679,
+      "ratio": 6.124446
+    },
+    {
+      "k_id": "passage_38:k2",
+      "text": "If not for fossils , we would know little about species that did not survive .",
+      "bid": 5.1339,
+      "score": 0.59511,
+      "bid_per_score": 8.626729,
+      "v": 0.59511,
+      "ratio": 8.626729
+    }
+  ],
+  "payments": {
+    "passage_40:k4": 4.9731,
+    "passage_38:k4": 4.7923,
+    "passage_38:k3": 4.5935,
+    "passage_40:k3": 4.7568,
+    "passage_40:k2": 4.1627,
+    "passage_38:k2": 5.1339
+  },
+  "total_payment": 28.4123
+}

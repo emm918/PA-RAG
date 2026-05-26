@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_33:q2",
+  "question": "Before the latest hostage situation in Grenoble, what broader pattern of labor unrest in France does the passage explicitly identify?",
+  "gold_answer": "B",
+  "options": {
+    "A": "No similar incidents had happened before.",
+    "B": "There had been a series of similar incidents in France during disputes over layoffs and closures.",
+    "C": "Only one unrelated incident had occurred in Germany.",
+    "D": "All previous incidents happened after the Grenoble event."
+  },
+  "winners": [
+    {
+      "k_id": "passage_33:k1",
+      "text": "Paris , France ( CNN ) -- Hundreds of French workers , angry about proposed layoffs at a Caterpillar factory , were holding executives of the company hostage Tuesday , a spokesman for the workers said . Caterpillar 's French staff say they are angry about a lack of negotiations over layoffs . It is at least the third time this month that French workers threatened with cutbacks have blockaded managers in their offices to demand negotiations .",
+      "bid": 4.4883,
+      "score": 0.619115,
+      "bid_per_score": 7.249459,
+      "v": 0.619115,
+      "ratio": 7.249459
+    }
+  ],
+  "payments": {
+    "passage_33:k1": 6.0266
+  },
+  "total_payment": 6.0266
+}

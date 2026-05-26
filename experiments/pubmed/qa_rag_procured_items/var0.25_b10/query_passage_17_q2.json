@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_17:q2",
+  "question": "What structural changes occur at the pK 1.2 transition of the protein, and how do they differ from the changes observed at the pK 2.1 transition?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The pK 1.2 transition causes histidine displacement and unfolding, whereas the pK 2.1 transition displaces methionine without major unfolding.",
+    "B": "Both transitions produce identical ligand displacement and identical unfolding of the protein.",
+    "C": "The pK 1.2 transition stabilizes the native globular conformation, whereas the pK 2.1 transition unfolds the protein.",
+    "D": "Neither transition affects ligand coordination or overall protein conformation."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

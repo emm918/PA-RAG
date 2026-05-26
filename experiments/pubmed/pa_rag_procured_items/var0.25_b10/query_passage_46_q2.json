@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_46:q2",
+  "question": "How do acidic alpha-mannosidases act on oligosaccharides of different sizes, and how does human alpha-mannosidase C behave at neutral versus acidic pH?",
+  "gold_answer": "B",
+  "options": {
+    "A": "All enzymes prefer only small oligosaccharides, and human alpha-mannosidase C is inactive at neutral pH.",
+    "B": "Their activities vary with oligosaccharide size, and human alpha-mannosidase C shows distinct behavior at neutral compared with acidic pH.",
+    "C": "They act equally on all oligosaccharide sizes, and alpha-mannosidase C behaves identically at all pH values.",
+    "D": "Only large oligosaccharides are hydrolyzed, and alpha-mannosidase C is active only at neutral pH."
+  },
+  "winners": [
+    {
+      "k_id": "passage_46:k5",
+      "text": "Human alpha-mannosidase C, which has a neutral pH optimum when assayed with a synthetic substrate, did not hydrolyse any of the oligosaccharides at neutral pH, but was found to be active at an acidic pH.",
+      "bid": 5.0153,
+      "v": 0.852635,
+      "ratio": 5.882135
+    },
+    {
+      "k_id": "passage_46:k4",
+      "text": "The human acidic alpha-mannosidases were also found to be more active on substrates isolated from human rather than bovine mannosidosis urine.",
+      "bid": 4.3368,
+      "v": 0.715206,
+      "ratio": 6.063714
+    }
+  ],
+  "payments": {
+    "passage_46:k5": 5.4383,
+    "passage_46:k4": 4.5617
+  },
+  "total_payment": 10.0
+}

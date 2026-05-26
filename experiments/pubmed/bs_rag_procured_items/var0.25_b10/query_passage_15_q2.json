@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_15:q2",
+  "question": "How do ADP and GTP affect the formation of (E-NAD(P)H-gl) and (E-NAD(P)H-kg)?",
+  "gold_answer": "A",
+  "options": {
+    "A": "ADP enhances (E-NAD(P)H-gl) and inhibits (E-NAD(P)H-kg), while GTP inhibits (E-NAD(P)H-gl) and can enhance (E-NAD(P)H-kg) under certain conditions.",
+    "B": "ADP inhibits both complexes, while GTP enhances both.",
+    "C": "ADP and GTP have no effect on either complex.",
+    "D": "ADP enhances both complexes, while GTP inhibits both."
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k4",
+      "text": "The rate of formation of (E-NAD(P)H-kg) was inhibited by ADP, while it increased at high glutamate concentration when small amounts of GTP were added. The results show that the higher activity found with NAD+ compared to NADP+ under steady-state assay conditions do not necessarily involve binding of NAD+ to the ADP activating site of the enzyme.",
+      "bid": 5.2931,
+      "v": 0.781776,
+      "ratio": 6.770623
+    },
+    {
+      "k_id": "passage_15:k1",
+      "text": "The reaction of glutamate dehydrogenase and glutamate (gl) with NAD+ and NADP+ has been studied with stopped-flow techniques. The enzyme was in all experiments present in excess of the coenzyme. The results indicate that the ternary complex (E-NAD(P)H-kg) is present as an intermediate in the formation of the stable complex (E-NAD(P)H-gl). The identification of the complexes is based on their absorption spectra.",
+      "bid": 4.1586,
+      "v": 0.690156,
+      "ratio": 6.025544
+    }
+  ],
+  "payments": {
+    "passage_15:k4": 5.2931,
+    "passage_15:k1": 4.1586
+  },
+  "total_payment": 9.4517
+}

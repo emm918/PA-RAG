@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_34:q1",
+  "question": "What is the relative abundance of the tetrodotoxin receptor in axonal membranes, and how much membrane structure does the receptor contribute?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It is a major membrane constituent contributing more than 10% of total membrane protein.",
+    "B": "It is a rare component present at about one site per 10^5 daltons of membrane protein, contributing only a very small fraction of membrane structure.",
+    "C": "It is absent from purified axonal membranes and detected only after toxin binding.",
+    "D": "It is present only in glial membranes and not in axonal preparations."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k1",
+      "text": "The purification of axonal membranes of crustaceans was followed by measuring enrichment in [3H]tetrodotoxin binding capacity and in Na+, K+-ATPase activity. A characteristic of these membranes is their high content of lipids and their low content of protein as compared to other types of plasmatic membranes. The axonal membrane contains myosin-like, actin-like, tropomyosin-like, and tubulin-like proteins. It also contains Na+, K+-ATPase and acetylcholinesterase. The molecular weights of these two enzymes after solubilization are 280,000 and 270,000, respectively. The molecular weights of the catalytic subunits are 96,000 for ATPase and 71,000 for acetylcholinesterase.",
+      "bid": 4.8924,
+      "v": 0.645368,
+      "ratio": 7.580848
+    }
+  ],
+  "payments": {
+    "passage_34:k1": 5.0881
+  },
+  "total_payment": 5.0881
+}

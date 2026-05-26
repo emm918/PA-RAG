@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_16:q1",
+    "question": "Based on the purification and characterization of choline acetyltransferase from human brain and placenta, which combination of techniques and findings supports the conclusion that these enzymes are indistinguishable?",
+    "options": {
+      "A": "Purification using ion-exchange and blue dextran-Sepharose affinity chromatography, and molecular weight determination by Sephadex G-150 gel filtration and SDS gel electrophoresis.",
+      "B": "Inhibition by N-ethylmaleimide, p-chloromercuribenzoate, and dithiobis(2-nitrobenzoic acid), and reversal by dithiothreitol for the latter two.",
+      "C": "Isolation of a chemically competent acetyl-thioenzyme by Sephadex gel filtration and determination of pKa for N-ethylmaleimide inhibition.",
+      "D": "Catalysis of acetylcholine biosynthesis from acetyl-CoA and choline, and presence in nervous tissue and primate placenta."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_16:k3",
+      "passage_16:k4",
+      "passage_16:k7"
+    ]
+  },
+  {
+    "q_id": "passage_16:q2",
+    "question": "Considering the inhibitory effects on choline acetyltransferase, which statement accurately describes the relationship between the inhibitors and their reversibility?",
+    "options": {
+      "A": "N-Ethylmaleimide inhibition is reversible by dithiothreitol, while p-chloromercuribenzoate and dithiobis(2-nitrobenzoic acid) are irreversible.",
+      "B": "All three inhibitors (N-ethylmaleimide, p-chloromercuribenzoate, and dithiobis(2-nitrobenzoic acid)) are reversible by dithiothreitol.",
+      "C": "Dithiothreitol reverses the inhibition produced by p-chloromercuribenzoate and dithiobis(2-nitrobenzoic acid), but not by N-ethylmaleimide.",
+      "D": "The inhibition by N-ethylmaleimide has a pKa of 8.6, making it the only inhibitor affected by pH changes."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_16:k5",
+      "passage_16:k6"
+    ]
+  }
+]

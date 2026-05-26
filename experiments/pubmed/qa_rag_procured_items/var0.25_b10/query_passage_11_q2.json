@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_11:q2",
+  "question": "What does the study reveal about the comparative impact of salicylic acid on the pentose phosphate pathway between different red cell conditions?",
+  "gold_answer": "A",
+  "options": {
+    "A": "G6PD-deficient red cells experience more inhibition of the PPP from salicylic acid than normal red cells across all concentrations.",
+    "B": "Salicylic acid stimulates the PPP in normal cells but inhibits it in G6PD-deficient cells.",
+    "C": "The inhibition of the PPP by salicylic acid is independent of cell type and solely based on concentration.",
+    "D": "Normal red cells are more susceptible to PPP inhibition by salicylic acid than G6PD-deficient cells at low concentrations."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

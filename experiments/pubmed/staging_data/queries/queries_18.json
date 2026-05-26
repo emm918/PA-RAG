@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_18:q1",
+    "question": "Based on the application of the developed method to specific proteins, which protein's solitary histidine residue exhibits the highest second-order velocity constant for reaction with N2ph-F at 20°C in 0.1 N KCl, and what does this suggest about its microenvironment compared to the others?",
+    "options": {
+      "A": "Hen egg-white lysozyme, with a velocity constant of 0.188 M-1 min-1, indicating a more reactive microenvironment due to lower pKa.",
+      "B": "Alpha-lytic protease, with a velocity constant of 0.0235 M-1 min-1, suggesting a less reactive microenvironment influenced by pH changes.",
+      "C": "S.G. trypsin, with a velocity constant of 0.0328 M-1 min-1, implying a moderately reactive microenvironment similar to alpha-lytic protease.",
+      "D": "S.G. trypsin's valyl amino terminus, with a velocity constant of 0.403 M-1 min-1, but this is not a histidine residue, so it does not apply to the comparison of histidine microenvironments."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_18:k3"
+    ]
+  },
+  {
+    "q_id": "passage_18:q2",
+    "question": "What key advantage of the double-labeling procedure using N2ph-F allows for the determination of ionization constants and reactivity of solitary functional groups in proteins, and how does this relate to the method's application in studying protein conformational changes?",
+    "options": {
+      "A": "It uses acid hydrolysis to produce a derivative from a unique protein position, enabling precise measurements that reveal pH-dependent conformational changes affecting reactivity.",
+      "B": "It labels multiple functional groups simultaneously, providing rapid insights into microenvironments without needing to account for pH effects.",
+      "C": "It relies on competitive labeling with isotopes to track reactivity, but does not directly link to conformational changes as described in the results.",
+      "D": "It applies only to histidine residues, limiting its ability to study broader protein structures and microenvironments."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_18:k2",
+      "passage_18:k4"
+    ]
+  }
+]

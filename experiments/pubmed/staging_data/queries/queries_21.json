@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_21:q1",
+    "question": "Based on the purification and characterization of bovine liver dihydrofolate reductase, which combination of properties distinguishes it from other vertebrate reductases and relates to its structural features?",
+    "options": {
+      "A": "It is purified using an affinity gel with pteroyl-L-lysine, has a specific activity of 100 units/mg, and shows homology to bacterial reductases in the amino-terminal region.",
+      "B": "It has a molecular weight of about 21500, is inhibited by mercurials, and its pH optimum shifts with increasing ionic strength.",
+      "C": "It is homogeneous by multiple criteria, has a purity of at least 79%, and is not inhibited by antiserum to S. faecium reductase.",
+      "D": "It yields 100-200 mg, has a single pH optimum unaffected by ionic strength, and contributes to the dihydrofolate binding site due to amino-terminal homology."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_21:k3",
+      "passage_21:k4"
+    ]
+  },
+  {
+    "q_id": "passage_21:q2",
+    "question": "What evidence supports the conclusion that the amino-terminal region of bovine liver dihydrofolate reductase is involved in substrate binding, and how does this relate to its purification and inhibition properties?",
+    "options": {
+      "A": "The purification uses an affinity gel based on pteroyl-L-lysine, and the enzyme is inhibited by mercurials, indicating a role in binding similar to bacterial reductases.",
+      "B": "Automatic Edman degradation identified 34 of 37 residues, showing homology to S. faecium and E. coli reductases, which strengthens the idea of this region contributing to the dihydrofolate binding site, while the enzyme is not inhibited by antiserum to S. faecium reductase.",
+      "C": "The enzyme has a specific activity of 100 units/mg and is homogeneous, with a molecular weight of 21500, suggesting structural uniqueness in binding compared to other vertebrates.",
+      "D": "The pH optimum shifts with ionic strength, and the enzyme is purified in high yield, implying that the binding site is conserved across species including bacteria."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_21:k5",
+      "passage_21:k3"
+    ]
+  }
+]

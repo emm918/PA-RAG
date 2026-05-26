@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_19:q2",
+  "question": "How does Cowboy behave when he is happy, hungry, and feeling mean?",
+  "gold_answer": "B",
+  "options": {
+    "A": "When happy he sleeps, when hungry he hides, and when mean he eats tomatoes.",
+    "B": "When happy he carries a blanket or soft toy, when hungry he bites tomatoes and sucks out the juice and seeds, and when mean he hides and attacks passing kids' feet.",
+    "C": "When happy he bites children, when hungry he plays with toys, and when mean he drinks milk.",
+    "D": "Cowboy behaves the same way in every mood."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 3.934,
+      "score": 1.0,
+      "bid_per_score": 3.933977,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 1.0,
+      "bid_per_score": 4.024482,
+      "v": 1.0,
+      "ratio": 4.024482
+    }
+  ],
+  "payments": {
+    "passage_38:k1": 4.1363,
+    "passage_2:k2": 4.1363
+  },
+  "total_payment": 8.2726
+}

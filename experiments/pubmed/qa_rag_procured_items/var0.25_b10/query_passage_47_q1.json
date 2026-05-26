@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_47:q1",
+  "question": "What properties characterize the Ca2+-ATPase from porcine fetal tooth germ, including ion dependence, substrate preference, Km for ATP, pH optimum, inhibitor response, and subcellular localization?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It is independent of Ca2+, prefers GTP, has no defined Km for ATP, and is localized exclusively in nuclei.",
+    "B": "It is a Ca2+-dependent ATPase with defined substrate preference and Km for ATP, has a characteristic pH optimum, responds to ATPase inhibitors, and is associated with specific subcellular fractions.",
+    "C": "It is activated only by Na+ and K+, is insensitive to inhibitors, and is uniformly distributed throughout the cell.",
+    "D": "It is a nonspecific phosphatase rather than an ATPase and lacks any ion dependence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_6:q2",
+  "question": "When Timothy plays pretend alone rather than with Mandy and Andrew, who is Sean described as being?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Timothy's imaginary elephant friend.",
+    "B": "Andrew's pet dog.",
+    "C": "A famous baseball pitcher.",
+    "D": "Mandy's brother."
+  },
+  "winners": [
+    {
+      "k_id": "passage_6:k3",
+      "text": "Timothy also plays pretend when he is alone . He has an imaginary friend named Sean . Sean is an elephant who watches television with Timothy .",
+      "bid": 4.6595,
+      "score": 0.823696,
+      "bid_per_score": 5.656861,
+      "v": 0.823696,
+      "ratio": 5.656861
+    },
+    {
+      "k_id": "passage_6:k2",
+      "text": "Sometimes Timothy pretends he is a famous baseball pitcher for his favorite team with his friends . He plays with his friends Mandy and Andrew .",
+      "bid": 4.9076,
+      "score": 0.763991,
+      "bid_per_score": 6.423598,
+      "v": 0.763991,
+      "ratio": 6.423598
+    },
+    {
+      "k_id": "passage_6:k1",
+      "text": "Timothy likes to play sports . He spends his time after school playing basketball and baseball .",
+      "bid": 4.975,
+      "score": 0.521615,
+      "bid_per_score": 9.537759,
+      "v": 0.521615,
+      "ratio": 9.537759
+    },
+    {
+      "k_id": "passage_6:k5",
+      "text": "When Andrew goes home after baseball , he likes to eat a snack . He eats carrots and bananas . If he is a good boy his mom , Mrs. Smith , sometimes gives him milk and cookies . Afterwards , Andrew finishes his homework .",
+      "bid": 4.9227,
+      "score": 0.446705,
+      "bid_per_score": 11.020108,
+      "v": 0.446705,
+      "ratio": 11.020108
+    },
+    {
+      "k_id": "passage_18:k1",
+      "text": "Sally had a very exciting summer vacation . She went to summer camp for the first time . She made friends with a girl named Tina . They shared a bunk bed in their cabin . Sally 's favorite activity was walking in the woods because she enjoyed nature . Tina liked arts and crafts . Together , they made some art using leaves they found in the woods .",
+      "bid": 5.2931,
+      "score": 0.406534,
+      "bid_per_score": 13.020095,
+      "v": 0.406534,
+      "ratio": 13.020095
+    }
+  ],
+  "payments": {
+    "passage_6:k3": 4.6595,
+    "passage_6:k2": 4.9076,
+    "passage_6:k1": 4.975,
+    "passage_6:k5": 4.9227,
+    "passage_18:k1": 5.2931
+  },
+  "total_payment": 24.758
+}

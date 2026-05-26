@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_37:q2",
+  "question": "How does the passage characterize both the reach of gravity and the way its force changes as the distance between objects increases?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Gravity acts only when objects touch, and its force stays the same at all distances.",
+    "B": "Gravity can act over very large distances, but the force becomes weaker as objects get farther apart.",
+    "C": "Gravity acts only inside the atmosphere and becomes stronger with distance.",
+    "D": "Gravity cannot affect planets or moons."
+  },
+  "winners": [
+    {
+      "k_id": "passage_37:k4",
+      "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are .",
+      "bid": 4.5052,
+      "score": 0.716866,
+      "bid_per_score": 6.284623,
+      "v": 0.716866,
+      "ratio": 6.284623
+    },
+    {
+      "k_id": "passage_39:k5",
+      "text": "How much an objects motion changes when a force is applied depends on two things . It depends on the strength of the force . It also depends on the objects mass . Think about some simple tasks you may regularly do . You may pick up a baseball . This requires only a very small force .",
+      "bid": 4.9207,
+      "score": 0.621017,
+      "bid_per_score": 7.92359,
+      "v": 0.621017,
+      "ratio": 7.92359
+    },
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.1429,
+      "score": 0.62254,
+      "bid_per_score": 8.261173,
+      "v": 0.62254,
+      "ratio": 8.261173
+    }
+  ],
+  "payments": {
+    "passage_37:k4": 6.0378,
+    "passage_39:k5": 5.2305,
+    "passage_47:k2": 5.2434
+  },
+  "total_payment": 16.5117
+}

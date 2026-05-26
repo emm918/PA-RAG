@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_26:q1",
+  "question": "What event causes Chris Rock to start thinking about hair in a new way?",
+  "gold_answer": "D",
+  "options": {
+    "A": "A fashion show",
+    "B": "A chance encounter with Oprah",
+    "C": "A hair-styling competition",
+    "D": "An innocent carpool ride that gave him an idea he could not shake"
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k2",
+      "text": "Meet Chris Rock , hair expert .",
+      "bid": 4.7884,
+      "score": 0.825284,
+      "bid_per_score": 5.802061,
+      "v": 0.825284,
+      "ratio": 5.802061
+    },
+    {
+      "k_id": "passage_26:k1",
+      "text": "( OPRAH.com ) -- Chris Rock is an Emmy - winning comedian , devoted husband and loving father --but it 's time to get to know a new side of this funnyman .",
+      "bid": 4.9508,
+      "score": 0.630639,
+      "bid_per_score": 7.850376,
+      "v": 0.630639,
+      "ratio": 7.850376
+    },
+    {
+      "k_id": "passage_26:k3",
+      "text": "It 's a detour he took after an innocent carpool ride left Rock with an idea he just could n't shake .",
+      "bid": 4.9601,
+      "score": 0.536634,
+      "bid_per_score": 9.243056,
+      "v": 0.536634,
+      "ratio": 9.243056
+    },
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 4.2646,
+      "score": 0.442731,
+      "bid_per_score": 9.632483,
+      "v": 0.442731,
+      "ratio": 9.632483
+    }
+  ],
+  "payments": {
+    "passage_26:k2": 8.9599,
+    "passage_26:k1": 6.8467,
+    "passage_26:k3": 5.8261,
+    "passage_36:k2": 4.8066
+  },
+  "total_payment": 26.4394
+}

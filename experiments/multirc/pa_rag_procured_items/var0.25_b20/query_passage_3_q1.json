@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_3:q1",
+  "question": "After the initial whoosh of air escaping during the shuttle malfunction, what visual phenomenon occurred without the sound that would normally accompany it?",
+  "gold_answer": "B",
+  "options": {
+    "A": "There was thunder after the lightning.",
+    "B": "There was lightning but no thunder.",
+    "C": "There were screams everywhere.",
+    "D": "Nothing at all could be seen."
+  },
+  "winners": [
+    {
+      "k_id": "passage_3:k2",
+      "text": "So when my shuttle malfunctioned and the airlocks did n't keep the air in , I heard nothing .\nAfter the first whoosh of the air being sucked away , there was lightning , but no thunder .\nEyes bulging in panic , but no screams .\nQuiet and peaceful , right ?",
+      "bid": 4.9916,
+      "score": 0.793671,
+      "bid_per_score": 6.289258,
+      "v": 0.793671,
+      "ratio": 6.289258
+    },
+    {
+      "k_id": "passage_35:k2",
+      "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers .",
+      "bid": 4.5367,
+      "score": 0.504272,
+      "bid_per_score": 8.996562,
+      "v": 0.504272,
+      "ratio": 8.996562
+    },
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 4.2646,
+      "score": 0.46266,
+      "bid_per_score": 9.21756,
+      "v": 0.46266,
+      "ratio": 9.21756
+    }
+  ],
+  "payments": {
+    "passage_3:k2": 7.5594,
+    "passage_35:k2": 4.803,
+    "passage_36:k2": 4.4066
+  },
+  "total_payment": 16.769
+}

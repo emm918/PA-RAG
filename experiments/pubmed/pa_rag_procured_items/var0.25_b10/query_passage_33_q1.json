@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_33:q1",
+  "question": "How do CN- and OH- affect reduction of metmyoglobin by FeCDTA2-, and what does this show about the reactivity of the corresponding metmyoglobin complexes?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Both ligands accelerate reduction, showing that the bound complexes are more reactive than aquometmyoglobin.",
+    "B": "Both ligands inhibit reduction, indicating that the cyanide and hydroxide complexes are much less reactive than aquometmyoglobin.",
+    "C": "CN- inhibits while OH- accelerates reduction, showing opposite ligand effects on metmyoglobin reactivity.",
+    "D": "Neither ligand affects reduction, implying that FeCDTA2- reacts independently of metmyoglobin ligation state."
+  },
+  "winners": [
+    {
+      "k_id": "passage_33:k2",
+      "text": "Both CN- and OH- inhibit the reduction because of the relatively low reactivity of cyanometmyoglobin (Mb+CN-) and ionized metmyglobin (Mb+OH-). The rate constant for the reduction of Mb+CN- by FeCDTA2- is 4.0 X 10(-2) M-1 sec-1 and that for reduction of Mb+OH- is 4.8 M-1 sec-1. The nitric oxide complex of metmyoglobin is reduced with a rate constant of 10 M-1 sec-1.",
+      "bid": 4.1627,
+      "v": 0.87453,
+      "ratio": 4.759881
+    },
+    {
+      "k_id": "passage_33:k1",
+      "text": "The reduction of metmyoglobin by the iron(II) complex of trans-1,2-diaminocyclohexane-N,N,N'N'-tetraacetate (FeCDTA2-) has been investigated. The equilibrium constant, measured spectrophotometrically, is 0.21 with a resulting reduction potential of 0.050 V for Mb0. The rate constant for the reduction is 28 M-1 sec-1 with a deltaH ++ of 13 kcal M-1 and deltaS ++ of -11 eu.",
+      "bid": 4.4822,
+      "v": 0.732551,
+      "ratio": 6.118584
+    }
+  ],
+  "payments": {
+    "passage_33:k2": 5.4417,
+    "passage_33:k1": 4.5583
+  },
+  "total_payment": 10.0
+}

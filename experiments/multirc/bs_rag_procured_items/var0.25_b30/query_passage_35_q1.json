@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_35:q1",
+  "question": "Where was Air New Zealand's 'Safety in Paradise' video filmed?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The Cook Islands.",
+    "B": "New York.",
+    "C": "London.",
+    "D": "Sydney."
+  },
+  "winners": [
+    {
+      "k_id": "passage_35:k4",
+      "text": "The \" Safety in Paradise \" video , which rolls out on Air New Zealand flights at the end of February , is beautifully shot and certainly cheerful and fun . It was filmed in the Cook Islands -- home to several stunning beaches -- and coincides with the 50th anniversary of Sports Illustrated 's Swimsuit franchise .",
+      "bid": 4.3117,
+      "score": 0.836513,
+      "bid_per_score": 5.154319,
+      "v": 0.836513,
+      "ratio": 5.154319
+    },
+    {
+      "k_id": "passage_35:k1",
+      "text": "( CNN ) -- Air New Zealand 's latest in - flight safety video , released Tuesday , is already another viral hit but is encountering some turbulence over its use of several bikini - clad Sports Illustrated models .",
+      "bid": 4.6801,
+      "score": 0.758913,
+      "bid_per_score": 6.166876,
+      "v": 0.758913,
+      "ratio": 6.166876
+    },
+    {
+      "k_id": "passage_35:k2",
+      "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers .",
+      "bid": 4.5367,
+      "score": 0.608773,
+      "bid_per_score": 7.452219,
+      "v": 0.608773,
+      "ratio": 7.452219
+    },
+    {
+      "k_id": "passage_35:k3",
+      "text": "The most recent effort though is being criticized by some as neither ground - breaking nor as creative , after the airline teamed up with Sports Illustrated magazine to produce what it 's calling \" The world 's most beautiful safety video . \"",
+      "bid": 4.8051,
+      "score": 0.564884,
+      "bid_per_score": 8.506333,
+      "v": 0.564884,
+      "ratio": 8.506333
+    },
+    {
+      "k_id": "passage_35:k5",
+      "text": "Earlier videos have been witty , clever and quirky but the paradise video combines a far less subtle use of eye - catching material -- using four of the planet 's most beautiful , and scantily clad women , to deliver information to passengers . The models include Ariel Meredith , Chrissy Teigen , Hannah Davis and Jessica Gomes . Christie Brinkley makes a cameo .",
+      "bid": 5.3176,
+      "score": 0.503821,
+      "bid_per_score": 10.554492,
+      "v": 0.503821,
+      "ratio": 10.554492
+    },
+    {
+      "k_id": "passage_3:k2",
+      "text": "So when my shuttle malfunctioned and the airlocks did n't keep the air in , I heard nothing .\nAfter the first whoosh of the air being sucked away , there was lightning , but no thunder .\nEyes bulging in panic , but no screams .\nQuiet and peaceful , right ?",
+      "bid": 4.9916,
+      "score": 0.407138,
+      "bid_per_score": 12.260206,
+      "v": 0.407138,
+      "ratio": 12.260206
+    }
+  ],
+  "payments": {
+    "passage_35:k4": 4.3117,
+    "passage_35:k1": 4.6801,
+    "passage_35:k2": 4.5367,
+    "passage_35:k3": 4.8051,
+    "passage_35:k5": 5.3176,
+    "passage_3:k2": 4.9916
+  },
+  "total_payment": 28.6428
+}

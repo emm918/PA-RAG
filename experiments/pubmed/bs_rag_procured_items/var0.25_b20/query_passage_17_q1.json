@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_17:q1",
+  "question": "What structural change occurs in ferricytochrome c at the pK 2.1 transition, and which residue is most likely protonated to cause methionine ligand displacement without major unfolding?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Both pK 2.1 and pK 1.2 transitions involve displacement of histidine and unfolding of the protein, with chloride preventing these transitions.",
+    "B": "The pK 2.1 transition displaces histidine and unfolds the protein, while the pK 1.2 transition only affects methionine without structural changes.",
+    "C": "The pK 2.1 transition displaces methionine without unfolding, the pK 1.2 transition displaces histidine and unfolds the protein, and chloride increases the resolution between the two transitions.",
+    "D": "Both transitions involve only protonation changes with no effect on ligands or protein structure, and chloride has no influence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_17:k3",
+      "text": "Analysis of methylated ferricytochrome c suggests that protonation of a carboxylate ion, most likely a heme propionate residue, is responsible for displacement of the methionine ligand.",
+      "bid": 5.0712,
+      "v": 0.755468,
+      "ratio": 6.712681
+    },
+    {
+      "k_id": "passage_17:k2",
+      "text": "Analysis of a variety of spectral and viscosity measurements indicates that protonation of a single group having an apparent pK of 2.1 +/- 0.2 and an intrinsic pK of about 5.3 displaces the methionine ligand without significantly perturbing the native globular conformation.",
+      "bid": 5.2486,
+      "v": 0.677066,
+      "ratio": 7.751946
+    },
+    {
+      "k_id": "passage_17:k4",
+      "text": "Addition of a proton to a second group having an apparent pK of 1.2 +/- 0.1 displaces the histidine ligand and unfolds the protein from a globular conformation into a random coil.",
+      "bid": 5.3452,
+      "v": 0.67007,
+      "ratio": 7.977144
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 0.473409,
+      "ratio": 8.309894
+    }
+  ],
+  "payments": {
+    "passage_17:k3": 5.0712,
+    "passage_17:k2": 5.2486,
+    "passage_17:k4": 5.3452,
+    "passage_31:k2": 3.934
+  },
+  "total_payment": 19.599
+}

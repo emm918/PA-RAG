@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_42:q1",
+  "question": "Which heat-transfer process involves particle movement within a fluid and forms convection currents?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Thermal insulators are poor conductors of heat.",
+    "B": "Convection transfers energy within a fluid via particles moving from warmer to cooler areas and involves convection currents.",
+    "C": "Radiation transfers energy by waves through empty space.",
+    "D": "Conduction transfers energy through touching objects."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k4",
+      "text": "Convection is the transfer of thermal energy . This occurs as particles move within a fluid . The fluid may be a liquid or a gas . The particles within the fluid transfer energy by moving from warmer to cooler areas . They move in loops . These loops are called convection currents .",
+      "bid": 3.5495,
+      "score": 0.78821,
+      "bid_per_score": 4.503302,
+      "v": 0.78821,
+      "ratio": 4.503302
+    },
+    {
+      "k_id": "passage_42:k2",
+      "text": "Thermal conductors are materials that are good conductors of heat .",
+      "bid": 2.6301,
+      "score": 0.538643,
+      "bid_per_score": 4.882852,
+      "v": 0.538643,
+      "ratio": 4.882852
+    }
+  ],
+  "payments": {
+    "passage_42:k4": 4.8358,
+    "passage_42:k2": 3.3046
+  },
+  "total_payment": 8.1404
+}

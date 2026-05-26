@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_20:q1",
+  "question": "After pepsinogen is exposed to pH above 8.5, what pH sequence restores a form that can again be activated to pepsin at low pH?",
+  "gold_answer": "D",
+  "options": {
+    "A": "High pH above 8.5 → neutral pH → low pH → neutral pH",
+    "B": "High pH above 8.5 → low pH → neutral pH",
+    "C": "High pH above 8.5 → low pH → neutral pH → low pH",
+    "D": "High pH above 8.5 → neutral pH → low pH"
+  },
+  "winners": [
+    {
+      "k_id": "passage_20:k1",
+      "text": "Above pH 8.5, pepsinogen is converted into a form which cannot be activated to pepsin on exposure to low pH.",
+      "bid": 5.0062,
+      "v": 0.81909,
+      "ratio": 6.111961
+    },
+    {
+      "k_id": "passage_20:k5",
+      "text": "The results are interpreted in terms of the peculiar structure of the pepsinogen molecule. Titration of the basic NH2-terminal region produced an open form, which can return to the native form at neutral pH, but which is maintained at low pH by neutralization of carboxylate groups in the pepsin portion.",
+      "bid": 4.9508,
+      "v": 0.708467,
+      "ratio": 6.987988
+    },
+    {
+      "k_id": "passage_20:k2",
+      "text": "Intermediate exposure to neutral pH, however, returns the protein to a form which can be activated.",
+      "bid": 5.2404,
+      "v": 0.721123,
+      "ratio": 7.266962
+    }
+  ],
+  "payments": {
+    "passage_20:k1": 10.9276,
+    "passage_20:k5": 9.4518,
+    "passage_20:k2": 9.6206
+  },
+  "total_payment": 30.0
+}

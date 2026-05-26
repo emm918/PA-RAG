@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_6:q2",
+  "question": "When Timothy plays pretend alone rather than with Mandy and Andrew, who is Sean described as being?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Timothy's imaginary elephant friend.",
+    "B": "Andrew's pet dog.",
+    "C": "A famous baseball pitcher.",
+    "D": "Mandy's brother."
+  },
+  "winners": [
+    {
+      "k_id": "passage_6:k3",
+      "text": "Timothy also plays pretend when he is alone . He has an imaginary friend named Sean . Sean is an elephant who watches television with Timothy .",
+      "bid": 4.6595,
+      "score": 0.823696,
+      "bid_per_score": 5.656861,
+      "v": 0.823696,
+      "ratio": 5.656861
+    }
+  ],
+  "payments": {
+    "passage_6:k3": 5.2911
+  },
+  "total_payment": 5.2911
+}

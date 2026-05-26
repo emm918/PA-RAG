@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_82:q1",
+    "question": "Based on the experiments comparing stimulated and unstimulated synaptic vesicles from guinea-pig cerebral cortex and Torpedo marmorata electric organs, which statement correctly describes the combined findings regarding phospholipid composition and acetylcholine content?",
+    "options": {
+      "A": "Phospholipid distributions remained similar between control and stimulated samples, and acetylcholine content decreased in vesicles from both sources, with a larger decrease in the electric organ.",
+      "B": "Lysophosphatidylcholine levels increased significantly with stimulation, and acetylcholine content showed no change in either source.",
+      "C": "Phospholipid labelling was enhanced in stimulated fractions, and acetylcholine content increased in vesicles from the cerebral cortex but decreased in the electric organ.",
+      "D": "Phospholipid compositions differed markedly between control and stimulated samples, and acetylcholine content increased in both sources due to stimulation."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_82:k1",
+      "passage_82:k2",
+      "passage_82:k3"
+    ]
+  },
+  {
+    "q_id": "passage_82:q2",
+    "question": "In the study involving labelled fatty acids and [3H]glucose with crude synaptosomal fractions from guinea-pig cerebral cortex, what was the outcome regarding phospholipid labelling in synaptic vesicles and other fractions under stimulated conditions?",
+    "options": {
+      "A": "Neurotransmitter release significantly enhanced phospholipid labelling in fractions D, E, and H compared to unstimulated fractions, particularly for phosphatidylcholine.",
+      "B": "Phospholipid labelling did not significantly differ between stimulated and unstimulated fractions across all studied fractions, including synaptic vesicles, microsomes, and disrupted synaptosomes.",
+      "C": "Only phosphatidylinositol showed increased labelling in stimulated synaptic vesicles, while other phospholipids remained unchanged.",
+      "D": "Stimulation caused a decrease in phospholipid labelling in fraction D but an increase in fractions E and H, as measured with [14C]oleate and [3H]palmitate."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_82:k4"
+    ]
+  }
+]

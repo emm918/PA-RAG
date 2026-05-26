@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_11:q2",
+  "question": "What sequence of moral development in Base Ball does the passage trace, from its earlier habits, through commercial pressure, to the more recent improvement in standards?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The game moved from strict honesty to total lawlessness.",
+    "B": "The game first had a tendency to win by questionable means, later saw commerce encroach on the pastime, and more recently that trend was repressed.",
+    "C": "The game was always purely commercial and never changed.",
+    "D": "The game changed only in literary style, not in ethos."
+  },
+  "winners": [
+    {
+      "k_id": "passage_11:k4",
+      "text": "In the earlier history of the sport there was a tendency to win by any means that did not actually cross the line of dishonesty . Later there came a season when the commercial end of the game tended to encroach upon the limits of the pastime . This has been repressed in the last two seasons and to - day the morale of Base Ball is of a higher type than it ever has been in the history of the pastime .",
+      "bid": 4.6672,
+      "score": 0.761311,
+      "bid_per_score": 6.130537,
+      "v": 0.761311,
+      "ratio": 6.130537
+    },
+    {
+      "k_id": "passage_11:k2",
+      "text": "Experience of more than a quarter of a century has most abundantly proved that the standard of Base Ball has steadily been elevated . It needs no compilation of fact nor any dogmatic assertion on the part of the Editor of the GUIDE to attest that fact . It is a present condition which speaks for itself .",
+      "bid": 5.3716,
+      "score": 0.721181,
+      "bid_per_score": 7.448371,
+      "v": 0.721181,
+      "ratio": 7.448371
+    },
+    {
+      "k_id": "passage_11:k3",
+      "text": "The general tone of the players is far higher than it was and there has come into evidence a marked improvement in the spirit of the men who own Base Ball clubs .",
+      "bid": 5.2716,
+      "score": 0.679396,
+      "bid_per_score": 7.759213,
+      "v": 0.679396,
+      "ratio": 7.759213
+    },
+    {
+      "k_id": "passage_11:k1",
+      "text": "While the Base Ball writers of the cities which comprise the Southern Association have no organized membership similar to the Base Ball Writers ' Association of the major leagues and the organizations which are best known as the class AA leagues , they are a clever , hard - working group of young men , who have labored in season and out of season , not only to build up Base Ball but to build it up on the right lines .",
+      "bid": 5.3253,
+      "score": 0.541003,
+      "bid_per_score": 9.843383,
+      "v": 0.541003,
+      "ratio": 9.843383
+    },
+    {
+      "k_id": "passage_39:k5",
+      "text": "How much an objects motion changes when a force is applied depends on two things . It depends on the strength of the force . It also depends on the objects mass . Think about some simple tasks you may regularly do . You may pick up a baseball . This requires only a very small force .",
+      "bid": 4.9207,
+      "score": 0.405975,
+      "bid_per_score": 12.120652,
+      "v": 0.405975,
+      "ratio": 12.120652
+    }
+  ],
+  "payments": {
+    "passage_11:k4": 4.6672,
+    "passage_11:k2": 5.3716,
+    "passage_11:k3": 5.2716,
+    "passage_11:k1": 5.3253,
+    "passage_39:k5": 4.9207
+  },
+  "total_payment": 25.5564
+}

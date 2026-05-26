@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_45:q1",
+  "question": "To calculate speed, what two quantities does the passage explicitly say you must know about the motion being measured?",
+  "gold_answer": "A",
+  "options": {
+    "A": "How far something travels and how long it takes to travel that far.",
+    "B": "Only the color and shape of the object.",
+    "C": "Only the weight of the object.",
+    "D": "The temperature and air pressure."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k3",
+      "text": "To determine speed you must know two things . First , you must know how far something travels . Second , you need to know how long it takes to travel that far .",
+      "bid": 5.223,
+      "score": 0.846586,
+      "bid_per_score": 6.169529,
+      "v": 0.846586,
+      "ratio": 6.169529
+    },
+    {
+      "k_id": "passage_45:k1",
+      "text": "Speed is an important aspect of motion .",
+      "bid": 4.9796,
+      "score": 0.7388,
+      "bid_per_score": 6.740149,
+      "v": 0.7388,
+      "ratio": 6.740149
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 4.6726,
+      "score": 0.67894,
+      "bid_per_score": 6.882207,
+      "v": 0.67894,
+      "ratio": 6.882207
+    },
+    {
+      "k_id": "passage_45:k4",
+      "text": "Speed can be calculated using this formula : speed = distance time A familiar example is the speed of a car .",
+      "bid": 4.7725,
+      "score": 0.662534,
+      "bid_per_score": 7.203411,
+      "v": 0.662534,
+      "ratio": 7.203411
+    },
+    {
+      "k_id": "passage_39:k4",
+      "text": "The moving object may change its speed , its direction , or both . We know that changes in motion require a force . We know that the size of the force determines the change in motion .",
+      "bid": 5.0785,
+      "score": 0.639238,
+      "bid_per_score": 7.944656,
+      "v": 0.639238,
+      "ratio": 7.944656
+    },
+    {
+      "k_id": "passage_39:k5",
+      "text": "How much an objects motion changes when a force is applied depends on two things . It depends on the strength of the force . It also depends on the objects mass . Think about some simple tasks you may regularly do . You may pick up a baseball . This requires only a very small force .",
+      "bid": 4.9207,
+      "score": 0.537496,
+      "bid_per_score": 9.154819,
+      "v": 0.537496,
+      "ratio": 9.154819
+    }
+  ],
+  "payments": {
+    "passage_45:k3": 5.223,
+    "passage_45:k1": 4.9796,
+    "passage_45:k2": 4.6726,
+    "passage_45:k4": 4.7725,
+    "passage_39:k4": 5.0785,
+    "passage_39:k5": 4.9207
+  },
+  "total_payment": 29.647
+}

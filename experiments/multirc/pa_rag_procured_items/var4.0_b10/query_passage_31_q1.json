@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_31:q1",
+  "question": "How many trips had Dennis Rodman made to North Korea in less than 12 months?",
+  "gold_answer": "C",
+  "options": {
+    "A": "One trip.",
+    "B": "Two trips.",
+    "C": "Four trips.",
+    "D": "No trips."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k4",
+      "text": "Rodman himself seems to be thriving on finding a strange smidgen of relevance through his visits to North Korea ( and perhaps a Paddy Power paycheck ) . Though often described as quite shy , he has always enjoyed challenging the values of Middle America . North Korea is providing him a new avenue to be in the spotlight .",
+      "bid": 2.1079,
+      "score": 0.626288,
+      "bid_per_score": 3.365679,
+      "v": 0.626288,
+      "ratio": 3.365679
+    },
+    {
+      "k_id": "passage_31:k3",
+      "text": "On Tuesday , an angry Rodman defended his visit in a CNN interview straight from Pyongyang , at one point saying to \" New Day \" anchor Chris Cuomo , \" I do n't give a rat 's ass what the hell you think ... \" in response to question about Kenneth Bae , an American detained in North Korea .",
+      "bid": 3.8117,
+      "score": 0.603817,
+      "bid_per_score": 6.312672,
+      "v": 0.603817,
+      "ratio": 6.312672
+    }
+  ],
+  "payments": {
+    "passage_31:k4": 5.0149,
+    "passage_31:k3": 4.8349
+  },
+  "total_payment": 9.8498
+}

@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_15:q1",
+  "question": "What decisive break in Poe's early life follows the dispute with Mr. Allan over his college debts?",
+  "gold_answer": "B",
+  "options": {
+    "A": "He reconciled with Mr. Allan and remained at the university.",
+    "B": "After an angry scene with his foster father over college debts, he was told to leave the university and go into the counting-room.",
+    "C": "He inherited money and began teaching at the university.",
+    "D": "He married and abandoned writing."
+  },
+  "winners": [
+    {
+      "k_id": "passage_15:k1",
+      "text": "At the age of eighteen there came a change in Poe 's life . Until then he had been a petted child in a wealthy family .",
+      "bid": 2.0857,
+      "score": 0.667582,
+      "bid_per_score": 3.124244,
+      "v": 0.667582,
+      "ratio": 3.124244
+    },
+    {
+      "k_id": "passage_15:k2",
+      "text": "Mr. Allan did not have that affection for him which Mrs. Allan had . He did not understand the boy 's peculiar and erratic nature , and was particularly displeased when he found that Edgar had run into debt at college .",
+      "bid": 4.3607,
+      "score": 0.584467,
+      "bid_per_score": 7.460917,
+      "v": 0.584467,
+      "ratio": 7.460917
+    },
+    {
+      "k_id": "passage_15:k5",
+      "text": "He went to Boston , where he published a volume of poetry . In the preface to this volume , Poe says that the poems were written before he was fourteen . Though this may not be strictly true , there is little doubt that some of them were .",
+      "bid": 4.4497,
+      "score": 0.51682,
+      "bid_per_score": 8.609794,
+      "v": 0.51682,
+      "ratio": 8.609794
+    },
+    {
+      "k_id": "passage_15:k3",
+      "text": "There was an angry scene between the two , and Edgar was told that he must leave the university and go into the counting - room .",
+      "bid": 4.0593,
+      "score": 0.454841,
+      "bid_per_score": 8.924563,
+      "v": 0.454841,
+      "ratio": 8.924563
+    }
+  ],
+  "payments": {
+    "passage_15:k1": 6.0042,
+    "passage_15:k2": 5.2567,
+    "passage_15:k5": 4.6483,
+    "passage_15:k3": 4.0908
+  },
+  "total_payment": 20.0
+}

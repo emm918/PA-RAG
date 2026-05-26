@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_21:q1",
+  "question": "What did the Romans build across the waist of Scotland after driving the Picts north?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Hadrian's Wall",
+    "B": "Antonine's Wall",
+    "C": "Arthur's Seat",
+    "D": "Din Eidyn"
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k3",
+      "text": "Romans and Britons The Romans invaded Scotland in a.d . 78–84 , where they met a fierce group called the Picts , whom they drove north . They consolidated their gains by building Antonine 's Wall across the waist of Scotland between the Firth of Forth and the River Clyde in about a.d .",
+      "bid": 5.2849,
+      "score": 0.758092,
+      "bid_per_score": 6.971255,
+      "v": 0.758092,
+      "ratio": 6.971255
+    },
+    {
+      "k_id": "passage_21:k1",
+      "text": "The city of Edinburgh grew up around the steep , ragged cliff of the Castle Rock and its easily defended summit . Archaeological excavations have revealed evidence of habitation here as long ago as 900 b.c . Very little , however , is known about the Rock and its inhabitants in the centuries between its first occupation and the time of the MacAlpin kings .",
+      "bid": 3.1611,
+      "score": 0.402476,
+      "bid_per_score": 7.854112,
+      "v": 0.402476,
+      "ratio": 7.854112
+    }
+  ],
+  "payments": {
+    "passage_21:k3": 6.5321,
+    "passage_21:k1": 3.4679
+  },
+  "total_payment": 10.0
+}

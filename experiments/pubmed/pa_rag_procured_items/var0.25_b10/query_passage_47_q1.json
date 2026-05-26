@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_47:q1",
+  "question": "What properties characterize the Ca2+-ATPase from porcine fetal tooth germ, including ion dependence, substrate preference, Km for ATP, pH optimum, inhibitor response, and subcellular localization?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It is independent of Ca2+, prefers GTP, has no defined Km for ATP, and is localized exclusively in nuclei.",
+    "B": "It is a Ca2+-dependent ATPase with defined substrate preference and Km for ATP, has a characteristic pH optimum, responds to ATPase inhibitors, and is associated with specific subcellular fractions.",
+    "C": "It is activated only by Na+ and K+, is insensitive to inhibitors, and is uniformly distributed throughout the cell.",
+    "D": "It is a nonspecific phosphatase rather than an ATPase and lacks any ion dependence."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k1",
+      "text": "The characterization and localization of a Ca(2+)-ATPase (ATP phosphohydrolase, EC 3.6.1.3) in the tooth germ of the porcine fetus are reported. This enzyme, a microsome fraction, is preferentially activated by Ca(2+). In the presence of 0.5 mM ATP, maximal enzyme activity is obtained at 0.5--1.0 mM CaCl2. The maximal rate of ATP hydrolysis is approx. 20 mumol per h per mg of protein as the enzyme preparation is used here.",
+      "bid": 4.7579,
+      "v": 0.765206,
+      "ratio": 6.217821
+    }
+  ],
+  "payments": {
+    "passage_47:k1": 6.1023
+  },
+  "total_payment": 6.1023
+}

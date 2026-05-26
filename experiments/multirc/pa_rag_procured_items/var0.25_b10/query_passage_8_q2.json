@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_8:q2",
+  "question": "After Lucy finishes drawing a family picture at the kitchen table, what does her mother do with the picture immediately afterward?",
+  "gold_answer": "A",
+  "options": {
+    "A": "She hangs it on the refrigerator.",
+    "B": "She throws it away.",
+    "C": "She mails it to a friend.",
+    "D": "She puts it in a drawer."
+  },
+  "winners": [
+    {
+      "k_id": "passage_8:k4",
+      "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !",
+      "bid": 4.7968,
+      "score": 0.678529,
+      "bid_per_score": 7.069398,
+      "v": 0.678529,
+      "ratio": 7.069398
+    }
+  ],
+  "payments": {
+    "passage_8:k4": 5.1136
+  },
+  "total_payment": 5.1136
+}

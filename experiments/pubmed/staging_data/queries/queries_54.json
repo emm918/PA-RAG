@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_54:q1",
+    "question": "Based on the technique described for isolating kallikrein from rat renal cortical cells, which combination of steps and findings best demonstrates the method's effectiveness and specificity?",
+    "options": {
+      "A": "The technique involved homogenizing cells in a sucrose/Tris buffer with deoxycholate and achieving a single esterase peak via DEAE-cellulose chromatography, with recoveries of added kallikrein averaging 96%, confirming high specificity and yield.",
+      "B": "Cells were perfused in situ and suspended, then gel filtered on Sephadex G-25, resulting in kallikrein activity ranging from 0.6-10(-2) to 4.6-10(-2) units per 10^8 cells in non-incubated cells, showing the technique's ability to measure baseline activity.",
+      "C": "The alkaline esterase isolated was identical to rat urinary kallikrein in properties, and yields were about 70% of total esterase activity, while incubated cells showed no activity but medium activity was modulated by aldosterone and spironolactone.",
+      "D": "Column chromatography on DEAE-cellulose used a NaCl/sodium phosphate buffer, and subsequent elution produced an esterase with 83-108% recovery, but cells incubated at 37°C had no kallikrein, indicating the technique's limitation in measuring incubated cells."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_54:k1",
+      "passage_54:k2",
+      "passage_54:k4"
+    ]
+  },
+  {
+    "q_id": "passage_54:q2",
+    "question": "What does the comparison between non-incubated and incubated rat renal cortical cells reveal about kallikrein activity and its regulation, based on the experimental findings?",
+    "options": {
+      "A": "Non-incubated cells had kallikrein activity ranging from 0.6-10(-2) to 4.6-10(-2) units per 10^8 cells, but incubated cells showed no activity, while the medium's activity was increased by aldosterone and decreased by spironolactone, suggesting secretion and hormonal regulation.",
+      "B": "Kallikrein in non-incubated cells was isolated using DEAE-cellulose chromatography with 70% yield, whereas incubated cells had no activity, and the medium's activity was unaffected by inhibitors, indicating loss of enzyme stability.",
+      "C": "The technique allowed measurement of kallikrein with 96% recovery, and non-incubated cells exhibited activity, but incubated cells at 37°C for 3-8 hours contained no activity, showing temperature-dependent degradation.",
+      "D": "Cells were homogenized and centrifuged, yielding an alkaline esterase identical to urinary kallikrein, and incubated cells had no measurable activity, while aldosterone and spironolactone altered medium activity, implying external factors influence secretion."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_54:k5",
+      "passage_54:k6"
+    ]
+  }
+]

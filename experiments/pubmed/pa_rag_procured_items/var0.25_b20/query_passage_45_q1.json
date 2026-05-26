@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_45:q1",
+  "question": "What pH optimum, temperature optimum, substrate range, stability range, and sulfhydryl dependence characterize the chitosanase carbohydrolase enzyme?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It has acidic pH and low-temperature optima, acts on many polysaccharides, is unstable over most pH ranges, and is independent of sulfhydryl groups.",
+    "B": "It shows defined pH and temperature optima, hydrolyzes chitosan-related substrates selectively, remains stable over a limited range, and requires sulfhydryl groups for activity.",
+    "C": "It is active only at neutral pH, degrades cellulose preferentially, and is activated by sulfhydryl-blocking reagents.",
+    "D": "It has no clear optimum conditions and broad nonspecific carbohydrolase activity."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 0.682423,
+      "ratio": 5.824706
+    },
+    {
+      "k_id": "passage_45:k4",
+      "text": "The enzyme was most active at pH 5.6 and at 40 degrees C with either Rhizopus cell wall or glycol chitosan as substrate, and was stable over a range of pH 4.5 to 7.5 at 40 degrees C for 3 h.",
+      "bid": 4.5784,
+      "v": 0.722313,
+      "ratio": 6.338502
+    },
+    {
+      "k_id": "passage_45:k5",
+      "text": "The activity was lost by sulfhydryl reagents and restored by either reduced glutathione of L-cysteine. An abrupt decrease in viscosity of the reaction mixture suggested an endowise cleavage of chitosan by this enzyme.",
+      "bid": 4.3906,
+      "v": 0.62978,
+      "ratio": 6.971635
+    }
+  ],
+  "payments": {
+    "passage_45:k2": 6.7085,
+    "passage_45:k4": 7.1006,
+    "passage_45:k5": 6.191
+  },
+  "total_payment": 20.0
+}

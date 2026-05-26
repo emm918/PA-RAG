@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_22:q2",
+  "question": "How do monovalent and divalent cations differ in their inhibition of dihydrofolate reductase, and what role do anions play in this inhibition?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Divalent cations inhibit more strongly than monovalent cations, and anions are required for inhibition.",
+    "B": "Monovalent cations inhibit at one-tenth the concentration required for divalent cations, and the associated anion has little influence on inhibition.",
+    "C": "Only monovalent cations inhibit the enzyme, and anions determine the full extent of inhibition.",
+    "D": "Neither monovalent nor divalent cations inhibits the enzyme directly; the effect is entirely due to anions."
+  },
+  "winners": [
+    {
+      "k_id": "passage_22:k4",
+      "text": "Monovalent cations (Na+, K+, Rb+, and Cs+) inhibit dihydrofolate reductase; at a given ionic strength the degree of inhibition is a function of the ionic radius of the cation. Divalent cations are more potent inhibitors; the I50 of BaCl2 is 250 muM, as compared to 125 mM for KCl. Anions neither inhibit nor activate the enzyme.",
+      "bid": 4.8109,
+      "v": 0.816184,
+      "ratio": 5.894408
+    }
+  ],
+  "payments": {
+    "passage_22:k4": 5.7313
+  },
+  "total_payment": 5.7313
+}

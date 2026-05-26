@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_13:q2",
+  "question": "How does the role of the 8-amino group in hydrogen bonding differ between the neutral and alkaline ordered structures of poly(8NH2G), and what is a key consequence for its interaction with poly(C)?",
+  "gold_answer": "B",
+  "options": {
+    "A": "In neutral solution, it does not participate in hydrogen bonding, leading to a tetrameric array; in alkaline solution, it forms hydrogen bonds that facilitate triple helix formation with poly(C).",
+    "B": "In neutral solution, it forms three hydrogen bonds enabling a stable self-structure that prevents interaction with poly(C); in alkaline solution, it does not participate in hydrogen bonding, allowing Watson-Crick helix formation.",
+    "C": "In neutral solution, it is hemiprotonated and involved in Watson-Crick pairing; in alkaline solution, it forms a third bond that stabilizes interaction with poly(C).",
+    "D": "In both structures, the 8-amino group always forms a third hydrogen bond, but this only affects stability, not interactions with poly(C)."
+  },
+  "winners": [
+    {
+      "k_id": "passage_13:k3",
+      "text": "Poly (8NH2G) does not interact with poly(C) in neutral solution because of the high stability of the hemiprotonated G-G self-structure. Titration to the alkaline plateau, however, permits ready formation of a two-stranded Watson-Crick helix. In contrast to the monomer 8NH2GMP, poly(8NH2G) does not form a triple helix with poly(C) under any conditions.",
+      "bid": 4.3607,
+      "v": 0.812386,
+      "ratio": 5.367718
+    },
+    {
+      "k_id": "passage_13:k2",
+      "text": "Poly(8NH2G) is converted by alkaline titration (pK = 9.7) to a quite different ordered structure, which is the favored form over the range approximately pH 10-11. The bonding scheme appears to be composed of a planar, tetrameric array of guanine residues, in which the 8-amino group does not participate in interbase hydrogen bonding.",
+      "bid": 2.0857,
+      "v": 0.738916,
+      "ratio": 2.822632
+    },
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 2.0584,
+      "v": 0.481919,
+      "ratio": 4.271227
+    },
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 0.412595,
+      "ratio": 1.783605
+    }
+  ],
+  "payments": {
+    "passage_13:k3": 4.3607,
+    "passage_13:k2": 2.0857,
+    "passage_29:k5": 2.0584,
+    "passage_31:k2": 0.7359
+  },
+  "total_payment": 9.2406
+}

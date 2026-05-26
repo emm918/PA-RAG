@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_39:q2",
+  "question": "What major products are formed from 13-hydroperoxide and 9-hydroperoxide linoleic acid isomers in potato tubers, and what does partial purification show about separation of product-forming activities?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Both isomers produce identical products: monohydroxydienoic acid and divinyl ether derivatives, and the system is compared to a 13-hydroperoxide-specific formation.",
+    "B": "From 13-hydroperoxide: monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid, and 9,10,13-trihydroxy-octadec-11-enoic acid; from 9-hydroperoxide: similar products, indicating specific activity for 9-hydroperoxide only.",
+    "C": "From 13-hydroperoxide: monohydroxydienoic acid, threo-11-hydroxy-trans12,13-epoxy-octadec-cis9-enoic acid, and 9,12,13-trihydroxy-octadec-trans10-enoic acid; from 9-hydroperoxide: monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid, and 9,10,13-trihydroxy-octadec-11-enoic acid, with no separation of activities by purification.",
+    "D": "From 13-hydroperoxide: only trihydroxy derivatives; from 9-hydroperoxide: only epoxy-hydroxy derivatives, and product formation is inhibited by CN-."
+  },
+  "winners": [
+    {
+      "k_id": "passage_39:k1",
+      "text": "1. Crude extracts and partially purified enzyme preparations from potato tubers catalyse, at pH 5-7, the conversion of linoleic acid hydroperoxides to a range of oxygenated fatty acid derivatives. 2. 9-D- and 13-L-hydroperoxide isomers are converted at similar rates to equivalent (isomeric) products.",
+      "bid": 2.4441,
+      "v": 0.771366,
+      "ratio": 3.168569
+    }
+  ],
+  "payments": {
+    "passage_39:k1": 5.0445
+  },
+  "total_payment": 5.0445
+}

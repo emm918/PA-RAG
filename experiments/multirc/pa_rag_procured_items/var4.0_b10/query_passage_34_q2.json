@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_34:q2",
+  "question": "What major action by German prosecutors in 2012 first brought Gurlitt intense attention from the art world, according to the passage?",
+  "gold_answer": "A",
+  "options": {
+    "A": "German prosecutors seized more than 1,200 paintings.",
+    "B": "He donated all of his paintings to the museum.",
+    "C": "He sold the collection privately.",
+    "D": "The paintings were destroyed in a fire."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k5",
+      "text": "Just last month , part of the collection was returned to Gurlitt as part of a deal with Germany 's cultural authorities and the Bavarian Justice Ministry .",
+      "bid": 2.6225,
+      "score": 0.598086,
+      "bid_per_score": 4.384781,
+      "v": 0.598086,
+      "ratio": 4.384781
+    }
+  ],
+  "payments": {
+    "passage_34:k5": 5.8291
+  },
+  "total_payment": 5.8291
+}

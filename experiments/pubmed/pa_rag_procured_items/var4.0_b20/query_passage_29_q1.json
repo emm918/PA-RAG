@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_29:q1",
+  "question": "What structural condition allows porcine pancreatic phospholipase A2 to interact with micellar interfaces at neutral or acidic pH, and what additional requirement appears at alkaline pH?",
+  "gold_answer": "C",
+  "options": {
+    "A": "At all pH levels, the N-terminal sequence and substrate analogues are sufficient for interaction without additional factors.",
+    "B": "At neutral pH, Ca2+ ions are essential for stabilization; at alkaline pH, the salt bridge becomes irrelevant and hydrophobic interactions dominate.",
+    "C": "At neutral pH, a salt bridge stabilizes the IRS and allows penetration without metal ions; at alkaline pH, Ca2+ or Ba2+ ions are required.",
+    "D": "At acidic pH, hydrophobic interactions alone enable penetration; at alkaline pH, polar interactions and Ca2+ ions are necessary."
+  },
+  "winners": [
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 2.0584,
+      "v": 0.737397,
+      "ratio": 2.791421
+    },
+    {
+      "k_id": "passage_29:k1",
+      "text": "The localization of the previously postulated interface recognition site (IRS) in porcine pancreatic phospholipase A2, required for a specific interaction between the enzyme and organized lipid-water interfaces, was investigated by ultraviolet difference spectroscopy, by measurements of the intrinsic fluorescence of the unique Trp residue, and by protection experiments against specific tryptic hydrolysis.",
+      "bid": 4.2204,
+      "v": 0.632519,
+      "ratio": 6.672338
+    },
+    {
+      "k_id": "passage_29:k4",
+      "text": "At neutral or acidic pH the presence of a salt bridge between the N-terminal alpha-NH3+ group and a negatively charged side chain stablizes the interface recognition site and allows the enzyme to penetrate micellar surfaces, even in the absence of metal ion.",
+      "bid": 4.5556,
+      "v": 0.671831,
+      "ratio": 6.7808
+    }
+  ],
+  "payments": {
+    "passage_29:k5": 7.2232,
+    "passage_29:k1": 6.1959,
+    "passage_29:k4": 6.5809
+  },
+  "total_payment": 20.0
+}

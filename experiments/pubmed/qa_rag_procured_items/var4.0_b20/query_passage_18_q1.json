@@ -1,0 +1,88 @@
+{
+  "q_id": "passage_18:q1",
+  "question": "Among the histidine residues examined with N2ph-F, which one has the highest second-order velocity constant, and what values identify it?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Hen egg-white lysozyme histidine, with pKa 6.4 and second-order velocity constant 0.188 M-1 min-1.",
+    "B": "Alpha-lytic protease histidine, with pKa 6.5 and second-order velocity constant 0.0235 M-1 min-1.",
+    "C": "S.G. trypsin histidine, with pKa 6.5 and second-order velocity constant 0.0328 M-1 min-1.",
+    "D": "The valyl amino terminus of S.G. trypsin, with pKa 8.1 and second-order velocity constant 0.403 M-1 min-1."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 0.7359,
+      "v": 1.0,
+      "ratio": 0.735907
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 0.8997,
+      "v": 1.0,
+      "ratio": 0.899656
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "Experiments in 214 DS carcinosarcoma bearing Wistar rats have shown that BA 1, at a dosage of only about 12 percent LD50 (150 mg kg) and negligible lethality (1.7 percent), results in a recovery rate of 40 percent without hyperglycemia and, in one test, of 80 percent with hyperglycemia.",
+      "bid": 1.0979,
+      "v": 1.0,
+      "ratio": 1.09793
+    },
+    {
+      "k_id": "passage_24:k3",
+      "text": "The 35Cl line broadening produced by renal dipeptidase in 0.5 M NaCl solutions was 100 times more effective than that produced by equivalent concentrations of aquozinc(II). The line broadening was dependent upon the concentration of the metalloenzyme and independent of the frequency of the exciting radiation. When zinc ion was removed from the metalloenzyme by dialysis or when chloride was titrated from the metalloenzyme by cyanide, line broadening was decreased. Treatment of renal dipeptidase with saturating concentrations of the competitive inhibitor, guanosine triphosphate, in the presence of 0.5 M NaCl also produced a significant decrease in the 35Cl line width.",
+      "bid": 1.5454,
+      "v": 1.0,
+      "ratio": 1.545359
+    },
+    {
+      "k_id": "passage_21:k3",
+      "text": "The reductase has a molecular weight of about 21500 on the basis of amino acid composition and 22100 +/- 300 from equilibrium sedimentation. It is not inhibited by antiserum to the Streptococcus faecium reductase (isoenzyme 2).",
+      "bid": 1.6253,
+      "v": 1.0,
+      "ratio": 1.625331
+    },
+    {
+      "k_id": "passage_15:k1",
+      "text": "The reaction of glutamate dehydrogenase and glutamate (gl) with NAD+ and NADP+ has been studied with stopped-flow techniques. The enzyme was in all experiments present in excess of the coenzyme. The results indicate that the ternary complex (E-NAD(P)H-kg) is present as an intermediate in the formation of the stable complex (E-NAD(P)H-gl). The identification of the complexes is based on their absorption spectra.",
+      "bid": 1.6343,
+      "v": 1.0,
+      "ratio": 1.63426
+    },
+    {
+      "k_id": "passage_33:k2",
+      "text": "Both CN- and OH- inhibit the reduction because of the relatively low reactivity of cyanometmyoglobin (Mb+CN-) and ionized metmyglobin (Mb+OH-). The rate constant for the reduction of Mb+CN- by FeCDTA2- is 4.0 X 10(-2) M-1 sec-1 and that for reduction of Mb+OH- is 4.8 M-1 sec-1. The nitric oxide complex of metmyoglobin is reduced with a rate constant of 10 M-1 sec-1.",
+      "bid": 1.6506,
+      "v": 1.0,
+      "ratio": 1.650634
+    },
+    {
+      "k_id": "passage_29:k5",
+      "text": "At alkaline pH, interaction of the enzyme with micellar interfaces requires the presence of Ca2+ (Ba2+) ions.",
+      "bid": 2.0584,
+      "v": 1.0,
+      "ratio": 2.058387
+    },
+    {
+      "k_id": "passage_13:k2",
+      "text": "Poly(8NH2G) is converted by alkaline titration (pK = 9.7) to a quite different ordered structure, which is the favored form over the range approximately pH 10-11. The bonding scheme appears to be composed of a planar, tetrameric array of guanine residues, in which the 8-amino group does not participate in interbase hydrogen bonding.",
+      "bid": 2.0857,
+      "v": 1.0,
+      "ratio": 2.085688
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 2.1058,
+    "passage_45:k2": 2.1058,
+    "passage_2:k2": 2.1058,
+    "passage_24:k3": 2.1058,
+    "passage_21:k3": 2.1058,
+    "passage_15:k1": 2.1058,
+    "passage_33:k2": 2.1058,
+    "passage_29:k5": 2.1058,
+    "passage_13:k2": 2.1058
+  },
+  "total_payment": 18.952
+}

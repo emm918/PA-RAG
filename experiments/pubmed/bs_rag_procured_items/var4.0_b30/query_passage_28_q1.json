@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_28:q1",
+  "question": "Which functional losses are linked to oxidation of histidine residues in Bacillus stearothermophilus protein B-L3, and what do these results suggest about its ribosomal role?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Loss of peptidyltransferase and subunit association activities, suggesting B-L3 contributes to the peptidyltransferase center and other active sites.",
+    "B": "Defects in poly(Phe) synthesis and subunit association, implying B-L3 functions only in ribosomal assembly.",
+    "C": "Defects in EF-G binding and poly(Phe) synthesis, showing B-L3 is critical for elongation factor interactions only.",
+    "D": "Defects in poly(Phe) synthesis and EF-G binding, suggesting B-L3 is primarily involved in translation initiation."
+  },
+  "winners": [
+    {
+      "k_id": "passage_28:k5",
+      "text": "Therefore the protein B-L3 has one or more histidine residues which are essential for peptidyltransferase and subunit association, and another residue which is essential for EF-G-GTP binding. B-L3 may be the ribosomal peptidyltransferase protein, or a part of the active site, and may contribute functional groups to the other active sites as well.",
+      "bid": 3.1468,
+      "v": 0.753397,
+      "ratio": 4.176878
+    },
+    {
+      "k_id": "passage_28:k1",
+      "text": "The functional role of the Bacillus stearothermophilus 50S ribosomal protein B-L3 (probably homologous to the Escherichia coli protein L2) was examined by chemical modification.",
+      "bid": 5.7137,
+      "v": 0.751244,
+      "ratio": 7.605709
+    },
+    {
+      "k_id": "passage_28:k3",
+      "text": "Particles containing photooxidized B-L3 are defective in several functional assays, including (1) poly(U)-directed poly(Phe) synthesis, (2) peptidyltransferase activity, (3) ability to associate with a [30S-poly(U)-Phe-tRNA] complex, and (4) binding of elongation factor G and GTP.",
+      "bid": 2.6225,
+      "v": 0.725798,
+      "ratio": 3.613226
+    },
+    {
+      "k_id": "passage_28:k4",
+      "text": "The rates of loss of the partial functional activities during photooxidation of B-L3 indicate that at least two independent inactivating events are occurring, a faster one, involving oxidation of one or more histidine residues, affecting peptidyltransferase and subunit association activities and a slower one affecting EF-G binding.",
+      "bid": 3.7205,
+      "v": 0.707181,
+      "ratio": 5.261022
+    },
+    {
+      "k_id": "passage_28:k2",
+      "text": "The complex [B-L3-23S RNA] was photooxidized in the presence of rose bengal and the modified protein incorporated by reconstitution into 50S ribosomal subunits containing all other unmodified components.",
+      "bid": 7.9266,
+      "v": 0.619798,
+      "ratio": 12.789008
+    },
+    {
+      "k_id": "passage_45:k1",
+      "text": "A strain of Bacillus sp (Bacillus R-4) produces a protease and a carbohydrolase both of which have the ability to lyse Rhizopus cell walls.",
+      "bid": 6.2879,
+      "v": 0.496273,
+      "ratio": 12.670196
+    }
+  ],
+  "payments": {
+    "passage_28:k5": 3.1468,
+    "passage_28:k1": 5.7137,
+    "passage_28:k3": 2.6225,
+    "passage_28:k4": 3.7205,
+    "passage_28:k2": 7.9266,
+    "passage_45:k1": 6.2879
+  },
+  "total_payment": 29.418
+}

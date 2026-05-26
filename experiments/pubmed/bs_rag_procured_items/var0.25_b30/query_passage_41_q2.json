@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_41:q2",
+  "question": "Which finding most strongly supports that rabbit liver microsomal 12alpha-hydroxylase catalyzes a consistent hydroxylation reaction across substrates?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The reaction yields 25% or 65% in 60 minutes, minor other products are formed from the diol, and only p-chloromercuribenzoate inhibits it with tritiated substrates.",
+    "B": "The enzyme effectively promotes hydroxylation to 12alpha-hydroxyl derivatives, no difference in product from different labeled acids, and only one inhibitor shows marked inhibition.",
+    "C": "Fortification with NADPH is required, yields are about 25% or 65%, and no appreciable difference is noted between mature and immature animals.",
+    "D": "No difference in product quantity between tritiated and 14C-labeled acids, no clear sex difference, and requirements resemble those of rat liver microsomes."
+  },
+  "winners": [
+    {
+      "k_id": "passage_41:k3",
+      "text": "The requirements for activity of rabbit liver microsomal 12alpha-hydroxylase resemble those of rat liver microsomes.",
+      "bid": 5.2144,
+      "v": 0.778451,
+      "ratio": 6.698406
+    },
+    {
+      "k_id": "passage_41:k1",
+      "text": "Rabbit liver microsomal preparations fortified with 0.1 mM NADPH effectively promote hydroxylation of [3beta-3H]- or [24-14C]allochenodeoxycholic acid or [5alpha,6alpha-3H2]5alpha-cholestane-3alpha,7alpha-diol to their respective 12alpha-hydroxyl derivatives in yields of about 25 or 65% in 60 min.",
+      "bid": 4.7945,
+      "v": 0.736189,
+      "ratio": 6.51264
+    },
+    {
+      "k_id": "passage_41:k4",
+      "text": "Of a number of enzyme inhibitors studied only p-chloromercuribenzoate demonstrated a marked ability to inhibit the reaction with either tritiated substrate.",
+      "bid": 5.7679,
+      "v": 0.572383,
+      "ratio": 10.076951
+    },
+    {
+      "k_id": "passage_42:k2",
+      "text": "The reactor group also had slightly higher activity in the mitochondrial fraction with the high acetaldehyde and propionaldehyde concentrations. In the microsomal fraction, the activities showed no differences at any substrate concentration.",
+      "bid": 5.8255,
+      "v": 0.568864,
+      "ratio": 10.240524
+    },
+    {
+      "k_id": "passage_42:k1",
+      "text": "Properties of the phenobarbital induced cytoplasmic aldehyde dehydrogenase (EC 1.2.1.3) have been studied in rat liver. 7-12-Fold higher levels were seen in the cytoplasmic activities after phenobarbital treatment in reactor compared to non-reactor animals with high concentrations of acetaldehyde (18 mM) and propionaldehyde (9 mM). No difference was found with 0.12 mM acetaldehyde, 2 mM glycolaldehyde, 6 mM formaldehyde or 0.5 mM betaine aldehyde.",
+      "bid": 4.3159,
+      "v": 0.542205,
+      "ratio": 7.959941
+    }
+  ],
+  "payments": {
+    "passage_41:k3": 5.2144,
+    "passage_41:k1": 4.7945,
+    "passage_41:k4": 5.7679,
+    "passage_42:k2": 5.8255,
+    "passage_42:k1": 4.3159
+  },
+  "total_payment": 25.9182
+}

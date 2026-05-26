@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_37:q1",
+  "question": "What specific role does gravity play with respect to the Moon, according to the explanatory passage?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It pushes the Moon away from space.",
+    "B": "It keeps the Moon from flying off into space.",
+    "C": "It makes the Moon invisible.",
+    "D": "It affects the Moon only when touching it."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.5717,
+      "score": 0.622401,
+      "bid_per_score": 8.951863,
+      "v": 0.622401,
+      "ratio": 8.951863
+    },
+    {
+      "k_id": "passage_37:k4",
+      "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are .",
+      "bid": 3.0209,
+      "score": 0.616601,
+      "bid_per_score": 4.899321,
+      "v": 0.616601,
+      "ratio": 4.899321
+    }
+  ],
+  "payments": {
+    "passage_47:k2": 5.5717,
+    "passage_37:k4": 3.0209
+  },
+  "total_payment": 8.5926
+}

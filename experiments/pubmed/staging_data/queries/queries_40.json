@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_40:q1",
+    "question": "Based on the properties and behaviors of the two fractions of phosphatidate phosphohydrolase, which combination of characteristics correctly distinguishes FA from FB?",
+    "options": {
+      "A": "FA is specific for phosphatidates with a low Km and is inhibited by diacylglycerol, while FB is non-specific with a high Km and insensitive to diacylglycerol.",
+      "B": "FA is non-specific with a high Km and insensitive to diacylglycerol, while FB is specific for phosphatidates with a low Km and is inhibited by diacylglycerol.",
+      "C": "Both FA and FB are specific for phosphatidates, but FA has a sigmoid activity curve and FB aggregates in the absence of salts.",
+      "D": "FA requires divalent ions for activity and is inhibited by F-, while FB is dissociated by monovalent cations and has a time-dependent dissociation."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_40:k2"
+    ]
+  },
+  {
+    "q_id": "passage_40:q2",
+    "question": "Considering the effects of ions and environmental factors on the fractions, which scenario would most likely result in increased activity for FB but not necessarily for FA?",
+    "options": {
+      "A": "Adding monovalent cations at ionic strength 0.4-0.6 to FB in the absence of salts, as this dissociates it to smaller particles and doubles its activity.",
+      "B": "Exposing FA to diacylglycerol, since it is insensitive to inhibition and might show enhanced specificity.",
+      "C": "Increasing the concentration of divalent ions above 1 mM for both fractions, as this inhibits them and could alter their kinetic properties.",
+      "D": "Lowering the temperature for FB dissociation, as it is time- and temperature-dependent, potentially stabilizing its aggregated form."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_40:k3",
+      "passage_40:k4"
+    ]
+  }
+]

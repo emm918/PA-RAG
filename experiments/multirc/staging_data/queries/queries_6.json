@@ -1,0 +1,44 @@
+[
+  {
+    "q_id": "passage_6:q1",
+    "question": "Which two sports does Timothy spend his after-school time playing, according to the passage?",
+    "options": {
+      "A": "Basketball and baseball.",
+      "B": "Soccer and tennis.",
+      "C": "Football and hockey.",
+      "D": "Swimming and baseball."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_6:k1",
+        "text": "Timothy likes to play sports . He spends his time after school playing basketball and baseball ."
+      },
+      {
+        "k_id": "passage_6:k2",
+        "text": "Sometimes Timothy pretends he is a famous baseball pitcher for his favorite team with his friends . He plays with his friends Mandy and Andrew ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_6:q2",
+    "question": "When Timothy plays pretend alone rather than with Mandy and Andrew, who is Sean described as being?",
+    "options": {
+      "A": "Timothy's imaginary elephant friend.",
+      "B": "Andrew's pet dog.",
+      "C": "A famous baseball pitcher.",
+      "D": "Mandy's brother."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_6:k2",
+        "text": "Sometimes Timothy pretends he is a famous baseball pitcher for his favorite team with his friends . He plays with his friends Mandy and Andrew ."
+      },
+      {
+        "k_id": "passage_6:k3",
+        "text": "Timothy also plays pretend when he is alone . He has an imaginary friend named Sean . Sean is an elephant who watches television with Timothy ."
+      }
+    ]
+  }
+]

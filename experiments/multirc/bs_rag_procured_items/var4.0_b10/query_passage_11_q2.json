@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_11:q2",
+  "question": "What sequence of moral development in Base Ball does the passage trace, from its earlier habits, through commercial pressure, to the more recent improvement in standards?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The game moved from strict honesty to total lawlessness.",
+    "B": "The game first had a tendency to win by questionable means, later saw commerce encroach on the pastime, and more recently that trend was repressed.",
+    "C": "The game was always purely commercial and never changed.",
+    "D": "The game changed only in literary style, not in ethos."
+  },
+  "winners": [
+    {
+      "k_id": "passage_11:k4",
+      "text": "In the earlier history of the sport there was a tendency to win by any means that did not actually cross the line of dishonesty . Later there came a season when the commercial end of the game tended to encroach upon the limits of the pastime . This has been repressed in the last two seasons and to - day the morale of Base Ball is of a higher type than it ever has been in the history of the pastime .",
+      "bid": 3.669,
+      "score": 0.761311,
+      "bid_per_score": 4.819294,
+      "v": 0.761311,
+      "ratio": 4.819294
+    },
+    {
+      "k_id": "passage_11:k3",
+      "text": "The general tone of the players is far higher than it was and there has come into evidence a marked improvement in the spirit of the men who own Base Ball clubs .",
+      "bid": 6.0863,
+      "score": 0.679396,
+      "bid_per_score": 8.958413,
+      "v": 0.679396,
+      "ratio": 8.958413
+    }
+  ],
+  "payments": {
+    "passage_11:k4": 3.669,
+    "passage_11:k3": 6.0863
+  },
+  "total_payment": 9.7553
+}

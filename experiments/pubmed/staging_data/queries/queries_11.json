@@ -1,0 +1,31 @@
+[
+  {
+    "q_id": "passage_11:q1",
+    "question": "Based on the study of salicylic acid's effect on the pentose phosphate pathway in red cells, which statement correctly describes the relationship between concentration, inhibition, and cell type?",
+    "options": {
+      "A": "Salicylic acid inhibits the PPP equally in normal and G6PD-deficient cells regardless of concentration.",
+      "B": "Inhibition of the PPP by salicylic acid increases with concentration, but is always higher in normal cells than in G6PD-deficient cells.",
+      "C": "Salicylic acid inhibits the PPP proportionally to its concentration, with greater inhibition in G6PD-deficient cells at any concentration.",
+      "D": "Salicylic acid has no effect on the PPP in normal cells but inhibits it in G6PD-deficient cells only at high concentrations."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_11:k2",
+      "passage_11:k3"
+    ]
+  },
+  {
+    "q_id": "passage_11:q2",
+    "question": "What does the study reveal about the comparative impact of salicylic acid on the pentose phosphate pathway between different red cell conditions?",
+    "options": {
+      "A": "Salicylic acid stimulates the PPP in normal cells but inhibits it in G6PD-deficient cells.",
+      "B": "The inhibition of the PPP by salicylic acid is independent of cell type and solely based on concentration.",
+      "C": "G6PD-deficient red cells experience more inhibition of the PPP from salicylic acid than normal red cells across all concentrations.",
+      "D": "Normal red cells are more susceptible to PPP inhibition by salicylic acid than G6PD-deficient cells at low concentrations."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_11:k3"
+    ]
+  }
+]

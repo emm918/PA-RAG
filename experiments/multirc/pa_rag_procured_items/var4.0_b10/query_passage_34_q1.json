@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_34:q1",
+  "question": "According to the museum announcement made the day after Gurlitt's death, whom had he designated as his unrestricted and unfettered sole heir?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The German government.",
+    "B": "The Museum of Fine Arts Bern.",
+    "C": "A private art dealer.",
+    "D": "His family."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k5",
+      "text": "Just last month , part of the collection was returned to Gurlitt as part of a deal with Germany 's cultural authorities and the Bavarian Justice Ministry .",
+      "bid": 2.6225,
+      "score": 0.576983,
+      "bid_per_score": 4.545149,
+      "v": 0.576983,
+      "ratio": 4.545149
+    }
+  ],
+  "payments": {
+    "passage_34:k5": 4.5422
+  },
+  "total_payment": 4.5422
+}

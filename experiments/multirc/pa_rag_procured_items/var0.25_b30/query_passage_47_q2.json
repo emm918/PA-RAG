@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_47:q2",
+  "question": "According to the passage, how does gravity act between Earth, you, and other masses?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Only Earth exerts gravity; you exert none in return.",
+    "B": "Earth exerts a pull on you, you exert a pull on Earth, and gravity exists between you and every mass around you.",
+    "C": "Gravity exists only between planets, not nearby objects.",
+    "D": "Gravity works only when objects are touching."
+  },
+  "winners": [
+    {
+      "k_id": "passage_47:k3",
+      "text": "Universal gravitation also means that while Earth exerts a pull on you , you exert a pull on Earth . In fact , there is gravity between you and every mass around you .",
+      "bid": 5.653,
+      "score": 0.821233,
+      "bid_per_score": 6.883551,
+      "v": 0.821233,
+      "ratio": 6.883551
+    },
+    {
+      "k_id": "passage_37:k4",
+      "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are .",
+      "bid": 4.5052,
+      "score": 0.634655,
+      "bid_per_score": 7.098714,
+      "v": 0.634655,
+      "ratio": 7.098714
+    },
+    {
+      "k_id": "passage_47:k2",
+      "text": "Universal gravitation means that all objects are affected by gravity in the same way . This is the reason the apple falling from the tree and the Moon being held in orbit is the same .",
+      "bid": 5.1429,
+      "score": 0.648442,
+      "bid_per_score": 7.931186,
+      "v": 0.648442,
+      "ratio": 7.931186
+    },
+    {
+      "k_id": "passage_47:k4",
+      "text": "Even tiny molecules of gas are attracted to one another by the force of gravity . Newtons law had a huge impact on how people thought about the universe . It explains the motion of objects not only on Earth but in outer space as well .",
+      "bid": 5.1097,
+      "score": 0.604409,
+      "bid_per_score": 8.454033,
+      "v": 0.604409,
+      "ratio": 8.454033
+    },
+    {
+      "k_id": "passage_47:k1",
+      "text": "Newton was the first one to suggest that gravity is universal . That s why his law of gravity is called the law of universal gravitation .",
+      "bid": 4.9407,
+      "score": 0.547765,
+      "bid_per_score": 9.019704,
+      "v": 0.547765,
+      "ratio": 9.019704
+    }
+  ],
+  "payments": {
+    "passage_47:k3": 7.5655,
+    "passage_37:k4": 5.8466,
+    "passage_47:k2": 5.9737,
+    "passage_47:k4": 5.568,
+    "passage_47:k1": 5.0462
+  },
+  "total_payment": 30.0
+}

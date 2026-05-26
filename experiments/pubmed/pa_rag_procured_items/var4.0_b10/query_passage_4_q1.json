@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_4:q1",
+  "question": "How does compound 5531 affect basal enzyme activity, cortisone induction, substrate induction, and dexamethasonephosphate-induced tyrosine aminotransferase activity?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It has no effect on basic enzyme activity, increases cortisone induction, leaves substrate induction unchanged, and inhibits dexamethasonephosphate induction at doses above 5 mug/ml.",
+    "B": "It enhances cortisone induction and substrate induction equally, while inhibiting dexamethasonephosphate induction at high doses.",
+    "C": "It reduces basic enzyme activity in adrenalectomized animals, decreases cortisone induction, and has no effect on dexamethasonephosphate induction.",
+    "D": "It inhibits all forms of enzyme induction, including cortisone and substrate induction, regardless of dose."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k2",
+      "text": "1. The basic activity of the enzymes was not influenced by the substance either in normal or in adrenalectomized animals.",
+      "bid": 3.0822,
+      "v": 0.653969,
+      "ratio": 4.71312
+    },
+    {
+      "k_id": "passage_42:k5",
+      "text": "The enzyme was inhibited by submicromolar concentrations of disulfiram. Estrone, deoxycorticosterone, progesterone and diethylstilbestrol also affected the enzyme activity.",
+      "bid": 4.2336,
+      "v": 0.665552,
+      "ratio": 6.361071
+    }
+  ],
+  "payments": {
+    "passage_4:k2": 4.4384,
+    "passage_42:k5": 4.517
+  },
+  "total_payment": 8.9553
+}

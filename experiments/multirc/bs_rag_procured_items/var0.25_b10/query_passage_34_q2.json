@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_34:q2",
+  "question": "What major action by German prosecutors in 2012 first brought Gurlitt intense attention from the art world, according to the passage?",
+  "gold_answer": "A",
+  "options": {
+    "A": "German prosecutors seized more than 1,200 paintings.",
+    "B": "He donated all of his paintings to the museum.",
+    "C": "He sold the collection privately.",
+    "D": "The paintings were destroyed in a fire."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k4",
+      "text": "Gurlitt grabbed the attention of the art world when German prosecutors seized more than 1,200 paintings from his Munich apartment in 2012 , including works by Picasso and Matisse .",
+      "bid": 5.7317,
+      "score": 0.813301,
+      "bid_per_score": 7.047395,
+      "v": 0.813301,
+      "ratio": 7.047395
+    }
+  ],
+  "payments": {
+    "passage_34:k4": 5.7317
+  },
+  "total_payment": 5.7317
+}

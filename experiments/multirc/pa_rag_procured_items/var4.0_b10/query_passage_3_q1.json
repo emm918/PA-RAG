@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_3:q1",
+  "question": "After the initial whoosh of air escaping during the shuttle malfunction, what visual phenomenon occurred without the sound that would normally accompany it?",
+  "gold_answer": "B",
+  "options": {
+    "A": "There was thunder after the lightning.",
+    "B": "There was lightning but no thunder.",
+    "C": "There were screams everywhere.",
+    "D": "Nothing at all could be seen."
+  },
+  "winners": [
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 2.0584,
+      "score": 0.46266,
+      "bid_per_score": 4.449027,
+      "v": 0.46266,
+      "ratio": 4.449027
+    },
+    {
+      "k_id": "passage_35:k2",
+      "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers .",
+      "bid": 3.1468,
+      "score": 0.504272,
+      "bid_per_score": 6.240381,
+      "v": 0.504272,
+      "ratio": 6.240381
+    }
+  ],
+  "payments": {
+    "passage_36:k2": 2.8951,
+    "passage_35:k2": 3.1555
+  },
+  "total_payment": 6.0506
+}

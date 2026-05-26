@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_41:q1",
+  "question": "What is abrasion in the context of weathering?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It occurs only due to wind.",
+    "B": "It is a form of chemical weathering.",
+    "C": "It is a form of mechanical weathering in which one rock bumps against another.",
+    "D": "It changes the rock into another type of rock."
+  },
+  "winners": [
+    {
+      "k_id": "passage_41:k1",
+      "text": "Abrasion is another type of weathering . Like ice wedging , it is a form of mechanical weathering . Like ice wedging , abrasion does not change the rock into another type of rock . With abrasion , one rock or piece of sediment bumps against another rock .",
+      "bid": 8.5359,
+      "score": 0.835981,
+      "bid_per_score": 10.210589,
+      "v": 0.835981,
+      "ratio": 10.210589
+    },
+    {
+      "k_id": "passage_41:k3",
+      "text": "As they collide , they begin to chip away at each other . Angular rocks become more rounded with each collision . Strong winds cause abrasion . The wind carries sediment . This sediment is thrown against other rocky surfaces by the wind . It is like sand - blasting a rock .",
+      "bid": 6.9655,
+      "score": 0.713271,
+      "bid_per_score": 9.765543,
+      "v": 0.713271,
+      "ratio": 9.765543
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.438295,
+      "bid_per_score": 8.419961,
+      "v": 0.438295,
+      "ratio": 8.419961
+    }
+  ],
+  "payments": {
+    "passage_41:k1": 8.5359,
+    "passage_41:k3": 6.9655,
+    "passage_45:k2": 3.6904
+  },
+  "total_payment": 19.1918
+}

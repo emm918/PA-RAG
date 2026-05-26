@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_8:q2",
+  "question": "Which ester hydrolases are identified in the study, and what is their cellular localization?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Multiple ester hydrolases are identified, including lysosomal enzymes.",
+    "B": "Only one ester hydrolase is identified, and it is cytosolic.",
+    "C": "No ester hydrolases are identified.",
+    "D": "All ester hydrolases are membrane-bound only."
+  },
+  "winners": [
+    {
+      "k_id": "passage_8:k1",
+      "text": "Five distinct ester hydrolases (EC 3-1) have been characterized in guinea-pig epidermis.",
+      "bid": 4.5931,
+      "v": 0.660613,
+      "ratio": 6.952809
+    },
+    {
+      "k_id": "passage_43:k1",
+      "text": "Enzymes capable of hydrolyzing esters of thiocholine have been assayed in extracts of Solanum melongena L. (eggplant) and Zea Mays L. (corn).",
+      "bid": 5.7307,
+      "v": 0.578625,
+      "ratio": 9.904042
+    },
+    {
+      "k_id": "passage_8:k2",
+      "text": "These are carboxylic esterase, acid phosphatase, pyrophosphatase, and arylsulphatase A and B.",
+      "bid": 5.308,
+      "v": 0.577282,
+      "ratio": 9.194792
+    },
+    {
+      "k_id": "passage_8:k3",
+      "text": "Their properties are consistent with those of lysosomal enzymes.",
+      "bid": 5.5645,
+      "v": 0.57032,
+      "ratio": 9.756772
+    },
+    {
+      "k_id": "passage_47:k3",
+      "text": "Well known inhibitors of (Na+ + K+)-ATPase, mitochondria ATPase and Ca(2+)-ATPase in the erthrocyte do not inhibit the enzyme. In the subcellular order the enzyme may be assumed to be localized in the smooth endoplasmic reticulum fraction containing cell and Golgi body membrane fragments and in the tissue order in the enamel organ containing an ameloblast layer, stratum intermedium and stellate reticulum.",
+      "bid": 5.5014,
+      "v": 0.546749,
+      "ratio": 10.061978
+    }
+  ],
+  "payments": {
+    "passage_8:k1": 4.5931,
+    "passage_43:k1": 5.7307,
+    "passage_8:k2": 5.308,
+    "passage_8:k3": 5.5645,
+    "passage_47:k3": 5.5014
+  },
+  "total_payment": 26.6977
+}

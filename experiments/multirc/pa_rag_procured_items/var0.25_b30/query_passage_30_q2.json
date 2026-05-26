@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_30:q2",
+  "question": "What is explicitly stated about García Márquez's age and his hospital admission in Mexico earlier that week?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He was 87 and had been admitted to a hospital in Mexico earlier that week.",
+    "B": "He was 67 and remained in Colombia.",
+    "C": "His age was not given and he was admitted months earlier.",
+    "D": "He was 97 and immediately discharged before any treatment."
+  },
+  "winners": [
+    {
+      "k_id": "passage_30:k4",
+      "text": "García Márquez has spent many years in Mexico and has a huge following there.",
+      "bid": 4.1363,
+      "score": 0.663316,
+      "bid_per_score": 6.235854,
+      "v": 0.663316,
+      "ratio": 6.235854
+    },
+    {
+      "k_id": "passage_30:k1",
+      "text": "( CNN ) -- Gabriel García Márquez , widely regarded as one of the most important contemporary Latin American authors , was admitted to a hospital in Mexico earlier this week , according to the Ministry of Health . The Nobel Prize recipient , known as \" Gabo , \" had infections in his lungs and his urinary tract .\nHe was suffering from dehydration , the ministry said .",
+      "bid": 4.525,
+      "score": 0.713947,
+      "bid_per_score": 6.337991,
+      "v": 0.713947,
+      "ratio": 6.337991
+    },
+    {
+      "k_id": "passage_30:k2",
+      "text": "García Márquez , 87 , is responding well to antibiotics , but his release date is still to be determined .",
+      "bid": 4.8305,
+      "score": 0.670539,
+      "bid_per_score": 7.203886,
+      "v": 0.670539,
+      "ratio": 7.203886
+    },
+    {
+      "k_id": "passage_30:k3",
+      "text": "García Márquez was born in the northern Colombian town of Aracataca , the inspiration for the fictional town of Macondo , the setting of the 1967 novel \" One Hundred Years of Solitude . \"",
+      "bid": 5.4202,
+      "score": 0.546503,
+      "bid_per_score": 9.917891,
+      "v": 0.546503,
+      "ratio": 9.917891
+    }
+  ],
+  "payments": {
+    "passage_30:k4": 7.6704,
+    "passage_30:k1": 8.2559,
+    "passage_30:k2": 7.754,
+    "passage_30:k3": 6.3196
+  },
+  "total_payment": 30.0
+}

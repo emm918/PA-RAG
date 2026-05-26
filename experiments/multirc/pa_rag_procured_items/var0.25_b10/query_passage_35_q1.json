@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_35:q1",
+  "question": "Where was Air New Zealand's 'Safety in Paradise' video filmed?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The Cook Islands.",
+    "B": "New York.",
+    "C": "London.",
+    "D": "Sydney."
+  },
+  "winners": [
+    {
+      "k_id": "passage_35:k4",
+      "text": "The \" Safety in Paradise \" video , which rolls out on Air New Zealand flights at the end of February , is beautifully shot and certainly cheerful and fun . It was filmed in the Cook Islands -- home to several stunning beaches -- and coincides with the 50th anniversary of Sports Illustrated 's Swimsuit franchise .",
+      "bid": 4.3117,
+      "score": 0.836513,
+      "bid_per_score": 5.154319,
+      "v": 0.836513,
+      "ratio": 5.154319
+    },
+    {
+      "k_id": "passage_35:k1",
+      "text": "( CNN ) -- Air New Zealand 's latest in - flight safety video , released Tuesday , is already another viral hit but is encountering some turbulence over its use of several bikini - clad Sports Illustrated models .",
+      "bid": 4.6801,
+      "score": 0.758913,
+      "bid_per_score": 6.166876,
+      "v": 0.758913,
+      "ratio": 6.166876
+    }
+  ],
+  "payments": {
+    "passage_35:k4": 5.2432,
+    "passage_35:k1": 4.7568
+  },
+  "total_payment": 10.0
+}

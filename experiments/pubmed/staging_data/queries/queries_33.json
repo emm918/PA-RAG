@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_33:q1",
+    "question": "Based on the reduction kinetics of metmyoglobin by FeCDTA2- and the inhibitory effects of CN- and OH-, which statement correctly compares the reactivity and inhibition mechanisms?",
+    "options": {
+      "A": "CN- inhibits reduction more strongly than OH- because the rate constant for Mb+CN- reduction is lower than for Mb+OH-, and both inhibitors work by forming complexes that are less reactive than Mb0.",
+      "B": "OH- inhibits reduction more strongly than CN- because the rate constant for Mb+OH- reduction is higher than for Mb+CN-, and both inhibitors work by altering the reduction potential of Mb0.",
+      "C": "CN- and OH- have similar inhibition effects because their rate constants for reduction are close in value, and they inhibit by competing with FeCDTA2- for binding to metmyoglobin.",
+      "D": "Neither CN- nor OH- significantly inhibits reduction because their rate constants are comparable to that of Mb0, and inhibition occurs through a different mechanism unrelated to complex formation."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_33:k1",
+      "passage_33:k2"
+    ]
+  },
+  {
+    "q_id": "passage_33:q2",
+    "question": "Considering the reduction of metmyoglobin by FeCDTA2- and the oxidation of oxymyoglobin by FeCDTA-, what can be inferred about the reaction mechanisms and rate constants?",
+    "options": {
+      "A": "The reduction of metmyoglobin involves a simple outer-sphere mechanism with a rate constant of 28 M-1 sec-1, while oxidation of oxymyoglobin proceeds through the deoxy form with a higher rate constant of 1.45 X 10(2) M-1 sec-1, suggesting different mechanistic pathways.",
+      "B": "Both reduction and oxidation reactions have similar rate constants around 28 M-1 sec-1 and proceed through the same outer-sphere mechanism, indicating symmetrical kinetics.",
+      "C": "The oxidation of oxymyoglobin has a lower rate constant than the reduction of metmyoglobin, and both reactions are inhibited by CN- and OH-, implying shared inhibitory effects.",
+      "D": "The reduction potential data for Mb0 directly determines the rate constants for both reduction and oxidation, with oxidation being faster due to a higher equilibrium constant."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_33:k1",
+      "passage_33:k3"
+    ]
+  }
+]

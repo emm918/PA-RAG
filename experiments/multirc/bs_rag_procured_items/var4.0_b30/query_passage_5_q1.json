@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_5:q1",
+  "question": "On the morning of the promised beach trip, what exact clock-hand positions does Sam's mother say will indicate it is time for the family to leave?",
+  "gold_answer": "A",
+  "options": {
+    "A": "They would leave when the big hand on the clock was pointing to the 10, and the little hand was pointing to the 12.",
+    "B": "They would leave when Sam finished counting the sandwiches.",
+    "C": "They would leave after finishing the sandwiches.",
+    "D": "They would leave in the afternoon."
+  },
+  "winners": [
+    {
+      "k_id": "passage_5:k4",
+      "text": "It was Sunday , the day that Sam 's mom and dad had promised to take Sam to the beach .\nSam 's grandma had given a pail and shovel to Sam to use in the sand .\nAt breakfast Sam was so excited he was wiggling in his seat !\nMom told Sam that they would leave when the big hand on the clock was pointing to the 10 , and the little had was pointing to the 12 .\nMom asked Sam if he would like to help make sandwiches for the trip , and Sam said that he wanted to help .\nDad said , \" let 's make a game of it , we need to make a sandwich for each of us .\nThere are three of us , so we need three sandwiches .\nLet 's count as we make the sandwiches ! \"\nSam counted as mom made the sandwiches , one for dad , one for mom and one for Sam .\nThen mom started to make another sandwich !\n\" Mom ! \"\nsaid Sam , \" we have three sandwiches and that makes one sandwich for each of us . \"\nSam 's mom laughed , \" You 're right Sam ! \"\nSam 's mom said she was being silly .",
+      "bid": 6.7569,
+      "score": 0.728711,
+      "bid_per_score": 9.272401,
+      "v": 0.728711,
+      "ratio": 9.272401
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.52754,
+      "bid_per_score": 6.220216,
+      "v": 0.52754,
+      "ratio": 6.220216
+    },
+    {
+      "k_id": "passage_5:k2",
+      "text": "When Sam woke in the morning , he was super excited !",
+      "bid": 5.7375,
+      "score": 0.519953,
+      "bid_per_score": 11.034655,
+      "v": 0.519953,
+      "ratio": 11.034655
+    },
+    {
+      "k_id": "passage_5:k3",
+      "text": "Today was the day !",
+      "bid": 3.0822,
+      "score": 0.424801,
+      "bid_per_score": 7.255721,
+      "v": 0.424801,
+      "ratio": 7.255721
+    },
+    {
+      "k_id": "passage_8:k2",
+      "text": "One Saturday afternoon , she sits at the kitchen table . She draws a picture of her family .",
+      "bid": 5.8616,
+      "score": 0.421459,
+      "bid_per_score": 13.907965,
+      "v": 0.421459,
+      "ratio": 13.907965
+    },
+    {
+      "k_id": "passage_6:k2",
+      "text": "Sometimes Timothy pretends he is a famous baseball pitcher for his favorite team with his friends . He plays with his friends Mandy and Andrew .",
+      "bid": 4.6303,
+      "score": 0.407348,
+      "bid_per_score": 11.366876,
+      "v": 0.407348,
+      "ratio": 11.366876
+    }
+  ],
+  "payments": {
+    "passage_5:k4": 6.7569,
+    "passage_5:k1": 3.2814,
+    "passage_5:k2": 5.7375,
+    "passage_5:k3": 3.0822,
+    "passage_8:k2": 5.8616,
+    "passage_6:k2": 4.6303
+  },
+  "total_payment": 29.35
+}

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_49:q1",
+  "question": "What happens in the Northern Hemisphere on June 21 according to the passage?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It is the longest day and shortest night of the year.",
+    "B": "It is the shortest day of the year.",
+    "C": "Winter begins.",
+    "D": "The North Pole points away from the Sun."
+  },
+  "winners": [
+    {
+      "k_id": "passage_49:k2",
+      "text": "For example , in the Northern hemisphere summer begins on June 21 .\nOn this date , the North Pole is pointed directly toward the Sun .\nThis is the longest day and shortest night of the year in the Northern Hemisphere .",
+      "bid": 5.7679,
+      "score": 0.717826,
+      "bid_per_score": 8.035199,
+      "v": 0.717826,
+      "ratio": 8.035199
+    }
+  ],
+  "payments": {
+    "passage_49:k2": 5.7679
+  },
+  "total_payment": 5.7679
+}

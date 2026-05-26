@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_50:q1",
+    "question": "Based on the pH dependencies and sodium acetate effects on yeast glutathione reductase, which combination of conditions would most likely lead to both substrate inhibition and enzyme activation?",
+    "options": {
+      "A": "pH 6.0 with low sodium acetate concentration",
+      "B": "pH 7.5 with high sodium acetate concentration",
+      "C": "pH 5.0 with low sodium acetate concentration",
+      "D": "pH 5.5 with high sodium acetate concentration"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_50:k1",
+      "passage_50:k2",
+      "passage_50:k4"
+    ]
+  },
+  {
+    "q_id": "passage_50:q2",
+    "question": "Considering the kinetic parameters and buffer effects, under which scenario would the enzyme likely exhibit constant apparent Michaelis constant and turnover number while being inhibited by sodium acetate?",
+    "options": {
+      "A": "pH 6.0 with high sodium acetate concentration",
+      "B": "pH 5.0 with low sodium acetate concentration",
+      "C": "pH 7.0 with low sodium acetate concentration",
+      "D": "pH 8.0 with high sodium acetate concentration"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_50:k1",
+      "passage_50:k4"
+    ]
+  }
+]

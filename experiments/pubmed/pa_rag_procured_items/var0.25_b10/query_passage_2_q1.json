@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_2:q1",
+  "question": "How do BA 1 and ifosfamide (IF) compare in recovery rate, lethality, dosage level, and response to hyperglycemia in DS carcinosarcoma-bearing Wistar rats?",
+  "gold_answer": "A",
+  "options": {
+    "A": "BA 1 at about 12% LD50 yields 40% recovery with negligible lethality and reaches 80% recovery in one hyperglycemia test, whereas IF at 47% LD50 yields 25% recovery with 18% lethality and shows no further improvement under hyperglycemia.",
+    "B": "BA 1 at about 12% LD50 yields 25% recovery with 18% lethality and rises to 40% under hyperglycemia, whereas IF at 47% LD50 yields 40% recovery with negligible lethality and is unchanged by hyperglycemia.",
+    "C": "BA 1 at 47% LD50 yields 40% recovery with 18% lethality, whereas IF at 12% LD50 yields 25% recovery and improves markedly under hyperglycemia.",
+    "D": "BA 1 and IF show similar recovery, lethality, dosage efficiency, and response to hyperglycemia."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k2",
+      "text": "Experiments in 214 DS carcinosarcoma bearing Wistar rats have shown that BA 1, at a dosage of only about 12 percent LD50 (150 mg kg) and negligible lethality (1.7 percent), results in a recovery rate of 40 percent without hyperglycemia and, in one test, of 80 percent with hyperglycemia.",
+      "bid": 4.0245,
+      "v": 0.835752,
+      "ratio": 4.8154
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "Under otherwise unchanged conditions the reference substance ifosfamide (IF) -- a further development of cyclophosphamide -- applied without hyperglycemia in its most efficient dosage of 47 percent LD50 (150 mg kg) brought about a recovery rate of 25 percent at a lethality of 18 percent. (Contrary to BA 1, 250-min hyperglycemia caused no further improvement of the recovery rate.)",
+      "bid": 4.3489,
+      "v": 0.784721,
+      "ratio": 5.54198
+    }
+  ],
+  "payments": {
+    "passage_2:k2": 5.1575,
+    "passage_2:k3": 4.8425
+  },
+  "total_payment": 10.0
+}

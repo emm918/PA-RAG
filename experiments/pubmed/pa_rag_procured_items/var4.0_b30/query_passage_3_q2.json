@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_3:q2",
+  "question": "What do myocardial blood-flow experiments in anaesthetized dogs show about vasodilatory capacity in all myocardial layers, and how do these results relate to different intramural flow patterns under hypoxia and drug-induced vasodilation?",
+  "gold_answer": "C",
+  "options": {
+    "A": "They demonstrate limited vasodilatory capacity in subendocardial layers only, explaining why hypoxia maintains the gradient while drugs do not.",
+    "B": "They demonstrate no vasodilatory capacity in any layers, making the flow patterns under hypoxia and drugs identical.",
+    "C": "They demonstrate considerable vasodilatory capacity in all layers utilizable by drugs, with differences in flow patterns supporting a hypothesis about regional metabolism gradients.",
+    "D": "They demonstrate vasodilatory capacity only in subepicardial layers, leading to decreased gradients under drug-induced vasodilation compared to hypoxia."
+  },
+  "winners": [
+    {
+      "k_id": "passage_3:k7",
+      "text": "The differences observed for the intramural distribution pattern of flow under hypoxia and drug induced vasodilation support the hypothesis that this pattern reflects corresponding gradients of regional myocardial metabolism.",
+      "bid": 3.2814,
+      "v": 0.85063,
+      "ratio": 3.857628
+    },
+    {
+      "k_id": "passage_3:k1",
+      "text": "The distribution of blood flow to the subendocardial, medium and subepicardial layers of the left ventricular free wall was studied in anaesthetized dogs under normoxic (A), hypoxic (B) conditions and under pharmacologically induced (etafenone) coronary vasodilation (C).",
+      "bid": 3.2939,
+      "v": 0.75198,
+      "ratio": 4.38032
+    },
+    {
+      "k_id": "passage_3:k4",
+      "text": "In hypoxia induced vasodilation this transmural gradient of flow was persistent.",
+      "bid": 5.1321,
+      "v": 0.729113,
+      "ratio": 7.038774
+    },
+    {
+      "k_id": "passage_3:k6",
+      "text": "In contrast to some findings these experiments demonstrate that a considerable vasodilatory capacity exists in all layers of the myocardium and can be utilized by drugs.",
+      "bid": 5.935,
+      "v": 0.773387,
+      "ratio": 7.674064
+    }
+  ],
+  "payments": {
+    "passage_3:k7": 8.2147,
+    "passage_3:k1": 7.262,
+    "passage_3:k4": 7.0412,
+    "passage_3:k6": 7.4688
+  },
+  "total_payment": 29.9868
+}

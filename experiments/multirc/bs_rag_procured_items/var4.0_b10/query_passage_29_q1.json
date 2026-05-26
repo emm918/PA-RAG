@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_29:q1",
+  "question": "Who told CNN that the Hindu man was hacked to death at Raikia?",
+  "gold_answer": "B",
+  "options": {
+    "A": "A journalist from New Delhi.",
+    "B": "Krishan Kumar, Kandhamal's top administrative official.",
+    "C": "A church leader from Raikia.",
+    "D": "An unnamed member of the mob."
+  },
+  "winners": [
+    {
+      "k_id": "passage_29:k3",
+      "text": "Krishan Kumar , Kandhamal 's top administrative official , told CNN the Hindu man was hacked to death at Raikia .",
+      "bid": 3.1328,
+      "score": 0.805972,
+      "bid_per_score": 3.88694,
+      "v": 0.805972,
+      "ratio": 3.88694
+    },
+    {
+      "k_id": "passage_29:k1",
+      "text": "NEW DELHI , India ( CNN ) -- A mob killed a Hindu man in the Indian state of Orissa Thursday as another group attacked a church in another part of the state 's troubled Kandhamal district , authorities said Friday .",
+      "bid": 4.2875,
+      "score": 0.537344,
+      "bid_per_score": 7.979006,
+      "v": 0.537344,
+      "ratio": 7.979006
+    },
+    {
+      "k_id": "passage_36:k2",
+      "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead .",
+      "bid": 2.0584,
+      "score": 0.407346,
+      "bid_per_score": 5.053171,
+      "v": 0.407346,
+      "ratio": 5.053171
+    }
+  ],
+  "payments": {
+    "passage_29:k3": 3.1328,
+    "passage_29:k1": 4.2875,
+    "passage_36:k2": 2.0584
+  },
+  "total_payment": 9.4786
+}

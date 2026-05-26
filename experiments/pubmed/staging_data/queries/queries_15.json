@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_15:q1",
+    "question": "Based on the study of glutamate dehydrogenase with NAD+ and NADP+, which combination of factors correctly describes the rate-limiting steps and the effects of coenzymes on reaction rates and inhibition?",
+    "options": {
+      "A": "The rate-limiting step for (E-NAD(P)H-kg) formation is coenzyme binding to (E-gl), and NAD+ shows 50% higher rates than NADP+ with substrate inhibition only for NAD+ at high glutamate.",
+      "B": "The rate-limiting step for (E-NAD(P)H-gl) formation is kg dissociation, and NADP+ shows 50% higher rates than NAD+ with no substrate inhibition for either coenzyme.",
+      "C": "Both rate-limiting steps involve coenzyme dissociation, and NAD+ and NADP+ have equal rates with substrate inhibition for both at high glutamate.",
+      "D": "The rate-limiting steps are reversed for the two complexes, and NADP+ has higher rates than NAD+ with inhibition only for NADP+ at high glutamate."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_15:k2",
+      "passage_15:k3"
+    ]
+  },
+  {
+    "q_id": "passage_15:q2",
+    "question": "Considering the regulatory effects of ADP and GTP on complex formation and the interpretation of steady-state assay results, which statement accurately integrates the findings on enzyme activity and substrate inhibition?",
+    "options": {
+      "A": "ADP enhances (E-NAD(P)H-gl) formation and inhibits (E-NAD(P)H-kg) formation, while GTP has opposite effects, and the higher NAD+ activity does not involve ADP site binding, with substrate inhibition not due to (E-NAD(P)H-gl) formation.",
+      "B": "ADP inhibits both complex formations, while GTP enhances both, and the higher NAD+ activity is due to ADP site binding, with substrate inhibition caused by (E-NAD(P)H-gl) formation.",
+      "C": "ADP and GTP both enhance (E-NAD(P)H-gl) formation, and the higher NADP+ activity involves GTP effects, with substrate inhibition significant at Km concentrations.",
+      "D": "ADP reduces (E-NAD(P)H-gl) formation and increases (E-NAD(P)H-kg) formation, while GTP has no effect, and substrate inhibition is directly linked to (E-NAD(P)H-gl) Km values."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_15:k3",
+      "passage_15:k4",
+      "passage_15:k5"
+    ]
+  }
+]

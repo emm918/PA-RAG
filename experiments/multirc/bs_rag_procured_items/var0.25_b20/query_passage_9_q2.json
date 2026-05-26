@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_9:q2",
+  "question": "When the narrator hesitates before entering the cellars again, how does he describe those rooms, and what reasoning finally persuades him not to avoid the task?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The cellars are ordinary and bright, so he decides to wait until daylight.",
+    "B": "The cellars are the hugest and weirdest rooms in the house, but he decides not to shirk the task because they seem unlikely to contain danger.",
+    "C": "The cellars are safe and familiar, and he had already searched them after the attack.",
+    "D": "The cellars terrify him so much that he immediately abandons the inspection."
+  },
+  "winners": [
+    {
+      "k_id": "passage_9:k4",
+      "text": "For , perhaps , the half of a minute , I hesitated . I would have been very willing to forego the task -- as , indeed , I am inclined to think any man well might -- for of all the great , awe - inspiring rooms in this house , the cellars are the hugest and weirdest . Great , gloomy caverns of places , unlit by any ray of daylight . Yet , I would not shirk the work . I felt that to do so would smack of sheer cowardice . Besides , as I reassured myself , the cellars were really the most unlikely places in which to come across anything dangerous ; considering that they can be entered , only through a heavy oaken door , the key of which , I carry always on my person .",
+      "bid": 5.5645,
+      "score": 0.680141,
+      "bid_per_score": 8.181368,
+      "v": 0.680141,
+      "ratio": 8.181368
+    },
+    {
+      "k_id": "passage_9:k3",
+      "text": "Everything appeared to be in order , and I was on the point of extinguishing my candle , when the thought suggested itself to me to have another glance ' round the cellars . I had not , if I remember rightly , been into them since my hasty search on the evening of the attack .",
+      "bid": 5.308,
+      "score": 0.558297,
+      "bid_per_score": 9.507461,
+      "v": 0.558297,
+      "ratio": 9.507461
+    },
+    {
+      "k_id": "passage_13:k3",
+      "text": "The floor was comparatively smooth , for the dirt which lay thick upon it had been trodden and tramped by many feet until few inequalities remained . The passage was tortuous , and as it was very dark and the walls rough and rocky , Tibo was scratched and bruised from the many bumps he received . Bukawai walked as rapidly through the winding gallery as one would traverse a familiar lane by daylight . He knew every twist and turn as a mother knows the face of her child , and he seemed to be in a hurry .",
+      "bid": 5.3395,
+      "score": 0.423768,
+      "bid_per_score": 12.599942,
+      "v": 0.423768,
+      "ratio": 12.599942
+    }
+  ],
+  "payments": {
+    "passage_9:k4": 5.5645,
+    "passage_9:k3": 5.308,
+    "passage_13:k3": 5.3395
+  },
+  "total_payment": 16.2119
+}

@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_21:q2",
+  "question": "What evidence supports the conclusion that the amino-terminal region of bovine liver dihydrofolate reductase is involved in substrate binding, and how does this relate to its purification and inhibition properties?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Automatic Edman degradation identified 34 of 37 residues, showing homology to S. faecium and E. coli reductases, which strengthens the idea of this region contributing to the dihydrofolate binding site, while the enzyme is not inhibited by antiserum to S. faecium reductase.",
+    "B": "The enzyme has a specific activity of 100 units/mg and is homogeneous, with a molecular weight of 21500, suggesting structural uniqueness in binding compared to other vertebrates.",
+    "C": "The purification uses an affinity gel based on pteroyl-L-lysine, and the enzyme is inhibited by mercurials, indicating a role in binding similar to bacterial reductases.",
+    "D": "The pH optimum shifts with ionic strength, and the enzyme is purified in high yield, implying that the binding site is conserved across species including bacteria."
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k5",
+      "text": "Automatic Edman degradation has been used to determine 34 of the amino-terminal 37 amino acid residues. Considerable homology exists between this region and the corresponding regions of the reductase from S. faecium and from Escherichia coli. This strengthens the idea that this region contributes to the structure of the binding site for dihydrofolate.",
+      "bid": 4.3387,
+      "v": 0.690587,
+      "ratio": 6.282556
+    },
+    {
+      "k_id": "passage_21:k4",
+      "text": "Unlike the reductase of many other vertebrate tissues, the bovine enzyme is inhibited by mercurials rather than activated and it has a single pH optimum at both low and high ionic strength. However, the position of the pH optimum is shifted and the activity increased by increasing ionic strength.",
+      "bid": 4.2764,
+      "v": 0.605027,
+      "ratio": 7.068186
+    }
+  ],
+  "payments": {
+    "passage_21:k5": 5.1602,
+    "passage_21:k4": 4.5209
+  },
+  "total_payment": 9.6811
+}

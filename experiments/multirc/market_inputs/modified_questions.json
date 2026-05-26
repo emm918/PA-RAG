@@ -1,0 +1,760 @@
+[
+  {
+    "q_id": "passage_35:q2",
+    "question": "According to the description of earlier Air New Zealand safety videos, which types of recognizable figures or themes had previously been featured before the 'Safety in Paradise' version?",
+    "options": {
+      "A": "Hobbits, Bear Grylls, and the All Blacks rugby team.",
+      "B": "Only technical flight diagrams.",
+      "C": "No specific themes or people are mentioned.",
+      "D": "Only politicians and news anchors."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_35:k2",
+        "text": "View the video here Previous versions of the video -- starring anything from Hobbits to Bear Grylls to New Zealand 's all conquering All Blacks rugby team -- have revolutionized the on - board safety message airlines deliver to passengers ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_9:q2",
+    "question": "When the narrator hesitates before entering the cellars again, how does he describe those rooms, and what reasoning finally persuades him not to avoid the task?",
+    "options": {
+      "A": "The cellars are ordinary and bright, so he decides to wait until daylight.",
+      "B": "The cellars are the hugest and weirdest rooms in the house, but he decides not to shirk the task because they seem unlikely to contain danger.",
+      "C": "The cellars are safe and familiar, and he had already searched them after the attack.",
+      "D": "The cellars terrify him so much that he immediately abandons the inspection."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_9:k4",
+        "text": "For , perhaps , the half of a minute , I hesitated . I would have been very willing to forego the task -- as , indeed , I am inclined to think any man well might -- for of all the great , awe - inspiring rooms in this house , the cellars are the hugest and weirdest . Great , gloomy caverns of places , unlit by any ray of daylight . Yet , I would not shirk the work . I felt that to do so would smack of sheer cowardice . Besides , as I reassured myself , the cellars were really the most unlikely places in which to come across anything dangerous ; considering that they can be entered , only through a heavy oaken door , the key of which , I carry always on my person ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_37:q2",
+    "question": "How does the passage characterize both the reach of gravity and the way its force changes as the distance between objects increases?",
+    "options": {
+      "A": "Gravity acts only when objects touch, and its force stays the same at all distances.",
+      "B": "Gravity can act over very large distances, but the force becomes weaker as objects get farther apart.",
+      "C": "Gravity acts only inside the atmosphere and becomes stronger with distance.",
+      "D": "Gravity cannot affect planets or moons."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_37:k4",
+        "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_14:q1",
+    "question": "After leaving the army because his liberal views made him suspect to the government, what kind of work did Cavour devote himself to during the following twelve years?",
+    "options": {
+      "A": "He immediately became prime minister.",
+      "B": "He managed a family estate and devoted himself to agricultural work and improvements.",
+      "C": "He left Italy permanently.",
+      "D": "He returned to military service for life."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_14:k1",
+        "text": "Cavour was a younger son of a noble Piedmontese family , and entered the army in 1826 , serving in the engineers . His liberal sentiments made him distrusted by the government of Charles Felix as a dangerous man , and he was doomed to an inactive life in an unimportant post . He soon quitted the army , and embarked in business operations as manager of one of the estates of his family . For twelve years he confined himself to agricultural labors , making himself acquainted with all the details of business and with the science of agriculture , introducing such improvements as the use of guano , and promoting agricultural associations ; but he was not indifferent at the same time to public affairs , being one of the most zealous advocates of constitutional liberty ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_33:q2",
+    "question": "Before the latest hostage situation in Grenoble, what broader pattern of labor unrest in France does the passage explicitly identify?",
+    "options": {
+      "A": "No similar incidents had happened before.",
+      "B": "There had been a series of similar incidents in France during disputes over layoffs and closures.",
+      "C": "Only one unrelated incident had occurred in Germany.",
+      "D": "All previous incidents happened after the Grenoble event."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_33:k1",
+        "text": "Paris , France ( CNN ) -- Hundreds of French workers , angry about proposed layoffs at a Caterpillar factory , were holding executives of the company hostage Tuesday , a spokesman for the workers said . Caterpillar 's French staff say they are angry about a lack of negotiations over layoffs . It is at least the third time this month that French workers threatened with cutbacks have blockaded managers in their offices to demand negotiations ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_5:q1",
+    "question": "On the morning of the promised beach trip, what exact clock-hand positions does Sam's mother say will indicate it is time for the family to leave?",
+    "options": {
+      "A": "They would leave when the big hand on the clock was pointing to the 10, and the little hand was pointing to the 12.",
+      "B": "They would leave when Sam finished counting the sandwiches.",
+      "C": "They would leave after finishing the sandwiches.",
+      "D": "They would leave in the afternoon."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_5:k4",
+        "text": "It was Sunday , the day that Sam 's mom and dad had promised to take Sam to the beach .\nSam 's grandma had given a pail and shovel to Sam to use in the sand .\nAt breakfast Sam was so excited he was wiggling in his seat !\nMom told Sam that they would leave when the big hand on the clock was pointing to the 10 , and the little had was pointing to the 12 .\nMom asked Sam if he would like to help make sandwiches for the trip , and Sam said that he wanted to help .\nDad said , \" let 's make a game of it , we need to make a sandwich for each of us .\nThere are three of us , so we need three sandwiches .\nLet 's count as we make the sandwiches ! \"\nSam counted as mom made the sandwiches , one for dad , one for mom and one for Sam .\nThen mom started to make another sandwich !\n\" Mom ! \"\nsaid Sam , \" we have three sandwiches and that makes one sandwich for each of us . \"\nSam 's mom laughed , \" You 're right Sam ! \"\nSam 's mom said she was being silly ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_3:q1",
+    "question": "After the initial whoosh of air escaping during the shuttle malfunction, what visual phenomenon occurred without the sound that would normally accompany it?",
+    "options": {
+      "A": "There was thunder after the lightning.",
+      "B": "There was lightning but no thunder.",
+      "C": "There were screams everywhere.",
+      "D": "Nothing at all could be seen."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_3:k1",
+        "text": "Hotel California Fact : Sound is a vibration .\nSound travels as a mechanical wave through a medium , and in space , there is no medium ."
+      },
+      {
+        "k_id": "passage_3:k2",
+        "text": "So when my shuttle malfunctioned and the airlocks did n't keep the air in , I heard nothing .\nAfter the first whoosh of the air being sucked away , there was lightning , but no thunder .\nEyes bulging in panic , but no screams .\nQuiet and peaceful , right ?"
+      }
+    ]
+  },
+  {
+    "q_id": "passage_46:q1",
+    "question": "Which examples are given in the passage to illustrate renewable resources, and what does it specifically say about how one of them can be replaced after use?",
+    "options": {
+      "A": "Timber and sunlight are given as renewable resources, and new trees can be planted to replace cut timber.",
+      "B": "Coal and oil are given as renewable resources, and they regrow naturally in one year.",
+      "C": "Only water is listed as renewable, and replacement is impossible.",
+      "D": "Sunlight is nonrenewable, but timber is not discussed."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_46:k1",
+        "text": "Renewable resources can be renewed as they are used .\nAn example is timber , which comes from trees .\nNew trees can be planted to replace those that are cut down ."
+      },
+      {
+        "k_id": "passage_46:k2",
+        "text": "Sunlight is a renewable resource .\nIt seems we will never run out of that !"
+      }
+    ]
+  },
+  {
+    "q_id": "passage_12:q2",
+    "question": "When Mr. Steadman reluctantly goes to the printing office in search of the paper, how does Mr. Driggs react both to the request itself and to their earlier disagreement?",
+    "options": {
+      "A": "Mr. Driggs refuses to provide the paper.",
+      "B": "Mr. Driggs is pleased to provide the paper and appears to bear Mr. Steadman no ill will for his earlier plain talk.",
+      "C": "Headquarters sends the requested details before the paper is found.",
+      "D": "Mr. Steadman angrily tears the wrapper off the paper."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_12:k2",
+        "text": "There was no help coming from headquarters , and from the wording of the telegram there seemed to be a reason for their not giving clear details . He must get a copy of the paper . Reluctantly he went to the printing office and made known his errand ."
+      },
+      {
+        "k_id": "passage_12:k3",
+        "text": "Mr. Driggs was delighted to give him the paper -- he had it some place , though he very seldom opened any of his exchanges .\nHe evidently bore Mr. Steadman no ill - will for his plain talk two weeks ago .\nWith some difficulty he found it , with its wrapper still intact .\nIt was a loose wrapper , which slipped off and on easily .\nMr. Steadman remarked carelessly that there was an editorial in it to which his attention had been drawn , on hearing which Mr. Driggs turned his head and winked at an imaginary accomplice ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_34:q2",
+    "question": "What major action by German prosecutors in 2012 first brought Gurlitt intense attention from the art world, according to the passage?",
+    "options": {
+      "A": "German prosecutors seized more than 1,200 paintings.",
+      "B": "He donated all of his paintings to the museum.",
+      "C": "He sold the collection privately.",
+      "D": "The paintings were destroyed in a fire."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_34:k4",
+        "text": "Gurlitt grabbed the attention of the art world when German prosecutors seized more than 1,200 paintings from his Munich apartment in 2012 , including works by Picasso and Matisse ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_8:q1",
+    "question": "When Lucy's mother brings home Oliver, the brown dog she is pet-sitting, under what condition does she say Lucy may play with him?",
+    "options": {
+      "A": "Lucy cannot play with Oliver at all.",
+      "B": "Oliver is a white dog.",
+      "C": "Lucy can play with Oliver as long as she takes good care of him.",
+      "D": "Oliver barks at Lucy when she tries to play."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_8:k4",
+        "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !"
+      }
+    ]
+  },
+  {
+    "q_id": "passage_36:q1",
+    "question": "According to the report on the Toronto stage collapse, at what approximate time did the structure come down relative to the scheduled arrival of concert spectators?",
+    "options": {
+      "A": "Around 4 p.m.",
+      "B": "After the concert had started.",
+      "C": "At midnight.",
+      "D": "Early in the morning."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_36:k2",
+        "text": "The collapse happened around 4 p.m. , one hour before spectators were set to begin streaming in for a concert by the alternative rock group Radiohead ."
+      },
+      {
+        "k_id": "passage_36:k1",
+        "text": "Crew members ran for their lives when overhanging metalwork crashed onto a stage in a Toronto park Saturday afternoon , pinning and killing one man , authorities said ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_11:q2",
+    "question": "What sequence of moral development in Base Ball does the passage trace, from its earlier habits, through commercial pressure, to the more recent improvement in standards?",
+    "options": {
+      "A": "The game moved from strict honesty to total lawlessness.",
+      "B": "The game first had a tendency to win by questionable means, later saw commerce encroach on the pastime, and more recently that trend was repressed.",
+      "C": "The game was always purely commercial and never changed.",
+      "D": "The game changed only in literary style, not in ethos."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_11:k2",
+        "text": "Experience of more than a quarter of a century has most abundantly proved that the standard of Base Ball has steadily been elevated . It needs no compilation of fact nor any dogmatic assertion on the part of the Editor of the GUIDE to attest that fact . It is a present condition which speaks for itself ."
+      },
+      {
+        "k_id": "passage_11:k4",
+        "text": "In the earlier history of the sport there was a tendency to win by any means that did not actually cross the line of dishonesty . Later there came a season when the commercial end of the game tended to encroach upon the limits of the pastime . This has been repressed in the last two seasons and to - day the morale of Base Ball is of a higher type than it ever has been in the history of the pastime ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_45:q1",
+    "question": "To calculate speed, what two quantities does the passage explicitly say you must know about the motion being measured?",
+    "options": {
+      "A": "How far something travels and how long it takes to travel that far.",
+      "B": "Only the color and shape of the object.",
+      "C": "Only the weight of the object.",
+      "D": "The temperature and air pressure."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_45:k3",
+        "text": "To determine speed you must know two things . First , you must know how far something travels . Second , you need to know how long it takes to travel that far ."
+      },
+      {
+        "k_id": "passage_45:k4",
+        "text": "Speed can be calculated using this formula : speed = distance time A familiar example is the speed of a car ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_7:q2",
+    "question": "Before Joey and Jimmy head to Aunt Julie's pond, what does Joey actually end up eating for breakfast after failing to find his usual foods?",
+    "options": {
+      "A": "Pie.",
+      "B": "Cereal and fruit.",
+      "C": "Oatmeal.",
+      "D": "Nothing."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_7:k2",
+        "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast ."
+      },
+      {
+        "k_id": "passage_7:k3",
+        "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_2:q1",
+    "question": "When Mr. Andrews directs the banker toward one of the oak chairs reserved for members of the bar, what instruction does he give and what exception does he claim applies?",
+    "options": {
+      "A": "He points to an oak chair, orders the banker to sit there, and says the privilege is allowed because the banker is with him.",
+      "B": "He tells the banker to wait outside until the judge arrives.",
+      "C": "He refuses to let the banker sit in the reserved area.",
+      "D": "He leaves the banker to find a seat on his own."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_2:k1",
+        "text": "Mr. Andrews pointed to one of the oak chairs ."
+      },
+      {
+        "k_id": "passage_2:k2",
+        "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right ."
+      },
+      {
+        "k_id": "passage_2:k3",
+        "text": "You 're with ME ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_15:q2",
+    "question": "After going to Boston, what publication step did Poe take there, and what claim does the passage say appeared in the preface regarding when the poems had been written?",
+    "options": {
+      "A": "He published a volume of poetry, and the preface said the poems were written before he was fourteen.",
+      "B": "He published a novel, and the preface said it was written in New York.",
+      "C": "He stopped writing, and the preface denied his authorship.",
+      "D": "He published a newspaper, and the preface praised his fame."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_15:k5",
+        "text": "He went to Boston , where he published a volume of poetry . In the preface to this volume , Poe says that the poems were written before he was fourteen . Though this may not be strictly true , there is little doubt that some of them were ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_38:q1",
+    "question": "Based on the evidence provided, what kind of information do fossils reveal about ancient climates and environmental conditions?",
+    "options": {
+      "A": "They can indicate whether past climates were warm or cold.",
+      "B": "They only show the exact colors of extinct organisms.",
+      "C": "They provide no information about environments.",
+      "D": "They prove that all ancient climates were the same."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_38:k3",
+        "text": "Fossils provide evidence ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_4:q2",
+    "question": "After being introduced to Sarah's inner circle, what memory strategy does the narrator use in hopes of recognizing the people again later in the crowd?",
+    "options": {
+      "A": "The narrator leaves immediately and makes no effort to remember anyone.",
+      "B": "The narrator memorizes their names by writing them down.",
+      "C": "The narrator categorizes the group by their appearances after Sarah pulls him away for introductions.",
+      "D": "Alexis introduces everyone again later one by one."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_4:k3",
+        "text": "Sarah transferred the glass to my free hand and pulled me away from the bar for more introductions , with Alexis trailing after us . I spent the evening listening , mostly . Listening and stuffing my face with all the bits of fine food provided . No one minded ; Sarah 's inner circle was content to fill our circle of couches with plenty of chatter ."
+      },
+      {
+        "k_id": "passage_4:k4",
+        "text": "Ray , a plump man who was grey where he was n't bald . Zheng , short and dark and lean , with a very intense gaze . He made me a little uncomfortable . Kishori , petite , her hair strung out in a series of braids that reached nearly to her waist . I categorized them based on their appearances , hoping I 'd be able to pick them out of the crowd again later ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_13:q1",
+    "question": "After forcing Tibo into the cave and replacing the saplings, how does Bukawai physically seize him as he drags him deeper along the rocky passage?",
+    "options": {
+      "A": "He seizes Tibo roughly by the arm.",
+      "B": "He carries Tibo gently on his back.",
+      "C": "He releases Tibo immediately.",
+      "D": "He leads Tibo by the hand."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_13:k2",
+        "text": "Bukawai removed the primitive door and pushed Tibo within . The hyenas , snarling , rushed past him and were lost to view in the blackness of the interior . Bukawai replaced the saplings and seizing Tibo roughly by the arm , dragged him along a narrow , rocky passage ."
+      },
+      {
+        "k_id": "passage_13:k3",
+        "text": "The floor was comparatively smooth , for the dirt which lay thick upon it had been trodden and tramped by many feet until few inequalities remained . The passage was tortuous , and as it was very dark and the walls rough and rocky , Tibo was scratched and bruised from the many bumps he received . Bukawai walked as rapidly through the winding gallery as one would traverse a familiar lane by daylight . He knew every twist and turn as a mother knows the face of her child , and he seemed to be in a hurry ."
+      },
+      {
+        "k_id": "passage_13:k4",
+        "text": "He jerked poor little Tibo possibly a trifle more ruthlessly than necessary even at the pace Bukawai set ; but the old witch - doctor , an outcast from the society of man , diseased , shunned , hated , feared , was far from possessing an angelic temper . Nature had given him few of the kindlier characteristics of man , and these few Fate had eradicated entirely . Shrewd , cunning , cruel , vindictive , was Bukawai , the witch - doctor."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_1:q2",
+    "question": "In the judge's public remarks to Mr. Thorndike, what principle does he explicitly state about whether justice can be influenced by wealth or by political and social standing?",
+    "options": {
+      "A": "The law can be swayed by wealth and influence.",
+      "B": "The law should favor people of high standing.",
+      "C": "The law cannot be swayed by wealth or political or social influence.",
+      "D": "The law is mainly vindictive."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_1:k3",
+        "text": "\" His honor , \" he said impressively , \" wishes to speak to you . \" The judge leaned over his desk and shook Mr. Thorndike by the hand .\nThen he made a speech .\nThe speech was about public - spirited citizens who , to the neglect of their own interests , came to assist the ends of justice , and fellow - creatures in misfortune .\nHe purposely spoke in a loud voice , and every one stopped to listen .\n\" The law , Mr. Thorndike , is not vindictive , \" he said .\n\" It wishes only to be just .\nNor can it be swayed by wealth or political or social influences .\nBut when there is good in a man , I , personally , want to know it , and when gentlemen like yourself , of your standing in this city , come here to speak a good word for a man , we would stultify the purpose of justice if we did not listen .\nI thank you for coming , and I wish more of our citizens were as unselfish and public - spirited . \" It was all quite absurd and most embarrassing , but inwardly Mr. Thorndike glowed with pleasure .\nIt was a long time since any one had had the audacity to tell him he had done well .\""
+      }
+    ]
+  },
+  {
+    "q_id": "passage_34:q1",
+    "question": "According to the museum announcement made the day after Gurlitt's death, whom had he designated as his unrestricted and unfettered sole heir?",
+    "options": {
+      "A": "The German government.",
+      "B": "The Museum of Fine Arts Bern.",
+      "C": "A private art dealer.",
+      "D": "His family."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_34:k2",
+        "text": "One day after Gurlitt 's death at the age of 81 , the Museum of Fine Arts Bern announced that Gurlitt had named it \" his unrestricted and unfettered sole heir . \""
+      },
+      {
+        "k_id": "passage_34:k4",
+        "text": "Gurlitt grabbed the attention of the art world when German prosecutors seized more than 1,200 paintings from his Munich apartment in 2012 , including works by Picasso and Matisse ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_45:q2",
+    "question": "When the passage gives the familiar example of a car, in what unit does it say speed is usually expressed in the United States?",
+    "options": {
+      "A": "Miles per hour.",
+      "B": "Kilometers per hour.",
+      "C": "Meters per second only.",
+      "D": "Feet per minute."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_45:k4",
+        "text": "Speed can be calculated using this formula : speed = distance time A familiar example is the speed of a car ."
+      },
+      {
+        "k_id": "passage_45:k5",
+        "text": "In the U.S. , this is usually expressed in miles per hour ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_36:q2",
+    "question": "When firefighters reached the scene of the Toronto stage collapse, what did they discover beneath the damaged structure?",
+    "options": {
+      "A": "One man trapped under the structure.",
+      "B": "No one was trapped.",
+      "C": "A fire spreading across the stage.",
+      "D": "Only damaged equipment."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_36:k4",
+        "text": "Firefighters arrived to find one man \\\" trapped under the structure , \\\" said Toronto fire Platoon Chief Tony Bellavance ."
+      },
+      {
+        "k_id": "passage_36:k5",
+        "text": "The victim -- who has not been identified , amid efforts to contact his next of kin -- was pronounced dead at the scene ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_3:q2",
+    "question": "According to the passage, if someone manages to get into a space suit before all the air is gone, roughly how much survival time does that suit buy?",
+    "options": {
+      "A": "Less than twenty-four hours.",
+      "B": "Exactly twenty-four days.",
+      "C": "Only a few seconds.",
+      "D": "An unlimited amount of time."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_3:k4",
+        "text": "Fact : If , before all the air is sucked out of the ship , a person is so lucky to have stuffed him or herself into a space suit , that person has less than twenty - four hours to live .\nThis is more than the person would have sans space suit .\nMe , I found a space suit , but it was statistically unlikely that I , and whomever else has followed suit ( pun intended ) , would manage to repair our ship before the less - than - twenty - four hours are up ; yes , studies have been done .\nSo , twenty - four hours .\nGive or take .\nAbout the time I was composing my last words in my head , trying not to think too much about what suffocating felt like , that 's when I heard a bell ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_7:q1",
+    "question": "After traveling to Aunt Julie's pond and seeing Jack Rabbit on the way, what activity do Joey and Jimmy spend several hours doing there?",
+    "options": {
+      "A": "They swam for several hours.",
+      "B": "They fished until evening.",
+      "C": "They built a boat.",
+      "D": "They stayed on shore and ate lunch."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_7:k2",
+        "text": "One day , Joey and Jimmy went swimming together at their Aunt Julie 's pond .\nJoey woke up early in the morning to eat some food before they left .\nHe could n't find anything to eat except for pie !\nUsually , Joey would eat cereal , fruit ( a pear ) , or oatmeal for breakfast ."
+      },
+      {
+        "k_id": "passage_7:k3",
+        "text": "After he ate , he and Jimmy went to the pond .\nOn their way there they saw their friend Jack Rabbit .\nThey dove into the water and swam for several hours .\nThe sun was out , but the breeze was cold .\nJoey and Jimmy got out of the water and started walking home .\nTheir fur was wet , and the breeze chilled them ."
+      },
+      {
+        "k_id": "passage_7:k4",
+        "text": "When they got home , they dried off , and Jimmy put on his favorite purple shirt .\nJoey put on a blue shirt with red and green dots .\nThe two squirrels ate some food that Joey 's mom , Jasmine , made and went off to bed ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_11:q1",
+    "question": "Even though they lack a formal organization like those of the major leagues, how does the passage evaluate the writers of the Southern Association?",
+    "options": {
+      "A": "As ineffective and careless.",
+      "B": "As clever and hard-working.",
+      "C": "As retired major league players.",
+      "D": "As uninterested in Base Ball."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_11:k1",
+        "text": "While the Base Ball writers of the cities which comprise the Southern Association have no organized membership similar to the Base Ball Writers ' Association of the major leagues and the organizations which are best known as the class AA leagues , they are a clever , hard - working group of young men , who have labored in season and out of season , not only to build up Base Ball but to build it up on the right lines ."
+      },
+      {
+        "k_id": "passage_11:k2",
+        "text": "Experience of more than a quarter of a century has most abundantly proved that the standard of Base Ball has steadily been elevated . It needs no compilation of fact nor any dogmatic assertion on the part of the Editor of the GUIDE to attest that fact . It is a present condition which speaks for itself ."
+      },
+      {
+        "k_id": "passage_11:k4",
+        "text": "In the earlier history of the sport there was a tendency to win by any means that did not actually cross the line of dishonesty . Later there came a season when the commercial end of the game tended to encroach upon the limits of the pastime . This has been repressed in the last two seasons and to - day the morale of Base Ball is of a higher type than it ever has been in the history of the pastime ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_1:q1",
+    "question": "Once the courtroom proceedings end and people begin moving toward the door, what final result for Spear does the narration make explicit?",
+    "options": {
+      "A": "Spear was set free.",
+      "B": "Spear was sentenced again.",
+      "C": "Spear was taken to another courtroom.",
+      "D": "Spear asked for a new trial."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_1:k1",
+        "text": "\"The judge leaned back in his chair and beckoned to Mr. Andrews .\nIt was finished .\nSpear was free , and from different parts of the courtroom people were moving toward the door .\nTheir numbers showed that the friends of the young man had been many .\""
+      },
+      {
+        "k_id": "passage_1:k2",
+        "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\""
+      }
+    ]
+  },
+  {
+    "q_id": "passage_6:q2",
+    "question": "When Timothy plays pretend alone rather than with Mandy and Andrew, who is Sean described as being?",
+    "options": {
+      "A": "Timothy's imaginary elephant friend.",
+      "B": "Andrew's pet dog.",
+      "C": "A famous baseball pitcher.",
+      "D": "Mandy's brother."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_6:k2",
+        "text": "Sometimes Timothy pretends he is a famous baseball pitcher for his favorite team with his friends . He plays with his friends Mandy and Andrew ."
+      },
+      {
+        "k_id": "passage_6:k3",
+        "text": "Timothy also plays pretend when he is alone . He has an imaginary friend named Sean . Sean is an elephant who watches television with Timothy ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_10:q1",
+    "question": "Once the coarse cloth has been spread on the table, what dish does the old woman produce by lifting the large black saucepan from the stove?",
+    "options": {
+      "A": "A smoking stew.",
+      "B": "Roasted fish.",
+      "C": "Bread and cheese.",
+      "D": "A bowl of soup."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_10:k2",
+        "text": "A thick red curtain hung over the door , and a cheery log fire burnt in the stove . A man and woman sat over it ; the man , a tall , repulsive - looking creature , with unkempt hair and matted beard , his age apparently about fifty . The woman looked seventy or more . She too had once been tall , but now old age gave her a withered , witch - like appearance , in spite of her great height . She was dressed in limp , faded garments , with a tattered shawl crossed over her chest , and had a scared , miserable look in her bleared old eyes . She spread a coarse cloth on the wooden table , and when all was ready , lifted a large black saucepan from the stove and turned out a smoking , savoury - looking stew ."
+      },
+      {
+        "k_id": "passage_10:k3",
+        "text": "There were a few words of explanation from the man who had come home , and then , in gruff but not unkindly tones , he bade Babette be seated , and told his mother to get some supper speedily . The youngest son produced a bottle containing the thin acid wine of the country , and another of spirits . As he set them on the table , Babette noticed that across one of his hands , which were much smaller and whiter than those of his brothers , there ran a dull red scar that looked as if he had had a bad cut there . Then they all sat down , excepting the old mother , who busied herself in waiting on them ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_10:q2",
+    "question": "After the rest of the household sits down, what does the old mother continue doing instead of joining them as an equal diner?",
+    "options": {
+      "A": "She is the oldest person in the household.",
+      "B": "She waits on the others instead of eating.",
+      "C": "She sits at the table and eats with them.",
+      "D": "She prepared the stew."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_10:k3",
+        "text": "There were a few words of explanation from the man who had come home , and then , in gruff but not unkindly tones , he bade Babette be seated , and told his mother to get some supper speedily . The youngest son produced a bottle containing the thin acid wine of the country , and another of spirits . As he set them on the table , Babette noticed that across one of his hands , which were much smaller and whiter than those of his brothers , there ran a dull red scar that looked as if he had had a bad cut there . Then they all sat down , excepting the old mother , who busied herself in waiting on them ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_14:q2",
+    "question": "According to the political timeline in the passage, which office did Cavour obtain in 1850, and which higher office did he then rise to in 1852?",
+    "options": {
+      "A": "Minister of commerce in 1850 and prime minister in 1852.",
+      "B": "Minister of war in 1850 and foreign minister in 1852.",
+      "C": "Governor in 1850 and minister of justice in 1852.",
+      "D": "King in 1850 and prime minister in 1852."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_14:k2",
+        "text": "A residence in England gave him much valuable knowledge as to the working of representative institutions . He established in 1847 a political newspaper , and went into parliament as a member of the Chamber of Deputies . In 1848 he used all his influence to induce the government to make war with Austria ; and when Charles Albert abdicated , and Victor Emmanuel became king , Cavour 's great talents were rewarded . In 1850 he became minister of commerce ; in 1852 , prime minister . After that , his history is the history of Italy itself ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_15:q1",
+    "question": "What decisive break in Poe's early life follows the dispute with Mr. Allan over his college debts?",
+    "options": {
+      "A": "He reconciled with Mr. Allan and remained at the university.",
+      "B": "After an angry scene with his foster father over college debts, he was told to leave the university and go into the counting-room.",
+      "C": "He inherited money and began teaching at the university.",
+      "D": "He married and abandoned writing."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_15:k2",
+        "text": "Mr. Allan did not have that affection for him which Mrs. Allan had . He did not understand the boy 's peculiar and erratic nature , and was particularly displeased when he found that Edgar had run into debt at college ."
+      },
+      {
+        "k_id": "passage_15:k3",
+        "text": "There was an angry scene between the two , and Edgar was told that he must leave the university and go into the counting - room ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_37:q1",
+    "question": "What specific role does gravity play with respect to the Moon, according to the explanatory passage?",
+    "options": {
+      "A": "It pushes the Moon away from space.",
+      "B": "It keeps the Moon from flying off into space.",
+      "C": "It makes the Moon invisible.",
+      "D": "It affects the Moon only when touching it."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      {
+        "k_id": "passage_37:k4",
+        "text": "That is what makes gravity really cool . It is invisible . Invisible means you can not see it . But wait , it has even more surprises . Gravity holds planets in place around the Sun . Gravity keeps the Moon from flying off into space . Gravity exerts a force on objects that are not even touching . In fact , gravity can act over very large distances . However , the force does get weaker the farther apart the objects are ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_8:q2",
+    "question": "After Lucy finishes drawing a family picture at the kitchen table, what does her mother do with the picture immediately afterward?",
+    "options": {
+      "A": "She hangs it on the refrigerator.",
+      "B": "She throws it away.",
+      "C": "She mails it to a friend.",
+      "D": "She puts it in a drawer."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_8:k2",
+        "text": "One Saturday afternoon , she sits at the kitchen table . She draws a picture of her family ."
+      },
+      {
+        "k_id": "passage_8:k4",
+        "text": "After she is done , she gives the picture to her mom . Her mom hangs it up on the silver refrigerator . The next day , Lucy 's mom comes home with a brown dog named Oliver . She tells Lucy that she is pet - sitting , which is like babysitting but with a friend's dog . Lucy 's mom tells her she can play with the dog as long as she takes good care of him . Lucy is excited . She pets Oliver nicely on his soft back . He wags his tail . He barks , \" Woof ! \" and shows he wants to play fetch with her . Lucy giggles and throws a ball for him to catch . She wishes her bird could play like this with her every day !"
+      }
+    ]
+  },
+  {
+    "q_id": "passage_6:q1",
+    "question": "Which two sports does Timothy spend his after-school time playing, according to the passage?",
+    "options": {
+      "A": "Basketball and baseball.",
+      "B": "Soccer and tennis.",
+      "C": "Football and hockey.",
+      "D": "Swimming and baseball."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_6:k1",
+        "text": "Timothy likes to play sports . He spends his time after school playing basketball and baseball ."
+      },
+      {
+        "k_id": "passage_6:k2",
+        "text": "Sometimes Timothy pretends he is a famous baseball pitcher for his favorite team with his friends . He plays with his friends Mandy and Andrew ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_12:q1",
+    "question": "When Mr. Steadman returns to the long-distance booth in desperation, what does he learn both about the line and about the expected delay before communication can be restored?",
+    "options": {
+      "A": "The line was still out of order and communication would take several days to restore.",
+      "B": "The line had been repaired and full details were available immediately.",
+      "C": "Mr. Driggs had already sent him the newspaper.",
+      "D": "The storm had caused no damage."
+    },
+    "gold_answer": "A",
+    "evidence": [
+      {
+        "k_id": "passage_12:k1",
+        "text": "He read the telegram again .\nIn desperation he went back to the long distance booth , but found the line still out of order , and a wire had come giving the details of the damage done by the storm .\nIt would be several days before communication could be established ."
+      },
+      {
+        "k_id": "passage_12:k3",
+        "text": "Mr. Driggs was delighted to give him the paper -- he had it some place , though he very seldom opened any of his exchanges .\nHe evidently bore Mr. Steadman no ill - will for his plain talk two weeks ago .\nWith some difficulty he found it , with its wrapper still intact .\nIt was a loose wrapper , which slipped off and on easily .\nMr. Steadman remarked carelessly that there was an editorial in it to which his attention had been drawn , on hearing which Mr. Driggs turned his head and winked at an imaginary accomplice ."
+      }
+    ]
+  },
+  {
+    "q_id": "passage_9:q1",
+    "question": "Just as the narrator is about to extinguish his candle and conclude the inspection, what makes him decide to take one more look around the cellars?",
+    "options": {
+      "A": "He hears a strange noise from the cellar.",
+      "B": "He suddenly remembers forgetting to lock the cellar door.",
+      "C": "A thought occurs to him to take another look at the cellars before finishing.",
+      "D": "Someone tells him to inspect the cellars again."
+    },
+    "gold_answer": "C",
+    "evidence": [
+      {
+        "k_id": "passage_9:k1",
+        "text": "The day was just breaking , as I left the tower ; though it was still too dark in the house to be able to see without a light , and I took one of the study candles with me on my ' round . By the time I had finished the ground floor , the daylight was creeping in , wanly , through the barred windows ."
+      },
+      {
+        "k_id": "passage_9:k3",
+        "text": "Everything appeared to be in order , and I was on the point of extinguishing my candle , when the thought suggested itself to me to have another glance ' round the cellars . I had not , if I remember rightly , been into them since my hasty search on the evening of the attack ."
+      },
+      {
+        "k_id": "passage_9:k4",
+        "text": "For , perhaps , the half of a minute , I hesitated . I would have been very willing to forego the task -- as , indeed , I am inclined to think any man well might -- for of all the great , awe - inspiring rooms in this house , the cellars are the hugest and weirdest . Great , gloomy caverns of places , unlit by any ray of daylight . Yet , I would not shirk the work . I felt that to do so would smack of sheer cowardice . Besides , as I reassured myself , the cellars were really the most unlikely places in which to come across anything dangerous ; considering that they can be entered , only through a heavy oaken door , the key of which , I carry always on my person ."
+      }
+    ]
+  }
+]

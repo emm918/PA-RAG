@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_21:q2",
+  "question": "What connection is stated among Din Eidyn, the Gododdin, and modern Edinburgh?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Din Eidyn was the Gododdin capital, likely on Castle Rock, and its name survives in the Edin- of Edinburgh.",
+    "B": "Din Eidyn was a Roman fort whose name disappeared completely.",
+    "C": "Din Eidyn was founded by Malcolm II and renamed Edinburgh later.",
+    "D": "Din Eidyn was unrelated to Edinburgh."
+  },
+  "winners": [
+    {
+      "k_id": "passage_21:k1",
+      "text": "The city of Edinburgh grew up around the steep , ragged cliff of the Castle Rock and its easily defended summit . Archaeological excavations have revealed evidence of habitation here as long ago as 900 b.c . Very little , however , is known about the Rock and its inhabitants in the centuries between its first occupation and the time of the MacAlpin kings .",
+      "bid": 3.1611,
+      "score": 0.428746,
+      "bid_per_score": 7.372884,
+      "v": 0.428746,
+      "ratio": 7.372884
+    }
+  ],
+  "payments": {
+    "passage_21:k1": 4.1835
+  },
+  "total_payment": 4.1835
+}

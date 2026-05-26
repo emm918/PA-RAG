@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_3:q1",
+  "question": "In anaesthetized dogs, which condition preserves the transmural myocardial blood-flow gradient with higher subendocardial flow, and which condition decreases that gradient: hypoxia-induced vasodilation or pharmacologically induced vasodilation?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Pharmacologically induced vasodilation resulted in a persistent gradient, contrasting with normoxia which increased the gradient.",
+    "B": "Hypoxia resulted in a decreased gradient, contrasting with normoxia which maintained the gradient.",
+    "C": "Hypoxia resulted in a persistent gradient, contrasting with pharmacologically induced vasodilation which decreased the gradient.",
+    "D": "Normoxia resulted in a persistent gradient, contrasting with hypoxia which eliminated the gradient."
+  },
+  "winners": [
+    {
+      "k_id": "passage_3:k7",
+      "text": "The differences observed for the intramural distribution pattern of flow under hypoxia and drug induced vasodilation support the hypothesis that this pattern reflects corresponding gradients of regional myocardial metabolism.",
+      "bid": 3.2814,
+      "v": 0.757878,
+      "ratio": 4.329739
+    },
+    {
+      "k_id": "passage_3:k1",
+      "text": "The distribution of blood flow to the subendocardial, medium and subepicardial layers of the left ventricular free wall was studied in anaesthetized dogs under normoxic (A), hypoxic (B) conditions and under pharmacologically induced (etafenone) coronary vasodilation (C).",
+      "bid": 3.2939,
+      "v": 0.723723,
+      "ratio": 4.551342
+    },
+    {
+      "k_id": "passage_3:k4",
+      "text": "In hypoxia induced vasodilation this transmural gradient of flow was persistent.",
+      "bid": 5.1321,
+      "v": 0.816536,
+      "ratio": 6.285162
+    }
+  ],
+  "payments": {
+    "passage_3:k7": 6.5956,
+    "passage_3:k1": 6.2983,
+    "passage_3:k4": 7.1061
+  },
+  "total_payment": 20.0
+}

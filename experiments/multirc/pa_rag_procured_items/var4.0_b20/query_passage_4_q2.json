@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_4:q2",
+  "question": "After being introduced to Sarah's inner circle, what memory strategy does the narrator use in hopes of recognizing the people again later in the crowd?",
+  "gold_answer": "C",
+  "options": {
+    "A": "The narrator leaves immediately and makes no effort to remember anyone.",
+    "B": "The narrator memorizes their names by writing them down.",
+    "C": "The narrator categorizes the group by their appearances after Sarah pulls him away for introductions.",
+    "D": "Alexis introduces everyone again later one by one."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 2.3956,
+      "score": 0.403066,
+      "bid_per_score": 5.943543,
+      "v": 0.403066,
+      "ratio": 5.943543
+    },
+    {
+      "k_id": "passage_4:k3",
+      "text": "Sarah transferred the glass to my free hand and pulled me away from the bar for more introductions , with Alexis trailing after us . I spent the evening listening , mostly . Listening and stuffing my face with all the bits of fine food provided . No one minded ; Sarah 's inner circle was content to fill our circle of couches with plenty of chatter .",
+      "bid": 7.2545,
+      "score": 0.559045,
+      "bid_per_score": 12.97655,
+      "v": 0.559045,
+      "ratio": 12.97655
+    },
+    {
+      "k_id": "passage_12:k1",
+      "text": "He read the telegram again .\nIn desperation he went back to the long distance booth , but found the line still out of order , and a wire had come giving the details of the damage done by the storm .\nIt would be several days before communication could be established .",
+      "bid": 5.4643,
+      "score": 0.414672,
+      "bid_per_score": 13.177455,
+      "v": 0.414672,
+      "ratio": 13.177455
+    }
+  ],
+  "payments": {
+    "passage_2:k3": 5.5981,
+    "passage_4:k3": 7.7644,
+    "passage_12:k1": 5.7593
+  },
+  "total_payment": 19.1218
+}

@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_11:q1",
+  "question": "Even though they lack a formal organization like those of the major leagues, how does the passage evaluate the writers of the Southern Association?",
+  "gold_answer": "B",
+  "options": {
+    "A": "As ineffective and careless.",
+    "B": "As clever and hard-working.",
+    "C": "As retired major league players.",
+    "D": "As uninterested in Base Ball."
+  },
+  "winners": [
+    {
+      "k_id": "passage_11:k1",
+      "text": "While the Base Ball writers of the cities which comprise the Southern Association have no organized membership similar to the Base Ball Writers ' Association of the major leagues and the organizations which are best known as the class AA leagues , they are a clever , hard - working group of young men , who have labored in season and out of season , not only to build up Base Ball but to build it up on the right lines .",
+      "bid": 5.3253,
+      "score": 0.70907,
+      "bid_per_score": 7.510258,
+      "v": 0.70907,
+      "ratio": 7.510258
+    }
+  ],
+  "payments": {
+    "passage_11:k1": 30.0
+  },
+  "total_payment": 30.0
+}

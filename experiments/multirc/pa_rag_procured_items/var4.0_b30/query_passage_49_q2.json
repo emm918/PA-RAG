@@ -1,0 +1,66 @@
+{
+  "q_id": "passage_49:q2",
+  "question": "How does the passage describe the seasons at the equator?",
+  "gold_answer": "B",
+  "options": {
+    "A": "They alternate between extreme winter and summer.",
+    "B": "They never change, and average daily temperatures remain the same.",
+    "C": "They are opposite to the Northern Hemisphere.",
+    "D": "They are longer than in both hemispheres."
+  },
+  "winners": [
+    {
+      "k_id": "passage_49:k4",
+      "text": "At the equator , the seasons never change .\nAs a result , the average daily temperatures remain the same .\nThere is no summer and winter as we know them .",
+      "bid": 2.5511,
+      "score": 0.730998,
+      "bid_per_score": 3.489837,
+      "v": 0.730998,
+      "ratio": 3.489837
+    },
+    {
+      "k_id": "passage_5:k1",
+      "text": "A day at the beach .",
+      "bid": 3.2814,
+      "score": 0.485306,
+      "bid_per_score": 6.761539,
+      "v": 0.485306,
+      "ratio": 6.761539
+    },
+    {
+      "k_id": "passage_44:k1",
+      "text": "In many parts of the world , trees lose their leaves in autumn .\nThe leaves turn color .\nThen fall from the trees to the ground .",
+      "bid": 3.1941,
+      "score": 0.422068,
+      "bid_per_score": 7.567849,
+      "v": 0.422068,
+      "ratio": 7.567849
+    },
+    {
+      "k_id": "passage_49:k3",
+      "text": "As Earth orbits the Sun , the Northern Hemisphere goes from winter to spring , then summer and fall .\nThe Southern Hemisphere does the opposite from summer to fall to winter to spring .\nWhen it is winter in the Northern hemisphere , it is summer in the Southern hemisphere , and vice versa .",
+      "bid": 5.3665,
+      "score": 0.616393,
+      "bid_per_score": 8.70625,
+      "v": 0.616393,
+      "ratio": 8.70625
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.41735,
+      "bid_per_score": 8.842509,
+      "v": 0.41735,
+      "ratio": 8.842509
+    }
+  ],
+  "payments": {
+    "passage_49:k4": 8.207,
+    "passage_5:k1": 5.4486,
+    "passage_44:k1": 4.7386,
+    "passage_49:k3": 6.9203,
+    "passage_45:k2": 4.6856
+  },
+  "total_payment": 30.0
+}

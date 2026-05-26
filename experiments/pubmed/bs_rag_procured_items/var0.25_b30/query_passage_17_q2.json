@@ -1,0 +1,64 @@
+{
+  "q_id": "passage_17:q2",
+  "question": "What structural changes occur at the pK 1.2 transition of the protein, and how do they differ from the changes observed at the pK 2.1 transition?",
+  "gold_answer": "A",
+  "options": {
+    "A": "The pK 1.2 transition causes histidine displacement and unfolding, whereas the pK 2.1 transition displaces methionine without major unfolding.",
+    "B": "Both transitions produce identical ligand displacement and identical unfolding of the protein.",
+    "C": "The pK 1.2 transition stabilizes the native globular conformation, whereas the pK 2.1 transition unfolds the protein.",
+    "D": "Neither transition affects ligand coordination or overall protein conformation."
+  },
+  "winners": [
+    {
+      "k_id": "passage_17:k4",
+      "text": "Addition of a proton to a second group having an apparent pK of 1.2 +/- 0.1 displaces the histidine ligand and unfolds the protein from a globular conformation into a random coil.",
+      "bid": 5.3452,
+      "v": 0.750171,
+      "ratio": 7.125363
+    },
+    {
+      "k_id": "passage_17:k2",
+      "text": "Analysis of a variety of spectral and viscosity measurements indicates that protonation of a single group having an apparent pK of 2.1 +/- 0.2 and an intrinsic pK of about 5.3 displaces the methionine ligand without significantly perturbing the native globular conformation.",
+      "bid": 5.2486,
+      "v": 0.700931,
+      "ratio": 7.488017
+    },
+    {
+      "k_id": "passage_20:k3",
+      "text": "Evidence is presented for a reversible, small conformational change in the molecule, distinct from the unfolding of the protein.",
+      "bid": 5.2233,
+      "v": 0.642182,
+      "ratio": 8.133629
+    },
+    {
+      "k_id": "passage_18:k4",
+      "text": "In addition, the results obtained provide clues as to the microenvironments of these functional groups, and indicate that the proteins studied undergo pH-dependent conformational changes which affect the microenvironment, and hence the chemical reactivity of these groups.",
+      "bid": 4.669,
+      "v": 0.559753,
+      "ratio": 8.341252
+    },
+    {
+      "k_id": "passage_17:k6",
+      "text": "Chloride is proposed to perturb these transitions by ligation in the fifth coordination position of the heme ion. Such ligation stabilizes a globular conformation of ferricytochrome c at pH 0.0 and 25 degrees.",
+      "bid": 5.0793,
+      "v": 0.535628,
+      "ratio": 9.482839
+    },
+    {
+      "k_id": "passage_19:k3",
+      "text": "Selective modification of lysine and arginine side chains in proteins can readily be achieved with 2,4-pentanedione. Modification of lysine is favored by reaction at pH 7 or for short reaction times at pH 9. Selective modification of arginine is achieved by reaction with 2,4-pentanedione for long times at pH 9, followed by treatment of the protein with hydroxylamine.",
+      "bid": 4.4021,
+      "v": 0.513719,
+      "ratio": 8.569035
+    }
+  ],
+  "payments": {
+    "passage_17:k4": 5.3452,
+    "passage_17:k2": 5.2486,
+    "passage_20:k3": 5.2233,
+    "passage_18:k4": 4.669,
+    "passage_17:k6": 5.0793,
+    "passage_19:k3": 4.4021
+  },
+  "total_payment": 29.9675
+}

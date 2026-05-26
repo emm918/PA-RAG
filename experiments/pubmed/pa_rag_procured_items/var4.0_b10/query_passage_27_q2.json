@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_27:q2",
+  "question": "What does the comparison between using whole IgG antibody versus Fab' or F(ab')2 fragments for binding SIII polysaccharide reveal about the mechanism of ligand-induced CPL changes?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Whole IgG shows decreased conformational changes compared to fragments, suggesting Fc portion stabilizes the structure",
+    "B": "Fab' fragments induce larger CPL changes than whole IgG, indicating Fc portion inhibits conformational changes",
+    "C": "Fragments show decreased conformational changes, implying interactions between Fab and Fc portions are necessary for full changes",
+    "D": "Both fragments and whole IgG produce identical CPL changes, showing Fc portion has no role in structural changes"
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 2.953,
+      "v": 0.731623,
+      "ratio": 4.03624
+    }
+  ],
+  "payments": {
+    "passage_26:k5": 4.7964
+  },
+  "total_payment": 4.7964
+}

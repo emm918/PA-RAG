@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_28:q1",
+  "question": "Which functional losses are linked to oxidation of histidine residues in Bacillus stearothermophilus protein B-L3, and what do these results suggest about its ribosomal role?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Loss of peptidyltransferase and subunit association activities, suggesting B-L3 contributes to the peptidyltransferase center and other active sites.",
+    "B": "Defects in poly(Phe) synthesis and subunit association, implying B-L3 functions only in ribosomal assembly.",
+    "C": "Defects in EF-G binding and poly(Phe) synthesis, showing B-L3 is critical for elongation factor interactions only.",
+    "D": "Defects in poly(Phe) synthesis and EF-G binding, suggesting B-L3 is primarily involved in translation initiation."
+  },
+  "winners": [
+    {
+      "k_id": "passage_28:k5",
+      "text": "Therefore the protein B-L3 has one or more histidine residues which are essential for peptidyltransferase and subunit association, and another residue which is essential for EF-G-GTP binding. B-L3 may be the ribosomal peptidyltransferase protein, or a part of the active site, and may contribute functional groups to the other active sites as well.",
+      "bid": 4.5367,
+      "v": 0.753397,
+      "ratio": 6.021674
+    },
+    {
+      "k_id": "passage_28:k3",
+      "text": "Particles containing photooxidized B-L3 are defective in several functional assays, including (1) poly(U)-directed poly(Phe) synthesis, (2) peptidyltransferase activity, (3) ability to associate with a [30S-poly(U)-Phe-tRNA] complex, and (4) binding of elongation factor G and GTP.",
+      "bid": 4.4056,
+      "v": 0.725798,
+      "ratio": 6.070029
+    }
+  ],
+  "payments": {
+    "passage_28:k5": 4.986,
+    "passage_28:k3": 4.8033
+  },
+  "total_payment": 9.7893
+}

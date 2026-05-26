@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_41:q1",
+  "question": "Which substrates are converted by rabbit liver microsomal 12alpha-hydroxylase to 12alpha-hydroxyl derivatives, and how does activity vary with sex and maturity?",
+  "gold_answer": "B",
+  "options": {
+    "A": "The enzyme acts only on cholesterol and shows identical activity in all rabbits regardless of sex or age.",
+    "B": "It converts several C27 steroid substrates to 12alpha-hydroxyl derivatives, and activity is higher in mature males than in females or immature animals.",
+    "C": "It acts only on bile acids and is highest in immature female rabbits.",
+    "D": "It converts only 7alpha-hydroxylated steroids and is absent in mature males."
+  },
+  "winners": [
+    {
+      "k_id": "passage_41:k1",
+      "text": "Rabbit liver microsomal preparations fortified with 0.1 mM NADPH effectively promote hydroxylation of [3beta-3H]- or [24-14C]allochenodeoxycholic acid or [5alpha,6alpha-3H2]5alpha-cholestane-3alpha,7alpha-diol to their respective 12alpha-hydroxyl derivatives in yields of about 25 or 65% in 60 min.",
+      "bid": 4.1781,
+      "v": 0.63931,
+      "ratio": 6.535394
+    }
+  ],
+  "payments": {
+    "passage_41:k1": 4.9752
+  },
+  "total_payment": 4.9752
+}

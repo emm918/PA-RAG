@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_47:q2",
+  "question": "How does the porcine fetal tooth-germ Ca2+-ATPase respond to Mg2+, Na+, K+, common ATPase inhibitors, and other divalent cations?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It is unaffected by Mg2+, Na+, and K+, but strongly activated by all divalent cations and inhibitors.",
+    "B": "Its activity depends on characteristic responses to Mg2+, Na+, and K+, is modified by common ATPase inhibitors, and differs with other divalent cations.",
+    "C": "Only Na+ activates the enzyme, while Mg2+ and K+ abolish activity completely; inhibitors have no effect.",
+    "D": "It responds only to Ca2+ and ATP, with no measurable effects from any other ions or inhibitors."
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

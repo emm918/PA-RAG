@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_32:q2",
+  "question": "How does Mike Leigh describe the relationship among writing, actors, and shooting in his filmmaking process?",
+  "gold_answer": "C",
+  "options": {
+    "A": "He believes screenwriting should be conventional and separate from directing.",
+    "B": "He thinks industry politics push screenwriters to avoid conventional approaches.",
+    "C": "He describes a process where writing, actors, and shooting are all combined together.",
+    "D": "He believes screenwriting is always a painful solitary experience."
+  },
+  "winners": [
+    {
+      "k_id": "passage_32:k5",
+      "text": "Mike Leigh : I am a filmmaker who is both a writer and director and I have this way of making films where the writing and the actors and the shooting is all combined together .",
+      "bid": 4.5213,
+      "score": 0.804022,
+      "bid_per_score": 5.623342,
+      "v": 0.804022,
+      "ratio": 5.623342
+    },
+    {
+      "k_id": "passage_32:k1",
+      "text": "LONDON , England ( CNN ) -- British filmmaker , screenwriter and playwright , Mike Leigh has been in the movie business for over 35 years .",
+      "bid": 3.941,
+      "score": 0.693034,
+      "bid_per_score": 5.686608,
+      "v": 0.693034,
+      "ratio": 5.686608
+    },
+    {
+      "k_id": "passage_32:k2",
+      "text": "Leigh on screenwriting : \" I do n't make a conventional screenplay ... it 's a whole organic process . \"",
+      "bid": 5.4654,
+      "score": 0.677519,
+      "bid_per_score": 8.066719,
+      "v": 0.677519,
+      "ratio": 8.066719
+    }
+  ],
+  "payments": {
+    "passage_32:k5": 7.3947,
+    "passage_32:k1": 6.374,
+    "passage_32:k2": 6.2313
+  },
+  "total_payment": 20.0
+}

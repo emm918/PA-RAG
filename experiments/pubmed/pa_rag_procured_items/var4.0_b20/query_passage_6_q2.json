@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_6:q2",
+  "question": "How do Sch 1000, Sch 1000 plus oxazepam, and oxazepam affect acid concentration and pH during basal and stimulated secretion?",
+  "gold_answer": "A",
+  "options": {
+    "A": "All three test preparations inhibited acid concentration during the basal period, but none significantly affected it during stimulation; pH was increased only by Sch 1000 and Sch 1000 + oxazepam during the basal period.",
+    "B": "Only Sch 1000 and Sch 1000 + oxazepam inhibited acid concentration during the basal period, and they also increased pH during the stimulation period.",
+    "C": "All three test preparations had no effect on acid concentration during the basal period, but Sch 1000 and Sch 1000 + oxazepam increased pH during both periods.",
+    "D": "All three test preparations inhibited acid concentration during both basal and stimulation periods; pH was increased by all preparations during the basal period."
+  },
+  "winners": [
+    {
+      "k_id": "passage_6:k1",
+      "text": "A double-blind study with intra-individual comparisons was carried out to investigate the effects of 15 mg of (8r)-3alpha-hydroxy-8-isopropyl-1alphaH-tropanium bromide(+/-)-tropate (Sch 1000), 15 mg Sch 1000 + 10 mg oxazepam, 10 mg oxazepam and placebo with oral administration in randomized sequence on gastric juice volume, amount of acid, concentration and pH values in 12 healthy volunteers. The secretion parameters were measured during a 1-h basal period and a 2-h stimulation period. The gastric juice was obtained in 15 min portions via stomach tube. Stimulation was effected by 1 mug/kg/h pentagastrin via drip infusion.",
+      "bid": 4.2957,
+      "v": 0.66458,
+      "ratio": 6.463831
+    },
+    {
+      "k_id": "passage_6:k5",
+      "text": "During the basal secretion period, all three test preparations had an inhibiting action on acid concentration, but none of them had a significant effect during the stimulation period. The pH value was savely increased only by Sch 1000 and Sch 1000 + oxazepam, and this even only during the basal period. The results are discussed.",
+      "bid": 5.8616,
+      "v": 0.900261,
+      "ratio": 6.511047
+    },
+    {
+      "k_id": "passage_6:k4",
+      "text": "Sch 1000 and Sch 1000 + oxazepam were found to be equipotent in reducing the amount of basal acid, while oxazepam reduced this quantity only during the first 30 min of basal secretion. None of the three active preparations was capable of inhibiting the stimulated acid, although both Sch 1000 preparations produced a clear trend towards lowered mean values.",
+      "bid": 5.8255,
+      "v": 0.877761,
+      "ratio": 6.636736
+    }
+  ],
+  "payments": {
+    "passage_6:k1": 4.7603,
+    "passage_6:k5": 6.4485,
+    "passage_6:k4": 6.2873
+  },
+  "total_payment": 17.4961
+}

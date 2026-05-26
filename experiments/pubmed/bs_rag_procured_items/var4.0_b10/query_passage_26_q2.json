@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_26:q2",
+  "question": "What do the spectroscopic findings indicate about ligand-induced effects on antibody structure?",
+  "gold_answer": "B",
+  "options": {
+    "A": "No CD or fluorescence changes occur upon ligand binding.",
+    "B": "Ligands cause a decrease in CD amplitude in native antibodies and Fab fragments but not in heterologous recombinants, and fluorescence quenching with a blue shift indicates conformational changes in the Fab region.",
+    "C": "Ligands induce CD changes only in heterologous recombinants without fluorescence effects.",
+    "D": "Ligands increase CD amplitude and cause red shifts in fluorescence emission."
+  },
+  "winners": [
+    {
+      "k_id": "passage_26:k5",
+      "text": "Taken together, CD and fluorescence spectroscopic data suggest that oligosaccharide ligands induced detectable conformational changes in the Fab fragment of the antibody.",
+      "bid": 2.953,
+      "v": 0.793555,
+      "ratio": 3.721236
+    },
+    {
+      "k_id": "passage_26:k4",
+      "text": "All homogeneous antibodies studied exhibited fluorescence quenching upon oligosaccharide binding and a blue shift of the emission maximum. This property allowed the determination of the binding constant of one selected antibody to be made.",
+      "bid": 4.5213,
+      "v": 0.63713,
+      "ratio": 7.096334
+    },
+    {
+      "k_id": "passage_21:k5",
+      "text": "Automatic Edman degradation has been used to determine 34 of the amino-terminal 37 amino acid residues. Considerable homology exists between this region and the corresponding regions of the reductase from S. faecium and from Escherichia coli. This strengthens the idea that this region contributes to the structure of the binding site for dihydrofolate.",
+      "bid": 2.3546,
+      "v": 0.463114,
+      "ratio": 5.084281
+    }
+  ],
+  "payments": {
+    "passage_26:k5": 2.953,
+    "passage_26:k4": 4.5213,
+    "passage_21:k5": 2.3546
+  },
+  "total_payment": 9.8289
+}

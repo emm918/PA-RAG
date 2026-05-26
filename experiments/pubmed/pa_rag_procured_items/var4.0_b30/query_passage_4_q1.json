@@ -1,0 +1,48 @@
+{
+  "q_id": "passage_4:q1",
+  "question": "How does compound 5531 affect basal enzyme activity, cortisone induction, substrate induction, and dexamethasonephosphate-induced tyrosine aminotransferase activity?",
+  "gold_answer": "A",
+  "options": {
+    "A": "It has no effect on basic enzyme activity, increases cortisone induction, leaves substrate induction unchanged, and inhibits dexamethasonephosphate induction at doses above 5 mug/ml.",
+    "B": "It enhances cortisone induction and substrate induction equally, while inhibiting dexamethasonephosphate induction at high doses.",
+    "C": "It reduces basic enzyme activity in adrenalectomized animals, decreases cortisone induction, and has no effect on dexamethasonephosphate induction.",
+    "D": "It inhibits all forms of enzyme induction, including cortisone and substrate induction, regardless of dose."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k2",
+      "text": "1. The basic activity of the enzymes was not influenced by the substance either in normal or in adrenalectomized animals.",
+      "bid": 3.0822,
+      "v": 0.653969,
+      "ratio": 4.71312
+    },
+    {
+      "k_id": "passage_42:k5",
+      "text": "The enzyme was inhibited by submicromolar concentrations of disulfiram. Estrone, deoxycorticosterone, progesterone and diethylstilbestrol also affected the enzyme activity.",
+      "bid": 4.2336,
+      "v": 0.665552,
+      "ratio": 6.361071
+    },
+    {
+      "k_id": "passage_4:k4",
+      "text": "3. The induction of tyrosine-aminotransferase by dexamethasonephosphate in tissue culture is inhibited if the dose of compound 5531 is higher than 5 mug/ml.",
+      "bid": 4.9001,
+      "v": 0.722013,
+      "ratio": 6.78679
+    },
+    {
+      "k_id": "passage_4:k1",
+      "text": "The virostatic compound N,N-diethyl-4-[2-(2-oxo-3-tetradecyl-1-imidazolidinyl)-ethyl]-1-piperazinecarboxamide-hydrochloride (5531) was analyzed as to its effect on the induction of tryptophan-pyrrolase and tyrosineaminotransferase in rat liver.",
+      "bid": 5.7375,
+      "v": 0.622174,
+      "ratio": 9.221699
+    }
+  ],
+  "payments": {
+    "passage_4:k2": 6.0668,
+    "passage_42:k5": 6.1743,
+    "passage_4:k4": 6.6981,
+    "passage_4:k1": 5.7719
+  },
+  "total_payment": 24.711
+}

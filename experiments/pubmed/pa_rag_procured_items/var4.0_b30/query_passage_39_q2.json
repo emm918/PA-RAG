@@ -1,0 +1,40 @@
+{
+  "q_id": "passage_39:q2",
+  "question": "What major products are formed from 13-hydroperoxide and 9-hydroperoxide linoleic acid isomers in potato tubers, and what does partial purification show about separation of product-forming activities?",
+  "gold_answer": "C",
+  "options": {
+    "A": "Both isomers produce identical products: monohydroxydienoic acid and divinyl ether derivatives, and the system is compared to a 13-hydroperoxide-specific formation.",
+    "B": "From 13-hydroperoxide: monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid, and 9,10,13-trihydroxy-octadec-11-enoic acid; from 9-hydroperoxide: similar products, indicating specific activity for 9-hydroperoxide only.",
+    "C": "From 13-hydroperoxide: monohydroxydienoic acid, threo-11-hydroxy-trans12,13-epoxy-octadec-cis9-enoic acid, and 9,12,13-trihydroxy-octadec-trans10-enoic acid; from 9-hydroperoxide: monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid, and 9,10,13-trihydroxy-octadec-11-enoic acid, with no separation of activities by purification.",
+    "D": "From 13-hydroperoxide: only trihydroxy derivatives; from 9-hydroperoxide: only epoxy-hydroxy derivatives, and product formation is inhibited by CN-."
+  },
+  "winners": [
+    {
+      "k_id": "passage_39:k1",
+      "text": "1. Crude extracts and partially purified enzyme preparations from potato tubers catalyse, at pH 5-7, the conversion of linoleic acid hydroperoxides to a range of oxygenated fatty acid derivatives. 2. 9-D- and 13-L-hydroperoxide isomers are converted at similar rates to equivalent (isomeric) products.",
+      "bid": 2.4441,
+      "v": 0.771366,
+      "ratio": 3.168569
+    },
+    {
+      "k_id": "passage_39:k2",
+      "text": "3. The major products from the 13-hydroperoxide isomer were identified as the corresponding monohydroxydienoic acid derivative, threo-11-hydroxy-trans12,13-epoxy-octadec-cis9-enoic acid and 9,12,13-trihydroxy-octadec-trans10-enoic acid. The corresponding products from the 9-hydroperoxide were the monohydroxydienoic acid, 9,10-epoxy-11-hydroxy-octadec-12-enoic acid and 9,10,13-trihydroxy-octadec-11-enoic acid.",
+      "bid": 5.3452,
+      "v": 0.817337,
+      "ratio": 6.539749
+    },
+    {
+      "k_id": "passage_39:k4",
+      "text": "6. This system is compared with the 9-hydroperoxide-specific enzymic formation of divinyl ether derivatives by potato extracts.",
+      "bid": 5.32,
+      "v": 0.658698,
+      "ratio": 8.076507
+    }
+  ],
+  "payments": {
+    "passage_39:k1": 10.2968,
+    "passage_39:k2": 10.9104,
+    "passage_39:k4": 8.7928
+  },
+  "total_payment": 30.0
+}

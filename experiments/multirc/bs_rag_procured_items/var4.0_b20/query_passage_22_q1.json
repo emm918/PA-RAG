@@ -1,0 +1,46 @@
+{
+  "q_id": "passage_22:q1",
+  "question": "What did Henry VIII do after Mary Stuart was crowned Queen of Scots as a baby?",
+  "gold_answer": "B",
+  "options": {
+    "A": "He supported her claim to the English crown.",
+    "B": "He proposed marriage between his son Edward and Mary to unite England and Scotland.",
+    "C": "He invited her to rule from London immediately.",
+    "D": "He declared Scotland independent from England."
+  },
+  "winners": [
+    {
+      "k_id": "passage_22:k1",
+      "text": "Mary , Queen of Scots : The baby was Mary Stuart , who at the age of nine months was crowned Queen of Scots at the Chapel Royal , Stirling .\nWhen the news reached London , Henry VIII saw his chance to subdue Scotland again and negotiated a marriage between the infant Mary and his son Edward .\nThe Scots refused , and Henry sent an army rampaging through Scotland on a campaign known as the \" Rough Wooing .\n\" The English king ordered his general to \" burn Edinburgh town so there may remain forever a perpetual memory of the vengeance of God lightened upon the Scots .\n\" But more was at stake than simply Scotland 's independence : there was now a religious schism within Britain .",
+      "bid": 4.1455,
+      "score": 0.820751,
+      "bid_per_score": 5.050854,
+      "v": 0.820751,
+      "ratio": 5.050854
+    },
+    {
+      "k_id": "passage_22:k3",
+      "text": "In 1561 the 18-year - old Mary returned to a Scotland in the grip of the Reformation , as Protestant leaders had taken control of the Scottish parliament and abolished the authority of the pope .\nHer Protestant cousin , Elizabeth Tudor , was on the English throne , but Elizabeth — the \" Virgin Queen \" — had no heir .\nMary was next in line for the English crown , and Elizabeth was suspicious of her intentions .\nThe six years of Mary 's reign were turbulent ones .\nShe clashed early on with Edinburgh 's famous Protestant reformer , John Knox , who held sway in St. Giles but later adopted an uneasy policy of religious tolerance .",
+      "bid": 6.2512,
+      "score": 0.594487,
+      "bid_per_score": 10.515247,
+      "v": 0.594487,
+      "ratio": 10.515247
+    },
+    {
+      "k_id": "passage_22:k2",
+      "text": "In order to divorce Catherine of Aragon and marry Anne Boleyn , Henry VIII had broken with Rome and brought the English church under his own control .\nEngland was thus now a Protestant country , caught between Catholic France and the Scots with their new Catholic queen .\nThe Scots themselves were divided , many embracing Protestantism in the spirit of the Reformation while others remained staunchly Catholic .",
+      "bid": 5.3171,
+      "score": 0.591415,
+      "bid_per_score": 8.990438,
+      "v": 0.591415,
+      "ratio": 8.990438
+    }
+  ],
+  "payments": {
+    "passage_22:k1": 4.1455,
+    "passage_22:k3": 6.2512,
+    "passage_22:k2": 5.3171
+  },
+  "total_payment": 15.7138
+}

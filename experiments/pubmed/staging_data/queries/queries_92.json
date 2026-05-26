@@ -1,0 +1,33 @@
+[
+  {
+    "q_id": "passage_92:q1",
+    "question": "Based on the properties and conditions affecting ATPase activity in Azotobacter vinelandii, which combination of factors would likely result in the highest observed ATPase activity in the R3 fraction?",
+    "options": {
+      "A": "pH 8.0 with Mg2+ at a 1:1 molar ratio to ATP, and treatment with trypsin",
+      "B": "pH 8.0 with sodium ions added, and storage at 4°C overnight",
+      "C": "pH 7.0 with Mg2+ at a 2:1 molar ratio to ATP, and freezing at -20°C",
+      "D": "pH 8.0 with potassium ions added, and sonication after freezing"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_92:k2",
+      "passage_92:k3"
+    ]
+  },
+  {
+    "q_id": "passage_92:q2",
+    "question": "Considering the effects of various treatments on ATPase activity in the R3 fraction, which scenario best explains the functional role of ATPase as inferred from the passage?",
+    "options": {
+      "A": "ATPase activity is inhibited by azide and oligomycin, indicating it is involved in ATP synthesis inhibition",
+      "B": "ATPase is cold-labile and loses activity upon refrigeration, suggesting temperature sensitivity in electron transport",
+      "C": "ATPase activity is highest in the R3 fraction and stimulated by trypsin without solubilization, linking it to electron transport coupling",
+      "D": "ATPase activity is restored by sonication after freezing, showing membrane reaggregation is key to its function"
+    },
+    "gold_answer": "C",
+    "evidence": [
+      "passage_92:k1",
+      "passage_92:k3",
+      "passage_92:k4"
+    ]
+  }
+]

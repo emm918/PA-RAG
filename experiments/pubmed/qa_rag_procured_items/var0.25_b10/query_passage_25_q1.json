@@ -1,0 +1,32 @@
+{
+  "q_id": "passage_25:q1",
+  "question": "Which pH and solvent conditions, and which protective compounds, are associated with protection of bovine erythrocyte superoxide dismutase from hydrogen peroxide inactivation while catalytic activity is retained?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Replacement of H2O with D2O at pH 10.0, along with compounds such as xanthine or azide",
+    "B": "Maintaining pH at 10.0 with H2O and adding alcohols and benzoate",
+    "C": "Increasing H2O2 concentration and adding hydroxyl radical scavengers",
+    "D": "Operating below pH 10.2 and adding compounds with affinity for singlet oxygen"
+  },
+  "winners": [
+    {
+      "k_id": "passage_31:k2",
+      "text": "The apoenzyme is quite stable with a half-life for complete activity loss proportional to the square root of the enzyme concentration. Perturbances of the protein structure (by pH, ionic strength, and specific salts), which have no effect on the tetrameric state of the molecule, result in an alteration of the cooperativity of NAD+ binding, the reactivity of the active-site sulfhydryl group, and the catalytic activity of the enzyme.",
+      "bid": 3.934,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_45:k2",
+      "text": "Of the enzymes, the carbohydrolase has been purified to an ultracentrifugally and electrophoretically homogeneous state, and identified as a chitosanase. The enzyme was active on glycol chitosan as well as chitosan.",
+      "bid": 3.9749,
+      "v": 1.0,
+      "ratio": 3.974914
+    }
+  ],
+  "payments": {
+    "passage_31:k2": 4.0245,
+    "passage_45:k2": 4.0245
+  },
+  "total_payment": 8.049
+}

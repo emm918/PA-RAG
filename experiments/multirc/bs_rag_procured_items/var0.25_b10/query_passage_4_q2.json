@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_4:q2",
+  "question": "After being introduced to Sarah's inner circle, what memory strategy does the narrator use in hopes of recognizing the people again later in the crowd?",
+  "gold_answer": "C",
+  "options": {
+    "A": "The narrator leaves immediately and makes no effort to remember anyone.",
+    "B": "The narrator memorizes their names by writing them down.",
+    "C": "The narrator categorizes the group by their appearances after Sarah pulls him away for introductions.",
+    "D": "Alexis introduces everyone again later one by one."
+  },
+  "winners": [
+    {
+      "k_id": "passage_4:k3",
+      "text": "Sarah transferred the glass to my free hand and pulled me away from the bar for more introductions , with Alexis trailing after us . I spent the evening listening , mostly . Listening and stuffing my face with all the bits of fine food provided . No one minded ; Sarah 's inner circle was content to fill our circle of couches with plenty of chatter .",
+      "bid": 5.5636,
+      "score": 0.559045,
+      "bid_per_score": 9.952001,
+      "v": 0.559045,
+      "ratio": 9.952001
+    },
+    {
+      "k_id": "passage_2:k3",
+      "text": "You 're with ME .",
+      "bid": 4.3489,
+      "score": 0.403066,
+      "bid_per_score": 10.789568,
+      "v": 0.403066,
+      "ratio": 10.789568
+    }
+  ],
+  "payments": {
+    "passage_4:k3": 5.5636,
+    "passage_2:k3": 4.3489
+  },
+  "total_payment": 9.9125
+}

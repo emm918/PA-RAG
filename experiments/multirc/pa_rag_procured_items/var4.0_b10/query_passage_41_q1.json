@@ -1,0 +1,26 @@
+{
+  "q_id": "passage_41:q1",
+  "question": "What is abrasion in the context of weathering?",
+  "gold_answer": "C",
+  "options": {
+    "A": "It occurs only due to wind.",
+    "B": "It is a form of chemical weathering.",
+    "C": "It is a form of mechanical weathering in which one rock bumps against another.",
+    "D": "It changes the rock into another type of rock."
+  },
+  "winners": [
+    {
+      "k_id": "passage_45:k2",
+      "text": "It is a measure of how fast or slow something moves .",
+      "bid": 3.6904,
+      "score": 0.438295,
+      "bid_per_score": 8.419961,
+      "v": 0.438295,
+      "ratio": 8.419961
+    }
+  ],
+  "payments": {
+    "passage_45:k2": 4.2802
+  },
+  "total_payment": 4.2802
+}

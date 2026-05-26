@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_37:q1",
+  "question": "What specific role does gravity play with respect to the Moon, according to the explanatory passage?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It pushes the Moon away from space.",
+    "B": "It keeps the Moon from flying off into space.",
+    "C": "It makes the Moon invisible.",
+    "D": "It affects the Moon only when touching it."
+  },
+  "winners": [
+    {
+      "k_id": "passage_38:k1",
+      "text": "Many plants and animal species have lived on Earth . Most are no longer alive . Only a tiny number of species still live on Earth .",
+      "bid": 3.934,
+      "score": 1.0,
+      "bid_per_score": 3.933977,
+      "v": 1.0,
+      "ratio": 3.933977
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 4.0245,
+      "score": 1.0,
+      "bid_per_score": 4.024482,
+      "v": 1.0,
+      "ratio": 4.024482
+    },
+    {
+      "k_id": "passage_30:k4",
+      "text": "García Márquez has spent many years in Mexico and has a huge following there.",
+      "bid": 4.1363,
+      "score": 1.0,
+      "bid_per_score": 4.13634,
+      "v": 1.0,
+      "ratio": 4.13634
+    },
+    {
+      "k_id": "passage_27:k1",
+      "text": "Federal agents on Tuesday raided a South Florida office of Dr. Salomon Melgen , an eye doctor whose past issues with authorities had already entangled Sen. Robert Menendez .\nWith yellow crime tape strung up outside , men and women lugged box after box of materials from Melgen 's West Palm Beach office into awaiting minivans .",
+      "bid": 4.1563,
+      "score": 1.0,
+      "bid_per_score": 4.156333,
+      "v": 1.0,
+      "ratio": 4.156333
+    }
+  ],
+  "payments": {
+    "passage_38:k1": 4.1586,
+    "passage_2:k2": 4.1586,
+    "passage_30:k4": 4.1586,
+    "passage_27:k1": 4.1586
+  },
+  "total_payment": 16.6344
+}

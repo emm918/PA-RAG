@@ -1,0 +1,24 @@
+{
+  "q_id": "passage_34:q1",
+  "question": "What is the relative abundance of the tetrodotoxin receptor in axonal membranes, and how much membrane structure does the receptor contribute?",
+  "gold_answer": "B",
+  "options": {
+    "A": "It is a major membrane constituent contributing more than 10% of total membrane protein.",
+    "B": "It is a rare component present at about one site per 10^5 daltons of membrane protein, contributing only a very small fraction of membrane structure.",
+    "C": "It is absent from purified axonal membranes and detected only after toxin binding.",
+    "D": "It is present only in glial membranes and not in axonal preparations."
+  },
+  "winners": [
+    {
+      "k_id": "passage_34:k2",
+      "text": "We confirmed the presence of a nicotine binding component in the axonal membrane of the lobster but we have been unable to find [3H]nicotine binding to crab axonal membranes. The binding to axonal membranes og of the sodium channel, has been studied in detail. The dissociation constant for the binding of [3H]tetrodotoxin to the axonal membrane receptor is 2.9 nM at pH 7.4. The concentration of the tetrodotoxin receptor in crustacean membranes is about 10 pmol/mg of membrane protein, 7 times less than the acetylcholinesterase, 30 times less than the Na+, K+-ATPase, and 30 times less than the nicotine binding component in the lobster membrane. A reasonable estimate indicates that approximately only one peptide chain in 1000 constitutes the tetrodotoxin binding part of the sodium channel in the axonal membrane.",
+      "bid": 5.884,
+      "v": 0.704641,
+      "ratio": 8.3503
+    }
+  ],
+  "payments": {
+    "passage_34:k2": 5.884
+  },
+  "total_payment": 5.884
+}

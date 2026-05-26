@@ -1,0 +1,36 @@
+{
+  "q_id": "passage_46:q2",
+  "question": "What can happen when water is polluted and renewable resources are overused?",
+  "gold_answer": "A",
+  "options": {
+    "A": "Polluting water can make it unusable, and overused renewable resources may not be able to recover.",
+    "B": "Polluting water has no effect on its use, and overused renewables always recover immediately.",
+    "C": "Only timber is affected by pollution.",
+    "D": "Fish populations are unaffected by pollution and overfishing."
+  },
+  "winners": [
+    {
+      "k_id": "passage_46:k4",
+      "text": "Water is one example .\nIf we pollute a water source it may not be usable for drinking , bathing , or any other type of use .\nWe can also overuse resources that should be renewable .\nIn this case , the resources may not be able to recover .\nFor example , fish are renewable resources .\nThat s because they can reproduce and make more fish .\nBut water pollution and overfishing can cause them to die out if their population becomes too low .\nFigure 2.16 shows another example .",
+      "bid": 5.32,
+      "score": 0.810809,
+      "bid_per_score": 6.561325,
+      "v": 0.810809,
+      "ratio": 6.561325
+    },
+    {
+      "k_id": "passage_46:k1",
+      "text": "Renewable resources can be renewed as they are used .\nAn example is timber , which comes from trees .\nNew trees can be planted to replace those that are cut down .",
+      "bid": 2.4441,
+      "score": 0.536968,
+      "bid_per_score": 4.551713,
+      "v": 0.536968,
+      "ratio": 4.551713
+    }
+  ],
+  "payments": {
+    "passage_46:k4": 5.32,
+    "passage_46:k1": 2.4441
+  },
+  "total_payment": 7.7641
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_36:q1",
+    "question": "Based on the pH-dependent reactivity of superoxide anion radical (O2-) with cytochrome c, which combination of conditions would result in the highest rate constant for the reduction of ferricytochrome c to ferrocytochrome c?",
+    "options": {
+      "A": "pH 5.0 at 20°C with tuna heart cytochrome c",
+      "B": "pH 7.0 at 20°C with horse heart cytochrome c",
+      "C": "pH 8.0 at 20°C with any cytochrome c",
+      "D": "pH 10.0 at 20°C with any cytochrome c"
+    },
+    "gold_answer": "A",
+    "evidence": [
+      "passage_36:k2"
+    ]
+  },
+  {
+    "q_id": "passage_36:q2",
+    "question": "Considering the reactions of O2- and HO2 radicals with cytochrome c, which statement correctly describes the oxidation or reduction processes and their pH dependencies?",
+    "options": {
+      "A": "O2- oxidizes ferrocytochrome c at pH 5.3 with a rate constant of about 5-10(5)-5-10(6) M-1 - S-1, while HO2 reduces ferricytochrome c at pH 1.2-6.2.",
+      "B": "O2- reduces ferricytochrome c at pH below 7.45 with a rate constant of 1.4-10(6) M-1 - S-1, and HO2 oxidizes ferrocytochrome c at pH 5.3 with a rate constant of about 5-10(5)-5-10(6) M-1 - S-1.",
+      "C": "O2- has no reaction with ferrocytochrome c at any pH, and HO2 reduces ferricytochrome c at pH 5.3 with a rate constant of about 5-10(5)-5-10(6) M-1 - S-1.",
+      "D": "O2- reduces ferricytochrome c at pH above 9.2 with a rate constant of 3.0-10(5) M-1 - S-1, and HO2 oxidizes ferrocytochrome c at pH 1.2-6.2 with no reduction demonstrated."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_36:k1",
+      "passage_36:k2",
+      "passage_36:k4"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "q_id": "passage_94:q1",
+    "question": "What is the effect of alpha-Naphthoflavone on the aryl hydroxymethyl synthetase enzyme in rat tissues, and what specific reaction does this enzyme catalyze?",
+    "options": {
+      "A": "It inhibits the enzyme in rat liver only, catalyzing the hydroxymethylation of benzo(alpha)pyrene to a 7-hydroxymethyl derivative.",
+      "B": "It activates the enzyme in both rat liver and lung, catalyzing the hydroxymethylation of benzo(alpha)pyrene to the 6-hydroxymethyl derivative.",
+      "C": "It activates the enzyme in rat lung only, catalyzing the methylation of benzo(alpha)pyrene to a 6-methyl derivative.",
+      "D": "It inhibits the enzyme in both tissues, catalyzing the hydroxylation of benzo(alpha)pyrene to a 6-hydroxy derivative."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_94:k1",
+      "passage_94:k2"
+    ]
+  },
+  {
+    "q_id": "passage_94:q2",
+    "question": "Considering the activation by alpha-Naphthoflavone, which aspects of the aryl hydroxymethyl synthetase enzyme and its function are accurately described?",
+    "options": {
+      "A": "The enzyme is activated only in soluble form in rat liver, and it converts benzo(alpha)pyrene to a 5-hydroxymethyl derivative.",
+      "B": "The enzyme is activated in both membrane-bound and soluble forms in rat liver and lung, and it catalyzes hydroxymethylation to a 6-hydroxymethyl derivative.",
+      "C": "The enzyme is activated in membrane-bound form only in rat lung, and it catalyzes hydroxylation to a 6-hydroxy derivative.",
+      "D": "The enzyme is inhibited in both forms across tissues, and it catalyzes methylation to a 6-methyl derivative."
+    },
+    "gold_answer": "B",
+    "evidence": [
+      "passage_94:k1",
+      "passage_94:k2"
+    ]
+  }
+]

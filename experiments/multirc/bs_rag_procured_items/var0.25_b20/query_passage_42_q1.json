@@ -1,0 +1,56 @@
+{
+  "q_id": "passage_42:q1",
+  "question": "Which heat-transfer process involves particle movement within a fluid and forms convection currents?",
+  "gold_answer": "B",
+  "options": {
+    "A": "Thermal insulators are poor conductors of heat.",
+    "B": "Convection transfers energy within a fluid via particles moving from warmer to cooler areas and involves convection currents.",
+    "C": "Radiation transfers energy by waves through empty space.",
+    "D": "Conduction transfers energy through touching objects."
+  },
+  "winners": [
+    {
+      "k_id": "passage_42:k4",
+      "text": "Convection is the transfer of thermal energy . This occurs as particles move within a fluid . The fluid may be a liquid or a gas . The particles within the fluid transfer energy by moving from warmer to cooler areas . They move in loops . These loops are called convection currents .",
+      "bid": 4.6374,
+      "score": 0.78821,
+      "bid_per_score": 5.88344,
+      "v": 0.78821,
+      "ratio": 5.88344
+    },
+    {
+      "k_id": "passage_42:k1",
+      "text": "Conduction is the transfer of thermal energy . It occurs between objects or substances that are touching .",
+      "bid": 4.7504,
+      "score": 0.617338,
+      "bid_per_score": 7.694897,
+      "v": 0.617338,
+      "ratio": 7.694897
+    },
+    {
+      "k_id": "passage_42:k2",
+      "text": "Thermal conductors are materials that are good conductors of heat .",
+      "bid": 4.4075,
+      "score": 0.538643,
+      "bid_per_score": 8.182659,
+      "v": 0.538643,
+      "ratio": 8.182659
+    },
+    {
+      "k_id": "passage_42:k5",
+      "text": "Radiation is the transfer of thermal energy by waves . These waves can travel through empty space . When the waves reach objects , the heat is transferred to the objects . Radiation is how the Sun warms the Earths surface .",
+      "bid": 6.0642,
+      "score": 0.531734,
+      "bid_per_score": 11.404646,
+      "v": 0.531734,
+      "ratio": 11.404646
+    }
+  ],
+  "payments": {
+    "passage_42:k4": 4.6374,
+    "passage_42:k1": 4.7504,
+    "passage_42:k2": 4.4075,
+    "passage_42:k5": 6.0642
+  },
+  "total_payment": 19.8595
+}

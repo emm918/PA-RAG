@@ -1,0 +1,76 @@
+{
+  "q_id": "passage_2:q1",
+  "question": "When Mr. Andrews directs the banker toward one of the oak chairs reserved for members of the bar, what instruction does he give and what exception does he claim applies?",
+  "gold_answer": "A",
+  "options": {
+    "A": "He points to an oak chair, orders the banker to sit there, and says the privilege is allowed because the banker is with him.",
+    "B": "He tells the banker to wait outside until the judge arrives.",
+    "C": "He refuses to let the banker sit in the reserved area.",
+    "D": "He leaves the banker to find a seat on his own."
+  },
+  "winners": [
+    {
+      "k_id": "passage_2:k1",
+      "text": "Mr. Andrews pointed to one of the oak chairs .",
+      "bid": 6.8811,
+      "score": 0.744999,
+      "bid_per_score": 9.236426,
+      "v": 0.744999,
+      "ratio": 9.236426
+    },
+    {
+      "k_id": "passage_2:k2",
+      "text": "\" You sit there , \" he commanded , \" it 's reserved for members of the bar , but it 's all right .",
+      "bid": 1.0979,
+      "score": 0.629186,
+      "bid_per_score": 1.745001,
+      "v": 0.629186,
+      "ratio": 1.745001
+    },
+    {
+      "k_id": "passage_1:k1",
+      "text": "\"The judge leaned back in his chair and beckoned to Mr. Andrews .\nIt was finished .\nSpear was free , and from different parts of the courtroom people were moving toward the door .\nTheir numbers showed that the friends of the young man had been many .\"",
+      "bid": 5.6094,
+      "score": 0.572382,
+      "bid_per_score": 9.800152,
+      "v": 0.572382,
+      "ratio": 9.800152
+    },
+    {
+      "k_id": "passage_2:k4",
+      "text": "Because of Andrews he was tolerated .",
+      "bid": 5.2557,
+      "score": 0.511571,
+      "bid_per_score": 10.273618,
+      "v": 0.511571,
+      "ratio": 10.273618
+    },
+    {
+      "k_id": "passage_4:k1",
+      "text": "The bar was manned by an expensive humanoid robot . It turned toward Sarah 's wave and acknowledged her with a nod , moments later setting a fluted glass of sparkling liquid in front of her .",
+      "bid": 6.5556,
+      "score": 0.485729,
+      "bid_per_score": 13.496378,
+      "v": 0.485729,
+      "ratio": 13.496378
+    },
+    {
+      "k_id": "passage_1:k2",
+      "text": "\"Mr. Thorndike felt a certain twinge of disappointment .\nEven though the result relieved and pleased him , he wished , in bringing it about , he had had some part .\nHe begrudged to Isaacs & Sons the credit of having given Spear his liberty .\nHis morning had been wasted .\nHe had neglected his own interests , and in no way assisted those of Spear .\nHe was moving out of the railed enclosure when Andrews called him by name .\"",
+      "bid": 2.92,
+      "score": 0.446142,
+      "bid_per_score": 6.545075,
+      "v": 0.446142,
+      "ratio": 6.545075
+    }
+  ],
+  "payments": {
+    "passage_2:k1": 6.8811,
+    "passage_2:k2": 1.0979,
+    "passage_1:k1": 5.6094,
+    "passage_2:k4": 5.2557,
+    "passage_4:k1": 6.5556,
+    "passage_1:k2": 2.92
+  },
+  "total_payment": 28.3198
+}
