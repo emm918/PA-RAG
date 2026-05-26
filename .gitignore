@@ -4,3 +4,6 @@ experiments/**/qa_rag_results_*/
 experiments/**/bs_rag_eval_*/
 experiments/**/pa_rag_eval_*/
 experiments/**/qa_rag_eval_*/
+
+__pycache__/
+*.pyc
